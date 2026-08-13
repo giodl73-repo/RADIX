@@ -15,4 +15,6 @@ original figures with source commits and link parity.
 
 ## Status
 
-Pending.
+Complete. Four artifacts migrated; original figures are byte-identical, adapted
+Markdown has source/destination receipts, links resolve, and evidence levels are
+unchanged.

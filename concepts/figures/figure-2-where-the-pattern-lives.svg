@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Where the pattern lives</title>
+  <desc id="desc">Four panels distinguish a fluid band in physical space, an orbital resonance island in classical phase space, an atomic probability density associated with configuration and Hilbert space, and a catalog or image in observation space.</desc>
+  <rect width="1200" height="720" fill="#f7f5ef"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="66" font-size="38" font-weight="700" fill="#172a3a">Where does the pattern live?</text>
+    <text x="65" y="103" font-size="19" fill="#425466">Similar images can represent different mathematical and physical objects.</text>
+
+    <rect x="65" y="145" width="255" height="430" rx="16" fill="#dceef2" stroke="#176b78" stroke-width="3"/>
+    <text x="88" y="182" font-size="18" font-weight="700" fill="#176b78">PHYSICAL SPACE</text>
+    <path d="M89 247 C130 207 164 287 205 247 S280 207 300 247" fill="none" stroke="#176b78" stroke-width="13"/>
+    <path d="M89 304 C130 264 164 344 205 304 S280 264 300 304" fill="none" stroke="#4a91a0" stroke-width="13"/>
+    <path d="M89 361 C130 321 164 401 205 361 S280 321 300 361" fill="none" stroke="#81b9c2" stroke-width="13"/>
+    <text x="88" y="420" font-size="24" font-weight="700" fill="#172a3a">Fluid jet or band</text>
+    <text x="88" y="454" font-size="16" fill="#425466">Velocity, tracer, density,</text>
+    <text x="88" y="478" font-size="16" fill="#425466">or potential-vorticity structure</text>
+    <text x="88" y="528" font-size="15" font-weight="700" fill="#176b78">Ask: what matter moves?</text>
+
+    <rect x="340" y="145" width="255" height="430" rx="16" fill="#d7eadf" stroke="#28734c" stroke-width="3"/>
+    <text x="363" y="182" font-size="18" font-weight="700" fill="#28734c">CLASSICAL PHASE SPACE</text>
+    <line x1="375" y1="365" x2="560" y2="365" stroke="#648174" stroke-width="2"/>
+    <line x1="467" y1="220" x2="467" y2="395" stroke="#648174" stroke-width="2"/>
+    <ellipse cx="467" cy="307" rx="72" ry="54" fill="none" stroke="#28734c" stroke-width="7"/>
+    <ellipse cx="467" cy="307" rx="43" ry="30" fill="none" stroke="#65a17d" stroke-width="5"/>
+    <circle cx="467" cy="307" r="6" fill="#172a3a"/>
+    <text x="363" y="420" font-size="24" font-weight="700" fill="#172a3a">Resonance island</text>
+    <text x="363" y="454" font-size="16" fill="#425466">Region of actions, angles,</text>
+    <text x="363" y="478" font-size="16" fill="#425466">stability, and trajectories</text>
+    <text x="363" y="528" font-size="15" font-weight="700" fill="#28734c">Ask: which motion is stable?</text>
+
+    <rect x="615" y="145" width="255" height="430" rx="16" fill="#d8d6ed" stroke="#514993" stroke-width="3"/>
+    <text x="638" y="182" font-size="17" font-weight="700" fill="#514993">QUANTUM STATE SPACE</text>
+    <circle cx="742" cy="305" r="81" fill="none" stroke="#8c89af" stroke-width="3"/>
+    <path d="M663 305 C690 238 717 238 742 305 C767 372 794 372 821 305 C794 238 767 238 742 305 C717 372 690 372 663 305Z" fill="#8c89af" fill-opacity="0.55" stroke="#514993" stroke-width="4"/>
+    <circle cx="742" cy="305" r="8" fill="#172a3a"/>
+    <text x="638" y="420" font-size="24" font-weight="700" fill="#172a3a">Atomic state</text>
+    <text x="638" y="454" font-size="16" fill="#425466">Wavefunction or density</text>
+    <text x="638" y="478" font-size="16" fill="#425466">operator; plotted probability</text>
+    <text x="638" y="528" font-size="15" font-weight="700" fill="#514993">Ask: which observable?</text>
+
+    <rect x="890" y="145" width="245" height="430" rx="16" fill="#f3e8bd" stroke="#8a6814" stroke-width="3"/>
+    <text x="913" y="182" font-size="18" font-weight="700" fill="#8a6814">OBSERVATION SPACE</text>
+    <g fill="#8a6814">
+      <circle cx="930" cy="240" r="7"/><circle cx="972" cy="262" r="5"/><circle cx="1020" cy="232" r="8"/><circle cx="1085" cy="280" r="6"/>
+      <circle cx="950" cy="318" r="6"/><circle cx="1000" cy="340" r="8"/><circle cx="1050" cy="314" r="5"/><circle cx="1100" cy="365" r="7"/>
+    </g>
+    <path d="M918 382 H1110" stroke="#bc9b42" stroke-width="3" stroke-dasharray="9 7"/>
+    <text x="913" y="420" font-size="24" font-weight="700" fill="#172a3a">Image or catalog</text>
+    <text x="913" y="454" font-size="16" fill="#425466">Selected, projected, fitted,</text>
+    <text x="913" y="478" font-size="16" fill="#425466">binned, and noise-affected</text>
+    <text x="913" y="528" font-size="15" font-weight="700" fill="#8a6814">Ask: what was detectable?</text>
+
+    <path d="M170 622 H1025" stroke="#172a3a" stroke-width="3"/>
+    <path d="M1010 610 L1035 622 L1010 634" fill="none" stroke="#172a3a" stroke-width="3"/>
+    <text x="65" y="630" font-size="17" font-weight="700" fill="#172a3a">MODEL</text>
+    <text x="1050" y="630" font-size="17" font-weight="700" fill="#172a3a">DATA</text>
+    <text x="307" y="669" font-size="18" fill="#425466">A valid comparison specifies the mapping between spaces; resemblance alone does not.</text>
+  </g>
+</svg>

@@ -29,6 +29,20 @@ foreach ($file in $markdown) {
   if ($text -match '(?m)[ \t]+$') {
     $failures += "trailing whitespace: $($file.FullName.Substring($repoRoot.Length + 1))"
   }
+
+  $links = [regex]::Matches($text, '!?' + '\[[^\]]*\]\(([^)]+)\)')
+  foreach ($match in $links) {
+    $target = $match.Groups[1].Value.Trim()
+    if ($target -match '^(https?://|mailto:|#)' -or $target -eq '') {
+      continue
+    }
+    $pathOnly = ($target -split '#', 2)[0]
+    $resolved = Join-Path $file.DirectoryName $pathOnly
+    if (-not (Test-Path $resolved)) {
+      $relativeFile = $file.FullName.Substring($repoRoot.Length + 1)
+      $failures += "broken relative link in ${relativeFile}: $target"
+    }
+  }
 }
 
 if ($failures.Count -gt 0) {

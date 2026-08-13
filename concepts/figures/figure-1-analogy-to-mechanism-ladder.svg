@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">From analogy to physical identity</title>
+  <desc id="desc">A five-step evidence ladder: looks alike, shares mathematics, predicts new data, derives dynamics, and establishes the same physics. Each step names its required evidence gate.</desc>
+  <rect width="1200" height="680" fill="#f7f5ef"/>
+  <text x="70" y="72" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#172a3a">From analogy to physical identity</text>
+  <text x="70" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#425466">Each claim level adds a new burden of evidence.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M70 520H270V440H440V360H610V280H780V200H1130V590H70Z" fill="#e3e9ec" stroke="#172a3a" stroke-width="3"/>
+
+    <rect x="85" y="455" width="170" height="115" rx="10" fill="#dceef2"/>
+    <text x="105" y="485" font-size="16" font-weight="700" fill="#176b78">L1 · VISUAL</text>
+    <text x="105" y="518" font-size="23" font-weight="700" fill="#172a3a">Looks alike</text>
+    <text x="105" y="548" font-size="15" fill="#425466">Gate: defined features</text>
+
+    <rect x="285" y="375" width="140" height="195" rx="10" fill="#d7eadf"/>
+    <text x="302" y="405" font-size="16" font-weight="700" fill="#28734c">L2 · FORMAL</text>
+    <text x="302" y="438" font-size="21" font-weight="700" fill="#172a3a">Shares</text>
+    <text x="302" y="465" font-size="21" font-weight="700" fill="#172a3a">mathematics</text>
+    <text x="302" y="506" font-size="15" fill="#425466">Gate: variables,</text>
+    <text x="302" y="527" font-size="15" fill="#425466">equations, limits</text>
+
+    <rect x="455" y="295" width="140" height="275" rx="10" fill="#f3e8bd"/>
+    <text x="472" y="325" font-size="16" font-weight="700" fill="#8a6814">L3 · PREDICTIVE</text>
+    <text x="472" y="358" font-size="21" font-weight="700" fill="#172a3a">Predicts</text>
+    <text x="472" y="385" font-size="21" font-weight="700" fill="#172a3a">new data</text>
+    <text x="472" y="427" font-size="15" fill="#425466">Gate: frozen model,</text>
+    <text x="472" y="448" font-size="15" fill="#425466">held-out score,</text>
+    <text x="472" y="469" font-size="15" fill="#425466">fair baselines</text>
+
+    <rect x="625" y="215" width="140" height="355" rx="10" fill="#f2d8c8"/>
+    <text x="642" y="245" font-size="16" font-weight="700" fill="#984b2b">L4 · CAUSAL</text>
+    <text x="642" y="278" font-size="21" font-weight="700" fill="#172a3a">Derives</text>
+    <text x="642" y="305" font-size="21" font-weight="700" fill="#172a3a">dynamics</text>
+    <text x="642" y="347" font-size="15" fill="#425466">Gate: forces, rates,</text>
+    <text x="642" y="368" font-size="15" fill="#425466">conservation,</text>
+    <text x="642" y="389" font-size="15" fill="#425466">failure conditions</text>
+
+    <rect x="795" y="135" width="320" height="435" rx="10" fill="#d8d6ed"/>
+    <text x="820" y="170" font-size="16" font-weight="700" fill="#514993">L5 · ONTOLOGICAL</text>
+    <text x="820" y="208" font-size="25" font-weight="700" fill="#172a3a">Establishes the same physics</text>
+    <text x="820" y="254" font-size="17" fill="#425466">Gate: all prior evidence plus</text>
+    <text x="820" y="280" font-size="17" fill="#425466">a dimensionally coherent scale bridge</text>
+    <text x="820" y="306" font-size="17" fill="#425466">and novel confirmed consequences</text>
+
+    <line x1="820" y1="350" x2="1085" y2="350" stroke="#8c89af" stroke-width="2"/>
+    <text x="820" y="388" font-size="17" font-weight="700" fill="#514993">Evidence does not auto-escalate.</text>
+    <text x="820" y="420" font-size="16" fill="#425466">A striking image can stop at L1.</text>
+    <text x="820" y="448" font-size="16" fill="#425466">A shared equation can stop at L2.</text>
+    <text x="820" y="476" font-size="16" fill="#425466">Prediction can succeed without identity.</text>
+
+    <text x="70" y="635" font-size="18" font-weight="700" fill="#172a3a">Core rule:</text>
+    <text x="168" y="635" font-size="18" fill="#425466">similar form → candidate comparison; independently successful mechanism → physical claim.</text>
+  </g>
+</svg>

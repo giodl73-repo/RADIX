@@ -16,8 +16,8 @@ hashes, and tests of migrated work.
 | Pulse | Title | Status | Outcome |
 |---:|---|---|---|
 | 01 | Workspace and governance | complete | Repo, roles, skills, plan, validation, and local commit |
-| 02 | Core concept custody | next | Migrate concept artifacts with source receipts and independent language |
-| 03 | Ocean case manifest | pending | File/link/license/hash graph for the frozen ocean chain |
+| 02 | Core concept custody | complete | Migrate concept artifacts with source receipts and independent language |
+| 03 | Ocean case manifest | next | File/link/license/hash graph for the frozen ocean chain |
 | 04 | Fluid method parity | pending | Migrate calculators, schemas, and tests with validation parity |
 | 05 | Atomic–orbital intake | pending | Migrate evidence and freeze reproducibility gates for IT³ |
 
