@@ -18,6 +18,7 @@ mathematics, prediction, mechanism, and identity.
 | Wave | Outcome | Status |
 |---|---|---|
 | Foundation and custody | repo governance, roles, provenance, concepts, first case boundaries | active |
+| Program architecture | research TOC, story arc, module contract, and asset crosswalk | complete |
 | Ocean–gas-giant migration | frozen Planetary Fluid Atlas chain migrated with link/hash/test parity | planned |
 | Atomic–orbital case | concept comparison plus reproducible IT³ artifact/operator audit | planned |
 | Structure-selector atlas | spectra, resonance, boundaries, instabilities, topology, transport, metastability | planned |
@@ -27,9 +28,10 @@ mathematics, prediction, mechanism, and identity.
 
 1. Workspace and governance foundation.
 2. Core concept migration with source-commit receipts.
-3. Ocean–gas-giant dependency and byte-preservation manifest.
-4. Fluid method and validation parity.
-5. Atomic–orbital case intake and operator reconstruction boundary.
+3. Research architecture, story TOC, and asset map.
+4. Ocean–gas-giant dependency and byte-preservation manifest.
+5. Fluid method and validation parity.
+6. Atomic–orbital case intake and operator reconstruction boundary.
 
 ## Non-goals
 

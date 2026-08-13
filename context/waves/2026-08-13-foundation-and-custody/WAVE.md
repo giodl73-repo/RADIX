@@ -17,9 +17,10 @@ hashes, and tests of migrated work.
 |---:|---|---|---|
 | 01 | Workspace and governance | complete | Repo, roles, skills, plan, validation, and local commit |
 | 02 | Core concept custody | complete | Migrate concept artifacts with source receipts and independent language |
-| 03 | Ocean case manifest | next | File/link/license/hash graph for the frozen ocean chain |
-| 04 | Fluid method parity | pending | Migrate calculators, schemas, and tests with validation parity |
-| 05 | Atomic–orbital intake | pending | Migrate evidence and freeze reproducibility gates for IT³ |
+| 03 | Program architecture | complete | Freeze research TOC, story arc, module contract, and asset crosswalk |
+| 04 | Ocean case manifest | next | File/link/license/hash graph for the frozen ocean chain |
+| 05 | Fluid method parity | pending | Migrate calculators, schemas, and tests with validation parity |
+| 06 | Atomic–orbital intake | pending | Migrate evidence and freeze reproducibility gates for IT³ |
 
 ## Success criteria
 

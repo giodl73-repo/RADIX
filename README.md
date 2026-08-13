@@ -55,6 +55,16 @@ define CONTOUR and is not treated as validated physics.
 | `context/waves/` | TRACKER-style execution history |
 | `provenance/` | source commits, migration decisions, hashes, and licenses |
 
+## Program navigation
+
+- [Research program](PROGRAM.md) — six-part architecture, 39 modules, flagship
+  questions, module contract, and sequencing
+- [Story and table of contents](STORY-TOC.md) — five-act, 20-chapter reader
+  journey and visual sequence
+- [RESONANCE asset map](ASSET-MAP.md) — migrate/adapt/reference/exclude decisions
+  after the program architecture was frozen
+- [Product plan](PRODUCT_PLAN.md) — delivery waves, quality gates, and non-goals
+
 ## Status
 
 Foundation wave. Local repository only; no remote, publication, empirical
