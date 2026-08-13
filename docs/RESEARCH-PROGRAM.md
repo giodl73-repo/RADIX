@@ -38,6 +38,18 @@ outperform both two binary cells and one scalar multilevel cell?
 6. Evaluate four-valued evidence propagation on inconsistent inputs.
 7. Add `GF(4)` as a separately typed arithmetic mode and test coding examples.
 
+## First device experiment
+
+The first physical candidate is not a retained memory cell. It is a volatile
+vector-output Squaresistor with two independently driven channel controls and
+two separately sensed currents. A stacked twin-channel geometry is the first
+compact-model target. It must be compared with two matched transistors, one
+dual-gate scalar-output transistor, one scalar four-level model, and an ideal
+uncoupled vector control.
+
+The normative terminal, disturbance, area, transition, and falsification
+contract is in `specs/SQUARESISTOR-DEVICE.md`.
+
 ## Falsification conditions
 
 The physical Squarebit proposition weakens or fails if:
@@ -51,4 +63,3 @@ The physical Squarebit proposition weakens or fails if:
 
 Negative results remain useful: they locate which proposed advantage belongs
 only to notation and which survives as architecture or physics.
-

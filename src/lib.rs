@@ -9,6 +9,227 @@ use std::error::Error;
 use std::fmt;
 use std::ops::{BitAnd, BitOr, BitXor, Not};
 
+mod algorithms;
+mod atomic;
+mod bounded_view;
+mod compositional_language_encoding;
+mod dual_view;
+mod feature_policy;
+mod feature_switching;
+mod gf4;
+mod gf4_elimination;
+mod gf4_erasure;
+mod gf4_trace;
+mod lazy_view;
+mod llm_kernel_bakeoff;
+mod llm_quantization;
+mod llm_tensor_fit;
+mod llm_whole_model_quality;
+mod row_plane_runtime;
+mod squarebit_native_operators;
+mod squaregrid;
+mod squaresistor_compact;
+mod squareword;
+mod state_bakeoff;
+mod state_matrix;
+mod static_policy;
+mod tagged_quantity;
+mod view_corpus;
+mod view_corpus_text;
+mod view_workloads;
+mod workloads;
+
+pub use algorithms::{
+    binary_search, insertion_sort, linear_search, radix_sort_u16, AlgorithmCost, RadixModel,
+    SearchOutcome, SymbolStorage,
+};
+pub use atomic::{
+    AtomicSquarebit, AtomicSquarebitError, AtomicTransition, CompareExchangeOutcome,
+    GuardedExchangeOutcome, TransitionStats,
+};
+pub use bounded_view::{
+    trace_bounded_view_program, trace_bounded_view_program_with_replacement, BoundedViewCost,
+    BoundedViewError, BoundedViewTrace, ViewReplacementPolicy,
+};
+pub use compositional_language_encoding::{
+    compositional_corpus_record, compositional_latency_noise_fraction, compositional_split_record,
+    derive_language_classification, determine_compositional_language_encoding_acceptance,
+    run_compositional_language_encoding_bakeoff, serialize_compositional_language_encoding_report,
+    CompositionalAccuracyCounts, CompositionalCorpusDecision, CompositionalCorpusExample,
+    CompositionalCorpusKind, CompositionalCorpusRecord, CompositionalDistributionSummaryU64,
+    CompositionalEditLocality, CompositionalEncodingAliasRecord, CompositionalEncodingKind,
+    CompositionalEncodingMeasurement, CompositionalHostEnvironment,
+    CompositionalLanguageClassification, CompositionalLanguageDecision,
+    CompositionalLanguageEncodingAcceptance, CompositionalLanguageEncodingError,
+    CompositionalLanguageEncodingMode, CompositionalLanguageEncodingReport,
+    CompositionalLearningHyperparameters, CompositionalMeaning, CompositionalMeasurementKey,
+    CompositionalSplitKind, EventAgent, EventMeaning, EventPatientClass, EventPredicate,
+    EventTemplate, EventTense, NavigationCount, NavigationDirection, NavigationManner,
+    NavigationMeaning, NavigationPrimitive, SemanticPolarity,
+    COMPOSITIONAL_LANGUAGE_ENCODING_ARTIFACT_ROOT, COMPOSITIONAL_LANGUAGE_ENCODING_SCHEMA_VERSION,
+};
+pub use dual_view::{
+    trace_dual_view_program, DualViewCost, DualViewError, DualViewPolicy, DualViewTrace,
+    StateViewObservation, StateViewOperation,
+};
+pub use feature_policy::{
+    evaluate_feature_view_policy_holdout, extract_view_access_features, FeatureClassModel,
+    FeatureClassOracle, FeaturePolicyError, FeaturePolicyHoldout, FeatureTraceDecision,
+    ViewAccessClass, ViewAccessFeatures,
+};
+pub use feature_switching::{
+    assess_feature_policy_switching, DeploymentComparison, FeatureDeploymentCosts,
+    FeatureSwitchingAssessment, FeatureSwitchingError, FeatureTransitionStep,
+};
+pub use gf4::{Gf4, Gf4Error, Gf4Matrix, Gf4MatrixError};
+pub use gf4_elimination::{
+    is_gf4_rref, rref_gf4, rref_packed_gf4, rref_squaregrid_gf4, Gf4EliminationBackend,
+    Gf4EliminationCost, Gf4EliminationError, Gf4EliminationOutcome,
+};
+pub use gf4_erasure::{
+    encode_gf4_erasure_42, gf4_erasure_42_generator, recover_gf4_erasure_42, Gf4Erasure42Error,
+    Gf4Erasure42Outcome,
+};
+pub use gf4_trace::{
+    trace_gf4_matrix_multiply, trace_gf4_multiply, Gf4Lowering, Gf4LoweringCost,
+    Gf4MatrixMultiplyTrace, Gf4MultiplyTrace,
+};
+pub use lazy_view::{trace_lazy_view_program, LazyViewCost, LazyViewPolicy, LazyViewTrace};
+pub use llm_kernel_bakeoff::{
+    compare_kernel_measurements, determine_report_acceptance, execute_kernel_once,
+    generate_activation_vector, generate_sqk1_artifact, kernel_measurement_dominates,
+    kernel_noise_fraction, kernel_noise_fraction_f64, pack_two_bit_ordinals, parse_sqk1_artifact,
+    reference_owner_output, run_llm_kernel_bakeoff, serialize_llm_kernel_bakeoff_report,
+    unpack_two_bit_ordinals, write_sqk1_artifact, ArtifactGenerationReport, AxisAliasCheck,
+    DistributionSummaryF64, DistributionSummaryU64, GeneratedSqk1Artifact, HostEnvironment,
+    KernelBakeoffAcceptance, KernelBakeoffMode, KernelBakeoffReport, KernelCacheLane,
+    KernelCaseDescriptor, KernelComparison, KernelExecution, KernelId, KernelMeasurement,
+    KernelSimdBackend, KernelTimingMode, LlmKernelBakeoffError, MatchedAdditiveFinding,
+    QuantizedKernelCase, Sqk1Artifact, Sqk1ArtifactId, Sqk1ArtifactRecord, Sqk1Lane,
+    Sqk1RepresentationTag, Sqk1TargetValidation, Sqk1TensorTag, LLM_KERNEL_BAKEOFF_SCHEMA_VERSION,
+    SQK1_ARTIFACT_ROOT, SQK1_FILE_HEADER_BYTES, SQK1_MAGIC, SQK1_RECORD_COUNT,
+    SQK1_RECORD_HEADER_BYTES, SQK1_SCHEMA_VERSION, SQK1_TRAILING_DIGEST_BYTES,
+};
+pub use llm_quantization::{
+    trace_axis_additive_matvec, trace_axis_interaction_matvec, trace_grouped_axis_dot,
+    trace_grouped_interaction_dot, trace_grouped_lookup_dot, trace_grouped_packed_bitplane_dot,
+    trace_lookup_matvec, trace_uniform_int2_matvec, AxisAdditiveCodebook, AxisInteractionCodebook,
+    FourStateCodebook, LlmGroupedDotCost, LlmGroupedDotTrace, LlmMatVecCost, LlmMatVecTrace,
+    LlmQuantizationError, UniformInt2Codebook,
+};
+pub use llm_tensor_fit::{
+    fit_four_levels, fit_four_levels_oracle, fit_optimal_additive_levels,
+    fit_optimal_additive_levels_instrumented, fit_optimal_additive_levels_oracle,
+    project_additive_codebook, stratified_ordinals, AdditiveCodebookProjection, AdditiveFitFace,
+    AdditiveFitFaceInstrumentation, AdditiveFitInstrumentation, FourLevelFit, LlmTensorFitError,
+    OptimalAdditiveFit,
+};
+pub use llm_whole_model_quality::{
+    build_token_blocks, compute_group_decisions, evaluate_paired_position_metrics,
+    evaluation_artifact_manifest, join_corpus_rows, load_text_rows_from_parquet_bytes,
+    projection_tensor_specs, quantize_optimal_additive_group, quantize_uniform_affine_group,
+    quantize_unrestricted_four_level_group, run_whole_model_quality,
+    serialize_whole_model_quality_report, serialized_bit_accounting, tokenize_joined_text,
+    verify_artifact_bytes, AdditiveEligibility, AdditiveGroupQuantization, ArtifactSpec,
+    BlockMetrics, DominancePair, EvaluationCorpusManifest, ExactModelComparison, FrozenLlamaConfig,
+    GroupDecision, LlmWholeModelQualityError, ModelMetrics, ModelVariantId, ModelVariantKind,
+    PairedPositionMetrics, ProjectionTensorSpec, ReportAcceptance, SerializedBitAccounting,
+    TokenBlock, TokenBlockManifest, UniformAffineGroupQuantization, VariantReport,
+    VerifiedArtifact, WholeModelEvaluationMode, WholeModelQualityReport, BLOCK_TOKEN_COUNT,
+    CORPUS_CONFIGURATION, CORPUS_REPOSITORY, CORPUS_REVISION, CORPUS_SPLIT, FROZEN_LAYER_COUNT,
+    FROZEN_QUANTIZED_TENSOR_COUNT, FROZEN_WIKITEXT_ROW_COUNT, GROUP_SIZES, MODEL_REPOSITORY,
+    MODEL_REVISION, PROJECTION_SUFFIXES, SCORED_TOKENS_PER_BLOCK,
+    WHOLE_MODEL_QUALITY_SCHEMA_VERSION,
+};
+pub use row_plane_runtime::{
+    determine_row_plane_report_acceptance, execute_row_plane_workload, planes_to_rows,
+    row_plane_measurement_dominates, row_plane_noise_fraction, row_plane_workload_matrix,
+    rows_to_planes, run_row_plane_runtime_bakeoff, serialize_row_plane_runtime_report,
+    BitPlaneState, EagerDualState, PackedNibbleState, RowPlaneBrightSpotDecision,
+    RowPlaneConversionDirection, RowPlaneConversionFootprint, RowPlaneConversionMeasurement,
+    RowPlaneDensityDecision, RowPlaneExecutionCost, RowPlaneExecutionTrace,
+    RowPlaneHostEnvironment, RowPlaneOracleEvaluation, RowPlanePhaseOrientation,
+    RowPlanePhaseSelectorFeatures, RowPlanePolicyMeasurement, RowPlaneRuntimeAcceptance,
+    RowPlaneRuntimeDensity, RowPlaneRuntimeError, RowPlaneRuntimeMode, RowPlaneRuntimePolicy,
+    RowPlaneRuntimeReport, RowPlaneRuntimeWorkload, RowPlaneWorkloadKey,
+    RuntimeDistributionSummaryU64, ROW_PLANE_RUNTIME_ARTIFACT_ROOT,
+    ROW_PLANE_RUNTIME_CONVERSION_PEAK_LIVE_BYTES, ROW_PLANE_RUNTIME_CONVERSION_READ_BYTES,
+    ROW_PLANE_RUNTIME_CONVERSION_WRITE_BYTES, ROW_PLANE_RUNTIME_DIMENSIONS,
+    ROW_PLANE_RUNTIME_DUAL_BYTES, ROW_PLANE_RUNTIME_ITEMS, ROW_PLANE_RUNTIME_PLANE_BYTES,
+    ROW_PLANE_RUNTIME_ROW_BYTES, ROW_PLANE_RUNTIME_SCHEMA_VERSION,
+};
+pub use squarebit_native_operators::{
+    analyze_squarebit_native_operators, enumerate_squarebit_native_input_transitions,
+    enumerate_squarebit_native_truth_table, generate_squarebit_native_operator_reference_report,
+    serialize_squarebit_native_operator_report, synthetic_squarebit_native_operator_packet, Area,
+    ImplementationCounts, Length, NamedSharedElement, NativeAdmission, NativeBreakEvenSummary,
+    NativeCircuitInstance, NativeCircuitInstanceKind, NativeCircuitNet, NativeCircuitNetwork,
+    NativeCircuitPin, NativeCircuitPort, NativeCompactArcTrace, NativeOperatorImplementationReport,
+    NativeOperatorInput, NativeOperatorInputTransition, NativeOperatorOutput, NativeOperatorRatios,
+    NativeOperatorSummary, NativeOperatorSyntheticCoefficients, NativeOperatorTransitionReport,
+    NativeOperatorTruthTableEntry, NativeOutputClassifier, NativeOutputClassifierKind,
+    NativeRouteSegment, NativeSweepAnalysis, NativeSweepCandidatePoint, NativeSweepPoint,
+    NetBoundary, OperatorImplementationKind, OutputLoadProfile, ParetoClassification,
+    PinCapacitance, PortDirection, RouteEstimate, SharedElementKind, SignalKind,
+    SquarebitNativeOperator, SquarebitNativeOperatorError, SquarebitNativeOperatorPacket,
+    SquarebitNativeOperatorReference, SquarebitNativeOperatorReport, SweepDimension,
+};
+pub use squaregrid::{SquareByte, SquareGrid, SquareGridError};
+pub use squaresistor_compact::{
+    generate_squaresistor_compact_reference_report, serialize_squaresistor_compact_report,
+    simulate_scalar_collapse_control, simulate_squaresistor_vector_sweep,
+    synthetic_asymmetric_squaresistor_packet, synthetic_balanced_squaresistor_packet,
+    synthetic_negative_cross_squaresistor_packet, synthetic_positive_cross_squaresistor_packet,
+    synthetic_variation_corner_squaresistor_packet, AlphaPowerChannelParameters,
+    AlphaPowerDriveCoefficient, Capacitance, CapacitiveCouplingMatrix, Charge, CouplingMetrics,
+    Current, CurrentThresholds, DcStateResult, DigitalVoltageLevels, DrainLoadParameters, Energy,
+    GateConductanceMatrix, InverseVoltage, KelvinPerWatt, Power, Ratio, Resistance,
+    SharedSourceParameters, SolverDiagnostics, SolverSettings, SquaresistorClassification,
+    SquaresistorCompactError, SquaresistorCompactReport, SquaresistorControlMode,
+    SquaresistorDcSweep, SquaresistorParameterPacket, SquaresistorReportEntry,
+    SquaresistorScalarCollapseSweep, SquaresistorScalarReportEntry, SquaresistorState,
+    SquaresistorTransition, SquaresistorVectorReportEntry, SquaresistorVectorSweep,
+    StaticCouplingParameters, Temperature, TerminalEnergy, ThermalCouplingParameters, Time,
+    Transconductance, TransientSample, TransitionResult, TransitionTiming, Voltage,
+    VoltagePerKelvin,
+};
+pub use squareword::{LaneAddResult, SquareWord};
+pub use state_bakeoff::{
+    trace_graph_state_round, trace_workflow_claim, StateBakeoffError, StateBakeoffTrace,
+    StateLowering, StateLoweringCost,
+};
+pub use state_matrix::{
+    ItemRelation, StateConstraint, StateMatrix, StateMatrixCost, StateMatrixError,
+    StatePlaneSummary, StatePropagationTrace, StateRoundTrace, StateTransition,
+    StateTransitionOutcome, StateTransitionTrace,
+};
+pub use static_policy::{
+    evaluate_static_view_policy_holdout, StaticPolicyCandidateLoss, StaticPolicyError,
+    StaticPolicyHoldout, ViewLossTerm,
+};
+pub use tagged_quantity::{
+    ConversionRule, DescriptorId, ProvenanceMerge, QuantityDescriptor, QuantityKind, SiDimension,
+    SourceMergePolicy, TaggedQuantity32, TaggedQuantityEnvelope, TaggedQuantityError,
+    TaggedQuantityOutcome, TaggedQuantityRegistry, TaggedSource, TaggedUnit,
+};
+pub use view_corpus::{
+    analyze_view_trace_corpus, OptimizationDirection, ViewCorpusAnalysis,
+    ViewCorpusCandidateSummary, ViewCorpusError, ViewCostMetric, ViewObjective, ViewPolicyKey,
+    ViewTraceCorpus, ViewTraceOrigin, ViewTraceRecord, VIEW_TRACE_CORPUS_SCHEMA_VERSION,
+};
+pub use view_corpus_text::{
+    parse_view_trace_corpus_text, serialize_view_trace_corpus_text, ViewCorpusTextError,
+    ViewCorpusTextLimits,
+};
+pub use view_workloads::{
+    generate_view_workload, trace_view_program_bakeoff, trace_view_workload_bakeoff,
+    ViewPolicyCandidate, ViewWorkloadBakeoff, ViewWorkloadError, ViewWorkloadFamily,
+};
+pub use workloads::{
+    LifecycleCost, PopOutcome, PushOutcome, QueueSlot, QueueSlotError, QueueSlotModel, SlotState,
+    SlotTransitionOutcome,
+};
+
 /// Maximum dimensionality represented by the reference value type.
 pub const MAX_DIMENSIONS: usize = u128::BITS as usize;
 
@@ -22,6 +243,10 @@ pub struct DimBit<const N: usize> {
 }
 
 impl<const N: usize> DimBit<N> {
+    pub(crate) const fn from_validated_value(value: u128) -> Self {
+        Self { value }
+    }
+
     /// Constructs a value from its packed integer representation.
     ///
     /// # Errors

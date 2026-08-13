@@ -16,6 +16,7 @@ closure condition. Dissent and null results remain in the wave record.
 | `parliament/experimental-methodologist.md` | Experimental Methodologist | Promising examples vs. discriminating controls |
 | `parliament/prior-art-novelty-auditor.md` | Prior-Art & Novelty Auditor | Memorable framing vs. established multivalued work |
 | `parliament/reliability-steward.md` | Reliability Steward | Density and speed vs. error, drift, endurance, and repair |
+| `parliament/semiconductor-process-integration-reviewer.md` | Semiconductor Process Integration Reviewer | Attractive cross-section vs. manufacturable process, contacts, and yield |
 
 ## Editorial
 
@@ -41,6 +42,9 @@ closure condition. Dissent and null results remain in the wave record.
 | `stakeholders/algorithm-researcher.md` | Algorithm Researcher | Can identify workloads with measurable advantage |
 | `stakeholders/library-maintainer.md` | Library Maintainer | Can preserve API correctness as modes grow |
 | `stakeholders/technical-reader.md` | Technical Reader | Can separate the useful thesis from familiar prior art |
+| `stakeholders/computational-linguist.md` | Computational Linguist | Do synthetic language fixtures test real compositional structure without leakage or broad NLP overclaiming |
+| `stakeholders/analog-mixed-signal-designer.md` | Analog & Mixed-Signal Designer | Can sense both dimensions without hidden noise, calibration, or peripheral cost |
+| `stakeholders/vlsi-physical-design-engineer.md` | VLSI Physical Design Engineer | Does the benefit survive pin access, routing, timing, power, and layout closure |
 
 ## Panel review
 
@@ -57,4 +61,3 @@ and experimental-systems archetypes for research-grade milestone review.
 
 A fixed point requires no unresolved critical or major actionable finding and
 every defer must name a later artifact or work package.
-
