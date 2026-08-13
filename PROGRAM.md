@@ -2,13 +2,23 @@
 
 ## Mission
 
-Explain how continuous physical systems produce persistent, discrete-looking
-organization—and determine which similarities across scales reflect shared
+Explain how systems with continuous state variables, fields, or evolution can
+produce persistent, discrete-looking organization—and determine which
+similarities across scales reflect shared
 mathematics, useful effective models, common mechanisms, or only similar
 images.
 
+This scope includes quantum systems whose state evolves continuously while
+measurement spectra can be discrete. It does not assume that every substrate,
+spectrum, or observation is itself continuous; genuinely discrete models are
+retained as contrasts.
+
 CONTOUR is not a search for one universal shape or force. It is a comparative
-science of **structure selection**:
+science of **structure selection**. A *selector* is an analytic label for a
+constraint or dynamical process that changes which structures persist or are
+observed. Selectors are not agents and need not be unique: boundaries,
+instability, resonance, invariants, transport, and observation may compose or
+compete in one system.
 
 ```text
 state space + dynamics + constraints
@@ -26,7 +36,7 @@ state space + dynamics + constraints
 
 ## Central research proposition
 
-Continuous equations can generate persistent regimes that observers naturally
+Continuous descriptions can generate persistent regimes that observers naturally
 classify as discrete. Some cross-system similarities will survive explicit
 mapping of variables, equations, dimensionless controls, transition laws, and
 observation operators; others will fail at a precise boundary.
@@ -79,7 +89,9 @@ larger family of mechanisms.
 | S09 | Self-organization and feedback | forcing, dissipation, and feedback sustain nonequilibrium form | budget closure and response when feedback is interrupted |
 
 Each selector module must include a counterexample showing that its visual
-signature is not unique.
+signature is not unique. Every case must also identify selector interactions:
+which selector sets the available states, which chooses among them, which
+maintains them, and which merely changes their visibility.
 
 ### Part III — Scale and transfer
 
@@ -101,7 +113,7 @@ after the theory; they are where the theory is allowed to fail.
 |---|---|---|---|---|
 | A01 | Rotating fluids | rivers, lakes, oceans, Jupiter, Saturn | boundaries, rotation, waves, turbulence, PV barriers, heat memory | flagship; mature upstream assets |
 | A02 | Orbital architecture | resonant moons, asteroids, Kuiper belt, planetary systems | Hamiltonian resonance, KAM structure, chaotic transport, migration, selection | flagship; concept present |
-| A03 | Atomic and molecular states | hydrogenic states, multielectron shells, transitions, molecular modes | spectra, boundary/operator selection, symmetry, quantum transition | flagship comparator; standard physics first |
+| A03 | Atomic states and spectra | hydrogenic states, multielectron shells, spectra, transitions | operator spectra, symmetry, selection rules, quantum transition | flagship comparator; molecular extension only after atomic fixed point |
 | A04 | Coupled oscillators and waves | pendula, metronomes, circuits, acoustics, basin modes | coupling, phase locking, synchronization, damping | controlled bridge case |
 | A05 | Pattern-forming matter | convection, reaction–diffusion, granular/media patterns, phase separation | instability, bifurcation, feedback, coarsening | planned expansion |
 | A06 | Topological and field structure | vortices, defects, flux structures, protected modes | invariants, topology, confinement, observation | planned; strict physical gate |
@@ -132,6 +144,12 @@ IT³ is a claim audit nested inside A02/A03. It is not a case family by itself.
 | Y06 | Open predictions | small set of preregistered cross-system consequences that could change the program |
 
 ## Flagship research questions
+
+The flagships are ordered, not simultaneous. F5 and F1 establish the
+observation and fluid-transfer machinery; F2 and F3 then test orbital/atomic
+comparisons; F4 follows after the hazard method is validated. A flagship enters
+analysis only when its source custody, conventional baseline, observation
+model, frozen score, and valid negative outcome are all recorded.
 
 ### F1 — Can a transport-barrier diagnostic transfer from oceans to gas giants?
 
@@ -171,14 +189,36 @@ Every module or case must contain:
 2. evidence level and ceiling;
 3. domain-native definitions;
 4. state space and governing equations;
-5. boundary/initial conditions and control parameters;
-6. structure selector and transition mechanism;
+5. boundary/initial conditions, control parameters, and a units/dimensionless
+   group table;
+6. structure selector, selector interactions, and transition mechanism;
 7. observation operator and uncertainty;
 8. conventional and flexible nulls;
-9. held-out or prospective consequence;
+9. conventional baseline, held-out or prospective consequence, frozen score,
+   and acceptance/failure threshold;
 10. supportive, contrary, foundational, and methodological literature;
 11. valid negative and unresolved outcomes;
-12. relevant role review, validation, and provenance receipt.
+12. relevant role review, validation, provenance receipt, and public-claim
+    cross-reference.
+
+## Minimum coherent program
+
+The full atlas is a horizon, not the first deliverable. The first publishable
+research path is:
+
+1. **Seeing:** C01–C05.
+2. **Core selectors:** S01, S02, S03, S04, S06, and S07.
+3. **Transfer controls:** X01, X02, and X06.
+4. **Two contrasting cases:** A01 rotating fluids and A04 controlled
+   oscillators, with A02/A03 admitted only after conventional baselines exist.
+5. **Inference spine:** M01–M07.
+6. **Bounded synthesis:** Y03 and Y04 before any universality ledger.
+
+Expansion modules remain valuable, but they cannot block completion of this
+path. [`MODULE-REGISTRY.csv`](MODULE-REGISTRY.csv) is the authoritative list of
+priority, dependency, state, and acceptance gate. Artifact responsibility and
+state transitions follow [`GOVERNANCE.md`](GOVERNANCE.md); module work begins
+from [`methods/module-contract-template.md`](methods/module-contract-template.md).
 
 ## Program sequencing
 
@@ -190,32 +230,49 @@ complete.**
 ### Phase 1 — Architecture before assets
 
 Freeze this research program, the public story, module contracts, and asset
-admission map. Do not let existing directories determine the ontology.
+admission map. Do not let existing directories determine the ontology. Exit
+when all P1/P2 role findings are closed, the registry validates, and every
+public chapter maps to research modules.
 
 ### Phase 2 — Flagship custody
 
 Migrate A01 ocean–gas-giant and A02/A03 atomic–orbital materials with file-level
 link, hash, license, test, and evidence parity.
 
+Exit only when each admitted file has a source commit/path, hash, authorship and
+license disposition, source/derived class, and replay or inspection command.
+
 ### Phase 3 — Methods spine
 
 Extract and validate observation operators, dimensional regime comparison,
 nulls, held-out scoring, hazards, and provenance/replay as reusable methods.
+
+Exit when one controlled case can be reproduced end to end by a maintainer who
+did not author it.
 
 ### Phase 4 — Selector atlas
 
 Build S01–S09 from standard literature and controlled cases. Existing RESONANCE
 material enters only where it survives the module contract.
 
+Exit when every core selector has a domain-native derivation, a counterexample,
+an interaction record, and a distinguishing test.
+
 ### Phase 5 — Cross-case tests
 
 Run F1–F5 with preregistration and valid negative outcomes. No synthesis claim
 precedes these results.
 
+Exit when each attempted flagship reports its frozen decision rule and either
+a positive, partial, incompatible, or negative result.
+
 ### Phase 6 — Full synthesis and public narrative
 
 Publish the selector, transition, bridge, negative-transfer, and universality
 ledgers at the evidence levels actually earned.
+
+Exit when every narrative claim resolves to a module result and evidence
+receipt, and no wording exceeds its recorded claim-ladder level.
 
 ## Completion standard
 

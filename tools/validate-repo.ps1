@@ -2,7 +2,24 @@ $ErrorActionPreference = 'Stop'
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $required = @(
-  'README.md', 'PRODUCT_PLAN.md', 'CONTEXT.md', 'AGENTS.md', 'CLAUDE.md',
+  'README.md', 'PRODUCT_PLAN.md', 'PROGRAM.md', 'STORY-TOC.md', 'ASSET-MAP.md',
+  'MODULE-REGISTRY.csv', 'GLOSSARY.md', 'GOVERNANCE.md', 'CONTEXT.md',
+  'AGENTS.md', 'CLAUDE.md', 'methods/module-contract-template.md',
+  'methods/literature-map-template.md',
+  'methods/chapter-claim-register-template.csv',
+  'provenance/asset-manifest-template.csv',
+  'provenance/ocean-atlas-file-manifest.csv',
+  'provenance/ocean-atlas-dependencies.csv',
+  'provenance/ocean-atlas-local-data-bundle.csv',
+  'provenance/bundles/pfa-local-data-2026-08-13.zip',
+  'provenance/pfa-local-data-bundle-receipt.md',
+  'provenance/fluid-method-file-manifest.csv',
+  'provenance/fluid-method-parity.md',
+  'reviews/2026-08-13-fluid-method-parity.md',
+  'provenance/ocean-atlas-custody-report.md',
+  'reviews/2026-08-13-ocean-atlas-manifest.md',
+  'tools/build-ocean-manifest.ps1',
+  'tools/build-fluid-method-manifest.ps1',
   '.roles/ROLE.md', 'context/waves/PHASES.md', 'provenance/README.md',
   '.claude/skills/contour-wave/SKILL.md',
   '.claude/skills/contour-pulse/SKILL.md',
@@ -16,9 +33,171 @@ foreach ($relative in $required) {
   }
 }
 
+$csvContracts = @{
+  'methods/chapter-claim-register-template.csv' = @(
+    'claim_id', 'chapter', 'claim_text', 'evidence_level', 'owning_module',
+    'evidence_receipt', 'observation_contract', 'validation_commit', 'status',
+    'owner_role'
+  )
+  'provenance/asset-manifest-template.csv' = @(
+    'asset_id', 'source_repository', 'source_commit', 'source_path',
+    'destination_path', 'authorship', 'license_disposition', 'artifact_class',
+    'source_sha256', 'destination_sha256', 'dependency_ids',
+    'replay_or_inspection_command', 'evidence_ceiling', 'custody_status',
+    'owner_role'
+  )
+}
+foreach ($contract in $csvContracts.GetEnumerator()) {
+  $contractPath = Join-Path $repoRoot $contract.Key
+  if (-not (Test-Path $contractPath)) {
+    continue
+  }
+  $headers = @((Import-Csv $contractPath | Select-Object -First 1).PSObject.Properties.Name)
+  foreach ($expected in $contract.Value) {
+    if ($expected -notin $headers) {
+      $failures += "missing CSV contract field in $($contract.Key): $expected"
+    }
+  }
+}
+
+$oceanManifestPath = Join-Path $repoRoot 'provenance/ocean-atlas-file-manifest.csv'
+if (Test-Path $oceanManifestPath) {
+  $oceanManifest = @(Import-Csv $oceanManifestPath)
+  if ($oceanManifest.Count -ne 227) {
+    $failures += "expected 227 ocean inventory rows; found $($oceanManifest.Count)"
+  }
+  $duplicateOceanPaths = @($oceanManifest | Group-Object source_path | Where-Object Count -gt 1)
+  if ($duplicateOceanPaths.Count) {
+    $failures += "duplicate ocean inventory paths: $(($duplicateOceanPaths.Name) -join ', ')"
+  }
+  $trackedOcean = @($oceanManifest | Where-Object source_commit -eq '864b7e6e77dde2ddb66a4a09e090bfd6c6d0b762')
+  if ($trackedOcean.Count -ne 158) {
+    $failures += "expected 158 commit-custodied ocean files; found $($trackedOcean.Count)"
+  }
+  foreach ($row in $oceanManifest) {
+    if ($row.source_sha256 -notmatch '^[0-9a-f]{64}$') {
+      $failures += "invalid ocean SHA-256: $($row.source_path)"
+    }
+    if (-not $row.disposition) {
+      $failures += "missing ocean disposition: $($row.source_path)"
+    }
+  }
+}
+
+$oceanDependencyPath = Join-Path $repoRoot 'provenance/ocean-atlas-dependencies.csv'
+if (Test-Path $oceanDependencyPath) {
+  $oceanDependencies = @(Import-Csv $oceanDependencyPath)
+  if ($oceanDependencies.Count -ne 533) {
+    $failures += "expected 533 ocean dependency edges; found $($oceanDependencies.Count)"
+  }
+  $unresolvedOcean = @($oceanDependencies | Where-Object resolution -eq 'unresolved')
+  if ($unresolvedOcean.Count) {
+    $failures += "unresolved ocean dependencies: $($unresolvedOcean.Count)"
+  }
+}
+
+$bundlePath = Join-Path $repoRoot 'provenance/bundles/pfa-local-data-2026-08-13.zip'
+$bundleLedgerPath = Join-Path $repoRoot 'provenance/ocean-atlas-local-data-bundle.csv'
+if ((Test-Path $bundlePath) -and (Test-Path $bundleLedgerPath)) {
+  $bundleHash = (Get-FileHash -LiteralPath $bundlePath -Algorithm SHA256).Hash.ToLowerInvariant()
+  if ($bundleHash -ne '968c70d046d1dbcb58929f9c4d8f89212805455bae78d986fdb5527e5d144cfc') {
+    $failures += "ocean local-data bundle digest mismatch: $bundleHash"
+  }
+  $bundleLedger = @(Import-Csv $bundleLedgerPath)
+  if ($bundleLedger.Count -ne 34) {
+    $failures += "expected 34 ocean local-data bundle rows; found $($bundleLedger.Count)"
+  }
+  Add-Type -AssemblyName System.IO.Compression.FileSystem
+  $archive = [IO.Compression.ZipFile]::OpenRead($bundlePath)
+  try {
+    $entries = @($archive.Entries | Where-Object { -not $_.FullName.EndsWith('/') })
+    if ($entries.Count -ne 34) {
+      $failures += "expected 34 ocean local-data ZIP members; found $($entries.Count)"
+    }
+    foreach ($row in $bundleLedger) {
+      $entry = @($entries | Where-Object FullName -eq $row.member_path)
+      if ($entry.Count -ne 1) {
+        $failures += "missing or duplicate ocean bundle member: $($row.member_path)"
+        continue
+      }
+      $sha = [Security.Cryptography.SHA256]::Create()
+      $stream = $entry[0].Open()
+      try {
+        $entryHash = [Convert]::ToHexString($sha.ComputeHash($stream)).ToLowerInvariant()
+      }
+      finally {
+        $stream.Dispose()
+        $sha.Dispose()
+      }
+      if ($entryHash -ne $row.sha256) {
+        $failures += "ocean bundle member digest mismatch: $($row.member_path)"
+      }
+    }
+  }
+  finally {
+    $archive.Dispose()
+  }
+}
+
+$fluidManifestPath = Join-Path $repoRoot 'provenance/fluid-method-file-manifest.csv'
+if (Test-Path $fluidManifestPath) {
+  $fluidManifest = @(Import-Csv $fluidManifestPath)
+  if ($fluidManifest.Count -ne 39) {
+    $failures += "expected 39 fluid-method rows; found $($fluidManifest.Count)"
+  }
+  $duplicateFluidPaths = @($fluidManifest | Group-Object source_path | Where-Object Count -gt 1)
+  if ($duplicateFluidPaths.Count) {
+    $failures += "duplicate fluid-method paths: $(($duplicateFluidPaths.Name) -join ', ')"
+  }
+  foreach ($row in $fluidManifest) {
+    if ($row.source_commit -ne '9f99dc99a1d00cb7eee1b07090154f822b6146ce') {
+      $failures += "unexpected fluid-method commit: $($row.source_path)"
+    }
+    if ($row.source_sha256 -notmatch '^[0-9a-f]{64}$') {
+      $failures += "invalid fluid-method SHA-256: $($row.source_path)"
+    }
+  }
+}
+
 $roleFiles = @(Get-ChildItem (Join-Path $repoRoot '.roles') -Recurse -Filter '*.md' -ErrorAction SilentlyContinue)
 if ($roleFiles.Count -lt 10) {
   $failures += "expected at least 10 role documents including ROLE.md; found $($roleFiles.Count)"
+}
+
+$registryPath = Join-Path $repoRoot 'MODULE-REGISTRY.csv'
+if (Test-Path $registryPath) {
+  $registry = @(Import-Csv $registryPath)
+  $ids = @($registry | ForEach-Object { $_.id })
+  $duplicateIds = @($ids | Group-Object | Where-Object { $_.Count -gt 1 })
+  foreach ($duplicate in $duplicateIds) {
+    $failures += "duplicate module id: $($duplicate.Name)"
+  }
+  foreach ($row in $registry) {
+    if ($row.state -notin @('planned', 'concept-ready', 'asset-intake', 'foundation-ready')) {
+      $failures += "invalid module state for $($row.id): $($row.state)"
+    }
+    foreach ($dependency in @($row.depends_on -split ';' | Where-Object { $_ })) {
+      if ($dependency -notin $ids) {
+        $failures += "unknown dependency for $($row.id): $dependency"
+      }
+    }
+  }
+  $pending = @($ids)
+  while ($pending.Count -gt 0) {
+    $ready = @($pending | Where-Object {
+      $candidate = $_
+      $candidateRow = $registry | Where-Object { $_.id -eq $candidate }
+      $blocking = @($candidateRow.depends_on -split ';' | Where-Object {
+        $_ -and $_ -in $pending
+      })
+      $blocking.Count -eq 0
+    })
+    if ($ready.Count -eq 0) {
+      $failures += "module dependency cycle among: $($pending -join ', ')"
+      break
+    }
+    $pending = @($pending | Where-Object { $_ -notin $ready })
+  }
 }
 
 $markdown = @(Get-ChildItem $repoRoot -Recurse -Filter '*.md' | Where-Object {

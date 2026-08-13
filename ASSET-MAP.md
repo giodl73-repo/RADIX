@@ -14,8 +14,15 @@ letting inherited directory names or claims determine CONTOUR’s ontology.
 - **C — reference:** use as question inventory or provenance; do not copy.
 - **D — exclude:** outside CONTOUR or dependent on an incompatible ontology.
 
-No class raises evidence status. File-level migration still requires link,
-license, source/generated, hash, and test review.
+No class raises evidence status. File-level migration still requires source
+repository and commit, path, authorship, license disposition,
+source/derived/generated class, hash, and replay or inspection review. An
+unknown or incompatible license blocks publication and copying; it does not
+block recording the source as a reference.
+
+Each admitted or referenced file receives a row based on
+[`provenance/asset-manifest-template.csv`](provenance/asset-manifest-template.csv).
+The planning table below never substitutes for that file-level manifest.
 
 ## High-value assets
 
@@ -104,18 +111,19 @@ Almost entirely new. RESONANCE supplies examples, not the final taxonomy. The
 selector atlas, negative-transfer atlas, universality ledger, and open
 predictions should be authored only after flagship custody and method parity.
 
-## Current fill estimate
+## Current readiness estimate
 
-| Program part | Existing usable material | Adaptation burden | New research burden |
-|---|---:|---:|---:|
-| I — Seeing structure | 65% | medium | medium |
-| II — Structure selectors | 45% | high | high |
-| III — Scale and transfer | 35% | high | high |
-| IV — Case atlas | 55% overall; A01 much higher | high | medium/high |
-| V — Inference and proof | 70% practice, 35% neutralized docs | medium | medium |
-| VI — Synthesis | 15% | medium | very high |
+These ordinal judgments describe inventory readiness, not scientific support or
+percent completion. They are updated only from file-level manifests.
 
-These are planning estimates, not evidence scores.
+| Program part | Inventory readiness | Basis | Principal deficit |
+|---|---|---|---|
+| I — Seeing structure | substantial | migrated concept core plus observation contracts | neutral contour primer and unified notation |
+| II — Structure selectors | partial | deep but scattered resonance/fluid assets | domain-native derivations, counterexamples, interaction records |
+| III — Scale and transfer | partial | fluid calculator and candidate hypotheses | neutral scale-transfer and negative-transfer methods |
+| IV — Case atlas | uneven | A01 is asset-rich; other cases are question-rich | conventional baselines and compatible observations |
+| V — Inference and proof | substantial in practice, partial in neutral documentation | reusable validation and custody habits | framework-independent methods and end-to-end replay |
+| VI — Synthesis | sparse | examples only | results must be authored after cross-case tests |
 
 ## Migration order implied by the map
 

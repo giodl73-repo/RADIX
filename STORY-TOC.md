@@ -2,10 +2,10 @@
 
 ## The story in one sentence
 
-Nature is governed largely by continuous dynamics, yet it repeatedly presents
-us with bands, shells, gaps, islands, boundaries, and sudden transitions;
-CONTOUR explains how those forms arise, why they recur across scales, and how
-to tell shared physics from shared appearance.
+Systems with continuous state variables, fields, or evolution repeatedly
+present us with bands, shells, gaps, islands, boundaries, and sudden
+transitions; CONTOUR explains how those forms arise, why they recur across
+scales, and how to tell shared physics from shared appearance.
 
 ## Reader journey
 
@@ -124,12 +124,44 @@ Present negative-transfer cases as central results. Shared equations with
 different coefficients, spaces, boundaries, and observation kernels are
 informative partial correspondences.
 
-### 20. What Is Truly Universal?
+### 20. What, If Anything, Transfers?
 
 Conclude with the strongest supported common architecture: continuous state
 spaces constrained by dynamics, stability, transport, boundaries, and finite
 observation can yield persistent regimes and transitions. Leave literal
 cross-scale identity as a high evidence bar, not the emotional payoff.
+
+## Chapter-to-research crosswalk
+
+This table is a publication contract, not just an index. A chapter cannot make
+a material claim until its primary modules have a result and its control
+modules record the evidence level, observation model, and valid failure.
+
+| Chapter | Primary research | Required controls | Narrative ceiling before results |
+|---|---|---|---|
+| 1 | C01, A01–A03 | C02–C04 | L1 visual question |
+| 2 | C01 | C03, C05 | L2 definition/formal anatomy |
+| 3 | C02 | C03, C05 | L2 space mapping |
+| 4 | C04 | M01, M02 | methodological claim |
+| 5 | S01, A03, A04 | X01, M07 | L2 formal correspondence |
+| 6 | S02, A02, A04 | M01, M02 | L2 until phase behavior is measured |
+| 7 | S04, S08, A05 | X02, M02 | domain-native mechanism only |
+| 8 | S03, S05, A01, A02 | M03, X06 | L2 cross-system comparison |
+| 9 | S06, S09, A01 | X01, M03 | fluid-domain mechanism |
+| 10 | S07, M05 | M01, M02 | model comparison, not identity |
+| 11 | A01 | X01, X06, M03 | bounded fluid analogy |
+| 12 | A02 | M01–M04 | conventional orbital dynamics |
+| 13 | A03 | M03, M07, X06 | standard quantum physics |
+| 14 | X01–X06 | M01, M02, M07 | L2 unless prediction survives |
+| 15 | C03, M03, F5 | M02, M06 | observation sensitivity |
+| 16 | M01, M04 | C04, M02 | demonstrated failure modes |
+| 17 | M02, Y06 | M01, M03, M06 | protocol until outcomes exist |
+| 18 | S01–S09, Y01 | M01–M07 | taxonomy until tests discriminate |
+| 19 | X06, Y04 | C04, M06 | documented negative transfer |
+| 20 | Y03–Y06 | C04, M02, M07 | strongest earned level only |
+
+The crosswalk is checked at every publication pass. If a module changes, its
+dependent chapter returns to draft until the claim and evidence links agree.
 
 ## Layered publication model
 
@@ -144,7 +176,10 @@ The same story should support four depths:
 
 Each public chapter links downward to its technical module; technical claims
 link downward to evidence and replay. The narrative never becomes the evidence
-record.
+record. A chapter claim register records the sentence-level claim, L1–L5
+level, owning module, evidence receipt, and last validation commit.
+Registers begin from
+[`methods/chapter-claim-register-template.csv`](methods/chapter-claim-register-template.csv).
 
 ## Master visual sequence
 

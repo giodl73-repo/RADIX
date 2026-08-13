@@ -1,0 +1,40 @@
+id,type,title,priority,depends_on,state,acceptance_gate
+C01,seeing,Contours and level sets,core,,planned,named variable level space and operator
+C02,seeing,The spaces patterns inhabit,core,C01,concept-ready,prohibited substitutions tested
+C03,seeing,Observation operators,core,C01;C02,planned,forward operator and sensitivity test
+C04,seeing,Evidence ladder,core,C02,concept-ready,claim rubric applied to one case
+C05,seeing,Comparison grammar,core,C02;C04,concept-ready,six-field gate applied to one case
+S01,selector,Spectra and eigenmodes,core,C02;C05;M07,planned,derivation counterexample and boundary response
+S02,selector,Resonance and phase locking,core,C02;C05;M01,planned,phase bandwidth energy path and counterexample
+S03,selector,Boundaries and geometry,core,C01;C02;X01,planned,controlled boundary perturbation
+S04,selector,Instability and bifurcation,core,C02;X02;M02,planned,onset or branch predicted prospectively
+S05,selector,Invariants and topology,expansion,C02;C05,planned,invariant and failure event specified
+S06,selector,Turbulent organization,core,S03;X01;M03,planned,budget scale response and permeability
+S07,selector,Metastability and escape,core,C02;M01;M02,planned,hazard pathway and intervention response
+S08,selector,Symmetry breaking and attractors,expansion,S04,planned,order parameter basin and perturbation response
+S09,selector,Self-organization and feedback,expansion,S04;S06,planned,budget closes and interruption response
+X01,transfer,Dimensional analysis and similitude,core,C05,planned,dimensionless regime and stop condition
+X02,transfer,Characteristic-scale selection,core,X01;M02,planned,scale predicted before target inspection
+X03,transfer,Discrete scale invariance,expansion,X01;M01;M02,planned,ratio occupancy and width frozen prospectively
+X04,transfer,Coarse-graining and emergence,expansion,C02;M04,planned,macro variable has closure or predictive autonomy
+X05,transfer,Universality classes,expansion,X01;X04;M02,planned,shared reduced law survives controls
+X06,transfer,Breakdown and negative transfer,core,C05;X01,planned,boundary map records failed correspondence
+A01,case,Rotating fluids,core,C01;C02;C03;C04;C05;S03;S06;X01;M03,asset-intake,file manifest baseline regime and observation gates
+A02,case,Orbital architecture,flagship-later,C01;C02;C03;C04;C05;S02;S05;M01;M02;M03;M04,concept-ready,conventional baseline and held-out score
+A03,case,Atomic states and spectra,flagship-later,C02;C03;C04;C05;S01;M03;M07,concept-ready,standard Hamiltonian baseline and selection rules
+A04,case,Coupled oscillators and waves,core,S01;S02;M02,planned,controlled bridge experiment reproduced
+A05,case,Pattern-forming matter,expansion,S04;S08;S09,planned,domain-native onset and scale test
+A06,case,Topological and field structure,expansion,S05;M03,planned,invariant protected consequence and observation gate
+M01,inference,Null models and multiplicity,core,C03;C04,planned,null reproduces search and observation flexibility
+M02,inference,Held-out and prospective tests,core,M01,planned,target score and stopping rule frozen
+M03,inference,Observation-aware inference,core,C03;M01,planned,sensitivity across compatible kernels
+M04,inference,Model comparison and compression,core,M01;M02,planned,predictive score and complexity compared
+M05,inference,Transition and hazard inference,core,S07;M01;M02,planned,ensembles units pathways and interventions distinguish models
+M06,inference,Reproduction and provenance,core,,foundation-ready,source commit hash license and replay receipt
+M07,inference,Dimensional and consistency validation,core,C05,foundation-ready,units equations values and boundaries agree
+Y01,synthesis,Structure-selector atlas,expansion,S01;S02;S03;S04;S05;S06;S07;S08;S09;M01;M02;M03;M04;M05;M06;M07,planned,forms indexed by competing tested selectors
+Y02,synthesis,Transition atlas,expansion,S04;S07;M05,planned,domain terms rates and pathways crosswalked
+Y03,synthesis,Cross-scale bridge matrix,core,C05;X01;X06;M07,planned,variables equations coefficients boundaries and operators mapped
+Y04,synthesis,Negative-transfer atlas,core,X06;M06,planned,failures documented with source and boundary
+Y05,synthesis,Universality ledger,expansion,Y03;Y04;M02,planned,status limited to strongest earned evidence
+Y06,synthesis,Open predictions,expansion,M02;Y03;Y04,planned,small preregistered set with valid null outcomes

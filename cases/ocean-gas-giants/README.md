@@ -2,9 +2,12 @@
 
 ## Status
 
-Approved migration target. The upstream Planetary Fluid Atlas is frozen at
-RESONANCE commit `864b7e6e77dde2ddb66a4a09e090bfd6c6d0b762`; its 227-file,
-16.3 MiB verification chain has not yet been copied.
+Approved migration target, currently blocked at custody. The upstream Planetary
+Fluid Atlas commit `864b7e6e77dde2ddb66a4a09e090bfd6c6d0b762` contains 158
+tracked files (16,368,726 bytes). The local 227-file count also includes 34
+ignored data/contracts and 35 disposable bytecode files; see the
+[custody report](../../provenance/ocean-atlas-custody-report.md). Nothing has
+been copied.
 
 ## Question
 
@@ -18,6 +21,9 @@ survive a regime-controlled comparison among oceans, Jupiter, and Saturn?
 
 ## Next gate
 
-Pulse 03 must enumerate every source, generated artifact, schema, test, link,
-license, and hash dependency before migration. The frozen evidence ceiling and
-test outcomes must survive unchanged.
+Pulse 04 enumerated every observed file and its static dependency surface.
+Migration waits for file-level rights and the seven non-license cross-atlas
+references. The 34 ignored data/contracts now have an independent custody
+bundle, but are not admitted until their local-only authorship/rights are
+confirmed.
+The frozen evidence ceiling and test outcomes must survive unchanged.

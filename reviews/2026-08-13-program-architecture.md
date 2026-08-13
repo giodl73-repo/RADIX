@@ -1,5 +1,9 @@
 # Program Architecture Review
 
+> Historical first pass. The full-org standard review exposed additional
+> planning defects and supersedes this fixed point:
+> [`signals/roles/check/contour-program-roles-check-2026-08-13.md`](../signals/roles/check/contour-program-roles-check-2026-08-13.md).
+
 **Artifacts:** `PROGRAM.md`, `STORY-TOC.md`, `ASSET-MAP.md`
 
 **Stage:** Foundation Pulse 03
@@ -38,6 +42,7 @@
 
 ## Fixed point
 
-**PASS.** No unresolved P1/P2 finding. Accepted P3 items define planning-level
-scope and do not promote a scientific claim. This is simulated role review, not
-external peer review.
+**SUPERSEDED.** This concise pass was useful but did not meet the later
+role-by-role depth standard. See the linked review for the fully amended
+artifacts and current `APPROVED` architecture verdict. This is simulated role
+review, not external peer review.

@@ -47,6 +47,9 @@ mathematics, prediction, mechanism, and identity.
 - every scientific claim names its evidence level;
 - every cross-system mapping names both state spaces and the observation model;
 - quantitative claims retain units, sources, uncertainty, and nulls;
+- every module uses the registry gate and standard module contract;
+- every public claim resolves through a claim register to evidence and replay;
+- every research-ready module has a four-class literature and lineage map;
 - migrated frozen artifacts match recorded hashes;
 - no role review has unresolved P1 or P2 findings at fixed point;
 - a negative or unresolved comparison remains a valid result.

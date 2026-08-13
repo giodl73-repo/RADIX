@@ -29,3 +29,15 @@ full object IDs in its file-level manifest before migration.
 - links, licenses, citations, schemas, and tests are dependencies;
 - migration does not raise an artifact's evidence level;
 - synthesized Class B material cites its source but is not copied wholesale.
+
+New intake begins from
+[`asset-manifest-template.csv`](asset-manifest-template.csv). Unknown rights
+produce `reference-only` custody status: the source may be recorded and studied
+within applicable limits, but it is not copied or published from CONTOUR.
+
+Current bounded receipts:
+
+- [`ocean-atlas-custody-report.md`](ocean-atlas-custody-report.md) — 227-file
+  observed boundary, independent local-data bundle, and remaining rights gate;
+- [`fluid-method-parity.md`](fluid-method-parity.md) — 39-file method boundary
+  and 28/28 frozen-source test replay.

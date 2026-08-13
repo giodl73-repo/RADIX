@@ -1,10 +1,13 @@
 # CONTOUR
 
-**How continuous systems make discrete-looking worlds.**
+**How continuous dynamics select persistent structure.**
 
-CONTOUR studies how continuous systems generate persistent bands, shells,
-gaps, islands, barriers, and transitions across scales. Its first cases compare
-ocean and gas-giant fluids, then atomic states and planetary orbital structure.
+CONTOUR studies how systems with continuous states, fields, or evolution
+generate persistent bands, shells, gaps, islands, barriers, and transitions
+across scales. Its first cases compare ocean and gas-giant fluids, then atomic
+states and planetary orbital structure. Discrete spectra and genuinely discrete
+models remain part of the comparison rather than exceptions hidden by the
+tagline.
 
 The repository does not assume that similar pictures share a mechanism.
 Resonance is one structure selector alongside spectra, boundaries,
@@ -55,12 +58,21 @@ define CONTOUR and is not treated as validated physics.
 | `context/waves/` | TRACKER-style execution history |
 | `provenance/` | source commits, migration decisions, hashes, and licenses |
 
+Program responsibility, lifecycle states, pause rules, and terminal negative
+outcomes are defined in [governance](GOVERNANCE.md).
+
 ## Program navigation
 
 - [Research program](PROGRAM.md) — six-part architecture, 39 modules, flagship
   questions, module contract, and sequencing
+- [Module registry](MODULE-REGISTRY.csv) — authoritative priority,
+  dependencies, state, and acceptance gates
 - [Story and table of contents](STORY-TOC.md) — five-act, 20-chapter reader
   journey and visual sequence
+- [Controlled vocabulary](GLOSSARY.md) — operational bridge terms and required
+  domain qualifications
+- [Governance](GOVERNANCE.md) — artifact owners, lifecycle states, pause, and
+  deprecation rules
 - [RESONANCE asset map](ASSET-MAP.md) — migrate/adapt/reference/exclude decisions
   after the program architecture was frozen
 - [Product plan](PRODUCT_PLAN.md) — delivery waves, quality gates, and non-goals

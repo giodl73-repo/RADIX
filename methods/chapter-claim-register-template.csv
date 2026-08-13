@@ -1,0 +1,2 @@
+claim_id,chapter,claim_text,evidence_level,owning_module,evidence_receipt,observation_contract,validation_commit,status,owner_role
+EXAMPLE-DELETE,1,Example claim,L1,C01,path/to/receipt.md,path/to/operator.md,FULL_COMMIT,draft,claim-ladder-editor

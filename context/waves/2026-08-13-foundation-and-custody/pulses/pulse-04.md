@@ -15,4 +15,17 @@ source, generated, schema, test, link, license, and preservation dependencies.
 
 ## Status
 
-Pending.
+Complete as inventory; blocked for migration.
+
+## Outcome
+
+- 158 frozen Git blobs received raw-byte SHA-256 receipts;
+- 34 ignored local data/contracts received local-only receipts and were then
+  sealed into a verified independent bundle; byte
+  preservation is closed, while explicit authorship/rights still blocks
+  admission;
+- 35 bytecode caches were identified and excluded;
+- all 227 observed files have dispositions;
+- 533 unique static dependency edges have classifications and zero unexplained
+  paths;
+- no atlas source or result file was migrated.

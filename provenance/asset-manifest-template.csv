@@ -1,0 +1,2 @@
+asset_id,source_repository,source_commit,source_path,destination_path,authorship,license_disposition,artifact_class,source_sha256,destination_sha256,dependency_ids,replay_or_inspection_command,evidence_ceiling,custody_status,owner_role
+EXAMPLE-DELETE,URL_OR_LOCAL_REPO,FULL_COMMIT,path/in/source,path/in/contour,UNKNOWN,UNKNOWN,source-authored,SHA256,SHA256,,COMMAND,L1,reference-only,source-provenance-custodian
