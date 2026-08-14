@@ -181,9 +181,60 @@ Apply alternate sensors, survey selection functions, thresholds, projections,
 and binning to the same underlying model. Measure architecture stability across
 observation operators.
 
+## Top-down traversal rule
+
+CONTOUR develops breadth before experimental depth. The near-term objective is
+to make the whole program intelligible, not to finish one narrow empirical
+case while adjacent modules remain only titles.
+
+Every module therefore advances through four passes:
+
+1. **Orientation:** state the main themes in domain-native language, explain
+   why they matter, and identify the conventional physics baseline.
+2. **Example atlas:** select a small set of canonical, contrasting, and failure
+   examples that show the theme across systems without treating examples as
+   proof of transfer.
+3. **Comparison map:** map vocabulary, variables, equations, scales,
+   boundaries, observations, and known breakdowns across those examples.
+4. **Validation:** only then choose high-value discriminating claims for
+   literature closure, custody, null models, preregistration, and held-out
+   testing.
+
+A module may complete its orientation and example-atlas passes while detailed
+quantities remain open. Missing validation fields are recorded as a research
+queue, not filled prematurely. Frozen experiments remain valid but do not
+control program order.
+
+The first traversal covers the minimum coherent program at orientation depth,
+then revisits it at example-atlas and comparison-map depth. Deep validation is
+reserved for claims whose result could materially change the cross-system
+story.
+
+The current traversal begins with A01 because its narrow validation work
+exposed the need for this correction. It then covers C01–C05; the core selector
+modules S01, S02, S03, S04, S06, and S07; X01, X02, and X06; A04; and M01–M07.
+Y03 and Y04 receive outlines only after those surveys exist. Expansion modules
+remain queued unless a core survey requires them to explain a boundary.
+
+Example choice must resist becoming a new form of cherry-picking. Each survey
+uses, where available: one canonical textbook or review example, one example
+from each compared system, one counterexample or failed analogy, and one case
+whose observation process materially changes the apparent structure. The
+example ledger records why each was included; it is illustrative until a later
+validation pass freezes a sampling or testing rule.
+
 ## Standard module contract
 
-Every module or case must contain:
+Before `survey-ready`, every module or case must contain:
+
+1. a plain-language question and scope boundary;
+2. four to eight main themes and the conventional domain baseline;
+3. a canonical-example set, including at least one contrast or failure case;
+4. a vocabulary and cross-system terminology map;
+5. the leading transferable ideas and the leading reasons transfer may fail;
+6. an open-question queue separating explanation, comparison, and validation.
+
+Before `research-ready`, it must additionally contain the full contract:
 
 1. question and falsifiable claim;
 2. evidence level and ceiling;
@@ -221,6 +272,11 @@ state transitions follow [`GOVERNANCE.md`](GOVERNANCE.md); module work begins
 from [`methods/module-contract-template.md`](methods/module-contract-template.md).
 
 ## Program sequencing
+
+The phases below are governance and evidence phases, not a requirement to
+finish one module end to end. Within each phase, work traverses the relevant
+modules top down using orientation, examples, comparison, and validation in
+that order.
 
 ### Phase 0 — Foundation
 

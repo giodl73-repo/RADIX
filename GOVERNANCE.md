@@ -19,16 +19,29 @@ guaranteeing a positive scientific result.
 ## States
 
 1. `planned` — question and registry gate exist.
-2. `concept-ready` — definitions and claim boundary exist; evidence is not yet
+2. `survey-ready` — top-down orientation, main themes, conventional baseline,
+   representative examples, terminology map, and research queue exist.
+3. `concept-ready` — definitions and claim boundary exist; evidence is not yet
    in custody.
-3. `asset-intake` — source graph and rights are being resolved.
-4. `foundation-ready` — reusable method has its contract and validation basis.
-5. `research-ready` — literature, custody, baseline, operator, null, score, and
+4. `asset-intake` — source graph and rights are being resolved.
+5. `foundation-ready` — reusable method has its contract and validation basis.
+6. `research-ready` — literature, custody, baseline, operator, null, score, and
    failure rule are frozen.
-6. `analysis` — preregistered work is executing.
-7. `review` — results await role and mechanical fixed point.
-8. `complete-positive`, `complete-partial`, `complete-incompatible`,
+7. `analysis` — preregistered work is executing.
+8. `review` — results await role and mechanical fixed point.
+9. `complete-positive`, `complete-partial`, `complete-incompatible`,
    `complete-negative`, or `complete-unresolved` — terminal result classes.
+
+`survey-ready` is a breadth gate, not an evidence promotion. Work should cover
+the minimum coherent program at this level before a single narrow experiment
+absorbs the research sequence. A frozen experiment may be parked without being
+cancelled or contaminated.
+
+Modules that already hold a later state are not automatically demoted, but
+their top-down orientation fields must be backfilled before the first program
+survey is declared complete. Resuming a parked experiment requires a recorded
+program decision naming why that experiment is now more informative than the
+remaining survey gaps; its frozen contract may not be silently revised.
 
 No state name raises an L1–L5 evidence level automatically. Registry changes
 must cite the receipt that passed the prior acceptance gate.

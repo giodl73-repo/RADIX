@@ -1,7 +1,11 @@
 # Module Contract Template
 
-Copy this template when opening a research module. A module cannot advance from
-`planned` until every field has a value or an explicit `not applicable` reason.
+Copy this template when opening a research module. Complete the orientation
+pass first. A module may advance from `planned` to `survey-ready` when the
+orientation fields are complete; the experimental fields may remain in the
+declared research queue. Every field requires a value or an explicit `not
+applicable` reason before `research-ready`, not before the program has surveyed
+the module.
 
 ## Identity and responsibility
 
@@ -10,6 +14,42 @@ Copy this template when opening a research module. A module cannot advance from
 - Owning role/steward:
 - Dependent modules and public chapters:
 - Last validation commit:
+
+## Orientation pass
+
+- Plain-language question:
+- Scope: what belongs in this module, and what does not?
+- Why this theme matters to the CONTOUR story:
+- Conventional domain baseline:
+
+### Main themes
+
+List four to eight themes before selecting a narrow claim.
+
+| Theme | Domain-native account | Systems in which it appears | Why it matters |
+|---|---|---|---|
+| | | | |
+
+### Example atlas
+
+Examples orient the program; they do not by themselves demonstrate transfer.
+
+| Example | System | What it illustrates | Evidence type | Limit or counterexample |
+|---|---|---|---|---|
+| | | | | |
+
+### Terminology and comparison map
+
+| General function | Domain term(s) | Same quantity, analogous role, or false friend? | Important difference |
+|---|---|---|---|
+| | | | |
+
+### Research queue
+
+- Explanatory questions:
+- Cross-system comparison questions:
+- Candidate discriminating tests:
+- Ideas deliberately deferred:
 
 ## Question and evidence
 

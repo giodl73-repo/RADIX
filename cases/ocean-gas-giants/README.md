@@ -21,6 +21,17 @@ survive a regime-controlled comparison among oceans, Jupiter, and Saturn?
 
 ## Next gate
 
+Before resuming narrow calibration or migration work, complete the top-down A01
+survey: major rotating-fluid themes; a river–lake–ocean–Jupiter–Saturn example
+ladder; domain terminology crosswalk; standard-physics explanations; and a map
+of promising comparisons, false friends, and open questions. This survey does
+not raise the evidence level of any cross-system mechanism claim.
+
+The frozen Sicily C01 experiment remains parked with velocity outcomes sealed
+and can be resumed later without redefining its rules.
+
+## Custody gate
+
 Pulse 04 enumerated every observed file and its static dependency surface.
 Migration waits for file-level rights and the seven non-license cross-atlas
 references. The 34 ignored data/contracts now have an independent custody

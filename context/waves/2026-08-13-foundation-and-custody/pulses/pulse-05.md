@@ -27,6 +27,20 @@ atlas-dependent narrative remain pending.
 - C01 Stage A custody/header/QC replay retained 11 operator-candidate
   deployments without velocity access; ERA5 matched-pair admission is pending.
 
+## Sequencing decision
+
+The C01/Sicily v1 experiment is frozen and parked with velocity outcomes still
+sealed. Stage B ERA5 admission is not the next program task. CONTOUR now makes
+a top-down traversal of each core module: main themes, conventional physics,
+representative examples, terminology bridges, failure cases, and open
+questions. Detailed validation resumes only for comparisons selected after
+that program-level map exists.
+
+The next concrete artifact is the A01 rotating-fluids orientation: its major
+themes and representative river, lake, ocean, Jupiter, and Saturn examples.
+That artifact stops at a research queue; it does not reopen C01 outcomes or
+start ERA5 retrieval.
+
 ## Migration gate
 
 - confirm rights before admitting atlas-linked narrative or case contracts;
