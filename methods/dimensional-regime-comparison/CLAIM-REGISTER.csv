@@ -1,3 +1,3 @@
 claim_id,chapter,claim_text,evidence_level,owning_module,evidence_receipt,observation_contract,validation_commit,status,owner_role
-X01-C11-01,11,Differently named flows can share dimensionless control regimes without sharing boundaries forcing depth or observation,L2,X01,methods/dimensional-regime-comparison/MODULE.md,methods/dimensional-regime-comparison/MODULE.md,PENDING_COMMIT,draft,claim-ladder-editor
-X01-C14-01,14,A dimensionless overlap admits a comparison but does not establish a shared mechanism,L2,X01,methods/dimensional-regime-comparison/MODULE.md,methods/dimensional-regime-comparison/MODULE.md,PENDING_COMMIT,draft,claim-ladder-editor
+X01-C11-01,11,Differently named flows can share dimensionless control regimes without sharing boundaries forcing depth or observation,L2,X01,methods/dimensional-regime-comparison/MODULE.md,methods/dimensional-regime-comparison/MODULE.md,28dddaf7d7f4,draft,claim-ladder-editor
+X01-C14-01,14,A dimensionless overlap admits a comparison but does not establish a shared mechanism,L2,X01,methods/dimensional-regime-comparison/MODULE.md,methods/dimensional-regime-comparison/MODULE.md,28dddaf7d7f4,draft,claim-ladder-editor
