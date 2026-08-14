@@ -13,7 +13,7 @@ S06,selector,Turbulent organization,core,S03;X01;M03,planned,budget scale respon
 S07,selector,Metastability and escape,core,C02;M01;M02,planned,hazard pathway and intervention response
 S08,selector,Symmetry breaking and attractors,expansion,S04,planned,order parameter basin and perturbation response
 S09,selector,Self-organization and feedback,expansion,S04;S06,planned,budget closes and interruption response
-X01,transfer,Dimensional analysis and similitude,core,C05,planned,dimensionless regime and stop condition
+X01,transfer,Dimensional analysis and similitude,core,C05,foundation-ready,dimensionless regime and stop condition
 X02,transfer,Characteristic-scale selection,core,X01;M02,planned,scale predicted before target inspection
 X03,transfer,Discrete scale invariance,expansion,X01;M01;M02,planned,ratio occupancy and width frozen prospectively
 X04,transfer,Coarse-graining and emergence,expansion,C02;M04,planned,macro variable has closure or predictive autonomy

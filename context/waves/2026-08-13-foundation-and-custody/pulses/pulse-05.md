@@ -18,6 +18,8 @@ atlas-dependent narrative remain pending.
 - 24 core artifacts plus the upstream MIT license were migrated byte-identically;
 - the upstream 28/28 baseline passes after migration;
 - a separate pinned CONTOUR test covers the NumPy/xarray event-manifest path.
+- the neutral X01 module contract, claim register, and literature-intake map are
+  fixed at `foundation-ready` with an L2 ceiling.
 
 ## Migration gate
 
