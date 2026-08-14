@@ -142,10 +142,11 @@ operator incompatibility is a completed result.
 
 ## Literature and lineage
 
-The inherited source register is summarized in
-[`LITERATURE-MAP.md`](LITERATURE-MAP.md). Its locators are an intake surface,
-not evidence custody; independent inspection is required before
-`research-ready` status.
+The independently inspected 18-source lineage and its remaining expansion
+queue are summarized in [`LITERATURE-MAP.md`](LITERATURE-MAP.md). The review
+supports a shared regime-comparison program, not a shared ocean–gas-giant
+mechanism. Literature inspection is complete; an Earth-only calibration and
+held-out consequence are still required before `research-ready` status.
 
 ## Custody and validation
 
@@ -158,7 +159,7 @@ not evidence custody; independent inspection is required before
 
 ## Exit decision
 
-The generic method foundation is ready. The module remains below
-`research-ready` until its literature is independently inspected and at least
-one Earth-only calibration case has complete source, dimensional, observation,
-model, null, and score receipts.
+The generic method foundation and standard-depth literature review are ready.
+The module remains below `research-ready` until at least one Earth-only
+calibration case has complete source, dimensional, observation, model, null,
+score, uncertainty, and held-out-consequence receipts.
