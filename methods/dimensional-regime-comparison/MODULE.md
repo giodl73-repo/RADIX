@@ -22,8 +22,9 @@ kernels will more often transfer a preregistered within-system consequence than
 a pair selected by morphology alone.
 
 The module is currently L2 at most. It supplies explicit formal mappings and
-admission gates. It has no frozen empirical pair and therefore supplies no L3
-cross-system prediction or L4 shared-mechanism result.
+admission gates. It now has a frozen Earth-only development/held-out design,
+but the target has not passed admission and its outcomes remain sealed;
+therefore it supplies no L3 cross-system result or L4 shared-mechanism result.
 
 Valid results are positive, partial, incompatible, negative, and unresolved.
 The conventional baseline is separate domain-native analysis with no
@@ -166,4 +167,7 @@ score, uncertainty, and held-out-consequence receipts.
 
 The first calibration design and its pre-download contradiction are preserved
 in [`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md). Its velocity outcomes
-remained sealed. A replacement outcome-blind calibration is still required.
+remained sealed. The replacement design is frozen in
+[`CALIBRATION-CONTRACT-v1.md`](CALIBRATION-CONTRACT-v1.md): Tahoe is a disclosed
+development anchor and Sicily C01 is the sole held-out target. C01 admission,
+implementation freeze, and outcome analysis remain pending.

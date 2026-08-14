@@ -9,8 +9,11 @@ boundaries, observations, and held-out consequences must still pass separately.
 
 The neutral scientific contract is [`MODULE.md`](MODULE.md). Its independently
 inspected research lineage and uninspected expansion queue are separated in
-[`LITERATURE-MAP.md`](LITERATURE-MAP.md). The first outcome-blind Earth test is
-frozen in [`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md).
+[`LITERATURE-MAP.md`](LITERATURE-MAP.md). The first attempted outcome-blind
+Earth test is preserved as a failed design in
+[`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md). Its corrected
+development/held-out replacement is frozen in
+[`CALIBRATION-CONTRACT-v1.md`](CALIBRATION-CONTRACT-v1.md).
 
 ## Custody layers
 

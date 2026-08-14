@@ -20,6 +20,9 @@ atlas-dependent narrative remain pending.
 - a separate pinned CONTOUR test covers the NumPy/xarray event-manifest path.
 - the neutral X01 module contract, claim register, and literature-intake map are
   fixed at `foundation-ready` with an L2 ceiling.
+- X01 Earth calibration v0 is closed as selection-contaminated without opening
+  velocity outcomes; v1 freezes Tahoe as a disclosed development anchor and
+  Sicily C01 as the sole held-out target, with target admission still pending.
 
 ## Migration gate
 
