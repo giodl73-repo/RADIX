@@ -17,15 +17,17 @@ survive a regime-controlled comparison among oceans, Jupiter, and Saturn?
 ## Current reading
 
 - [A01 top-down orientation](A01-ORIENTATION.md)
+- [A01 visual example atlas and module crosswalk](A01-EXAMPLE-ATLAS.md)
 - [Worked Cross-System Comparisons](../../concepts/worked-cross-system-comparisons.md)
 - [Methods](../../methods/README.md)
 
 ## Next gate
 
-The first A01 orientation now supplies the major rotating-fluid themes, the
-river–lake–ocean–Jupiter–Saturn ladder, terminology crosswalk, examples, false
-friends, and research queue. The next pass expands its visual/example atlas and
-theme-to-module crosswalk. This survey does not raise the evidence level of any
+The A01 orientation and first visual/example pass now supply the major
+rotating-fluid themes, the river–lake–ocean–Jupiter–Saturn ladder, terminology
+crosswalk, examples, false friends, observation and thermal ledgers, first
+explanatory visual, module crosswalk, and research queue. The top-down traversal
+now moves to C01. This survey does not raise the evidence level of any
 cross-system mechanism claim.
 
 The frozen Sicily C01 experiment remains parked with velocity outcomes sealed

@@ -2,8 +2,8 @@
 
 **Registry state:** `asset-intake`
 
-**Traversal state:** orientation pass complete; example atlas open; validation
-deferred
+**Traversal state:** orientation and first visual/example pass complete;
+comparison and validation deferred
 
 **Evidence ceiling:** L2 comparative framework. The examples establish standard
 domain physics and useful questions, not one shared ocean–gas-giant mechanism.
@@ -186,9 +186,12 @@ than by assigning the same name to similar pictures.
 The standard-depth source map and gaps are recorded in
 [`../../signals/discover/literature/a01-rotating-fluids-orientation-literature-2026-08-13.md`](../../signals/discover/literature/a01-rotating-fluids-orientation-literature-2026-08-13.md).
 
+The visual/example pass and module crosswalk are in
+[`A01-EXAMPLE-ATLAS.md`](A01-EXAMPLE-ATLAS.md).
+
 ## Orientation decision
 
-The orientation subgate is complete at L2; A01 retains its `asset-intake`
-registry state because custody remains unresolved. The next pass should deepen
-the visual/example atlas and theme-to-module crosswalk, not select another
-narrow outcome test.
+The orientation and first visual/example subgates are complete at L2; A01
+retains its `asset-intake` registry state because custody remains unresolved.
+The next top-down program task is C01, using A01's overlapping ocean structures
+as its opening example; no narrow A01 outcome test is selected.

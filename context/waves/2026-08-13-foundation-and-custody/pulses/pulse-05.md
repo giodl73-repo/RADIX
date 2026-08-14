@@ -38,10 +38,11 @@ that program-level map exists.
 
 The A01 rotating-fluids orientation now records eight major themes,
 representative river, lake, ocean, Jupiter, and Saturn examples, a terminology
-map, transfer limits, and a research queue. Its orientation subgate is complete
-without changing A01's `asset-intake` registry state; it did not reopen C01
-outcomes or start ERA5 retrieval. The next pass expands the visual/example
-atlas and theme-to-module crosswalk.
+map, transfer limits, and a research queue. Its orientation and first
+visual/example subgates are complete without changing A01's `asset-intake`
+registry state; it did not reopen C01 outcomes or start ERA5 retrieval. The
+top-down traversal now moves to C01, using the six overlapping ocean structures
+as its first worked example.
 
 ## Migration gate
 
