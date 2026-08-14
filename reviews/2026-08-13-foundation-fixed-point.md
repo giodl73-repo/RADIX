@@ -1,5 +1,9 @@
 # Foundation Fixed-Point Review
 
+> Historical note: this review predates the explicitly authorized creation of
+> the private `giodl73-repo/CONTOUR` remote. CONTOUR remains a standalone child
+> repository; TRACKER submodule integration is still pending.
+
 **Artifact:** repository scaffold and governance contract
 
 **Date:** 2026-08-13

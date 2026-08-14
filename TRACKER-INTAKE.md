@@ -11,6 +11,7 @@
 | Primary role | Cross-scale study of structure formation, transitions, and observation effects in continuous systems |
 | Source-corpus role | derived research corpus with preserved external/source custody |
 | Default branch | `main` |
+| Remote | `https://github.com/giodl73-repo/CONTOUR` (private) |
 | First validation | `pwsh -File tools/validate-repo.ps1` |
 
 ## Chain placement
@@ -37,9 +38,9 @@ No sibling repository depends on it during foundation.
 
 `local_governance_complete; tracker_integration_pending`.
 
-The local repository exists at the intended TRACKER path, but it is not a
-TRACKER submodule and has no remote. TRACKER registration, `.gitmodules`,
-`repo-map.toml`, and submodule pointer updates must wait until Giovanni creates
-or selects the remote and the child commit is reachable. The existing TRACKER
-worktree also contains unrelated concurrent changes; this pulse does not edit or
-commit over them.
+The repository exists at the intended TRACKER path and its `main` commit is
+reachable from the private GitHub remote, but it is not yet a TRACKER
+submodule. TRACKER registration, `.gitmodules`, `repo-map.toml`, and submodule
+pointer updates require a separate explicit integration action. The existing
+TRACKER worktree also contains unrelated concurrent changes; this repository
+does not edit or commit over them.

@@ -27,12 +27,14 @@ hashes, and tests of migrated work.
 - README and product plan are independent of RESONANCE vocabulary.
 - `.roles` defines scientific and editorial fixed-point review.
 - local wave, pulse, research, validation, and provenance contracts exist.
-- no remote or external action occurs.
+- no remote or external action occurs without Giovanni's explicit authority;
+  the private CONTOUR remote was authorized and created after the local fixed
+  point.
 - validation passes and Pulse 01 receives a recorded role review.
 
 ## Non-goals
 
 - migrating hundreds of files before dependency enumeration;
 - empirical analysis or promotion;
-- creating a remote or TRACKER submodule;
+- creating an unapproved remote or altering the TRACKER parent/submodule state;
 - rewriting frozen upstream artifacts before byte receipts exist.

@@ -7,9 +7,9 @@ formation in continuous physical systems.
 
 `C:\src\TRACKER\repos\knowledge-systems\contour`
 
-This is a local standalone Git repository pending human-controlled remote
-creation. TRACKER must not claim a submodule until the child has a selected
-remote and reachable commit.
+This is a standalone Git repository with human-authorized private remote
+`https://github.com/giodl73-repo/CONTOUR`. TRACKER must not claim a submodule
+until its own registration and pointer update are explicitly authorized.
 
 ## Operating model
 

@@ -79,8 +79,8 @@ outcomes are defined in [governance](GOVERNANCE.md).
 
 ## Status
 
-Foundation wave. Local repository only; no remote, publication, empirical
-promotion, or claim of cross-scale physical identity.
+Foundation wave. Private GitHub remote established; no public publication,
+empirical promotion, or claim of cross-scale physical identity.
 
 ## Validation
 
