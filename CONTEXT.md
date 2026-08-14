@@ -26,5 +26,11 @@ external preprint claim.
 
 ## Start
 
-Read `context/waves/PHASES.md`, then the active wave and pulse. Run
-`pwsh -File tools/validate-repo.ps1` before committing.
+Read [`PROJECT-NOTES.md`](PROJECT-NOTES.md) for the current checkpoint and next
+task. Then read `context/waves/PHASES.md`, the active wave, and its target pulse.
+Run `pwsh -File tools/validate-repo.ps1` before committing.
+
+As of 2026-08-14, the breadth-first traversal has completed A01's orientation
+and first visual pass plus C01–C03 orientations. C04, the evidence ladder, is
+next. This summary is a navigation aid; the registry and active pulse remain
+authoritative.
