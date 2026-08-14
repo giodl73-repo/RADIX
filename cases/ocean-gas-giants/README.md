@@ -16,16 +16,17 @@ survive a regime-controlled comparison among oceans, Jupiter, and Saturn?
 
 ## Current reading
 
+- [A01 top-down orientation](A01-ORIENTATION.md)
 - [Worked Cross-System Comparisons](../../concepts/worked-cross-system-comparisons.md)
 - [Methods](../../methods/README.md)
 
 ## Next gate
 
-Before resuming narrow calibration or migration work, complete the top-down A01
-survey: major rotating-fluid themes; a river–lake–ocean–Jupiter–Saturn example
-ladder; domain terminology crosswalk; standard-physics explanations; and a map
-of promising comparisons, false friends, and open questions. This survey does
-not raise the evidence level of any cross-system mechanism claim.
+The first A01 orientation now supplies the major rotating-fluid themes, the
+river–lake–ocean–Jupiter–Saturn ladder, terminology crosswalk, examples, false
+friends, and research queue. The next pass expands its visual/example atlas and
+theme-to-module crosswalk. This survey does not raise the evidence level of any
+cross-system mechanism claim.
 
 The frozen Sicily C01 experiment remains parked with velocity outcomes sealed
 and can be resumed later without redefining its rules.

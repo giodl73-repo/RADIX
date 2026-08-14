@@ -36,10 +36,12 @@ representative examples, terminology bridges, failure cases, and open
 questions. Detailed validation resumes only for comparisons selected after
 that program-level map exists.
 
-The next concrete artifact is the A01 rotating-fluids orientation: its major
-themes and representative river, lake, ocean, Jupiter, and Saturn examples.
-That artifact stops at a research queue; it does not reopen C01 outcomes or
-start ERA5 retrieval.
+The A01 rotating-fluids orientation now records eight major themes,
+representative river, lake, ocean, Jupiter, and Saturn examples, a terminology
+map, transfer limits, and a research queue. Its orientation subgate is complete
+without changing A01's `asset-intake` registry state; it did not reopen C01
+outcomes or start ERA5 retrieval. The next pass expands the visual/example
+atlas and theme-to-module crosswalk.
 
 ## Migration gate
 
