@@ -1,0 +1,76 @@
+{
+  "case_count": 1,
+  "cases": [
+    {
+      "case_id": "LAK-GENEVA-KELVIN-V2-2021",
+      "envelopes": {
+        "amplitude_memory_pi_tau_over_P": null,
+        "aspect_ratio_H_over_L": {
+          "bounded_inputs": [
+            "H_m",
+            "L_m"
+          ],
+          "central": 0.013636363636363636,
+          "fixed_inputs": [],
+          "lower": 0.013349613349613348,
+          "upper": 0.013926074838945493
+        },
+        "boundary_proximity_distance_over_L": {
+          "bounded_inputs": [
+            "boundary_distance_m",
+            "L_m"
+          ],
+          "central": 0.02727272727272727,
+          "fixed_inputs": [],
+          "lower": 0.022023244245466467,
+          "upper": 0.03257641522364874
+        },
+        "burger_Ld2_over_L2": {
+          "bounded_inputs": [
+            "wave_speed_m_s",
+            "f_s_1",
+            "L_m"
+          ],
+          "central": 0.007496111392215288,
+          "fixed_inputs": [],
+          "lower": 0.006632953470841742,
+          "upper": 0.008430115652550746
+        },
+        "deformation_radius_m": {
+          "bounded_inputs": [
+            "wave_speed_m_s",
+            "f_s_1"
+          ],
+          "central": 1904.7619047619048,
+          "fixed_inputs": [],
+          "lower": 1800.947867298578,
+          "upper": 2009.5693779904307
+        },
+        "equatorial_deformation_radius_m": null,
+        "fractional_topographic_relief": null,
+        "gradient_richardson_N2_over_shear2": null,
+        "mach_U_over_sound_speed": null,
+        "reduced_gravity_froude": null,
+        "reynolds_UL_over_nu": null,
+        "rhines_ratio_L_over_Lbeta": null,
+        "rhines_scale_m": null,
+        "rossby_U_over_fL": {
+          "bounded_inputs": [
+            "U_m_s",
+            "f_s_1",
+            "L_m"
+          ],
+          "central": 0.0735930735930736,
+          "fixed_inputs": [],
+          "lower": 0.06999806894488306,
+          "upper": 0.07725632068849504
+        },
+        "signed_fractional_topographic_relief": null,
+        "surface_froude_U_over_sqrt_gH": null
+      },
+      "method": "axis_aligned_symmetric_half_width_corner_envelope",
+      "probabilistic_interpretation": null
+    }
+  ],
+  "schema": "fluid-regime-interval-envelopes/v1"
+}

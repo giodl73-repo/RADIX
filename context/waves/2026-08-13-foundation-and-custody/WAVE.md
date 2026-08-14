@@ -19,7 +19,7 @@ hashes, and tests of migrated work.
 | 02 | Core concept custody | complete | Migrate concept artifacts with source receipts and independent language |
 | 03 | Program architecture | complete | Full-role fixed point; minimum path, registry, story crosswalk, glossary, and custody gates frozen |
 | 04 | Ocean case manifest | complete-blocked | 227-file disposition and 533-edge graph; 34 ignored data/contracts block migration |
-| 05 | Fluid method parity | parity-ready; blocked | 39-file receipt and 28/28 source replay pass; rights gate blocks migration |
+| 05 | Fluid method parity | in progress | 24-file core migrated byte-identically; 28+1 tests pass; neutral adaptation remains |
 | 06 | Atomic–orbital intake | pending | Migrate evidence and freeze reproducibility gates for IT³ |
 
 ## Success criteria

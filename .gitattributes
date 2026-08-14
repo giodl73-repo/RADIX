@@ -1,0 +1,5 @@
+# Frozen upstream bytes must survive Windows checkout without newline rewriting.
+methods/dimensional-regime-comparison/upstream/** -text
+
+# Custody bundles are opaque binary preservation artifacts.
+provenance/bundles/*.zip -text

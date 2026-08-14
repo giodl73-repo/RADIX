@@ -7,20 +7,22 @@ preserving source bytes, license, behavior, and evidence ceiling.
 
 ## Status
 
-Parity replay complete; migration gated by Pulse 04 rights and dependency
-admission.
+Method core migrated and parity-complete; neutral adaptation and
+atlas-dependent narrative remain pending.
 
 ## Completed pre-migration work
 
 - all 39 source files have raw-Git-blob SHA-256 receipts;
 - the exact frozen tree passes 28/28 discovered tests under Python 3.14.2;
 - the method core is separated from planning output and publication workbench;
-- the untested NumPy/xarray event-manifest path is an explicit parity gate.
+- 24 core artifacts plus the upstream MIT license were migrated byte-identically;
+- the upstream 28/28 baseline passes after migration;
+- a separate pinned CONTOUR test covers the NumPy/xarray event-manifest path.
 
 ## Migration gate
 
-- confirm rights for the independently bundled 34-file atlas contract set;
+- confirm rights before admitting atlas-linked narrative or case contracts;
 - preserve root MIT notice and cross-tree provenance references;
-- migrate byte-frozen method core before any CONTOUR rewrite;
-- reproduce the 28-test baseline and add event-manifest coverage;
+- keep the byte-frozen method core immutable while adapting outside it;
+- retain the 28-test baseline and event-manifest extension;
 - retain “matched regime is not matched mechanism” as the evidence ceiling.

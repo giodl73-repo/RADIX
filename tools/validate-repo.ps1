@@ -14,12 +14,17 @@ $required = @(
   'provenance/bundles/pfa-local-data-2026-08-13.zip',
   'provenance/pfa-local-data-bundle-receipt.md',
   'provenance/fluid-method-file-manifest.csv',
+  'provenance/fluid-method-migration-receipt.csv',
   'provenance/fluid-method-parity.md',
   'reviews/2026-08-13-fluid-method-parity.md',
   'provenance/ocean-atlas-custody-report.md',
   'reviews/2026-08-13-ocean-atlas-manifest.md',
   'tools/build-ocean-manifest.ps1',
   'tools/build-fluid-method-manifest.ps1',
+  'methods/dimensional-regime-comparison/README.md',
+  'methods/dimensional-regime-comparison/MIGRATION-RECEIPT.md',
+  'methods/dimensional-regime-comparison/upstream/LICENSE',
+  'methods/dimensional-regime-comparison/tests/test_audit_event_manifest.py',
   '.roles/ROLE.md', 'context/waves/PHASES.md', 'provenance/README.md',
   '.claude/skills/contour-wave/SKILL.md',
   '.claude/skills/contour-pulse/SKILL.md',
@@ -156,6 +161,33 @@ if (Test-Path $fluidManifestPath) {
     if ($row.source_sha256 -notmatch '^[0-9a-f]{64}$') {
       $failures += "invalid fluid-method SHA-256: $($row.source_path)"
     }
+  }
+}
+
+$fluidMigrationPath = Join-Path $repoRoot 'provenance/fluid-method-migration-receipt.csv'
+if (Test-Path $fluidMigrationPath) {
+  $fluidMigration = @(Import-Csv $fluidMigrationPath)
+  if ($fluidMigration.Count -ne 24) {
+    $failures += "expected 24 migrated fluid-method rows; found $($fluidMigration.Count)"
+  }
+  foreach ($row in $fluidMigration) {
+    $destination = Join-Path $repoRoot $row.destination_path
+    if (-not (Test-Path $destination)) {
+      $failures += "missing migrated fluid-method file: $($row.destination_path)"
+      continue
+    }
+    $actualHash = (Get-FileHash -LiteralPath $destination -Algorithm SHA256).Hash.ToLowerInvariant()
+    if ($actualHash -ne $row.source_sha256 -or $actualHash -ne $row.destination_sha256) {
+      $failures += "migrated fluid-method digest mismatch: $($row.destination_path)"
+    }
+  }
+}
+
+$fluidLicensePath = Join-Path $repoRoot 'methods/dimensional-regime-comparison/upstream/LICENSE'
+if (Test-Path $fluidLicensePath) {
+  $fluidLicenseHash = (Get-FileHash -LiteralPath $fluidLicensePath -Algorithm SHA256).Hash.ToLowerInvariant()
+  if ($fluidLicenseHash -ne '97e03521352700ad0f659e2e615fa2f6ea9e0314a6bcb1439bc4de794058adbe') {
+    $failures += "migrated fluid-method license digest mismatch: $fluidLicenseHash"
   }
 }
 

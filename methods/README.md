@@ -14,6 +14,8 @@ nulls, held-out scoring, survival/hazard analysis, and replayable provenance.
   foundational/recent/contrary/methodological lineage.
 - [`chapter-claim-register-template.csv`](chapter-claim-register-template.csv)
   keeps public prose at the evidence level earned by its owning module.
+- [`dimensional-regime-comparison/`](dimensional-regime-comparison/) contains
+  the first admitted byte-frozen method core and separate CONTOUR parity tests.
 
 ### C03 versus M03
 

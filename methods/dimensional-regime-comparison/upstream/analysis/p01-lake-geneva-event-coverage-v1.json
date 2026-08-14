@@ -1,0 +1,101 @@
+{
+  "event_duration_seconds": 2592000.0,
+  "event_end_utc": "2021-07-20T00:00:00",
+  "event_start_utc": "2021-06-20T00:00:00",
+  "instruments": {
+    "RDI300": {
+      "coverage_fraction": 0.7696327160493828,
+      "covered_seconds": 1994888.0,
+      "gap_count": 5,
+      "gap_seconds": 597112.0,
+      "gaps": [
+        {
+          "duration_seconds": 14835.0,
+          "end_utc": "2021-06-25T13:17:19",
+          "start_utc": "2021-06-25T09:10:04"
+        },
+        {
+          "duration_seconds": 122920.0,
+          "end_utc": "2021-06-30T08:46:01",
+          "start_utc": "2021-06-28T22:37:21"
+        },
+        {
+          "duration_seconds": 1841.0,
+          "end_utc": "2021-07-06T13:26:46",
+          "start_utc": "2021-07-06T12:56:05"
+        },
+        {
+          "duration_seconds": 399187.0,
+          "end_utc": "2021-07-12T09:19:53",
+          "start_utc": "2021-07-07T18:26:46"
+        },
+        {
+          "duration_seconds": 58329.0,
+          "end_utc": "2021-07-15T09:42:03",
+          "start_utc": "2021-07-14T17:29:54"
+        }
+      ]
+    },
+    "RDI600": {
+      "coverage_fraction": 0.5636840277777778,
+      "covered_seconds": 1461069.0,
+      "gap_count": 4,
+      "gap_seconds": 1130931.0,
+      "gaps": [
+        {
+          "duration_seconds": 15242.0,
+          "end_utc": "2021-06-25T13:14:09",
+          "start_utc": "2021-06-25T09:00:07"
+        },
+        {
+          "duration_seconds": 658160.0,
+          "end_utc": "2021-07-06T13:23:29",
+          "start_utc": "2021-06-28T22:34:09"
+        },
+        {
+          "duration_seconds": 399331.0,
+          "end_utc": "2021-07-12T09:19:00",
+          "start_utc": "2021-07-07T18:23:29"
+        },
+        {
+          "duration_seconds": 58198.0,
+          "end_utc": "2021-07-15T09:38:57",
+          "start_utc": "2021-07-14T17:28:59"
+        }
+      ]
+    },
+    "thermistor": {
+      "coverage_fraction": 0.9861111111111112,
+      "covered_seconds": 2556000.0,
+      "gap_count": 5,
+      "gap_seconds": 36000.0,
+      "gaps": [
+        {
+          "duration_seconds": 7200.0,
+          "end_utc": "2021-06-21T00:00:00",
+          "start_utc": "2021-06-20T22:00:00"
+        },
+        {
+          "duration_seconds": 7200.0,
+          "end_utc": "2021-06-28T00:00:00",
+          "start_utc": "2021-06-27T22:00:00"
+        },
+        {
+          "duration_seconds": 7200.0,
+          "end_utc": "2021-07-05T00:00:00",
+          "start_utc": "2021-07-04T22:00:00"
+        },
+        {
+          "duration_seconds": 7200.0,
+          "end_utc": "2021-07-12T00:00:00",
+          "start_utc": "2021-07-11T22:00:00"
+        },
+        {
+          "duration_seconds": 7200.0,
+          "end_utc": "2021-07-19T00:00:00",
+          "start_utc": "2021-07-18T22:00:00"
+        }
+      ]
+    }
+  }
+}

@@ -4,7 +4,8 @@
 
 **Source tree:** `research/fluid-regime-comparison/`
 
-**State:** custody and source replay complete; migration not started
+**State:** custody and source replay complete; 24-file neutral method core
+migrated byte-identically
 
 ## Boundary
 
@@ -46,6 +47,11 @@ event files remain a parity gate.
 5. Reproduce generated planning output or keep it provenance-only.
 6. Apply Geophysical Fluid Dynamicist, Dimensional & Numeracy, Statistical
    Falsification, Source & Provenance, and Future Maintainer roles.
+
+Steps 1–3 are complete for the 24-file core. A separate CONTOUR test now covers
+the NumPy/xarray event-manifest path using an explicit SciPy NetCDF backend.
+Planning output, publication workbench, and atlas-dependent narrative remain
+outside the admitted boundary.
 
 The 28 passing tests establish source behavior, not scientific validation of a
 cross-system transfer.
