@@ -57,6 +57,13 @@ the boundary in 20 sources, and includes a reviewed visual atlas. No experiment
 was reopened. The breadth-first traversal now moves to C03, observation
 operators.
 
+C03 is now `survey-ready`: it defines the composite state-to-display chain, a
+15-field operator contract, product-level vocabulary, nine rotating-fluid
+examples, a controlled Gaussian-kernel sensitivity test, a 20-source map, and
+a reviewed explanatory figure. The analytic test changed no empirical state
+and opened no Sicily outcome. The breadth-first traversal now moves to C04, the
+evidence ladder.
+
 ## Migration gate
 
 - confirm rights before admitting atlas-linked narrative or case contracts;
