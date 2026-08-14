@@ -3,7 +3,7 @@ skill: discover-hypothesis
 topic: x01-earth-rotation-calibration
 date: 2026-08-13
 confidence: 55
-verdict: OPEN
+verdict: CONTRADICTED
 ---
 
 # X01 Earth rotation calibration hypothesis
@@ -163,6 +163,12 @@ negative, incompatible, and unresolved outcomes.
 
 ## Decision
 
-`OPEN`. The hypothesis is frozen for metadata and causal investigation. No
-candidate archive is yet admitted and no outcome has been inspected in
-CONTOUR.
+`CONTRADICTED` during the public-metadata audit. The target archive title,
+description, `adcp_ni.nc` filename, and associated methods already disclose the
+near-inertial consequence and its filter, so the pair was not selected only
+from forcing and instrument metadata. The moving ship also creates a material
+space-time observation risk. This conclusion preserves the original claim and
+thresholds; it does not revise them after evidence.
+
+No candidate velocity file was opened or derived. See
+[`../websearch/x01-earth-rotation-calibration-websearch-2026-08-13.md`](../websearch/x01-earth-rotation-calibration-websearch-2026-08-13.md).

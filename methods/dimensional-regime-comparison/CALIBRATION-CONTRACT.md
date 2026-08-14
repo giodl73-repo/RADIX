@@ -2,7 +2,18 @@
 
 **Contract version:** `X01-EARTH-CAL-v0`
 
-**Status:** hypothesis frozen; sources not admitted; outcomes sealed
+**Status:** v0 closed `TECHNICAL`; sources not admitted; outcomes remained sealed
+
+The public-metadata audit contradicted the premise that this pair was selected
+without knowing the target consequence. The cyclone archive and publication
+name the near-inertial response, supply `adcp_ni.nc`, and disclose the filter;
+its moving ship also couples spatial and temporal structure outside limited
+stationary intervals. The full receipt is
+[`../../signals/discover/websearch/x01-earth-rotation-calibration-websearch-2026-08-13.md`](../../signals/discover/websearch/x01-earth-rotation-calibration-websearch-2026-08-13.md).
+
+This v0 pair is retained as a failed design, not silently replaced. It does not
+satisfy X01's Earth-calibration requirement. No velocity data were opened or
+derived.
 
 ## Candidate pair
 
@@ -79,6 +90,7 @@ above L2.
 
 ## Next authorized work
 
-Audit both public archives and their primary metadata without opening or
-deriving sealed velocity outcomes. Produce source receipts and an eligibility
-decision for each case.
+Author v1 from the new prior: use outcome-blind archive discovery, exclude
+titles/descriptions/products that name or prefilter the held-out diagnostic,
+and prefer a fixed ocean mooring over a moving ship. Keep this v0 contract and
+its contradiction immutable except for provenance corrections.
