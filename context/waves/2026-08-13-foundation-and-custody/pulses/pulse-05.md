@@ -50,6 +50,13 @@ is distinct from the parked Sicily mooring code C01; no outcomes were opened
 and no ERA5 retrieval began. The breadth-first traversal now moves to C02, the
 spaces patterns inhabit.
 
+C02's top-down orientation is now backfilled without demoting its existing
+`concept-ready` state. It distinguishes nine carrier/representation spaces,
+requires a ten-field space ledger, tests ten prohibited substitutions, grounds
+the boundary in 20 sources, and includes a reviewed visual atlas. No experiment
+was reopened. The breadth-first traversal now moves to C03, observation
+operators.
+
 ## Migration gate
 
 - confirm rights before admitting atlas-linked narrative or case contracts;

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Atlas of spaces in which patterns can live</title>
+  <desc id="desc">Nine cards distinguish physical, configuration, phase, function, Hilbert, spectral, parameter, observation, and display spaces. Arrows from state to observation to display emphasize that every mapping must declare what it preserves and loses.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#465866"/>
+    </marker>
+    <style>
+      .title { font: 700 38px Arial, sans-serif; fill: #152b3a; }
+      .sub { font: 19px Arial, sans-serif; fill: #465866; }
+      .head { font: 700 20px Arial, sans-serif; fill: #152b3a; }
+      .body { font: 16px Arial, sans-serif; fill: #465866; }
+      .tag { font: 700 14px Arial, sans-serif; letter-spacing: 1px; }
+      .symbol { font: 700 26px Georgia, serif; fill: #152b3a; }
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="#f7f5ef"/>
+  <text x="55" y="60" class="title">Where does the pattern live?</text>
+  <text x="55" y="94" class="sub">The same visible form changes meaning when a point represents a location, a whole state, a parameter, or a processed record.</text>
+
+  <text x="55" y="140" class="tag" fill="#226a78">SYSTEM AND STATE</text>
+  <text x="510" y="140" class="tag" fill="#735d1d">DERIVED REPRESENTATIONS</text>
+  <text x="965" y="140" class="tag" fill="#8b4742">OBSERVATION AND DISPLAY</text>
+
+  <!-- column 1 -->
+  <g>
+    <rect x="55" y="160" width="400" height="150" rx="16" fill="#dceef2" stroke="#226a78" stroke-width="2"/>
+    <text x="80" y="195" class="head">Physical space M</text>
+    <text x="405" y="195" text-anchor="end" class="symbol">r</text>
+    <text x="80" y="228" class="body">one point = a location or event</text>
+    <text x="80" y="255" class="body">maps · sections · material paths</text>
+    <text x="80" y="286" class="tag" fill="#226a78">WHERE</text>
+
+    <rect x="55" y="330" width="400" height="150" rx="16" fill="#d7eadf" stroke="#31724e" stroke-width="2"/>
+    <text x="80" y="365" class="head">Configuration space Q</text>
+    <text x="405" y="365" text-anchor="end" class="symbol">q</text>
+    <text x="80" y="398" class="body">one point = a complete arrangement</text>
+    <text x="80" y="425" class="body">constraints · shapes · mechanisms</text>
+    <text x="80" y="456" class="tag" fill="#31724e">ARRANGEMENT</text>
+
+    <rect x="55" y="500" width="400" height="150" rx="16" fill="#d8d6ed" stroke="#544b91" stroke-width="2"/>
+    <text x="80" y="535" class="head">Phase / state space X</text>
+    <text x="405" y="535" text-anchor="end" class="symbol">(q,p)</text>
+    <text x="80" y="568" class="body">one point = a dynamically sufficient state</text>
+    <text x="80" y="595" class="body">orbits · basins · separatrices</text>
+    <text x="80" y="626" class="tag" fill="#544b91">POSSIBLE EVOLUTION</text>
+
+    <rect x="55" y="670" width="400" height="150" rx="16" fill="#e3edf0" stroke="#4f7480" stroke-width="2"/>
+    <text x="80" y="705" class="head">Field / function space F</text>
+    <text x="405" y="705" text-anchor="end" class="symbol">u(r)</text>
+    <text x="80" y="738" class="body">one point = an entire field realization</text>
+    <text x="80" y="765" class="body">PDE flow · modes · field ensembles</text>
+    <text x="80" y="796" class="tag" fill="#4f7480">WHOLE FIELD AS STATE</text>
+  </g>
+
+  <!-- column 2 -->
+  <g>
+    <rect x="510" y="160" width="400" height="150" rx="16" fill="#eee2cf" stroke="#80602c" stroke-width="2"/>
+    <text x="535" y="195" class="head">Hilbert / projective space H</text>
+    <text x="860" y="195" text-anchor="end" class="symbol">|ψ⟩</text>
+    <text x="535" y="228" class="body">one point = state vector or physical ray</text>
+    <text x="535" y="255" class="body">operators · amplitudes · subspaces</text>
+    <text x="535" y="286" class="tag" fill="#80602c">STATE REPRESENTATION</text>
+
+    <rect x="510" y="330" width="400" height="150" rx="16" fill="#f3e8bd" stroke="#8a6814" stroke-width="2"/>
+    <text x="535" y="365" class="head">Reciprocal / spectral space</text>
+    <text x="860" y="365" text-anchor="end" class="symbol">K</text>
+    <text x="535" y="398" class="body">one point = scale, frequency, or mode</text>
+    <text x="535" y="425" class="body">spectra · dispersion · eigenvalues</text>
+    <text x="535" y="456" class="tag" fill="#8a6814">OSCILLATORY CONTENT</text>
+
+    <rect x="510" y="500" width="400" height="150" rx="16" fill="#f0ddc9" stroke="#996038" stroke-width="2"/>
+    <text x="535" y="535" class="head">Parameter / control space Θ</text>
+    <text x="860" y="535" text-anchor="end" class="symbol">θ</text>
+    <text x="535" y="568" class="body">one point = one model or control setting</text>
+    <text x="535" y="595" class="body">regimes · bifurcations · posteriors</text>
+    <text x="535" y="626" class="tag" fill="#996038">WHAT IS SET OR INFERRED</text>
+
+    <rect x="510" y="670" width="400" height="150" rx="16" fill="#ece7dc" stroke="#716757" stroke-width="2"/>
+    <text x="535" y="705" class="head">Probability measure μ</text>
+    <text x="860" y="705" text-anchor="end" class="symbol">μ(S)</text>
+    <text x="535" y="738" class="body">an overlay on a named carrier space</text>
+    <text x="535" y="765" class="body">ensemble · posterior · quantum outcome</text>
+    <text x="535" y="796" class="tag" fill="#716757">NOT A SPACE SHORTCUT</text>
+  </g>
+
+  <!-- column 3 -->
+  <g>
+    <rect x="965" y="160" width="380" height="205" rx="16" fill="#ead8d6" stroke="#9a4d47" stroke-width="2"/>
+    <text x="990" y="195" class="head">Observation / data space Y</text>
+    <text x="1295" y="195" text-anchor="end" class="symbol">y</text>
+    <text x="990" y="230" class="body">one point = a possible record</text>
+    <text x="990" y="258" class="body">pixels · profiles · catalog rows</text>
+    <path d="M1000 299 C1050 270 1090 333 1140 299 S1230 270 1285 306" fill="none" stroke="#9a4d47" stroke-width="4"/>
+    <text x="990" y="340" class="tag" fill="#9a4d47">y = H(x,θ) + ε</text>
+
+    <rect x="965" y="395" width="380" height="205" rx="16" fill="#e7d9e7" stroke="#78517a" stroke-width="2"/>
+    <text x="990" y="430" class="head">Display / embedding space V</text>
+    <text x="1295" y="430" text-anchor="end" class="symbol">v</text>
+    <text x="990" y="465" class="body">one point = a plotted representation</text>
+    <text x="990" y="493" class="body">PCA · t-SNE · UMAP · color maps</text>
+    <circle cx="1040" cy="545" r="7" fill="#78517a"/><circle cx="1062" cy="527" r="7" fill="#78517a"/><circle cx="1080" cy="551" r="7" fill="#78517a"/>
+    <circle cx="1220" cy="535" r="7" fill="#b06c51"/><circle cx="1242" cy="554" r="7" fill="#b06c51"/><circle cx="1260" cy="527" r="7" fill="#b06c51"/>
+    <text x="990" y="578" class="tag" fill="#78517a">v = P(y)</text>
+
+    <rect x="965" y="630" width="380" height="190" rx="16" fill="#ffffff" stroke="#c8c3b8" stroke-width="2"/>
+    <text x="990" y="668" class="head">Every arrow needs a contract</text>
+    <text x="990" y="705" class="body">What does the map preserve?</text>
+    <text x="990" y="734" class="body">What does it merge or discard?</text>
+    <text x="990" y="763" class="body">Can it be inverted?</text>
+    <text x="990" y="792" class="body">Is the pattern stable to alternatives?</text>
+  </g>
+
+  <path d="M455 115 L940 115 Q955 115 955 130 L955 225" fill="none" stroke="#465866" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="1155" y1="365" x2="1155" y2="385" stroke="#465866" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="55" y="866" class="sub">A matching curve is evidence about shape. Transfer requires matching point semantics, mappings, invariants, and failure conditions.</text>
+</svg>
