@@ -177,3 +177,14 @@ pre-outcome negative control.
 
 `OPEN`. Candidate discovery supports a prospective target freeze, not target
 admission or a positive result. C01 velocity outcomes remain sealed.
+
+### Stage A result — 2026-08-13
+
+Custody/header/time/depth/QC replay retained 11 operator-candidate deployments
+without reading velocity values. Two files lack the frozen depth, two lack
+eight-period QC support, and one has a horizontal-axis metadata conflict. Full
+admission remains open pending at least eight complete ERA5-selected matched
+pairs. See
+[`../websearch/x01-c01-admission-websearch-2026-08-13.md`](../websearch/x01-c01-admission-websearch-2026-08-13.md)
+and
+[`../../../methods/dimensional-regime-comparison/C01-ADMISSION-RECEIPT.md`](../../../methods/dimensional-regime-comparison/C01-ADMISSION-RECEIPT.md).

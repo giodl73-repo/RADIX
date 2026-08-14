@@ -170,4 +170,6 @@ in [`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md). Its velocity outcomes
 remained sealed. The replacement design is frozen in
 [`CALIBRATION-CONTRACT-v1.md`](CALIBRATION-CONTRACT-v1.md): Tahoe is a disclosed
 development anchor and Sicily C01 is the sole held-out target. C01 admission,
-implementation freeze, and outcome analysis remain pending.
+implementation freeze, and outcome analysis remain pending. Its Stage A
+custody/operator audit retained 11 deployments; ERA5 event/control admission is
+the next sealed gate.

@@ -40,4 +40,7 @@ Current bounded receipts:
 - [`ocean-atlas-custody-report.md`](ocean-atlas-custody-report.md) — 227-file
   observed boundary, independent local-data bundle, and remaining rights gate;
 - [`fluid-method-parity.md`](fluid-method-parity.md) — 39-file method boundary
-  and 28/28 frozen-source test replay.
+  and 28/28 frozen-source test replay;
+- [`x01-c01-source-manifest.csv`](x01-c01-source-manifest.csv) and
+  [`x01-c01-stage-a-audit.csv`](x01-c01-stage-a-audit.csv) — 16-file local
+  retrieval identity and outcome-sealed C01 operator decisions.

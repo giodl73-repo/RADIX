@@ -17,12 +17,15 @@ atlas-dependent narrative remain pending.
 - the method core is separated from planning output and publication workbench;
 - 24 core artifacts plus the upstream MIT license were migrated byte-identically;
 - the upstream 28/28 baseline passes after migration;
-- a separate pinned CONTOUR test covers the NumPy/xarray event-manifest path.
+- three pinned CONTOUR tests cover the NumPy/xarray event-manifest path and
+  outcome-sealed C01 admission replay; the combined suite passes 31/31.
 - the neutral X01 module contract, claim register, and literature-intake map are
   fixed at `foundation-ready` with an L2 ceiling.
 - X01 Earth calibration v0 is closed as selection-contaminated without opening
   velocity outcomes; v1 freezes Tahoe as a disclosed development anchor and
   Sicily C01 as the sole held-out target, with target admission still pending.
+- C01 Stage A custody/header/QC replay retained 11 operator-candidate
+  deployments without velocity access; ERA5 matched-pair admission is pending.
 
 ## Migration gate
 

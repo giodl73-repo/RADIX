@@ -2,7 +2,7 @@
 
 **Contract version:** `X01-EARTH-CAL-v1`
 
-**Status:** frozen candidate; target outcomes sealed; admission pending
+**Status:** Stage A operator pool passed; target outcomes sealed; Stage B forcing admission pending
 
 ## Design correction
 
@@ -72,5 +72,8 @@ itself, or validate any morphology-based comparison.
 
 ## Next authorized work
 
-Perform the limited C01 custody/header/QC audit and issue a pre-outcome
-admission verdict. Do not retrieve or inspect target velocity values.
+Stage A produced 11 operator-candidate deployments in
+[`C01-ADMISSION-RECEIPT.md`](C01-ADMISSION-RECEIPT.md). Retrieve ERA5 hourly
+10 m wind for only those masked epochs, apply the frozen event/control selector,
+and issue the complete-pair admission verdict. Do not retrieve or inspect
+target velocity values.

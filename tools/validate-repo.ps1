@@ -26,8 +26,14 @@ $required = @(
   'methods/dimensional-regime-comparison/LITERATURE-MAP.md',
   'methods/dimensional-regime-comparison/CLAIM-REGISTER.csv',
   'methods/dimensional-regime-comparison/MIGRATION-RECEIPT.md',
+  'methods/dimensional-regime-comparison/CALIBRATION-CONTRACT-v1.md',
+  'methods/dimensional-regime-comparison/C01-ADMISSION-RECEIPT.md',
+  'methods/dimensional-regime-comparison/analysis/audit_c01_admission.py',
   'methods/dimensional-regime-comparison/upstream/LICENSE',
   'methods/dimensional-regime-comparison/tests/test_audit_event_manifest.py',
+  'methods/dimensional-regime-comparison/tests/test_audit_c01_admission.py',
+  'provenance/x01-c01-source-manifest.csv',
+  'provenance/x01-c01-stage-a-audit.csv',
   'reviews/2026-08-13-x01-module.md',
   '.roles/ROLE.md', 'context/waves/PHASES.md', 'provenance/README.md',
   '.claude/skills/contour-wave/SKILL.md',
@@ -192,6 +198,39 @@ if (Test-Path $fluidLicensePath) {
   $fluidLicenseHash = (Get-FileHash -LiteralPath $fluidLicensePath -Algorithm SHA256).Hash.ToLowerInvariant()
   if ($fluidLicenseHash -ne '97e03521352700ad0f659e2e615fa2f6ea9e0314a6bcb1439bc4de794058adbe') {
     $failures += "migrated fluid-method license digest mismatch: $fluidLicenseHash"
+  }
+}
+
+$c01SourcePath = Join-Path $repoRoot 'provenance/x01-c01-source-manifest.csv'
+$c01AuditPath = Join-Path $repoRoot 'provenance/x01-c01-stage-a-audit.csv'
+if ((Test-Path $c01SourcePath) -and (Test-Path $c01AuditPath)) {
+  $c01Source = @(Import-Csv $c01SourcePath)
+  $c01Audit = @(Import-Csv $c01AuditPath)
+  if ($c01Source.Count -ne 16 -or $c01Audit.Count -ne 16) {
+    $failures += "expected 16 C01 source and audit rows; found $($c01Source.Count) and $($c01Audit.Count)"
+  }
+  $sourceNames = @($c01Source | ForEach-Object file | Sort-Object)
+  $auditNames = @($c01Audit | ForEach-Object file | Sort-Object)
+  if (Compare-Object $sourceNames $auditNames) {
+    $failures += 'C01 source and audit filenames differ'
+  }
+  foreach ($row in $c01Source) {
+    if ($row.sha256 -notmatch '^[0-9a-f]{64}$' -or [int64]$row.bytes -le 0) {
+      $failures += "invalid C01 source identity: $($row.file)"
+    }
+  }
+  $c01Candidates = @($c01Audit | Where-Object stage_a_status -eq 'operator_candidate')
+  if ($c01Candidates.Count -ne 11) {
+    $failures += "expected 11 C01 Stage A operator candidates; found $($c01Candidates.Count)"
+  }
+  $allowedC01States = @(
+    'operator_candidate', 'exclude_no_100m_kernel',
+    'exclude_insufficient_qc_support', 'exclude_operator'
+  )
+  foreach ($row in $c01Audit) {
+    if ($row.stage_a_status -notin $allowedC01States) {
+      $failures += "invalid C01 Stage A status: $($row.stage_a_status)"
+    }
   }
 }
 
