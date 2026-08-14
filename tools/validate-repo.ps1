@@ -248,7 +248,21 @@ if (Test-Path $registryPath) {
     $failures += "duplicate module id: $($duplicate.Name)"
   }
   foreach ($row in $registry) {
-    if ($row.state -notin @('planned', 'concept-ready', 'asset-intake', 'foundation-ready')) {
+    if ($row.state -notin @(
+      'planned',
+      'survey-ready',
+      'concept-ready',
+      'asset-intake',
+      'foundation-ready',
+      'research-ready',
+      'analysis',
+      'review',
+      'complete-positive',
+      'complete-partial',
+      'complete-incompatible',
+      'complete-negative',
+      'complete-unresolved'
+    )) {
       $failures += "invalid module state for $($row.id): $($row.state)"
     }
     foreach ($dependency in @($row.depends_on -split ';' | Where-Object { $_ })) {

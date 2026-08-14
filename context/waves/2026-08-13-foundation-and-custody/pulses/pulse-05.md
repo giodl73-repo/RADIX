@@ -40,9 +40,15 @@ The A01 rotating-fluids orientation now records eight major themes,
 representative river, lake, ocean, Jupiter, and Saturn examples, a terminology
 map, transfer limits, and a research queue. Its orientation and first
 visual/example subgates are complete without changing A01's `asset-intake`
-registry state; it did not reopen C01 outcomes or start ERA5 retrieval. The
-top-down traversal now moves to C01, using the six overlapping ocean structures
-as its first worked example.
+registry state; it did not reopen C01 outcomes or start ERA5 retrieval.
+
+The program module C01 contour/level-set orientation is now `survey-ready`. It
+defines the scalar-field baseline, eight main themes, a contour-anatomy
+contract, ten cross-system examples, six ocean-description counterchecks, a
+20-source literature map, and a reviewed explanatory figure. This program C01
+is distinct from the parked Sicily mooring code C01; no outcomes were opened
+and no ERA5 retrieval began. The breadth-first traversal now moves to C02, the
+spaces patterns inhabit.
 
 ## Migration gate
 

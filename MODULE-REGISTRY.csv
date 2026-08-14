@@ -1,5 +1,5 @@
 id,type,title,priority,depends_on,state,acceptance_gate
-C01,seeing,Contours and level sets,core,,planned,named variable level space and operator
+C01,seeing,Contours and level sets,core,,survey-ready,named variable level space and operator
 C02,seeing,The spaces patterns inhabit,core,C01,concept-ready,prohibited substitutions tested
 C03,seeing,Observation operators,core,C01;C02,planned,forward operator and sensitivity test
 C04,seeing,Evidence ladder,core,C02,concept-ready,claim rubric applied to one case
