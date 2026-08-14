@@ -163,3 +163,7 @@ The generic method foundation and standard-depth literature review are ready.
 The module remains below `research-ready` until at least one Earth-only
 calibration case has complete source, dimensional, observation, model, null,
 score, uncertainty, and held-out-consequence receipts.
+
+The first calibration is frozen in
+[`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md). Its candidate sources are
+not yet admitted and its velocity outcomes remain sealed.

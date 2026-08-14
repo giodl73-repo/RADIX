@@ -7,9 +7,10 @@ weather layers occupy comparable nondimensional regimes. A matched regime is
 not a matched mechanism: state variables, reduced equations, forcing,
 boundaries, observations, and held-out consequences must still pass separately.
 
-The neutral scientific contract is [`MODULE.md`](MODULE.md). Its inherited
-literature locators remain an intake surface in
-[`LITERATURE-MAP.md`](LITERATURE-MAP.md), not independently inspected evidence.
+The neutral scientific contract is [`MODULE.md`](MODULE.md). Its independently
+inspected research lineage and uninspected expansion queue are separated in
+[`LITERATURE-MAP.md`](LITERATURE-MAP.md). The first outcome-blind Earth test is
+frozen in [`CALIBRATION-CONTRACT.md`](CALIBRATION-CONTRACT.md).
 
 ## Custody layers
 
