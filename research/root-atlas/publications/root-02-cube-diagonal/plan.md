@@ -40,6 +40,10 @@ One proof-backed essay section with:
 - short comparison with `sqrt(2)`;
 - claim-label table.
 
+## Stage
+
+`draft-started`
+
 ## Source Targets
 
 - Euclidean solid geometry or modern geometry text for cube diagonal.
