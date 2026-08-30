@@ -39,6 +39,10 @@ One boundary essay/checklist with:
 - examples of acceptable and unacceptable natural-form wording;
 - decision rule for when Biological Caution Editor must review a paper.
 
+## Stage
+
+`draft-started`
+
 ## Source Targets
 
 - Phyllotaxis literature for golden angle and Fibonacci spirals.

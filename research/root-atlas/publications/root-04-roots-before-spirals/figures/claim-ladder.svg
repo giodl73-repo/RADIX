@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="560" viewBox="0 0 820 560" role="img" aria-labelledby="title desc">
+  <title id="title">ROOT-04 natural-form claim ladder</title>
+  <desc id="desc">A six-rung ladder separating theorem, model, measurement, biological mechanism, visual analogy, and symbolic interpretation.</desc>
+  <rect width="820" height="560" fill="#f7f5ef"/>
+  <text x="410" y="48" font-family="Arial, sans-serif" font-size="30" fill="#22313f" text-anchor="middle">Before ROOT says "phi appears in nature"</text>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#22313f">
+    <rect x="120" y="86" width="580" height="54" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2"/>
+    <text x="410" y="121" text-anchor="middle">1. theorem: what is exactly true?</text>
+    <rect x="120" y="156" width="580" height="54" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2"/>
+    <text x="410" y="191" text-anchor="middle">2. model: what assumptions generate it?</text>
+    <rect x="120" y="226" width="580" height="54" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2"/>
+    <text x="410" y="261" text-anchor="middle">3. measurement: what was observed?</text>
+    <rect x="120" y="296" width="580" height="54" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+    <text x="410" y="331" text-anchor="middle">4. mechanism: what process causes it?</text>
+    <rect x="120" y="366" width="580" height="54" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+    <text x="410" y="401" text-anchor="middle">5. analogy: what does it merely resemble?</text>
+    <rect x="120" y="436" width="580" height="54" rx="6" fill="#ffffff" stroke="#7c2d12" stroke-width="3"/>
+    <text x="410" y="471" text-anchor="middle">6. interpretation: what meaning is claimed?</text>
+  </g>
+  <text x="410" y="524" font-family="Arial, sans-serif" font-size="20" fill="#5b6570" text-anchor="middle">No overlay-only evidence. No biology without mechanism. No symbolism without source custody.</text>
+</svg>

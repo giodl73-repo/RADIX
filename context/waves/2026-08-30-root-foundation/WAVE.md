@@ -26,6 +26,7 @@ That separation lets the repo study wonder without losing rigor.
 | 08 | ROOT-01 draft expansion | complete | Add Figure 1, self-contained proof detail, commensurability boundary, and draft-stage role fixed point. |
 | 09 | ROOT-02 cube diagonal draft | complete | Add source cluster, findings, figure, draft, and role review for the `sqrt(3)` paper. |
 | 10 | ROOT-03 phi draft | complete | Add source cluster, findings, figure, draft, and role review for the `sqrt(5)` and phi paper. |
+| 11 | ROOT-04 natural-form gate | complete | Add boundary draft, source cluster, findings, figure, and role review for Fibonacci/spiral claims. |
 
 ## Success criteria
 

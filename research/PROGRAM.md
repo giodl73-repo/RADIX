@@ -9,7 +9,7 @@ ROOT starts with a four-paper foundation sequence.
 | ROOT-01 | The Diagonal That Broke Ratio | Establish `sqrt(2)` through square geometry and irrationality. | draft-expanded |
 | ROOT-02 | From Square to Cube | Establish `sqrt(3)` through space diagonal geometry and dimensional transition. | draft-started |
 | ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | draft-started |
-| ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | planned |
+| ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | draft-started |
 
 Dependency order:
 
@@ -57,9 +57,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the ROOT pre-write path for ROOT-01:
+Deepen ROOT-04 into a reusable gate:
 
-1. source map for `sqrt(2)`, Euclid, Pythagorean theorem, and irrationality;
-2. proof outline;
-3. figure plan for unit square diagonal;
-4. role review against Mathematical Custodian and Geometric Builder.
+1. add phyllotaxis, golden-angle, and misconception source clusters;
+2. separate theorem, model, measurement, analogy, and interpretation claims;
+3. define entry criteria for future natural-form papers;
+4. require Biological Caution Editor review whenever living systems enter.
