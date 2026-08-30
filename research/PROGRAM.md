@@ -14,6 +14,7 @@ extension papers.
 | ROOT-05 | The Golden Angle | Derive the golden angle from phi and define the safe bridge into phyllotaxis. | draft-started |
 | ROOT-06 | Phyllotaxis Without Myth | Separate observed plant spirals, parastichy counts, divergence-angle models, and biological mechanism. | draft-started |
 | ROOT-07 | SPDF: Orbitals as 3D Probability Geometry | Open the atomic-structure branch through quantum numbers, orbital shapes, and source boundaries. | draft-started |
+| ROOT-08 | Spherical Harmonics and Angular Nodes | Explain how orbital angular shapes arise from `l`, `m_l`, and nodal geometry. | draft-started |
 
 Dependency order:
 
@@ -25,6 +26,7 @@ Dependency order:
 6. ROOT-06 enters plant science with measurement and mechanism boundaries.
 7. ROOT-07 opens atomic structure as eigenfunction geometry, not miniature
    solar-system imagery.
+8. ROOT-08 deepens atomic structure from SPDF labels into angular functions.
 
 ## Module 2 - Algebraic Worlds
 
@@ -77,9 +79,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-07 into a quantum-geometry atlas:
+Deepen ROOT-08 into angular-node geometry:
 
-1. map `s p d f` to angular momentum quantum numbers `l = 0, 1, 2, 3`;
-2. separate orbitals as wavefunctions/probability densities from literal paths;
-3. connect 3D shape to spherical harmonics and nodal surfaces;
-4. defer chemistry-specific filling/order claims to spectroscopy-backed papers.
+1. separate wavefunction, probability density, and isosurface drawing;
+2. map `l` to angular-node count;
+3. map `m_l` to orientation/basis conventions;
+4. defer radial roots to ROOT-09.
