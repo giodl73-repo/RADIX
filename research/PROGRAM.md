@@ -15,6 +15,7 @@ extension papers.
 | ROOT-06 | Phyllotaxis Without Myth | Separate observed plant spirals, parastichy counts, divergence-angle models, and biological mechanism. | draft-started |
 | ROOT-07 | SPDF: Orbitals as 3D Probability Geometry | Open the atomic-structure branch through quantum numbers, orbital shapes, and source boundaries. | draft-started |
 | ROOT-08 | Spherical Harmonics and Angular Nodes | Explain how orbital angular shapes arise from `l`, `m_l`, and nodal geometry. | draft-started |
+| ROOT-09 | Radial Nodes and Wavefunction Roots | Explain how shell depth adds spherical zero surfaces through `n - l - 1` radial nodes. | draft-started |
 
 Dependency order:
 
@@ -27,6 +28,7 @@ Dependency order:
 7. ROOT-07 opens atomic structure as eigenfunction geometry, not miniature
    solar-system imagery.
 8. ROOT-08 deepens atomic structure from SPDF labels into angular functions.
+9. ROOT-09 deepens atomic structure from angular nodes into radial roots.
 
 ## Module 2 - Algebraic Worlds
 
@@ -79,9 +81,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-08 into angular-node geometry:
+Deepen ROOT-09 into radial-root geometry:
 
-1. separate wavefunction, probability density, and isosurface drawing;
-2. map `l` to angular-node count;
-3. map `m_l` to orientation/basis conventions;
-4. defer radial roots to ROOT-09.
+1. explain total, angular, and radial node counts;
+2. map radial nodes to zeros of `R(r)`;
+3. compare `1s`, `2s`, `2p`, `3s`, `3p`, and `3d`;
+4. defer full Laguerre-polynomial derivation to a technical appendix.

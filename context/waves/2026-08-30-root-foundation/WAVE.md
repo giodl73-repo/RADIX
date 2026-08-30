@@ -31,6 +31,7 @@ That separation lets the repo study wonder without losing rigor.
 | 13 | ROOT-06 phyllotaxis protocol | complete | Add biology-boundary draft, measurement protocol, source cluster, findings, figure, and role review. |
 | 14 | ROOT-07 atomic geometry branch | complete | Add SPDF/orbital draft, source cluster, findings, figure, and role review. |
 | 15 | ROOT-08 angular nodes | complete | Add spherical-harmonics/angular-node draft, source cluster, figure, findings, and role review. |
+| 16 | ROOT-09 radial roots | complete | Add radial-node draft, source cluster, figure, findings, and role review. |
 
 ## Success criteria
 
