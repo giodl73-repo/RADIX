@@ -16,6 +16,7 @@ extension papers.
 | ROOT-07 | SPDF: Orbitals as 3D Probability Geometry | Open the atomic-structure branch through quantum numbers, orbital shapes, and source boundaries. | draft-started |
 | ROOT-08 | Spherical Harmonics and Angular Nodes | Explain how orbital angular shapes arise from `l`, `m_l`, and nodal geometry. | draft-started |
 | ROOT-09 | Radial Nodes and Wavefunction Roots | Explain how shell depth adds spherical zero surfaces through `n - l - 1` radial nodes. | draft-started |
+| ROOT-10 | Laguerre Roots and Radial Shape | Show how the polynomial factor of hydrogen-like radial functions locates radial nodes. | draft-started |
 
 Dependency order:
 
@@ -29,6 +30,7 @@ Dependency order:
    solar-system imagery.
 8. ROOT-08 deepens atomic structure from SPDF labels into angular functions.
 9. ROOT-09 deepens atomic structure from angular nodes into radial roots.
+10. ROOT-10 moves from radial-node counts to polynomial roots and locations.
 
 ## Module 2 - Algebraic Worlds
 
@@ -81,9 +83,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-09 into radial-root geometry:
+Deepen ROOT-10 into radial polynomial structure:
 
-1. explain total, angular, and radial node counts;
-2. map radial nodes to zeros of `R(r)`;
-3. compare `1s`, `2s`, `2p`, `3s`, `3p`, and `3d`;
-4. defer full Laguerre-polynomial derivation to a technical appendix.
+1. name the radial function factors without over-deriving them;
+2. show why the polynomial factor controls finite radial nodes;
+3. work one low example such as `2s`;
+4. defer normalization and full special-function theory.
