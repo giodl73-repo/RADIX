@@ -33,6 +33,7 @@ That separation lets the repo study wonder without losing rigor.
 | 15 | ROOT-08 angular nodes | complete | Add spherical-harmonics/angular-node draft, source cluster, figure, findings, and role review. |
 | 16 | ROOT-09 radial roots | complete | Add radial-node draft, source cluster, figure, findings, and role review. |
 | 17 | ROOT-10 Laguerre roots | complete | Add radial-polynomial draft, source cluster, figure, findings, and role review. |
+| 18 | ROOT-11 configurations | complete | Add electron-configuration/spectroscopy draft, source cluster, figure, findings, and role review. |
 
 ## Success criteria
 
