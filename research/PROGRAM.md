@@ -1,6 +1,7 @@
 # ROOT Research Program
 
-ROOT starts with a four-paper foundation sequence.
+ROOT starts with a four-paper foundation sequence, then opens tightly scoped
+extension papers.
 
 ## Module 1 - Root Atlas
 
@@ -10,6 +11,7 @@ ROOT starts with a four-paper foundation sequence.
 | ROOT-02 | From Square to Cube | Establish `sqrt(3)` through space diagonal geometry and dimensional transition. | draft-started |
 | ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | draft-started |
 | ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | draft-started |
+| ROOT-05 | The Golden Angle | Derive the golden angle from phi and define the safe bridge into phyllotaxis. | draft-started |
 
 Dependency order:
 
@@ -17,6 +19,7 @@ Dependency order:
 2. ROOT-02 generalizes from plane diagonal to space diagonal.
 3. ROOT-03 introduces `sqrt(5)`, phi, pentagons, and recurrence.
 4. ROOT-04 opens the natural-form boundary only after ROOT-03 is stable.
+5. ROOT-05 derives the golden angle before any plant-mechanism claim.
 
 ## Module 2 - Algebraic Worlds
 
@@ -40,6 +43,8 @@ Future papers:
 
 Future papers only after role review:
 
+- golden angle and circle packing;
+- phyllotaxis as mathematical biology;
 - roots and architecture;
 - roots, ratio, and music;
 - roots, myth, and symbolic traditions;
@@ -57,9 +62,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-04 into a reusable gate:
+Deepen ROOT-05 into a reusable bridge:
 
-1. add phyllotaxis, golden-angle, and misconception source clusters;
-2. separate theorem, model, measurement, analogy, and interpretation claims;
-3. define entry criteria for future natural-form papers;
-4. require Biological Caution Editor review whenever living systems enter.
+1. prove the two golden-angle conventions and their relation;
+2. show why rational turns align and irrational turns distribute;
+3. connect Fibonacci approximants to near-alignment families;
+4. defer plant mechanism to the next phyllotaxis paper.
