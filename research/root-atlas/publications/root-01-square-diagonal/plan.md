@@ -41,6 +41,10 @@ One proof-backed essay section with:
 - claim-label table;
 - skeptical-review note on what is established vs. interpreted.
 
+## Stage
+
+`draft-started`
+
 ## Source Targets
 
 - Euclid, *Elements*, Book I for geometric foundations and Book X for

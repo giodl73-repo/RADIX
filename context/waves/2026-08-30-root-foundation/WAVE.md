@@ -22,6 +22,7 @@ That separation lets the repo study wonder without losing rigor.
 | 04 | Natural-form boundary pass | pending | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
 | 05 | Publication shape | pending | Decide first essay format and validation path. |
 | 06 | Research program import | complete | Adapt RMM-style paper discipline into ROOT methodology, corpus tiers, and first four paper plans. |
+| 07 | ROOT-01 source and draft start | complete | Add source cluster, findings, figure plan, and working draft for the `sqrt(2)` paper. |
 
 ## Success criteria
 
