@@ -19,6 +19,7 @@ extension papers.
 | ROOT-10 | Laguerre Roots and Radial Shape | Show how the polynomial factor of hydrogen-like radial functions locates radial nodes. | draft-started |
 | ROOT-11 | Shells, Configurations, and Spectral Evidence | Connect orbital notation to electron configurations while separating rules of thumb from evaluated spectroscopy. | draft-started |
 | ROOT-12 | Configuration Exceptions as Evidence | Use chromium and copper to show why filling rules are models checked against observed/evaluated atomic structure. | draft-started |
+| ROOT-13 | NIST Lookup Protocol | Define how ROOT records atomic reference lookups for ground states, levels, and ionization data. | draft-started |
 
 Dependency order:
 
@@ -37,6 +38,8 @@ Dependency order:
     spectra.
 12. ROOT-12 studies configuration exceptions as evidence that rules of thumb
     are not final theory.
+13. ROOT-13 turns the NIST evidence standard into a reproducible lookup
+    protocol.
 
 ## Module 2 - Algebraic Worlds
 
@@ -89,9 +92,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-12 into exception case studies:
+Deepen ROOT-13 into evidence cards:
 
-1. compare predicted and reference configurations for chromium and copper;
-2. label half-filled/full-filled explanations as shorthand;
-3. connect exceptions to near-degenerate subshell energies and exchange;
-4. require NIST/reference checks before element-specific claims.
+1. create a reusable atomic lookup record format;
+2. capture Cr I and Cu I ground-state evidence;
+3. distinguish handbook summaries, ASD forms, and reference tables;
+4. defer automated NIST ingestion until schema and licensing are reviewed.
