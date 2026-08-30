@@ -28,6 +28,8 @@ That separation lets the repo study wonder without losing rigor.
 | 10 | ROOT-03 phi draft | complete | Add source cluster, findings, figure, draft, and role review for the `sqrt(5)` and phi paper. |
 | 11 | ROOT-04 natural-form gate | complete | Add boundary draft, source cluster, findings, figure, and role review for Fibonacci/spiral claims. |
 | 12 | ROOT-05 golden angle bridge | complete | Add math-first golden-angle draft, source cluster, figure, findings, and role review. |
+| 13 | ROOT-06 phyllotaxis protocol | complete | Add biology-boundary draft, measurement protocol, source cluster, findings, figure, and role review. |
+| 14 | ROOT-07 atomic geometry branch | complete | Add SPDF/orbital draft, source cluster, findings, figure, and role review. |
 
 ## Success criteria
 

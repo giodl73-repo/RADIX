@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Phyllotaxis claim split</title>
+  <desc id="desc">A flow diagram separating observed plant arrangement, parastichy count, divergence-angle model, developmental mechanism, and interpretation.</desc>
+  <rect width="900" height="560" fill="#f8f6ef"/>
+  <text x="450" y="48" font-family="Arial, sans-serif" font-size="30" fill="#22313f" text-anchor="middle">One plant pattern is not one claim</text>
+  <g font-family="Arial, sans-serif" font-size="21" fill="#22313f">
+    <rect x="80" y="105" width="250" height="82" rx="6" fill="#fffdf7" stroke="#22313f" stroke-width="2"/>
+    <text x="205" y="139" text-anchor="middle">Observation</text>
+    <text x="205" y="167" text-anchor="middle">visible arrangement</text>
+    <rect x="570" y="105" width="250" height="82" rx="6" fill="#fffdf7" stroke="#0f766e" stroke-width="3"/>
+    <text x="695" y="139" text-anchor="middle">Measurement</text>
+    <text x="695" y="167" text-anchor="middle">parastichy counts</text>
+    <rect x="325" y="235" width="250" height="82" rx="6" fill="#fffdf7" stroke="#b45309" stroke-width="3"/>
+    <text x="450" y="269" text-anchor="middle">Model</text>
+    <text x="450" y="297" text-anchor="middle">divergence angle</text>
+    <rect x="80" y="365" width="250" height="82" rx="6" fill="#fffdf7" stroke="#7c2d12" stroke-width="3"/>
+    <text x="205" y="399" text-anchor="middle">Mechanism</text>
+    <text x="205" y="427" text-anchor="middle">developmental biology</text>
+    <rect x="570" y="365" width="250" height="82" rx="6" fill="#fffdf7" stroke="#5b6570" stroke-width="3"/>
+    <text x="695" y="399" text-anchor="middle">Interpretation</text>
+    <text x="695" y="427" text-anchor="middle">meaning or analogy</text>
+  </g>
+  <g stroke="#22313f" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+        <path d="M0,0 L0,6 L9,3 z" fill="#22313f"/>
+      </marker>
+    </defs>
+    <path d="M330 146 C410 146 490 146 570 146"/>
+    <path d="M695 187 C670 235 620 260 575 274"/>
+    <path d="M325 274 C275 288 230 322 205 365"/>
+    <path d="M575 274 C630 300 680 325 695 365"/>
+  </g>
+  <text x="450" y="515" font-family="Arial, sans-serif" font-size="21" fill="#5b6570" text-anchor="middle">Count, model, mechanism, and meaning must be argued separately.</text>
+</svg>

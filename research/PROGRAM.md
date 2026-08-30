@@ -12,6 +12,8 @@ extension papers.
 | ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | draft-started |
 | ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | draft-started |
 | ROOT-05 | The Golden Angle | Derive the golden angle from phi and define the safe bridge into phyllotaxis. | draft-started |
+| ROOT-06 | Phyllotaxis Without Myth | Separate observed plant spirals, parastichy counts, divergence-angle models, and biological mechanism. | draft-started |
+| ROOT-07 | SPDF: Orbitals as 3D Probability Geometry | Open the atomic-structure branch through quantum numbers, orbital shapes, and source boundaries. | draft-started |
 
 Dependency order:
 
@@ -20,6 +22,9 @@ Dependency order:
 3. ROOT-03 introduces `sqrt(5)`, phi, pentagons, and recurrence.
 4. ROOT-04 opens the natural-form boundary only after ROOT-03 is stable.
 5. ROOT-05 derives the golden angle before any plant-mechanism claim.
+6. ROOT-06 enters plant science with measurement and mechanism boundaries.
+7. ROOT-07 opens atomic structure as eigenfunction geometry, not miniature
+   solar-system imagery.
 
 ## Module 2 - Algebraic Worlds
 
@@ -50,6 +55,16 @@ Future papers only after role review:
 - roots, myth, and symbolic traditions;
 - Fibonacci and biological growth claims.
 
+## Module 5 - Atomic Geometry
+
+Future papers only after source review:
+
+- SPDF orbital families and quantum numbers;
+- spherical harmonics and angular nodes;
+- radial nodes, shells, and roots of wavefunctions;
+- electron configuration and spectroscopy notation;
+- molecular orbitals as constructive/destructive wave combinations.
+
 ## Program Gates
 
 Every paper must answer:
@@ -62,9 +77,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-05 into a reusable bridge:
+Deepen ROOT-07 into a quantum-geometry atlas:
 
-1. prove the two golden-angle conventions and their relation;
-2. show why rational turns align and irrational turns distribute;
-3. connect Fibonacci approximants to near-alignment families;
-4. defer plant mechanism to the next phyllotaxis paper.
+1. map `s p d f` to angular momentum quantum numbers `l = 0, 1, 2, 3`;
+2. separate orbitals as wavefunctions/probability densities from literal paths;
+3. connect 3D shape to spherical harmonics and nodal surfaces;
+4. defer chemistry-specific filling/order claims to spectroscopy-backed papers.
