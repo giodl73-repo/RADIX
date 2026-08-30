@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" role="img" aria-labelledby="title desc">
+  <title id="title">LCAO bonding and antibonding combinations</title>
+  <desc id="desc">A schematic showing atomic wavefunctions combining in phase into a bonding molecular orbital and out of phase into an antibonding molecular orbital with a node between nuclei.</desc>
+  <rect width="980" height="640" fill="#f8f6ef"/>
+  <text x="490" y="52" font-family="Arial, sans-serif" font-size="31" fill="#22313f" text-anchor="middle">Molecular orbitals combine wavefunctions</text>
+  <g font-family="Arial, sans-serif" fill="#22313f">
+    <rect x="70" y="105" width="840" height="205" rx="6" fill="#fffdf7" stroke="#0f766e" stroke-width="3"/>
+    <text x="490" y="145" font-size="27" text-anchor="middle">bonding: psi_A + psi_B</text>
+    <circle cx="355" cy="220" r="18" fill="#22313f"/>
+    <circle cx="625" cy="220" r="18" fill="#22313f"/>
+    <ellipse cx="490" cy="220" rx="230" ry="65" fill="#dcfce7" stroke="#0f766e" stroke-width="5" opacity="0.9"/>
+    <text x="490" y="286" font-size="22" text-anchor="middle">electron density accumulates between nuclei</text>
+
+    <rect x="70" y="350" width="840" height="205" rx="6" fill="#fffdf7" stroke="#b45309" stroke-width="3"/>
+    <text x="490" y="390" font-size="27" text-anchor="middle">antibonding: psi_A - psi_B</text>
+    <circle cx="355" cy="465" r="18" fill="#22313f"/>
+    <circle cx="625" cy="465" r="18" fill="#22313f"/>
+    <ellipse cx="355" cy="465" rx="100" ry="60" fill="#fde68a" stroke="#b45309" stroke-width="5" opacity="0.9"/>
+    <ellipse cx="625" cy="465" rx="100" ry="60" fill="#fde68a" stroke="#b45309" stroke-width="5" opacity="0.9"/>
+    <line x1="490" y1="390" x2="490" y2="535" stroke="#7c2d12" stroke-width="6" stroke-dasharray="10 8"/>
+    <text x="490" y="532" font-size="22" text-anchor="middle">node between nuclei</text>
+  </g>
+  <text x="490" y="600" font-family="Arial, sans-serif" font-size="21" fill="#5b6570" text-anchor="middle">Schematic LCAO: normalization, overlap, and exact molecular computation are deferred.</text>
+</svg>

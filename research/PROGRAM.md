@@ -20,6 +20,7 @@ extension papers.
 | ROOT-11 | Shells, Configurations, and Spectral Evidence | Connect orbital notation to electron configurations while separating rules of thumb from evaluated spectroscopy. | draft-started |
 | ROOT-12 | Configuration Exceptions as Evidence | Use chromium and copper to show why filling rules are models checked against observed/evaluated atomic structure. | draft-started |
 | ROOT-13 | NIST Lookup Protocol | Define how ROOT records atomic reference lookups for ground states, levels, and ionization data. | draft-started |
+| ROOT-14 | Molecular Orbitals as Wave Combinations | Explain bonding and antibonding orbitals as constructive/destructive combinations of atomic wavefunctions. | draft-started |
 
 Dependency order:
 
@@ -40,6 +41,8 @@ Dependency order:
     are not final theory.
 13. ROOT-13 turns the NIST evidence standard into a reproducible lookup
     protocol.
+14. ROOT-14 moves from atomic orbitals to molecular orbitals as wave
+    combinations.
 
 ## Module 2 - Algebraic Worlds
 
@@ -92,9 +95,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-13 into evidence cards:
+Deepen ROOT-14 into molecular wave geometry:
 
-1. create a reusable atomic lookup record format;
-2. capture Cr I and Cu I ground-state evidence;
-3. distinguish handbook summaries, ASD forms, and reference tables;
-4. defer automated NIST ingestion until schema and licensing are reviewed.
+1. define LCAO without claiming it is exact;
+2. compare in-phase and out-of-phase combinations;
+3. connect nodal planes to antibonding orbitals;
+4. introduce bond order as model bookkeeping, not final chemistry.

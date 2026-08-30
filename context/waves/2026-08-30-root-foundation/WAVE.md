@@ -36,6 +36,7 @@ That separation lets the repo study wonder without losing rigor.
 | 18 | ROOT-11 configurations | complete | Add electron-configuration/spectroscopy draft, source cluster, figure, findings, and role review. |
 | 19 | ROOT-12 configuration exceptions | complete | Add chromium/copper exception draft, source cluster, figure, findings, and role review. |
 | 20 | ROOT-13 NIST lookup protocol | complete | Add atomic evidence workflow, Cr/Cu lookup records, source cluster, figure, findings, and role review. |
+| 21 | ROOT-14 molecular orbitals | complete | Add LCAO/bonding-antibonding draft, source cluster, figure, findings, and role review. |
 
 ## Success criteria
 
