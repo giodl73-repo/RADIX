@@ -1,0 +1,34 @@
+# Wave: ROOT Foundation
+
+## Goal
+
+Create ROOT as a private Knowledge & Evidence repo for roots, radicals,
+generative geometry, and carefully reviewed bridges into natural form and
+symbolic interpretation.
+
+## Thesis
+
+The first ROOT invariant is separation: theorem, construction, source claim,
+biological analogy, and symbolic reading must not collapse into one another.
+That separation lets the repo study wonder without losing rigor.
+
+## Pulse table
+
+| Pulse | Title | Status | Outcome |
+|------:|---|---|---|
+| 01 | Workspace foundation | complete | Create repo skeleton, docs, licensing, roles, source map, and validation. |
+| 02 | First root triad | pending | Draft `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` notes with proof sketches and diagrams. |
+| 03 | Claim taxonomy | pending | Define labels for theorem, construction, cited claim, analogy, interpretation, and speculation. |
+| 04 | Natural-form boundary pass | pending | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
+| 05 | Publication shape | pending | Decide first essay format and validation path. |
+
+## Success criteria
+
+- `AGENTS.md` gives a new agent the repo startup path.
+- `CONTEXT.md` captures durable operating context.
+- `README.md` explains the repo purpose and first validation command.
+- `PRODUCT_PLAN.md` names waves, dependencies, naming, and non-goals.
+- Wave/pulse scaffolding exists.
+- `.roles` review panel exists with an AI-simulation disclaimer.
+- Early research notes identify source-custody boundaries.
+- Validation commands pass.

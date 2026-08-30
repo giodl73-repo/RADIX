@@ -1,0 +1,77 @@
+# ROOT Product Plan
+
+ROOT is a research and publication repo for source-grounded explorations of
+roots, radicals, geometry, symbolic interpretation, and later transcendental
+numbers.
+
+## Audience
+
+- Readers who want mathematical beauty with proofs and diagrams.
+- Designers, writers, and artists looking for disciplined symbolic material.
+- Portfolio sibling repos that may later need source-grounded notes about
+  mathematical form, proportion, growth, or geometry.
+
+## Foundation Wave
+
+`2026-08-30-root-foundation` establishes the private repo, evidence classes,
+review roles, source map, and first question set.
+
+### Pulse candidates
+
+| Pulse | Title | Outcome |
+|------:|---|---|
+| 01 | Workspace foundation | Scaffold repo, private status, roles, source map, and validation. |
+| 02 | First root triad | Draft `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` notes with proof sketches and diagrams. |
+| 03 | Claim taxonomy | Define labels for theorem, construction, source claim, analogy, and interpretation. |
+| 04 | Natural-form boundary pass | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
+| 05 | Publication shape | Decide first essay/package format and whether PROOF validation is required. |
+
+## Later Waves
+
+- Root atlas: small square roots, geometric constructions, continued
+  fractions, field extensions, and visual identities.
+- Phi and pentagonal geometry: `sqrt(5)`, pentagrams, phyllotaxis claims, and
+  aesthetic overreach boundaries.
+- Nature and morphology: Fibonacci, growth, branching, spirals, topology, and
+  biological analogies only after root and phi foundations make the question
+  natural.
+- Transcendentals branch: pi, e, tau, and the difference between algebraic and
+  transcendental number worlds.
+
+## Dependency Placement
+
+ROOT is not a primitive other repos should depend on during foundation. It is a
+Knowledge & Evidence source-corpus candidate and publication repo.
+
+Planned portfolio relationships:
+
+- ROLES: required now as repo-local review artifacts.
+- PROOF: planned for Markdown/publication validation when essays grow.
+- MDCROP and MDPORT: planned for portable research context after source notes
+  stabilize.
+- FLETCH: planned only if ROOT publishes fetchable source registries.
+- RLINE: possible later for shared math/geometry utilities, but no runtime
+  dependency now.
+
+## Naming
+
+ROOT is the best current name because it is short, concrete, mathematical, and
+expandable. It supports roots of numbers, roots of forms, roots in growth, and
+root causes without forcing the repo into mysticism.
+
+Rejected or deferred alternatives:
+
+- RADIX: precise and elegant, but less familiar.
+- RADICAL: mathematically apt, but semantically noisy.
+- DIAGONAL: too narrow for phi, topology, and later transcendental branches.
+- PHI: too narrow and would over-center `sqrt(5)`.
+
+## Non-Goals
+
+- No implementation code until the first publication workflow needs it.
+- No medical or developmental advice.
+- No biological morphology claim during foundation.
+- No symbolic interpretation without an explicit label.
+- No dependency on TRACKER-relative paths.
+- No public release until a portfolio pulse approves visibility, licensing, and
+  source-custody posture.
