@@ -8,7 +8,7 @@ ROOT starts with a four-paper foundation sequence.
 |---|---|---|---|
 | ROOT-01 | The Diagonal That Broke Ratio | Establish `sqrt(2)` through square geometry and irrationality. | draft-expanded |
 | ROOT-02 | From Square to Cube | Establish `sqrt(3)` through space diagonal geometry and dimensional transition. | draft-started |
-| ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | planned |
+| ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | draft-started |
 | ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | planned |
 
 Dependency order:

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">Regular pentagon diagonal-to-side ratio</title>
+  <desc id="desc">A regular pentagon with one side labeled 1 and a diagonal labeled phi. Ptolemy's theorem on four vertices gives d squared equals d plus 1.</desc>
+  <rect width="760" height="520" fill="#f8f6ef"/>
+  <g transform="translate(380 235)">
+    <polygon points="0,-155 147,-48 91,126 -91,126 -147,-48" fill="#fffdf7" stroke="#24323f" stroke-width="4"/>
+    <line x1="0" y1="-155" x2="91" y2="126" stroke="#0f766e" stroke-width="5"/>
+    <line x1="147" y1="-48" x2="-91" y2="126" stroke="#b45309" stroke-width="5"/>
+    <line x1="0" y1="-155" x2="147" y2="-48" stroke="#24323f" stroke-width="6"/>
+    <circle cx="0" cy="-155" r="7" fill="#24323f"/>
+    <circle cx="147" cy="-48" r="7" fill="#24323f"/>
+    <circle cx="91" cy="126" r="7" fill="#24323f"/>
+    <circle cx="-91" cy="126" r="7" fill="#24323f"/>
+    <circle cx="-147" cy="-48" r="7" fill="#24323f"/>
+    <text x="73" y="-115" font-family="Arial, sans-serif" font-size="28" fill="#24323f" text-anchor="middle">1</text>
+    <text x="30" y="-4" font-family="Arial, sans-serif" font-size="28" fill="#0f766e" text-anchor="middle">d</text>
+    <text x="28" y="67" font-family="Arial, sans-serif" font-size="28" fill="#b45309" text-anchor="middle">d</text>
+  </g>
+  <text x="380" y="420" font-family="Arial, sans-serif" font-size="26" fill="#24323f" text-anchor="middle">Ptolemy on four vertices: d^2 = 1 + d</text>
+  <text x="380" y="458" font-family="Arial, sans-serif" font-size="26" fill="#24323f" text-anchor="middle">therefore d = (1 + sqrt(5)) / 2 = phi</text>
+</svg>

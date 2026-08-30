@@ -41,6 +41,10 @@ One proof-backed essay section with:
 - Fibonacci boundary note;
 - claim-label table.
 
+## Stage
+
+`draft-started`
+
 ## Source Targets
 
 - Euclid, *Elements*, Book VI / division in extreme and mean ratio.
