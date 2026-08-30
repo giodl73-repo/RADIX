@@ -25,6 +25,7 @@ review roles, source map, and first question set.
 | 03 | Claim taxonomy | Define labels for theorem, construction, source claim, analogy, and interpretation. |
 | 04 | Natural-form boundary pass | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
 | 05 | Publication shape | Decide first essay/package format and whether PROOF validation is required. |
+| 06 | Research program import | Adapt the RMM research discipline into ROOT methodology, corpus tiers, and first paper plans. |
 
 ## Later Waves
 

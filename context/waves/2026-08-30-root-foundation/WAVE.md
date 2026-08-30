@@ -21,6 +21,7 @@ That separation lets the repo study wonder without losing rigor.
 | 03 | Claim taxonomy | pending | Define labels for theorem, construction, cited claim, analogy, interpretation, and speculation. |
 | 04 | Natural-form boundary pass | pending | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
 | 05 | Publication shape | pending | Decide first essay format and validation path. |
+| 06 | Research program import | complete | Adapt RMM-style paper discipline into ROOT methodology, corpus tiers, and first four paper plans. |
 
 ## Success criteria
 

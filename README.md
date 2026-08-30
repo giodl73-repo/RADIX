@@ -40,6 +40,9 @@ visualized, and what must remain an analogy.
 | If you're... | Go to |
 |---|---|
 | New to ROOT | [`PRODUCT_PLAN.md`](PRODUCT_PLAN.md) |
+| Understanding the research workflow | [`research/METHODOLOGY.md`](research/METHODOLOGY.md) |
+| Seeing the paper queue | [`research/PROGRAM.md`](research/PROGRAM.md) |
+| Seeing the corpus tiers | [`corpus/CORPUS.md`](corpus/CORPUS.md) |
 | Starting work | [`context/waves/PHASES.md`](context/waves/PHASES.md) |
 | Reviewing claims | [`.roles/ROLE.md`](.roles/ROLE.md) |
 | Checking early sources | [`docs/research/foundation-source-map.md`](docs/research/foundation-source-map.md) |

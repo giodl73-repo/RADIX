@@ -1,0 +1,65 @@
+# ROOT Research Program
+
+ROOT starts with a four-paper foundation sequence.
+
+## Module 1 - Root Atlas
+
+| ID | Paper | Purpose | Status |
+|---|---|---|---|
+| ROOT-01 | The Diagonal That Broke Ratio | Establish `sqrt(2)` through square geometry and irrationality. | planned |
+| ROOT-02 | From Square to Cube | Establish `sqrt(3)` through space diagonal geometry and dimensional transition. | planned |
+| ROOT-03 | The Root Inside Phi | Establish `sqrt(5)` as phi generator and pentagonal construction. | planned |
+| ROOT-04 | Roots Before Spirals | Decide how Fibonacci, phi, spirals, and natural-form claims enter without overreach. | planned |
+
+Dependency order:
+
+1. ROOT-01 defines diagonal, root, irrationality, and proof discipline.
+2. ROOT-02 generalizes from plane diagonal to space diagonal.
+3. ROOT-03 introduces `sqrt(5)`, phi, pentagons, and recurrence.
+4. ROOT-04 opens the natural-form boundary only after ROOT-03 is stable.
+
+## Module 2 - Algebraic Worlds
+
+Future papers:
+
+- constructible numbers and straightedge-compass limits;
+- continued fractions and rational approximation;
+- quadratic fields and conjugates;
+- roots of negative numbers and the entrance to complex numbers.
+
+## Module 3 - Transcendentals
+
+Future papers:
+
+- pi as circle constant and non-root boundary;
+- e as growth/flow constant;
+- tau as angular-period convention;
+- algebraic vs transcendental numbers for non-specialists.
+
+## Module 4 - Forms, Symbols, and Culture
+
+Future papers only after role review:
+
+- roots and architecture;
+- roots, ratio, and music;
+- roots, myth, and symbolic traditions;
+- Fibonacci and biological growth claims.
+
+## Program Gates
+
+Every paper must answer:
+
+- What is the theorem, construction, or source claim?
+- What is the primary deliverable?
+- What is the null fallback?
+- What would a skeptical reviewer say?
+- Which `.roles` lenses must sign off?
+
+## Immediate Next Move
+
+Run the ROOT pre-write path for ROOT-01:
+
+1. source map for `sqrt(2)`, Euclid, Pythagorean theorem, and irrationality;
+2. proof outline;
+3. figure plan for unit square diagonal;
+4. role review against Mathematical Custodian and Geometric Builder.

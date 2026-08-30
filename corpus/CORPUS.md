@@ -1,0 +1,67 @@
+# ROOT Corpus Registry
+
+ROOT separates established mathematics from investigations, interpretations,
+and publication machinery.
+
+## Tier 1 - Canon
+
+Established definitions, theorem statements, proof sketches, and construction
+rules.
+
+| Vector | Description | Status |
+|---|---|---|
+| `canon/ROOTS.md` | Core definitions: square root, radical, irrationality, algebraic number, construction, and branch boundary. | planned |
+| `canon/GEOMETRY.md` | Standard geometric constructions for square, cube, pentagon, and root rectangles. | planned |
+| `canon/GLOSSARY.md` | Canonical ROOT vocabulary and claim labels. | planned |
+
+Rule: canon contains no speculative symbolic claims.
+
+## Tier 2 - Investigations
+
+Paper-specific or theme-specific research that has not yet become canon.
+
+| Vector | Description | Status |
+|---|---|---|
+| `research/root-atlas/publications/root-01-square-diagonal/plan.md` | `sqrt(2)` as square diagonal, irrationality, and ratio rupture. | planned |
+| `research/root-atlas/publications/root-02-cube-diagonal/plan.md` | `sqrt(3)` as cube diagonal and dimensional transition. | planned |
+| `research/root-atlas/publications/root-03-root-inside-phi/plan.md` | `sqrt(5)` as phi generator and pentagonal geometry. | planned |
+| `research/root-atlas/publications/root-04-roots-before-spirals/plan.md` | Boundary paper for Fibonacci, phi, spirals, and natural-form claims. | planned |
+
+## Tier 3 - Hypotheses and Interpretations
+
+Authored conjectures, symbolic readings, aesthetic claims, and philosophical
+bridges.
+
+| Vector | Description | Status |
+|---|---|---|
+| `corpus/hypotheses/ROOTS-AS-GENERATORS.md` | Interpretive thesis that roots mark transitions from simple construction to hidden structure. | planned |
+
+Rule: every item here must label itself as interpretation or hypothesis.
+
+## Tier 4 - Evidence and Sources
+
+Source maps, literature reviews, citation clusters, and rights notes.
+
+| Vector | Description | Status |
+|---|---|---|
+| `docs/research/foundation-source-map.md` | Starting source map and source-custody rule. | active |
+| `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
+
+## Tier 5 - Program
+
+Program documents about how ROOT is run.
+
+| Vector | Description | Status |
+|---|---|---|
+| `research/METHODOLOGY.md` | ROOT paper workflow and claim-label discipline. | active |
+| `research/PROGRAM.md` | Research paper queue, dependencies, and gates. | active |
+
+## Adding a Vector
+
+Before adding a new primary document:
+
+1. choose its tier;
+2. place it under the matching folder;
+3. register it here;
+4. run `git diff --check`;
+5. update the active wave or pulse if the new document changes scope.

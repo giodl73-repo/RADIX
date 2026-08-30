@@ -1,6 +1,7 @@
 # ROOT Agent Instructions
 
-Read `CONTEXT.md` first. Then read `README.md`, `PRODUCT_PLAN.md`, and
+Read `CONTEXT.md` first. Then read `README.md`, `PRODUCT_PLAN.md`,
+`research/METHODOLOGY.md`, `research/PROGRAM.md`, and
 `context/waves/PHASES.md` before changing this repo.
 
 Use `context/waves/` for local execution history. Keep portfolio sequencing,

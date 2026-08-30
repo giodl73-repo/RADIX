@@ -9,6 +9,10 @@ reviewed bridges into nature, growth, art, and design.
 - `AGENTS.md` is the startup router.
 - `README.md` explains the public-facing thesis.
 - `PRODUCT_PLAN.md` records waves, pulses, boundaries, and non-goals.
+- `research/METHODOLOGY.md` records the paper workflow and claim labels.
+- `research/PROGRAM.md` records the paper queue and dependency order.
+- `corpus/CORPUS.md` separates canon, investigations, hypotheses, evidence,
+  and program documents.
 - `context/waves/` records execution history and validation status.
 - `docs/research/` and `research/notes/` hold source-grounded research notes.
 - `.roles/` holds review lenses for mathematical accuracy, source custody,
