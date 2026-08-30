@@ -18,6 +18,7 @@ extension papers.
 | ROOT-09 | Radial Nodes and Wavefunction Roots | Explain how shell depth adds spherical zero surfaces through `n - l - 1` radial nodes. | draft-started |
 | ROOT-10 | Laguerre Roots and Radial Shape | Show how the polynomial factor of hydrogen-like radial functions locates radial nodes. | draft-started |
 | ROOT-11 | Shells, Configurations, and Spectral Evidence | Connect orbital notation to electron configurations while separating rules of thumb from evaluated spectroscopy. | draft-started |
+| ROOT-12 | Configuration Exceptions as Evidence | Use chromium and copper to show why filling rules are models checked against observed/evaluated atomic structure. | draft-started |
 
 Dependency order:
 
@@ -34,6 +35,8 @@ Dependency order:
 10. ROOT-10 moves from radial-node counts to polynomial roots and locations.
 11. ROOT-11 connects orbital notation to configurations and evaluated atomic
     spectra.
+12. ROOT-12 studies configuration exceptions as evidence that rules of thumb
+    are not final theory.
 
 ## Module 2 - Algebraic Worlds
 
@@ -86,9 +89,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-11 into configuration/spectroscopy boundaries:
+Deepen ROOT-12 into exception case studies:
 
-1. distinguish shell, subshell, orbital, and electron;
-2. explain capacity from `2(2l + 1)`;
-3. frame Aufbau/Pauli/Hund as configuration rules with exceptions;
-4. make NIST evaluated spectra the evidence layer.
+1. compare predicted and reference configurations for chromium and copper;
+2. label half-filled/full-filled explanations as shorthand;
+3. connect exceptions to near-degenerate subshell energies and exchange;
+4. require NIST/reference checks before element-specific claims.
