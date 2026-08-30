@@ -43,7 +43,7 @@ One proof-backed essay section with:
 
 ## Stage
 
-`draft-started`
+`draft-expanded`
 
 ## Source Targets
 

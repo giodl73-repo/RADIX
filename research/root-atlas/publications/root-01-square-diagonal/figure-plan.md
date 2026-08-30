@@ -4,6 +4,8 @@
 
 Purpose: show the construction that produces `sqrt(2)`.
 
+Status: created at `figures/unit-square-diagonal.svg`.
+
 Elements:
 
 - square with side length `1`;

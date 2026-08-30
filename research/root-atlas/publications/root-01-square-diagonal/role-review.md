@@ -1,47 +1,49 @@
 # ROOT-01 Role Review
 
-Status: initial review, not fixed point.
+Status: second review, fixed point for draft stage.
 
 ## Mathematical Custodian
 
-Verdict: pass for draft start.
+Verdict: pass for draft stage.
 
 Notes:
 
 - The construction and parity proof are standard and suitable for a first
   draft.
-- Before publication, cite or fully state the lemma "if `n^2` is even, then
-  `n` is even."
+- The draft now states the lemma "if `n^2` is even, then `n` is even" through
+  the contrapositive odd-square argument.
 
 ## Geometric Builder
 
-Verdict: pass with figure required.
+Verdict: pass for draft stage.
 
 Notes:
 
 - The unit-square construction is clear.
-- Figure 1 must separate the visual construction from the algebraic proof.
+- Figure 1 exists at `figures/unit-square-diagonal.svg`.
+- Figure 1 separates the visual construction from historical claims.
 - A later rendered figure should avoid implying historical notation.
 
 ## Source Custodian
 
-Verdict: advisory findings.
+Verdict: pass for draft stage with publication citations still required.
 
 Notes:
 
 - Euclid I.47 and Book X are appropriate source anchors.
 - YBC 7289 is appropriate as approximation history.
-- Theaetetus, Theodorus, and Hippasus should stay out of the public draft until
-  a focused history note exists.
+- Theaetetus, Theodorus, and Hippasus remain out of the public draft until a
+  focused history note exists.
 
 ## Symbolic Boundary Editor
 
-Verdict: pass with wording constraint.
+Verdict: pass for draft stage.
 
 Notes:
 
 - "Broke ratio" is acceptable as ROOT interpretive framing.
-- The draft must not imply a single dramatic historical event unless sourced.
+- The draft avoids a single dramatic historical event and keeps "broke ratio"
+  as interpretation.
 
 ## Biological Caution Editor
 
@@ -62,9 +64,8 @@ Notes:
 
 ## Fixed-Point Status
 
-Not yet publication-ready. Required next fixes:
+Draft-stage fixed point reached. Publication readiness still requires:
 
-1. add stable proof citation or make the proof fully self-contained;
-2. create Figure 1;
-3. decide whether the history section remains minimal or gets a separate
-   source note.
+1. formal citation format;
+2. rendered publication check;
+3. decision on short essay versus larger Root Atlas section.

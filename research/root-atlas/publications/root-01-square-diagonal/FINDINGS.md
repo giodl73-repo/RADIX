@@ -23,11 +23,21 @@ about a single discovery moment, secret, or rupture in Greek mathematics.
 
 ## Blocking Items
 
-- B-01. Need one stable proof source or self-contained proof section before
-  drafting publication text.
-- B-02. Need a figure that does not imply Euclid used modern algebraic notation.
+- B-01. Resolved for draft stage: the draft now includes a self-contained proof
+  of the even-square lemma.
+- B-02. Resolved for draft stage: Figure 1 exists and labels modern notation as
+  modern notation.
 
 ## Ready To Draft
 
-The math/construction section is ready. The history section should stay short
-until the source trail is stronger.
+The math/construction section is ready. The history section stays short and
+avoids Theaetetus, Theodorus, and Hippasus until the source trail is stronger.
+
+## From: draft expansion, 2026-08-30
+
+F-06. A self-contained proof is preferable to a proof citation for ROOT-01
+because it keeps the first paper accessible and removes dependence on a
+secondary explainer for the core theorem.
+
+F-07. The first figure should be construction evidence only. Historical claims
+belong in source notes, not in the geometry diagram.
