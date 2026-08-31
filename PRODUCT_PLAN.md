@@ -30,6 +30,7 @@ Sellable-position docs:
 - [`docs/sellable/packet-spec.md`](docs/sellable/packet-spec.md)
 - [`docs/sellable/buyer-call-script.md`](docs/sellable/buyer-call-script.md)
 - [`docs/sellable/market-notes.md`](docs/sellable/market-notes.md)
+- [`SELLABLE_READINESS.md`](SELLABLE_READINESS.md)
 
 ## Foundation Wave
 
@@ -47,6 +48,7 @@ review roles, source map, and first question set.
 | 05 | Publication shape | Decide first essay/package format and whether PROOF validation is required. |
 | 06 | Research program import | Adapt the RMM research discipline into ROOT methodology, corpus tiers, and first paper plans. |
 | 23 | Sellable position | Package ROOT as a private visual-geometry brief offer with buyer-facing docs. |
+| 26 | Minimum sample packet | Render the three-module ROOT sample packet and record buyer-call readiness. |
 
 ## Later Waves
 

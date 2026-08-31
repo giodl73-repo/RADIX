@@ -95,15 +95,17 @@ Current evidence:
 - commercial-use license note exists;
 - buyer-call script exists;
 - ROOT-01 sample module exists;
-- ROOT-01 one-page PDF sample exists;
-- remaining gap: two more polished modules.
+- ROOT-02 and ROOT-03 sample modules exist;
+- three-page sample packet PDF exists;
+- minimum buyer-call readiness is recorded in `SELLABLE_READINESS.md`.
 
 ## Near-Term Build Order
 
 1. Package the first buyer-facing one-pager.
-2. Promote ROOT-02 and ROOT-03 into buyer-facing samples.
+2. Run the buyer-call script against one real prospect.
 3. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
-4. Run the buyer-call script against one real prospect.
+4. Expand the sample into the full five-module packet if prospect demand is
+   confirmed.
 5. Only then consider public visibility.
 
 ## Explicit Non-Positioning

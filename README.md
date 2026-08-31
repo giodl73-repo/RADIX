@@ -49,6 +49,7 @@ visualized, and what must remain an analogy.
 | Parking later natural-form questions | [`research/notes/natural-form-deferred-questions.md`](research/notes/natural-form-deferred-questions.md) |
 | Understanding the sellable wedge | [`SELLABLE_POSITION.md`](SELLABLE_POSITION.md) |
 | Reviewing the buyer-facing packet | [`docs/sellable/buyer-one-pager.md`](docs/sellable/buyer-one-pager.md) |
+| Checking sellable readiness | [`SELLABLE_READINESS.md`](SELLABLE_READINESS.md) |
 
 ## Non-Goals
 
@@ -67,6 +68,10 @@ packet of proof-first essays, original diagrams, source notes, and claim
 boundaries for educators, designers, writers, and enrichment programs. The
 first packet candidate is `Roots, Phi, and Form`; advanced atomic-geometry
 briefs come later after stronger technical source custody.
+
+Minimum buyer-call readiness is tracked in
+[`SELLABLE_READINESS.md`](SELLABLE_READINESS.md). The current rendered sample
+packet is `output/pdf/root-visual-geometry-sample-packet.pdf`.
 
 ## Validation
 

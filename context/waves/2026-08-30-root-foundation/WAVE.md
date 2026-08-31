@@ -41,6 +41,7 @@ That separation lets the repo study wonder without losing rigor.
 | 23 | Sellable position | complete | Define ROOT Visual Geometry Briefs, first buyer wedge, packet spec, market notes, and buyer-call script. |
 | 24 | ROOT-01 sellable sample | complete | Add buyer-facing square-diagonal sample, attribution notes, and packet-readiness update. |
 | 25 | ROOT-01 sample PDF | complete | Add reproducible one-page PDF sample generator and rendered PDF artifact. |
+| 26 | Minimum sample packet | complete | Add ROOT-02/03 samples, render three-page packet PDF, and record sellable readiness. |
 
 ## Success criteria
 
