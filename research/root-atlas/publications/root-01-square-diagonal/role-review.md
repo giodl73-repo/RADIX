@@ -66,6 +66,10 @@ Notes:
 
 Draft-stage fixed point reached. Publication readiness still requires:
 
-1. formal citation format;
+1. final packet bibliography format;
 2. rendered publication check;
-3. decision on short essay versus larger Root Atlas section.
+3. PDF sample proofread at delivery size.
+
+Buyer-facing sample note: `docs/sellable/samples/root-01-square-diagonal-sample.md`
+now resolves the short-essay versus larger-section question for the first
+commercial packet. ROOT-01 will serve as a standalone opening sample module.

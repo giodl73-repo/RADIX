@@ -49,4 +49,5 @@ Title: The Diagonal That Broke Ratio
    only or full institutional copy before quoting.
 3. Find a reliable source on the history of the term "irrational" vs.
    incommensurable.
-4. Decide whether ROOT-01 needs a formal bibliography style now or later.
+4. Reconcile the buyer-facing sample source list with the final packet
+   bibliography before PDF export.

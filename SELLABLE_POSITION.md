@@ -88,6 +88,15 @@ The first package is sellable when it has:
 6. a clear commercial-use license note;
 7. a short delivery script for a 30-minute buyer call.
 
+Current evidence:
+
+- buyer-facing one-pager exists;
+- sample packet outline exists;
+- commercial-use license note exists;
+- buyer-call script exists;
+- ROOT-01 sample module exists;
+- remaining gap: final rendered PDF sample and two more polished modules.
+
 ## Near-Term Build Order
 
 1. Package the first buyer-facing one-pager.
