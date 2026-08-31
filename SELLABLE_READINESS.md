@@ -29,6 +29,8 @@ sample covering:
 | Source and attribution posture exists. | `docs/sellable/attribution-notes.md`; paper-local `sources.md` files. | pass |
 | Commercial rights boundary exists. | `LICENSE.md`; `docs/sellable/attribution-notes.md`; PDF boundary note. | pass |
 | Buyer-call path exists. | `docs/sellable/buyer-call-script.md`. | pass |
+| Prospect outreach exists. | `docs/sellable/prospect-outreach.md`. | pass |
+| Scoped offer template exists. | `docs/sellable/scoped-offer-template.md`. | pass |
 | Safety boundaries are explicit. | `README.md`; `SELLABLE_POSITION.md`; packet sample claim tables. | pass |
 
 ## What Can Be Sold Now
@@ -42,6 +44,13 @@ Sell a scoped private engagement:
 
 Do not sell this as a public course, textbook replacement, medical/nature
 explanation, or chemistry simulation product.
+
+First-sales kit:
+
+- sample packet: `output/pdf/root-visual-geometry-sample-packet.pdf`;
+- outreach copy: `docs/sellable/prospect-outreach.md`;
+- call script: `docs/sellable/buyer-call-script.md`;
+- scoped offer: `docs/sellable/scoped-offer-template.md`.
 
 ## Proof of Current Packet
 

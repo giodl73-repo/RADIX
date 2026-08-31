@@ -98,15 +98,17 @@ Current evidence:
 - ROOT-02 and ROOT-03 sample modules exist;
 - three-page sample packet PDF exists;
 - minimum buyer-call readiness is recorded in `SELLABLE_READINESS.md`.
+- prospect outreach and scoped-offer templates exist.
 
 ## Near-Term Build Order
 
 1. Package the first buyer-facing one-pager.
-2. Run the buyer-call script against one real prospect.
-3. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
-4. Expand the sample into the full five-module packet if prospect demand is
+2. Send the sample packet to one qualified prospect.
+3. Use the scoped-offer template to price the first paid brief or workshop.
+4. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
+5. Expand the sample into the full five-module packet if prospect demand is
    confirmed.
-5. Only then consider public visibility.
+6. Only then consider public visibility.
 
 ## Explicit Non-Positioning
 

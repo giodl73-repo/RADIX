@@ -42,6 +42,7 @@ That separation lets the repo study wonder without losing rigor.
 | 24 | ROOT-01 sellable sample | complete | Add buyer-facing square-diagonal sample, attribution notes, and packet-readiness update. |
 | 25 | ROOT-01 sample PDF | complete | Add reproducible one-page PDF sample generator and rendered PDF artifact. |
 | 26 | Minimum sample packet | complete | Add ROOT-02/03 samples, render three-page packet PDF, and record sellable readiness. |
+| 27 | Sales operating kit | complete | Add prospect outreach, scoped-offer template, and first-sales readiness updates. |
 
 ## Success criteria
 

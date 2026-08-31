@@ -53,11 +53,13 @@ Before this packet can be sold:
 
 ## Next Production Tasks
 
-1. Promote ROOT-01 to publication-ready sample.
-2. Add citation format and attribution page.
-3. Render all selected SVG diagrams at packet size.
-4. Draft a 30-minute buyer-call script.
-5. Build a one-page sample PDF after the content polish pass.
+1. Send the three-page sample packet to one qualified prospect.
+2. Use `docs/sellable/scoped-offer-template.md` to price a starter brief or
+   workshop.
+3. Record buyer objections and revise the offer language.
+4. Expand to the golden-angle and phyllotaxis modules only if the prospect
+   needs the full five-module packet.
+5. Do a final bibliography pass before any public launch.
 
 ## Current Sample Evidence
 
@@ -73,3 +75,7 @@ Before this packet can be sold:
   `docs/sellable/samples/root-03-root-inside-phi-sample.md`
 - Attribution notes:
   `docs/sellable/attribution-notes.md`
+- Prospect outreach:
+  `docs/sellable/prospect-outreach.md`
+- Scoped offer template:
+  `docs/sellable/scoped-offer-template.md`

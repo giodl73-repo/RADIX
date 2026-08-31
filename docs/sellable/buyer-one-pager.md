@@ -60,6 +60,11 @@ claims would be a liability.
 
 ## Current Status
 
-ROOT is private and pre-publication. The first sellable milestone is a polished
-sample brief built from the square, cube, phi, golden-angle, and phyllotaxis
-boundary modules.
+ROOT is private and pre-publication. It has a minimum buyer-call sample packet
+covering the square diagonal, cube diagonal, and phi from `sqrt(5)`.
+
+Current sample artifact:
+
+```text
+output/pdf/root-visual-geometry-sample-packet.pdf
+```
