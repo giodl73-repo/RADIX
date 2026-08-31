@@ -16,7 +16,7 @@ claims, and symbolic interpretation separate.
 
 | Section | Source paper | Buyer-facing purpose | Readiness |
 |---|---|---|---|
-| The square diagonal | ROOT-01 | Show `sqrt(2)` as construction plus irrationality. | Sample-ready; needs final PDF render. |
+| The square diagonal | ROOT-01 | Show `sqrt(2)` as construction plus irrationality. | PDF sample-ready. |
 | The cube diagonal | ROOT-02 | Show dimensional extension from plane to volume. | Draft ready, needs polish. |
 | Phi from `sqrt(5)` | ROOT-03 | Explain phi as algebra and pentagonal geometry. | Draft ready, needs citation polish. |
 | The golden angle | ROOT-05 | Derive the angle before plant claims. | Draft ready, needs figure polish. |
@@ -63,5 +63,7 @@ Before this packet can be sold:
 
 - ROOT-01 buyer-facing sample:
   `docs/sellable/samples/root-01-square-diagonal-sample.md`
+- ROOT-01 rendered PDF sample:
+  `output/pdf/root-01-square-diagonal-sample.pdf`
 - Attribution notes:
   `docs/sellable/attribution-notes.md`

@@ -40,6 +40,7 @@ That separation lets the repo study wonder without losing rigor.
 | 22 | ROOT-15 bond order test | complete | Add bond-order counting draft, source cluster, figure, findings, role review, and roles index. |
 | 23 | Sellable position | complete | Define ROOT Visual Geometry Briefs, first buyer wedge, packet spec, market notes, and buyer-call script. |
 | 24 | ROOT-01 sellable sample | complete | Add buyer-facing square-diagonal sample, attribution notes, and packet-readiness update. |
+| 25 | ROOT-01 sample PDF | complete | Add reproducible one-page PDF sample generator and rendered PDF artifact. |
 
 ## Success criteria
 

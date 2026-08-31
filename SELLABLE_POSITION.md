@@ -95,16 +95,16 @@ Current evidence:
 - commercial-use license note exists;
 - buyer-call script exists;
 - ROOT-01 sample module exists;
-- remaining gap: final rendered PDF sample and two more polished modules.
+- ROOT-01 one-page PDF sample exists;
+- remaining gap: two more polished modules.
 
 ## Near-Term Build Order
 
 1. Package the first buyer-facing one-pager.
-2. Promote ROOT-01 through publication readiness.
-3. Build the `Roots, Phi, and Form` sample packet outline.
-4. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
-5. Create a buyer-call script and qualification checklist.
-6. Only then consider public visibility.
+2. Promote ROOT-02 and ROOT-03 into buyer-facing samples.
+3. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
+4. Run the buyer-call script against one real prospect.
+5. Only then consider public visibility.
 
 ## Explicit Non-Positioning
 
