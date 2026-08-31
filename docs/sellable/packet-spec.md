@@ -56,7 +56,8 @@ Before this packet can be sold:
 1. Send the three-page sample packet to one qualified prospect.
 2. Use `docs/sellable/scoped-offer-template.md` to price a starter brief or
    workshop.
-3. Record buyer objections and revise the offer language.
+3. Record buyer objections in `docs/sellable/objection-log.md` and stage in
+   `docs/sellable/prospect-pipeline.md`.
 4. Expand to the golden-angle and phyllotaxis modules only if the prospect
    needs the full five-module packet.
 5. Do a final bibliography pass before any public launch.
@@ -79,3 +80,7 @@ Before this packet can be sold:
   `docs/sellable/prospect-outreach.md`
 - Scoped offer template:
   `docs/sellable/scoped-offer-template.md`
+- Prospect pipeline:
+  `docs/sellable/prospect-pipeline.md`
+- Objection log:
+  `docs/sellable/objection-log.md`

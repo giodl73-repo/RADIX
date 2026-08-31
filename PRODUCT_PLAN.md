@@ -31,6 +31,8 @@ Sellable-position docs:
 - [`docs/sellable/buyer-call-script.md`](docs/sellable/buyer-call-script.md)
 - [`docs/sellable/prospect-outreach.md`](docs/sellable/prospect-outreach.md)
 - [`docs/sellable/scoped-offer-template.md`](docs/sellable/scoped-offer-template.md)
+- [`docs/sellable/prospect-pipeline.md`](docs/sellable/prospect-pipeline.md)
+- [`docs/sellable/objection-log.md`](docs/sellable/objection-log.md)
 - [`docs/sellable/market-notes.md`](docs/sellable/market-notes.md)
 - [`SELLABLE_READINESS.md`](SELLABLE_READINESS.md)
 
@@ -52,6 +54,7 @@ review roles, source map, and first question set.
 | 23 | Sellable position | Package ROOT as a private visual-geometry brief offer with buyer-facing docs. |
 | 26 | Minimum sample packet | Render the three-module ROOT sample packet and record buyer-call readiness. |
 | 27 | Sales operating kit | Add prospect outreach and scoped-offer templates for first paid engagement. |
+| 28 | Prospect evidence loop | Add pipeline and objection logs for first-sales evidence capture. |
 
 ## Later Waves
 
