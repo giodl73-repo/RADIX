@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img" aria-labelledby="title desc">
+  <title id="title">Oxygen-family bond order and measured length trend</title>
+  <desc id="desc">A four-point trend compares oxygen-family bond order with teaching-level O-O bond length values.</desc>
+  <rect width="980" height="520" fill="#f7f3ea"/>
+  <text x="40" y="48" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1d252c">Oxygen Family: Count Meets Length</text>
+  <text x="40" y="76" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#51606a">Higher bond order tracks shorter O-O distance inside one controlled family.</text>
+
+  <line x1="120" y1="395" x2="850" y2="395" stroke="#1d252c" stroke-width="2"/>
+  <line x1="120" y1="145" x2="120" y2="395" stroke="#1d252c" stroke-width="2"/>
+  <text x="78" y="150" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">shorter</text>
+  <text x="82" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">longer</text>
+  <text x="700" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">lower bond order</text>
+  <text x="118" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">higher bond order</text>
+
+  <polyline points="170,175 365,230 560,286 755,372" fill="none" stroke="#b42318" stroke-width="4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(135 130)">
+      <circle cx="35" cy="45" r="12" fill="#b42318"/>
+      <text x="0" y="92" font-size="20" font-weight="700" fill="#1d252c">O2+</text>
+      <text x="-15" y="118" font-size="14" fill="#1d252c">BO 2.5</text>
+      <text x="-22" y="141" font-size="14" fill="#51606a">112.2 pm</text>
+    </g>
+
+    <g transform="translate(330 185)">
+      <circle cx="35" cy="45" r="12" fill="#b42318"/>
+      <text x="9" y="92" font-size="20" font-weight="700" fill="#1d252c">O2</text>
+      <text x="-10" y="118" font-size="14" fill="#1d252c">BO 2</text>
+      <text x="-26" y="141" font-size="14" fill="#51606a">120.7 pm</text>
+    </g>
+
+    <g transform="translate(525 241)">
+      <circle cx="35" cy="45" r="12" fill="#b42318"/>
+      <text x="0" y="92" font-size="20" font-weight="700" fill="#1d252c">O2-</text>
+      <text x="-15" y="118" font-size="14" fill="#1d252c">BO 1.5</text>
+      <text x="-12" y="141" font-size="14" fill="#51606a">128 pm</text>
+    </g>
+
+    <g transform="translate(720 327)">
+      <circle cx="35" cy="45" r="12" fill="#b42318"/>
+      <text x="-12" y="92" font-size="20" font-weight="700" fill="#1d252c">O2^2-</text>
+      <text x="-10" y="118" font-size="14" fill="#1d252c">BO 1</text>
+      <text x="-12" y="141" font-size="14" fill="#51606a">149 pm</text>
+    </g>
+  </g>
+
+  <rect x="595" y="116" width="325" height="104" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+  <text x="615" y="146" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1d252c">Claim boundary</text>
+  <text x="615" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">Trend, not formula.</text>
+  <text x="615" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">Ion values need technical source pass.</text>
+
+  <line x1="40" y1="455" x2="940" y2="455" stroke="#aab5b0"/>
+  <text x="40" y="482" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">Evidence posture: teaching-level oxygen-family values plus evaluated-data anchor for neutral O2.</text>
+</svg>

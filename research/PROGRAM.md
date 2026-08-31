@@ -23,6 +23,7 @@ extension papers.
 | ROOT-14 | Molecular Orbitals as Wave Combinations | Explain bonding and antibonding orbitals as constructive/destructive combinations of atomic wavefunctions. | draft-started |
 | ROOT-15 | Bond Order as a Counting Test | Use simple diatomic molecules to test bonding and antibonding occupancy against bond order and O2 paramagnetism. | draft-started |
 | ROOT-16 | Oxygen Family as Magnetic Evidence | Compare O2+, O2, O2-, and O2^2- as a controlled antibonding-occupancy and qualitative magnetism case. | draft-started |
+| ROOT-17 | Oxygen Family Measured Trend | Compare oxygen-family bond order against a source-gated O-O bond-length trend. | draft-started |
 
 Dependency order:
 
@@ -49,6 +50,8 @@ Dependency order:
     an oxygen paramagnetism evidence hook.
 16. ROOT-16 deepens the oxygen hook by comparing the oxygen ion family through
     pi-star occupancy, bond order, and qualitative magnetic prediction.
+17. ROOT-17 checks the oxygen-family count against measured bond-length trend
+    while keeping bond energy and susceptibility out of scope.
 
 ## Module 2 - Algebraic Worlds
 
@@ -101,12 +104,12 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare ROOT-17 as the measured-evidence follow-up:
+Prepare the next measured-data appendix:
 
-1. source-gate measured bond lengths for O2+, O2, O2-, and O2^2- where
-   available;
-2. decide whether bond dissociation energies are comparable enough for the
-   same table;
+1. add technical ion-specific bond-length sources for ROOT-17;
+2. decide whether bond dissociation energies are comparable enough for a later
+   evidence table;
 3. keep magnetic susceptibility quantitative claims deferred until a physics
    source is added;
-4. preserve ROOT-16 as the qualitative occupancy bridge.
+4. preserve ROOT-16/17 as qualitative and measured-trend bridges, not full
+   computational chemistry.
