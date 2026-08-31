@@ -61,6 +61,7 @@ review roles, source map, and first question set.
 | 28 | Prospect evidence loop | Add pipeline and objection logs for first-sales evidence capture. |
 | 29 | Close and delivery templates | Add SOW, payment, and delivery-record templates for paid engagement handoff. |
 | 30 | Offer sheet | Add sendable offer menu PDF and source doc for prospect conversations. |
+| 31 | Oxygen-family magnetic evidence | Deepen atomic geometry with an oxygen-family MO counting case. |
 
 ## Later Waves
 

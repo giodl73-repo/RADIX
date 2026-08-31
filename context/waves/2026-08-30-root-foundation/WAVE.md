@@ -46,6 +46,7 @@ That separation lets the repo study wonder without losing rigor.
 | 28 | Prospect evidence loop | complete | Add prospect pipeline, objection log, and readiness links for evidence-backed sales iteration. |
 | 29 | Close and delivery templates | complete | Add SOW, payment checklist, delivery record, and sales handoff readiness links. |
 | 30 | Offer sheet | complete | Add offer sheet source, PDF generator, rendered offer PDF, and readiness links. |
+| 31 | Oxygen-family magnetic evidence | complete | Add ROOT-16 oxygen-family MO count draft, figure, sources, findings, and role review. |
 
 ## Success criteria
 
