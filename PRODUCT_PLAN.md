@@ -8,8 +8,28 @@ numbers.
 
 - Readers who want mathematical beauty with proofs and diagrams.
 - Designers, writers, and artists looking for disciplined symbolic material.
+- Educators and enrichment programs that need visual math packets with source
+  custody and no numerology.
 - Portfolio sibling repos that may later need source-grounded notes about
   mathematical form, proportion, growth, or geometry.
+
+## Sellable Wedge
+
+ROOT's first sellable product is `ROOT Visual Geometry Briefs`: focused private
+PDF/workshop packets that combine short essays, original diagrams, source notes,
+and claim-boundary review.
+
+The first package candidate is `Roots, Phi, and Form`, built from ROOT-01
+through ROOT-06. The atomic-geometry track becomes an advanced packet after
+additional technical source custody.
+
+Sellable-position docs:
+
+- [`SELLABLE_POSITION.md`](SELLABLE_POSITION.md)
+- [`docs/sellable/buyer-one-pager.md`](docs/sellable/buyer-one-pager.md)
+- [`docs/sellable/packet-spec.md`](docs/sellable/packet-spec.md)
+- [`docs/sellable/buyer-call-script.md`](docs/sellable/buyer-call-script.md)
+- [`docs/sellable/market-notes.md`](docs/sellable/market-notes.md)
 
 ## Foundation Wave
 
@@ -26,6 +46,7 @@ review roles, source map, and first question set.
 | 04 | Natural-form boundary pass | Decide when Fibonacci, phi, spirals, growth, or topology claims are mature enough for source review. |
 | 05 | Publication shape | Decide first essay/package format and whether PROOF validation is required. |
 | 06 | Research program import | Adapt the RMM research discipline into ROOT methodology, corpus tiers, and first paper plans. |
+| 23 | Sellable position | Package ROOT as a private visual-geometry brief offer with buyer-facing docs. |
 
 ## Later Waves
 

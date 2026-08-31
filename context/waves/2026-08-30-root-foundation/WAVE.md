@@ -38,6 +38,7 @@ That separation lets the repo study wonder without losing rigor.
 | 20 | ROOT-13 NIST lookup protocol | complete | Add atomic evidence workflow, Cr/Cu lookup records, source cluster, figure, findings, and role review. |
 | 21 | ROOT-14 molecular orbitals | complete | Add LCAO/bonding-antibonding draft, source cluster, figure, findings, and role review. |
 | 22 | ROOT-15 bond order test | complete | Add bond-order counting draft, source cluster, figure, findings, role review, and roles index. |
+| 23 | Sellable position | complete | Define ROOT Visual Geometry Briefs, first buyer wedge, packet spec, market notes, and buyer-call script. |
 
 ## Success criteria
 

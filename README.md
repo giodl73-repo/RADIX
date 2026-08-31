@@ -47,6 +47,8 @@ visualized, and what must remain an analogy.
 | Reviewing claims | [`.roles/ROLE.md`](.roles/ROLE.md) |
 | Checking early sources | [`docs/research/foundation-source-map.md`](docs/research/foundation-source-map.md) |
 | Parking later natural-form questions | [`research/notes/natural-form-deferred-questions.md`](research/notes/natural-form-deferred-questions.md) |
+| Understanding the sellable wedge | [`SELLABLE_POSITION.md`](SELLABLE_POSITION.md) |
+| Reviewing the buyer-facing packet | [`docs/sellable/buyer-one-pager.md`](docs/sellable/buyer-one-pager.md) |
 
 ## Non-Goals
 
@@ -57,6 +59,14 @@ visualized, and what must remain an analogy.
 - No secret-code, suppressed-knowledge, or universal-symbol explanation.
 - No public publication until licensing, source custody, and role review are
   complete.
+
+## Commercial Direction
+
+ROOT's first sellable product is a private visual geometry brief: a compact
+packet of proof-first essays, original diagrams, source notes, and claim
+boundaries for educators, designers, writers, and enrichment programs. The
+first packet candidate is `Roots, Phi, and Form`; advanced atomic-geometry
+briefs come later after stronger technical source custody.
 
 ## Validation
 
