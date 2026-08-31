@@ -100,6 +100,7 @@ Current evidence:
 - minimum buyer-call readiness is recorded in `SELLABLE_READINESS.md`.
 - prospect outreach and scoped-offer templates exist.
 - prospect pipeline and objection log exist.
+- SOW, payment, and delivery templates exist.
 
 ## Near-Term Build Order
 
@@ -107,10 +108,11 @@ Current evidence:
 2. Send the sample packet to one qualified prospect.
 3. Use the scoped-offer template to price the first paid brief or workshop.
 4. Record the conversation in the prospect pipeline and objection log.
-5. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
-6. Expand the sample into the full five-module packet if prospect demand is
+5. Convert accepted scope into SOW, invoice state, and delivery record.
+6. Produce a compact diagram gallery from ROOT-01 through ROOT-05.
+7. Expand the sample into the full five-module packet if prospect demand is
    confirmed.
-7. Only then consider public visibility.
+8. Only then consider public visibility.
 
 ## Explicit Non-Positioning
 

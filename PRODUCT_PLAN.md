@@ -33,6 +33,9 @@ Sellable-position docs:
 - [`docs/sellable/scoped-offer-template.md`](docs/sellable/scoped-offer-template.md)
 - [`docs/sellable/prospect-pipeline.md`](docs/sellable/prospect-pipeline.md)
 - [`docs/sellable/objection-log.md`](docs/sellable/objection-log.md)
+- [`docs/sellable/statement-of-work-template.md`](docs/sellable/statement-of-work-template.md)
+- [`docs/sellable/payment-checklist.md`](docs/sellable/payment-checklist.md)
+- [`docs/sellable/delivery-record-template.md`](docs/sellable/delivery-record-template.md)
 - [`docs/sellable/market-notes.md`](docs/sellable/market-notes.md)
 - [`SELLABLE_READINESS.md`](SELLABLE_READINESS.md)
 
@@ -55,6 +58,7 @@ review roles, source map, and first question set.
 | 26 | Minimum sample packet | Render the three-module ROOT sample packet and record buyer-call readiness. |
 | 27 | Sales operating kit | Add prospect outreach and scoped-offer templates for first paid engagement. |
 | 28 | Prospect evidence loop | Add pipeline and objection logs for first-sales evidence capture. |
+| 29 | Close and delivery templates | Add SOW, payment, and delivery-record templates for paid engagement handoff. |
 
 ## Later Waves
 

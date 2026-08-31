@@ -58,9 +58,12 @@ Before this packet can be sold:
    workshop.
 3. Record buyer objections in `docs/sellable/objection-log.md` and stage in
    `docs/sellable/prospect-pipeline.md`.
-4. Expand to the golden-angle and phyllotaxis modules only if the prospect
+4. Convert accepted scope through `docs/sellable/statement-of-work-template.md`
+   and `docs/sellable/payment-checklist.md`.
+5. Use `docs/sellable/delivery-record-template.md` for handoff evidence.
+6. Expand to the golden-angle and phyllotaxis modules only if the prospect
    needs the full five-module packet.
-5. Do a final bibliography pass before any public launch.
+7. Do a final bibliography pass before any public launch.
 
 ## Current Sample Evidence
 
@@ -84,3 +87,9 @@ Before this packet can be sold:
   `docs/sellable/prospect-pipeline.md`
 - Objection log:
   `docs/sellable/objection-log.md`
+- Statement of work template:
+  `docs/sellable/statement-of-work-template.md`
+- Payment checklist:
+  `docs/sellable/payment-checklist.md`
+- Delivery record template:
+  `docs/sellable/delivery-record-template.md`

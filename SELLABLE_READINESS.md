@@ -32,6 +32,7 @@ sample covering:
 | Prospect outreach exists. | `docs/sellable/prospect-outreach.md`. | pass |
 | Scoped offer template exists. | `docs/sellable/scoped-offer-template.md`. | pass |
 | Prospect evidence capture exists. | `docs/sellable/prospect-pipeline.md`; `docs/sellable/objection-log.md`. | pass |
+| Close and delivery templates exist. | `docs/sellable/statement-of-work-template.md`; `docs/sellable/payment-checklist.md`; `docs/sellable/delivery-record-template.md`. | pass |
 | Safety boundaries are explicit. | `README.md`; `SELLABLE_POSITION.md`; packet sample claim tables. | pass |
 
 ## What Can Be Sold Now
@@ -54,6 +55,9 @@ First-sales kit:
 - scoped offer: `docs/sellable/scoped-offer-template.md`.
 - prospect ledger: `docs/sellable/prospect-pipeline.md`;
 - objection log: `docs/sellable/objection-log.md`.
+- SOW template: `docs/sellable/statement-of-work-template.md`;
+- payment checklist: `docs/sellable/payment-checklist.md`;
+- delivery record: `docs/sellable/delivery-record-template.md`.
 
 ## Proof of Current Packet
 
