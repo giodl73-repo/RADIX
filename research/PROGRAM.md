@@ -21,6 +21,7 @@ extension papers.
 | ROOT-12 | Configuration Exceptions as Evidence | Use chromium and copper to show why filling rules are models checked against observed/evaluated atomic structure. | draft-started |
 | ROOT-13 | NIST Lookup Protocol | Define how ROOT records atomic reference lookups for ground states, levels, and ionization data. | draft-started |
 | ROOT-14 | Molecular Orbitals as Wave Combinations | Explain bonding and antibonding orbitals as constructive/destructive combinations of atomic wavefunctions. | draft-started |
+| ROOT-15 | Bond Order as a Counting Test | Use simple diatomic molecules to test bonding and antibonding occupancy against bond order and O2 paramagnetism. | draft-started |
 
 Dependency order:
 
@@ -43,6 +44,8 @@ Dependency order:
     protocol.
 14. ROOT-14 moves from atomic orbitals to molecular orbitals as wave
     combinations.
+15. ROOT-15 turns molecular orbital occupancy into bond-order bookkeeping and
+    an oxygen paramagnetism evidence hook.
 
 ## Module 2 - Algebraic Worlds
 
@@ -95,9 +98,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Deepen ROOT-14 into molecular wave geometry:
+Deepen ROOT-15 into the oxygen evidence case:
 
-1. define LCAO without claiming it is exact;
-2. compare in-phase and out-of-phase combinations;
-3. connect nodal planes to antibonding orbitals;
-4. introduce bond order as model bookkeeping, not final chemistry.
+1. source-gate second-row sigma/pi ordering;
+2. explain why O2 has two unpaired electrons;
+3. compare O2, O2+, O2-, and O2^2- without overclaiming;
+4. defer measured magnetism until physics source custody is ready.
