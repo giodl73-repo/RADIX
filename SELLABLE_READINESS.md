@@ -26,6 +26,7 @@ sample covering:
 | Packet outline exists. | `docs/sellable/packet-spec.md`. | pass |
 | At least three sample modules exist. | `docs/sellable/samples/root-01-square-diagonal-sample.md`; `root-02-cube-diagonal-sample.md`; `root-03-root-inside-phi-sample.md`. | pass |
 | Rendered sample artifact exists. | `output/pdf/root-visual-geometry-sample-packet.pdf`. | pass |
+| Offer sheet exists. | `docs/sellable/offer-sheet.md`; `output/pdf/root-offer-sheet.pdf`. | pass |
 | Source and attribution posture exists. | `docs/sellable/attribution-notes.md`; paper-local `sources.md` files. | pass |
 | Commercial rights boundary exists. | `LICENSE.md`; `docs/sellable/attribution-notes.md`; PDF boundary note. | pass |
 | Buyer-call path exists. | `docs/sellable/buyer-call-script.md`. | pass |
@@ -50,6 +51,7 @@ explanation, or chemistry simulation product.
 First-sales kit:
 
 - sample packet: `output/pdf/root-visual-geometry-sample-packet.pdf`;
+- offer sheet: `output/pdf/root-offer-sheet.pdf`;
 - outreach copy: `docs/sellable/prospect-outreach.md`;
 - call script: `docs/sellable/buyer-call-script.md`;
 - scoped offer: `docs/sellable/scoped-offer-template.md`.

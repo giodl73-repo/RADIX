@@ -73,6 +73,8 @@ Before this packet can be sold:
   `output/pdf/root-01-square-diagonal-sample.pdf`
 - Three-page rendered sample packet:
   `output/pdf/root-visual-geometry-sample-packet.pdf`
+- Offer sheet:
+  `output/pdf/root-offer-sheet.pdf`
 - ROOT-02 buyer-facing sample:
   `docs/sellable/samples/root-02-cube-diagonal-sample.md`
 - ROOT-03 buyer-facing sample:

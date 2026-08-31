@@ -97,6 +97,7 @@ Current evidence:
 - ROOT-01 sample module exists;
 - ROOT-02 and ROOT-03 sample modules exist;
 - three-page sample packet PDF exists;
+- one-page offer sheet PDF exists;
 - minimum buyer-call readiness is recorded in `SELLABLE_READINESS.md`.
 - prospect outreach and scoped-offer templates exist.
 - prospect pipeline and objection log exist.
@@ -105,7 +106,7 @@ Current evidence:
 ## Near-Term Build Order
 
 1. Package the first buyer-facing one-pager.
-2. Send the sample packet to one qualified prospect.
+2. Send the sample packet and offer sheet to one qualified prospect.
 3. Use the scoped-offer template to price the first paid brief or workshop.
 4. Record the conversation in the prospect pipeline and objection log.
 5. Convert accepted scope into SOW, invoice state, and delivery record.
