@@ -13,7 +13,7 @@
 
 | Source | Class | Used for |
 |---|---|---|
-| LibreTexts, "Molecular Orbital Theory Predicts that Molecular Oxygen is Paramagnetic," https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_%28LibreTexts%29/09%3A_Chemical_Bonding_in_Diatomic_Molecules/9.10%3A_Molecular_Orbital_Theory_Predicts_that_Molecular_Oxygen_is_Paramagnetic | open educational text | Oxygen-family bond-order and bond-length trend; `O2` bond length/energy teaching values. |
+| LibreTexts, "Molecular Orbital Theory Predicts that Molecular Oxygen is Paramagnetic," https://chem.libretexts.org/Courses/Pacific_Union_College/Quantum_Chemistry/09:_Chemical_Bonding_in_Diatomic_Molecules/9.10:_Molecular_Orbital_Theory_Predicts_that_Molecular_Oxygen_is_Paramagnetic | open educational text | Oxygen-family bond-order and bond-length trend; `O2` bond length/energy teaching values. |
 | NIST CCCBDB, "Experimental data for O2 (Oxygen diatomic)," https://cccbdb.nist.gov/exp2.asp?casno=7782447 | evaluated data repository | Neutral `O2` geometry and spectroscopy anchor. |
 | OpenStax Chemistry 2e, "Molecular Orbital Theory," https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory | open textbook | Bond order, MO diagrams, oxygen paramagnetism background. |
 

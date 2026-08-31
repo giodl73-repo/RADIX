@@ -24,6 +24,7 @@ extension papers.
 | ROOT-15 | Bond Order as a Counting Test | Use simple diatomic molecules to test bonding and antibonding occupancy against bond order and O2 paramagnetism. | draft-started |
 | ROOT-16 | Oxygen Family as Magnetic Evidence | Compare O2+, O2, O2-, and O2^2- as a controlled antibonding-occupancy and qualitative magnetism case. | draft-started |
 | ROOT-17 | Oxygen Family Measured Trend | Compare oxygen-family bond order against a source-gated O-O bond-length trend. | draft-started |
+| ROOT-18 | Molecular Measurement Evidence Cards | Define source-custody cards for molecular bond length, energy, and susceptibility claims. | draft-started |
 
 Dependency order:
 
@@ -52,6 +53,8 @@ Dependency order:
     pi-star occupancy, bond order, and qualitative magnetic prediction.
 17. ROOT-17 checks the oxygen-family count against measured bond-length trend
     while keeping bond energy and susceptibility out of scope.
+18. ROOT-18 extends the NIST-style evidence-card discipline to molecular
+    measurements before ROOT promotes ion values into publication claims.
 
 ## Module 2 - Algebraic Worlds
 
@@ -104,9 +107,10 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next measured-data appendix:
+Prepare the next oxygen-ion source pass:
 
-1. add technical ion-specific bond-length sources for ROOT-17;
+1. fill ROOT-18 evidence cards for `O2+`, `O2-`, and peroxide-context O-O
+   distances from technical sources;
 2. decide whether bond dissociation energies are comparable enough for a later
    evidence table;
 3. keep magnetic susceptibility quantitative claims deferred until a physics

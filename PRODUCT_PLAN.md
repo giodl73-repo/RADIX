@@ -63,6 +63,7 @@ review roles, source map, and first question set.
 | 30 | Offer sheet | Add sendable offer menu PDF and source doc for prospect conversations. |
 | 31 | Oxygen-family magnetic evidence | Deepen atomic geometry with an oxygen-family MO counting case. |
 | 32 | Oxygen-family measured trend | Add measured bond-length trend bridge for the oxygen-family count. |
+| 33 | Molecular measurement evidence cards | Add source-custody cards for molecular measurement claims. |
 
 ## Later Waves
 
