@@ -26,6 +26,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-02-cube-diagonal/plan.md` | `sqrt(3)` as cube diagonal and dimensional transition. | planned |
 | `research/root-atlas/publications/root-03-root-inside-phi/plan.md` | `sqrt(5)` as phi generator and pentagonal geometry. | planned |
 | `research/root-atlas/publications/root-04-roots-before-spirals/plan.md` | Boundary paper for Fibonacci, phi, spirals, and natural-form claims. | planned |
+| `research/root-atlas/publications/root-22-prime-root-atlas/plan.md` | Prime roots as theorem, construction, and representation classes. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

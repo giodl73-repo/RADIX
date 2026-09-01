@@ -28,6 +28,7 @@ extension papers.
 | ROOT-19 | Oxygen Ion Source Pass | Grade technical source candidates for oxygen ion and peroxide-context O-O distances. | draft-started |
 | ROOT-20 | Oxygen Primary Reference Matrix | Map each oxygen-family measured row to target sources, blockers, and upgrade conditions. | draft-started |
 | ROOT-21 | Oxygen Exact-Field Extraction | Define the worksheet gate for upgrading oxygen-family measurement rows from source targets to evidence cards. | draft-started |
+| ROOT-22 | Prime Root Atlas | Generalize small prime roots into theorem, construction, and representation classes. | draft-started |
 
 Dependency order:
 
@@ -64,6 +65,8 @@ Dependency order:
     before any measured row is upgraded.
 21. ROOT-21 defines exact-field extraction as the gate between source target
     and evidence-card upgrade.
+22. ROOT-22 returns to the root atlas and defines the prime-root spine before
+    later two-square and constructible-number classification papers.
 
 ## Module 2 - Algebraic Worlds
 
@@ -116,9 +119,12 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the first field-filled extraction:
+Prepare the next root-atlas classification paper:
 
-1. inspect the NIST CCCBDB neutral `O2` page and record the exact O-O field;
-2. update the ROOT-18 neutral `O2` card only after field extraction;
-3. inspect the `O2+` source chain after the neutral row is clean;
-4. keep bond energy and magnetic susceptibility out of the length trend.
+1. decide whether ROOT-23 should prove the two-square classification for prime
+   rectangle diagonals;
+2. add figures for `sqrt(13)` and `sqrt(17)` if the atlas becomes
+   buyer-facing;
+3. keep exact-field extraction parked until the oxygen evidence path resumes;
+4. preserve the separation between theorem, construction, representation, and
+   interpretation.
