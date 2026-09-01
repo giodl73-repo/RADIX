@@ -75,6 +75,7 @@ review roles, source map, and first question set.
 | 42 | Gaussian integer proof roadmap | Add the norm/factorization route behind the two-square theorem debt. |
 | 43 | Gaussian Euclidean division | Prove the nearest-lattice division lemma for `Z[i]`. |
 | 44 | Gaussian GCD and Bezout | Derive gcds and Bezout identities from Euclidean division. |
+| 45 | Gaussian unique factorization | Prove the UFD chain for `Z[i]` as draft theorem machinery. |
 
 ## Later Waves
 

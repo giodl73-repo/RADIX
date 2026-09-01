@@ -34,6 +34,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-27-gaussian-integer-proof-roadmap/plan.md` | Gaussian integer norm route for the two-square theorem proof debt. | active |
 | `research/root-atlas/publications/root-28-gaussian-euclidean-division/plan.md` | Nearest-lattice Euclidean division proof for `Z[i]`. | active |
 | `research/root-atlas/publications/root-29-gaussian-gcd-bezout/plan.md` | Gaussian Euclidean algorithm, gcds, and Bezout identities. | active |
+| `research/root-atlas/publications/root-30-gaussian-unique-factorization/plan.md` | UFD proof chain for Gaussian integers. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

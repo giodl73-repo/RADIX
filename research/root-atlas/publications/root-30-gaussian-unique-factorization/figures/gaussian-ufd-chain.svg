@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Gaussian unique factorization proof chain</title>
+  <desc id="desc">The proof chain separates existence by norm descent from uniqueness by Bezout and Euclid's lemma.</desc>
+  <rect width="1080" height="560" fill="#f7f4ed"/>
+  <text x="42" y="56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">Gaussian unique factorization</text>
+  <text x="42" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">ROOT-28 and ROOT-29 close the algebra side of the Gaussian proof route.</text>
+
+  <g transform="translate(58 130)">
+    <rect x="0" y="0" width="450" height="300" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="26" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">existence</text>
+    <text x="26" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">z reducible -> z = ab</text>
+    <text x="26" y="124" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">N(z) = N(a)N(b)</text>
+    <text x="26" y="164" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#b42318">norm descent</text>
+    <text x="26" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">positive integer norms stop</text>
+    <text x="26" y="244" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">terminal factors are irreducible</text>
+  </g>
+
+  <g transform="translate(572 130)">
+    <rect x="0" y="0" width="450" height="300" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="26" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">uniqueness</text>
+    <text x="26" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">Bezout: x pi + y a = 1</text>
+    <text x="26" y="124" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">Euclid's lemma: pi | ab</text>
+    <text x="26" y="164" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">then pi | a or pi | b</text>
+    <text x="26" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#b42318">unique up to units</text>
+    <text x="26" y="244" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">units: 1, -1, i, -i</text>
+  </g>
+
+  <g transform="translate(188 472)">
+    <rect x="0" y="-42" width="704" height="72" rx="4" fill="#edf4f1" stroke="#8ba59b"/>
+    <text x="28" y="4" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">closed: Z[i] is a UFD</text>
+  </g>
+
+  <text x="322" y="528" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52616b">still open: sqrt(-1) mod p still open before Fermat's theorem is promoted</text>
+</svg>

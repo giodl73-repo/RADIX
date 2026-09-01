@@ -36,6 +36,7 @@ extension papers.
 | ROOT-27 | Gaussian Integer Proof Roadmap | Translate sum-of-two-squares prime roots into Gaussian integer norms. | draft-started |
 | ROOT-28 | Gaussian Euclidean Division | Prove the nearest-lattice division lemma for `Z[i]`. | draft-started |
 | ROOT-29 | Gaussian GCD and Bezout | Derive gcds and Bezout identities from Euclidean division in `Z[i]`. | draft-started |
+| ROOT-30 | Gaussian Unique Factorization | Prove the UFD chain for `Z[i]` from norm descent and Bezout. | draft-started |
 
 Dependency order:
 
@@ -88,6 +89,8 @@ Dependency order:
     to nearest Gaussian integers and bounding the norm of the remainder.
 29. ROOT-29 derives the Gaussian Euclidean algorithm, gcds, and Bezout
     identities from the ROOT-28 division lemma.
+30. ROOT-30 proves the Gaussian UFD chain through irreducible existence by
+    norm descent and uniqueness through Euclid's lemma.
 
 ## Module 2 - Algebraic Worlds
 
@@ -142,11 +145,10 @@ Every paper must answer:
 
 Prepare the next prime-root atlas decision slice:
 
-1. decide whether ROOT-22 through ROOT-28 become a buyer-facing sample packet;
-2. decide whether ROOT-30 proves the Euclidean-domain-to-UFD chain or cites it;
-3. decide when to add the `sqrt(-1) mod p` lemma for primes `p == 1 mod 4`;
-4. decide whether ROOT-22 through ROOT-29 become a buyer-facing sample packet;
-5. choose whether the next non-proof depth move is constructible numbers or
+1. decide whether ROOT-31 proves the `sqrt(-1) mod p` lemma for primes
+   `p == 1 mod 4`;
+2. decide whether ROOT-22 through ROOT-30 become a buyer-facing sample packet;
+3. choose whether the next non-proof depth move is constructible numbers or
    continued fractions;
-6. preserve the separation between theorem, construction, representation, and
+4. preserve the separation between theorem, construction, representation, and
    interpretation.
