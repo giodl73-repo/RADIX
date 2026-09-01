@@ -27,6 +27,7 @@ extension papers.
 | ROOT-18 | Molecular Measurement Evidence Cards | Define source-custody cards for molecular bond length, energy, and susceptibility claims. | draft-started |
 | ROOT-19 | Oxygen Ion Source Pass | Grade technical source candidates for oxygen ion and peroxide-context O-O distances. | draft-started |
 | ROOT-20 | Oxygen Primary Reference Matrix | Map each oxygen-family measured row to target sources, blockers, and upgrade conditions. | draft-started |
+| ROOT-21 | Oxygen Exact-Field Extraction | Define the worksheet gate for upgrading oxygen-family measurement rows from source targets to evidence cards. | draft-started |
 
 Dependency order:
 
@@ -61,6 +62,8 @@ Dependency order:
     promoting mixed-context values to final publication evidence.
 20. ROOT-20 turns oxygen-family source debt into a row-by-row reference matrix
     before any measured row is upgraded.
+21. ROOT-21 defines exact-field extraction as the gate between source target
+    and evidence-card upgrade.
 
 ## Module 2 - Algebraic Worlds
 
@@ -113,9 +116,9 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next exact-field extraction pass:
+Prepare the first field-filled extraction:
 
-1. inspect the full `O2+` source chain and record exact fields;
-2. inspect alpha-KO2 and BaO2 primary references and record O-O fields;
-3. update ROOT-18 evidence cards only after exact fields are checked;
+1. inspect the NIST CCCBDB neutral `O2` page and record the exact O-O field;
+2. update the ROOT-18 neutral `O2` card only after field extraction;
+3. inspect the `O2+` source chain after the neutral row is clean;
 4. keep bond energy and magnetic susceptibility out of the length trend.

@@ -51,6 +51,7 @@ That separation lets the repo study wonder without losing rigor.
 | 33 | Molecular measurement evidence cards | complete | Add ROOT-18 measurement-card protocol, starter cards, SVG gate, and navigation links. |
 | 34 | Oxygen ion source pass | complete | Add ROOT-19 source-pass draft and update oxygen-family evidence-card context. |
 | 35 | Oxygen primary reference matrix | complete | Add ROOT-20 reference matrix with oxygen-family target sources, blockers, and upgrade conditions. |
+| 36 | Oxygen exact-field extraction | complete | Add ROOT-21 extraction worksheet gate for source-field-to-card upgrades. |
 
 ## Success criteria
 
