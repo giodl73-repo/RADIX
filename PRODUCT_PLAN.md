@@ -65,6 +65,7 @@ review roles, source map, and first question set.
 | 32 | Oxygen-family measured trend | Add measured bond-length trend bridge for the oxygen-family count. |
 | 33 | Molecular measurement evidence cards | Add source-custody cards for molecular measurement claims. |
 | 34 | Oxygen ion source pass | Grade technical source candidates for oxygen ion and peroxide-context O-O distances. |
+| 35 | Oxygen primary reference matrix | Add row-by-row source targets and upgrade conditions for oxygen-family measurements. |
 
 ## Later Waves
 
