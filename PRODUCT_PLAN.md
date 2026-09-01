@@ -77,6 +77,7 @@ review roles, source map, and first question set.
 | 44 | Gaussian GCD and Bezout | Derive gcds and Bezout identities from Euclidean division. |
 | 45 | Gaussian unique factorization | Prove the UFD chain for `Z[i]` as draft theorem machinery. |
 | 46 | Modular square root of minus one | Derive the Wilson half-factorial bridge for `p == 1 mod 4`. |
+| 47 | Two-square theorem assembly | Assemble the hard direction from Gaussian UFD and modular input. |
 
 ## Later Waves
 
