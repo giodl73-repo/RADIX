@@ -58,6 +58,7 @@ That separation lets the repo study wonder without losing rigor.
 | 40 | Prime rectangle visual packet | complete | Add ROOT-25 `sqrt(13)` and `sqrt(17)` rectangle rows, figure, sources, findings, and role review. |
 | 41 | Non-rectangle companion packet | complete | Add ROOT-26 `sqrt(11)` and `sqrt(19)` mean-proportional rows, figure, sources, findings, and role review. |
 | 42 | Gaussian integer proof roadmap | complete | Add ROOT-27 norm/factorization proof roadmap, figure, sources, findings, and role review. |
+| 43 | Gaussian Euclidean division | complete | Add ROOT-28 nearest-lattice division proof, figure, sources, findings, and role review. |
 
 ## Success criteria
 

@@ -34,6 +34,7 @@ extension papers.
 | ROOT-25 | Prime Rectangle Visual Packet | Turn `sqrt(13)` and `sqrt(17)` into teachable rectangle-diagonal rows. | draft-started |
 | ROOT-26 | Non-Rectangle Companion Packet | Turn `sqrt(11)` and `sqrt(19)` into mean-proportional companion rows. | draft-started |
 | ROOT-27 | Gaussian Integer Proof Roadmap | Translate sum-of-two-squares prime roots into Gaussian integer norms. | draft-started |
+| ROOT-28 | Gaussian Euclidean Division | Prove the nearest-lattice division lemma for `Z[i]`. | draft-started |
 
 Dependency order:
 
@@ -82,6 +83,8 @@ Dependency order:
     rows for `sqrt(11)` and `sqrt(19)`.
 27. ROOT-27 opens the Gaussian-integer proof route so Fermat's two-square
     theorem can later become either cited theorem or proved internal result.
+28. ROOT-28 proves Euclidean division in `Z[i]` by rounding complex quotients
+    to nearest Gaussian integers and bounding the norm of the remainder.
 
 ## Module 2 - Algebraic Worlds
 
@@ -136,9 +139,10 @@ Every paper must answer:
 
 Prepare the next prime-root atlas decision slice:
 
-1. decide whether ROOT-22 through ROOT-27 become a buyer-facing sample packet;
-2. decide whether ROOT-28 proves the Gaussian-integer lemmas or cites them;
-3. choose whether the next depth move is constructible numbers or continued
-   fractions;
-4. preserve the separation between theorem, construction, representation, and
+1. decide whether ROOT-22 through ROOT-28 become a buyer-facing sample packet;
+2. decide whether ROOT-29 proves the Euclidean-domain-to-UFD chain or cites it;
+3. decide when to add the `sqrt(-1) mod p` lemma for primes `p == 1 mod 4`;
+4. choose whether the next non-proof depth move is constructible numbers or
+   continued fractions;
+5. preserve the separation between theorem, construction, representation, and
    interpretation.
