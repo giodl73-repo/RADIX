@@ -69,6 +69,7 @@ review roles, source map, and first question set.
 | 36 | Oxygen exact-field extraction | Add extraction worksheet gate before measurement cards can be upgraded. |
 | 37 | Prime root atlas | Add prime-root theorem and representation atlas for small prime roots. |
 | 38 | Prime rectangle diagonals | Classify prime roots by integer-rectangle diagonal availability. |
+| 39 | Mean-proportional prime roots | Add semicircle construction route for non-rectangle prime roots. |
 
 ## Later Waves
 

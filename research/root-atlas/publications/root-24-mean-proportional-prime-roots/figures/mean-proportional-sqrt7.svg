@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mean proportional construction for square root of seven</title>
+  <desc id="desc">A segment is split into AC equals 1 and CB equals 7. A semicircle on AB and perpendicular CD construct CD equals square root of seven.</desc>
+  <rect width="980" height="520" fill="#f7f3ea"/>
+  <text x="40" y="50" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1d252c">Mean Proportional Construction</text>
+  <text x="40" y="80" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#51606a">Split AB into AC = 1 and CB = 7. The altitude CD is sqrt(7).</text>
+
+  <path d="M120 360 A360 360 0 0 1 840 360" fill="none" stroke="#7c8f88" stroke-width="4"/>
+  <line x1="120" y1="360" x2="840" y2="360" stroke="#1d252c" stroke-width="4"/>
+  <line x1="210" y1="360" x2="210" y2="207" stroke="#b42318" stroke-width="4"/>
+  <circle cx="120" cy="360" r="7" fill="#1d252c"/>
+  <circle cx="210" cy="360" r="7" fill="#1d252c"/>
+  <circle cx="840" cy="360" r="7" fill="#1d252c"/>
+  <circle cx="210" cy="207" r="7" fill="#b42318"/>
+
+  <text x="112" y="392" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1d252c">A</text>
+  <text x="202" y="392" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1d252c">C</text>
+  <text x="833" y="392" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1d252c">B</text>
+  <text x="220" y="205" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#b42318">D</text>
+
+  <text x="145" y="344" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1d252c">AC = 1</text>
+  <text x="492" y="344" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1d252c">CB = 7</text>
+  <text x="225" y="282" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#b42318">CD = sqrt(7)</text>
+
+  <rect x="530" y="122" width="360" height="112" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+  <text x="552" y="154" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1d252c">Altitude theorem</text>
+  <text x="552" y="185" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#51606a">CD^2 = AC * CB</text>
+  <text x="552" y="211" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#51606a">CD^2 = 1 * 7</text>
+
+  <line x1="40" y1="455" x2="940" y2="455" stroke="#aab5b0"/>
+  <text x="40" y="482" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">Boundary: schematic construction, exact relation. No decimal approximation is needed.</text>
+</svg>

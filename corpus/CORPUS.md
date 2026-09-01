@@ -28,6 +28,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-04-roots-before-spirals/plan.md` | Boundary paper for Fibonacci, phi, spirals, and natural-form claims. | planned |
 | `research/root-atlas/publications/root-22-prime-root-atlas/plan.md` | Prime roots as theorem, construction, and representation classes. | active |
 | `research/root-atlas/publications/root-23-prime-rectangle-diagonals/plan.md` | Prime roots classified by integer-rectangle diagonal availability. | active |
+| `research/root-atlas/publications/root-24-mean-proportional-prime-roots/plan.md` | Non-rectangle prime roots constructed through mean proportional. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

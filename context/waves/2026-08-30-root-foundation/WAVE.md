@@ -54,6 +54,7 @@ That separation lets the repo study wonder without losing rigor.
 | 36 | Oxygen exact-field extraction | complete | Add ROOT-21 extraction worksheet gate for source-field-to-card upgrades. |
 | 37 | Prime root atlas | complete | Add ROOT-22 prime-root theorem, atlas, sources, findings, and role review. |
 | 38 | Prime rectangle diagonals | complete | Add ROOT-23 two-square classification draft, figure, sources, findings, and role review. |
+| 39 | Mean-proportional prime roots | complete | Add ROOT-24 semicircle construction draft, figure, sources, findings, and role review. |
 
 ## Success criteria
 

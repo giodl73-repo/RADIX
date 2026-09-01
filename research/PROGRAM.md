@@ -30,6 +30,7 @@ extension papers.
 | ROOT-21 | Oxygen Exact-Field Extraction | Define the worksheet gate for upgrading oxygen-family measurement rows from source targets to evidence cards. | draft-started |
 | ROOT-22 | Prime Root Atlas | Generalize small prime roots into theorem, construction, and representation classes. | draft-started |
 | ROOT-23 | Prime Rectangle Diagonals | Classify which prime roots can be represented as integer-sided rectangle diagonals. | draft-started |
+| ROOT-24 | Mean-Proportional Prime Roots | Construct non-rectangle prime roots through the semicircle mean-proportional route. | draft-started |
 
 Dependency order:
 
@@ -70,6 +71,8 @@ Dependency order:
     later two-square and constructible-number classification papers.
 23. ROOT-23 classifies prime roots by integer-rectangle diagonal availability
     using the two-square theorem boundary.
+24. ROOT-24 gives non-rectangle prime roots a mean-proportional construction
+    route so the atlas does not confuse rectangle visibility with geometry.
 
 ## Module 2 - Algebraic Worlds
 
@@ -122,11 +125,11 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next root-atlas construction paper:
+Prepare the next prime-root visual packet slice:
 
-1. add a mean-proportional construction route for non-rectangle prime roots;
-2. decide whether Fermat's two-square theorem gets a proof paper or remains
+1. add rectangle-row figures for `sqrt(13)` and `sqrt(17)`;
+2. decide whether the prime-root atlas can become a buyer-facing sample packet;
+3. decide whether Fermat's two-square theorem gets a proof paper or remains
    cited classification;
-3. add figures for rectangle rows if the atlas becomes buyer-facing;
 4. preserve the separation between theorem, construction, representation, and
    interpretation.
