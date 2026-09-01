@@ -37,6 +37,7 @@ extension papers.
 | ROOT-28 | Gaussian Euclidean Division | Prove the nearest-lattice division lemma for `Z[i]`. | draft-started |
 | ROOT-29 | Gaussian GCD and Bezout | Derive gcds and Bezout identities from Euclidean division in `Z[i]`. | draft-started |
 | ROOT-30 | Gaussian Unique Factorization | Prove the UFD chain for `Z[i]` from norm descent and Bezout. | draft-started |
+| ROOT-31 | Modular Square Root of Minus One | Derive `x^2 == -1 mod p` for primes `p == 1 mod 4` from Wilson's theorem. | draft-started |
 
 Dependency order:
 
@@ -91,6 +92,8 @@ Dependency order:
     identities from the ROOT-28 division lemma.
 30. ROOT-30 proves the Gaussian UFD chain through irreducible existence by
     norm descent and uniqueness through Euclid's lemma.
+31. ROOT-31 supplies the modular bridge: Wilson's theorem gives
+    `x^2 == -1 mod p` for primes `p == 1 mod 4`.
 
 ## Module 2 - Algebraic Worlds
 
@@ -145,10 +148,11 @@ Every paper must answer:
 
 Prepare the next prime-root atlas decision slice:
 
-1. decide whether ROOT-31 proves the `sqrt(-1) mod p` lemma for primes
-   `p == 1 mod 4`;
-2. decide whether ROOT-22 through ROOT-30 become a buyer-facing sample packet;
-3. choose whether the next non-proof depth move is constructible numbers or
+1. decide whether ROOT-32 assembles Fermat's two-square theorem internally;
+2. decide whether Wilson's theorem needs its own proof packet before
+   publication;
+3. decide whether ROOT-22 through ROOT-31 become a buyer-facing sample packet;
+4. choose whether the next non-proof depth move is constructible numbers or
    continued fractions;
-4. preserve the separation between theorem, construction, representation, and
+5. preserve the separation between theorem, construction, representation, and
    interpretation.

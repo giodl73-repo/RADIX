@@ -61,6 +61,7 @@ That separation lets the repo study wonder without losing rigor.
 | 43 | Gaussian Euclidean division | complete | Add ROOT-28 nearest-lattice division proof, figure, sources, findings, and role review. |
 | 44 | Gaussian GCD and Bezout | complete | Add ROOT-29 Euclidean algorithm, gcd, Bezout proof, figure, sources, findings, and role review. |
 | 45 | Gaussian unique factorization | complete | Add ROOT-30 UFD proof chain, figure, sources, findings, and role review. |
+| 46 | Modular square root of minus one | complete | Add ROOT-31 Wilson half-factorial bridge, figure, sources, findings, and role review. |
 
 ## Success criteria
 
