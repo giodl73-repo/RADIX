@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc">
+  <title id="title">Prime rectangle visual packet for square roots of 13 and 17</title>
+  <desc id="desc">Two integer rectangles show square root of 13 from sides 2 and 3, and square root of 17 from sides 1 and 4.</desc>
+  <rect width="1040" height="520" fill="#f7f4ed"/>
+  <text x="42" y="56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">Prime rectangle diagonals</text>
+  <text x="42" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">Positive rows from the prime-root atlas: whole-number sides, exact radical diagonals.</text>
+
+  <g transform="translate(62 132)">
+    <text x="0" y="-18" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">sqrt(13)</text>
+    <rect x="0" y="0" width="270" height="180" fill="#fffdf8" stroke="#26343d" stroke-width="3"/>
+    <line x1="0" y1="180" x2="270" y2="0" stroke="#b42318" stroke-width="4"/>
+    <text x="116" y="92" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b42318" transform="rotate(-34 116 92)">sqrt(13)</text>
+    <text x="118" y="214" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">3</text>
+    <text x="-26" y="96" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">2</text>
+    <line x1="0" y1="190" x2="270" y2="190" stroke="#52616b" stroke-width="2"/>
+    <line x1="0" y1="184" x2="0" y2="196" stroke="#52616b" stroke-width="2"/>
+    <line x1="270" y1="184" x2="270" y2="196" stroke="#52616b" stroke-width="2"/>
+    <line x1="-12" y1="0" x2="-12" y2="180" stroke="#52616b" stroke-width="2"/>
+    <line x1="-18" y1="0" x2="-6" y2="0" stroke="#52616b" stroke-width="2"/>
+    <line x1="-18" y1="180" x2="-6" y2="180" stroke="#52616b" stroke-width="2"/>
+    <rect x="308" y="30" width="218" height="92" rx="4" fill="#edf4f1" stroke="#8ba59b"/>
+    <text x="330" y="66" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#17202a">2^2 + 3^2 = 13</text>
+    <text x="330" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">diagonal length = sqrt(13)</text>
+  </g>
+
+  <g transform="translate(62 358)">
+    <text x="0" y="-18" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">sqrt(17)</text>
+    <rect x="0" y="0" width="360" height="90" fill="#fffdf8" stroke="#26343d" stroke-width="3"/>
+    <line x1="0" y1="90" x2="360" y2="0" stroke="#b42318" stroke-width="4"/>
+    <text x="150" y="58" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b42318" transform="rotate(-14 150 58)">sqrt(17)</text>
+    <text x="174" y="124" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">4</text>
+    <text x="-26" y="52" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">1</text>
+    <line x1="0" y1="100" x2="360" y2="100" stroke="#52616b" stroke-width="2"/>
+    <line x1="0" y1="94" x2="0" y2="106" stroke="#52616b" stroke-width="2"/>
+    <line x1="360" y1="94" x2="360" y2="106" stroke="#52616b" stroke-width="2"/>
+    <line x1="-12" y1="0" x2="-12" y2="90" stroke="#52616b" stroke-width="2"/>
+    <line x1="-18" y1="0" x2="-6" y2="0" stroke="#52616b" stroke-width="2"/>
+    <line x1="-18" y1="90" x2="-6" y2="90" stroke="#52616b" stroke-width="2"/>
+    <rect x="398" y="4" width="218" height="92" rx="4" fill="#edf4f1" stroke="#8ba59b"/>
+    <text x="420" y="40" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#17202a">1^2 + 4^2 = 17</text>
+    <text x="420" y="70" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">diagonal length = sqrt(17)</text>
+  </g>
+
+  <g transform="translate(730 146)">
+    <rect x="0" y="0" width="246" height="236" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="24" y="40" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#17202a">Packet boundary</text>
+    <text x="24" y="76" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">Examples show two rows.</text>
+    <text x="24" y="106" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">ROOT-23 carries theorem.</text>
+    <text x="24" y="136" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">ROOT-24 carries non-</text>
+    <text x="24" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">rectangle construction.</text>
+    <text x="24" y="198" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#17202a">No decimal approximations.</text>
+  </g>
+</svg>
