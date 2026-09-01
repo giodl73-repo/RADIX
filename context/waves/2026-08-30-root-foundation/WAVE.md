@@ -56,6 +56,7 @@ That separation lets the repo study wonder without losing rigor.
 | 38 | Prime rectangle diagonals | complete | Add ROOT-23 two-square classification draft, figure, sources, findings, and role review. |
 | 39 | Mean-proportional prime roots | complete | Add ROOT-24 semicircle construction draft, figure, sources, findings, and role review. |
 | 40 | Prime rectangle visual packet | complete | Add ROOT-25 `sqrt(13)` and `sqrt(17)` rectangle rows, figure, sources, findings, and role review. |
+| 41 | Non-rectangle companion packet | complete | Add ROOT-26 `sqrt(11)` and `sqrt(19)` mean-proportional rows, figure, sources, findings, and role review. |
 
 ## Success criteria
 

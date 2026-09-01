@@ -32,6 +32,7 @@ extension papers.
 | ROOT-23 | Prime Rectangle Diagonals | Classify which prime roots can be represented as integer-sided rectangle diagonals. | draft-started |
 | ROOT-24 | Mean-Proportional Prime Roots | Construct non-rectangle prime roots through the semicircle mean-proportional route. | draft-started |
 | ROOT-25 | Prime Rectangle Visual Packet | Turn `sqrt(13)` and `sqrt(17)` into teachable rectangle-diagonal rows. | draft-started |
+| ROOT-26 | Non-Rectangle Companion Packet | Turn `sqrt(11)` and `sqrt(19)` into mean-proportional companion rows. | draft-started |
 
 Dependency order:
 
@@ -76,6 +77,8 @@ Dependency order:
     route so the atlas does not confuse rectangle visibility with geometry.
 25. ROOT-25 turns the rectangle-positive side of the prime-root atlas into a
     sample-ready visual packet using `sqrt(13)` and `sqrt(17)`.
+26. ROOT-26 balances the prime-root atlas with mean-proportional companion
+    rows for `sqrt(11)` and `sqrt(19)`.
 
 ## Module 2 - Algebraic Worlds
 
@@ -133,6 +136,9 @@ Prepare the next prime-root atlas decision slice:
 1. decide whether ROOT-22 through ROOT-25 become a buyer-facing sample packet;
 2. decide whether Fermat's two-square theorem gets a proof paper or remains
    cited classification;
-3. add a non-rectangle companion figure row for `sqrt(11)` or `sqrt(19)`;
-4. preserve the separation between theorem, construction, representation, and
+3. decide whether ROOT-26 folds into that same sample packet or remains a
+   companion insert;
+4. choose whether the next depth move is Gaussian integers, constructible
+   numbers, or continued fractions;
+5. preserve the separation between theorem, construction, representation, and
    interpretation.
