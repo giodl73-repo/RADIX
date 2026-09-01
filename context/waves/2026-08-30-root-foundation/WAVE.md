@@ -53,6 +53,7 @@ That separation lets the repo study wonder without losing rigor.
 | 35 | Oxygen primary reference matrix | complete | Add ROOT-20 reference matrix with oxygen-family target sources, blockers, and upgrade conditions. |
 | 36 | Oxygen exact-field extraction | complete | Add ROOT-21 extraction worksheet gate for source-field-to-card upgrades. |
 | 37 | Prime root atlas | complete | Add ROOT-22 prime-root theorem, atlas, sources, findings, and role review. |
+| 38 | Prime rectangle diagonals | complete | Add ROOT-23 two-square classification draft, figure, sources, findings, and role review. |
 
 ## Success criteria
 

@@ -29,6 +29,7 @@ extension papers.
 | ROOT-20 | Oxygen Primary Reference Matrix | Map each oxygen-family measured row to target sources, blockers, and upgrade conditions. | draft-started |
 | ROOT-21 | Oxygen Exact-Field Extraction | Define the worksheet gate for upgrading oxygen-family measurement rows from source targets to evidence cards. | draft-started |
 | ROOT-22 | Prime Root Atlas | Generalize small prime roots into theorem, construction, and representation classes. | draft-started |
+| ROOT-23 | Prime Rectangle Diagonals | Classify which prime roots can be represented as integer-sided rectangle diagonals. | draft-started |
 
 Dependency order:
 
@@ -67,6 +68,8 @@ Dependency order:
     and evidence-card upgrade.
 22. ROOT-22 returns to the root atlas and defines the prime-root spine before
     later two-square and constructible-number classification papers.
+23. ROOT-23 classifies prime roots by integer-rectangle diagonal availability
+    using the two-square theorem boundary.
 
 ## Module 2 - Algebraic Worlds
 
@@ -119,12 +122,11 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next root-atlas classification paper:
+Prepare the next root-atlas construction paper:
 
-1. decide whether ROOT-23 should prove the two-square classification for prime
-   rectangle diagonals;
-2. add figures for `sqrt(13)` and `sqrt(17)` if the atlas becomes
-   buyer-facing;
-3. keep exact-field extraction parked until the oxygen evidence path resumes;
+1. add a mean-proportional construction route for non-rectangle prime roots;
+2. decide whether Fermat's two-square theorem gets a proof paper or remains
+   cited classification;
+3. add figures for rectangle rows if the atlas becomes buyer-facing;
 4. preserve the separation between theorem, construction, representation, and
    interpretation.

@@ -68,6 +68,7 @@ review roles, source map, and first question set.
 | 35 | Oxygen primary reference matrix | Add row-by-row source targets and upgrade conditions for oxygen-family measurements. |
 | 36 | Oxygen exact-field extraction | Add extraction worksheet gate before measurement cards can be upgraded. |
 | 37 | Prime root atlas | Add prime-root theorem and representation atlas for small prime roots. |
+| 38 | Prime rectangle diagonals | Classify prime roots by integer-rectangle diagonal availability. |
 
 ## Later Waves
 
