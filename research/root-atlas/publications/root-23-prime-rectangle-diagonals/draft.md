@@ -102,6 +102,21 @@ prime p = a^2 + b^2 iff p = 2 or p == 1 mod 4
 ROOT-23 does not prove the hard direction. It records it as the classification
 that organizes the prime-root atlas.
 
+ROOT-27 through ROOT-33 now supply an internal draft proof route for the
+classification:
+
+- ROOT-27 maps two-square representations into Gaussian integer norms.
+- ROOT-28 proves Euclidean division in `Z[i]`.
+- ROOT-29 derives Gaussian gcds and Bezout identities.
+- ROOT-30 proves the Gaussian unique-factorization chain.
+- ROOT-31 derives `x^2 == -1 mod p` for primes `p == 1 mod 4`.
+- ROOT-32 assembles the hard direction of Fermat's two-square theorem.
+- ROOT-33 proves Wilson's theorem, closing ROOT-31's theorem dependency.
+
+This upgrades the internal status from cited classification to supported draft
+chain. It does not make the public article publication-ready until external
+citations and proof exposition are added.
+
 ## 4. Small Prime Table
 
 ![Prime rectangle diagonal classification](figures/prime-rectangle-diagonals.svg)
@@ -141,7 +156,7 @@ ROOT-23 does not say:
 - `1 mod 4` primes are better than `3 mod 4` primes;
 - the mod-4 split has hidden symbolic force;
 - rectangle visibility is the same as constructibility;
-- Fermat's theorem is proved here.
+- the present paper alone proves Fermat's theorem.
 
 ROOT-23 may say:
 
@@ -155,7 +170,7 @@ representations by a standard two-square theorem.
 Must-fix before publication:
 
 - cite a standard source for Fermat's two-square theorem;
-- decide whether the converse proof belongs in ROOT-23 or a later Gaussian
-  integer paper;
+- decide whether ROOT-23 should summarize ROOT-27 through ROOT-33 or keep them
+  as separate proof dependencies;
 - add a mean-proportional construction figure for the non-rectangle rows;
 - keep symbolic interpretation out unless explicitly labeled.
