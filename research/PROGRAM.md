@@ -33,6 +33,7 @@ extension papers.
 | ROOT-24 | Mean-Proportional Prime Roots | Construct non-rectangle prime roots through the semicircle mean-proportional route. | draft-started |
 | ROOT-25 | Prime Rectangle Visual Packet | Turn `sqrt(13)` and `sqrt(17)` into teachable rectangle-diagonal rows. | draft-started |
 | ROOT-26 | Non-Rectangle Companion Packet | Turn `sqrt(11)` and `sqrt(19)` into mean-proportional companion rows. | draft-started |
+| ROOT-27 | Gaussian Integer Proof Roadmap | Translate sum-of-two-squares prime roots into Gaussian integer norms. | draft-started |
 
 Dependency order:
 
@@ -79,6 +80,8 @@ Dependency order:
     sample-ready visual packet using `sqrt(13)` and `sqrt(17)`.
 26. ROOT-26 balances the prime-root atlas with mean-proportional companion
     rows for `sqrt(11)` and `sqrt(19)`.
+27. ROOT-27 opens the Gaussian-integer proof route so Fermat's two-square
+    theorem can later become either cited theorem or proved internal result.
 
 ## Module 2 - Algebraic Worlds
 
@@ -133,12 +136,9 @@ Every paper must answer:
 
 Prepare the next prime-root atlas decision slice:
 
-1. decide whether ROOT-22 through ROOT-25 become a buyer-facing sample packet;
-2. decide whether Fermat's two-square theorem gets a proof paper or remains
-   cited classification;
-3. decide whether ROOT-26 folds into that same sample packet or remains a
-   companion insert;
-4. choose whether the next depth move is Gaussian integers, constructible
-   numbers, or continued fractions;
-5. preserve the separation between theorem, construction, representation, and
+1. decide whether ROOT-22 through ROOT-27 become a buyer-facing sample packet;
+2. decide whether ROOT-28 proves the Gaussian-integer lemmas or cites them;
+3. choose whether the next depth move is constructible numbers or continued
+   fractions;
+4. preserve the separation between theorem, construction, representation, and
    interpretation.

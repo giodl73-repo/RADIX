@@ -72,6 +72,7 @@ review roles, source map, and first question set.
 | 39 | Mean-proportional prime roots | Add semicircle construction route for non-rectangle prime roots. |
 | 40 | Prime rectangle visual packet | Add `sqrt(13)` and `sqrt(17)` rectangle rows for sample-packet evaluation. |
 | 41 | Non-rectangle companion packet | Add `sqrt(11)` and `sqrt(19)` mean-proportional rows. |
+| 42 | Gaussian integer proof roadmap | Add the norm/factorization route behind the two-square theorem debt. |
 
 ## Later Waves
 
