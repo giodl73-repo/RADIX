@@ -25,6 +25,7 @@ extension papers.
 | ROOT-16 | Oxygen Family as Magnetic Evidence | Compare O2+, O2, O2-, and O2^2- as a controlled antibonding-occupancy and qualitative magnetism case. | draft-started |
 | ROOT-17 | Oxygen Family Measured Trend | Compare oxygen-family bond order against a source-gated O-O bond-length trend. | draft-started |
 | ROOT-18 | Molecular Measurement Evidence Cards | Define source-custody cards for molecular bond length, energy, and susceptibility claims. | draft-started |
+| ROOT-19 | Oxygen Ion Source Pass | Grade technical source candidates for oxygen ion and peroxide-context O-O distances. | draft-started |
 
 Dependency order:
 
@@ -55,6 +56,8 @@ Dependency order:
     while keeping bond energy and susceptibility out of scope.
 18. ROOT-18 extends the NIST-style evidence-card discipline to molecular
     measurements before ROOT promotes ion values into publication claims.
+19. ROOT-19 grades oxygen ion and peroxide-context source candidates without
+    promoting mixed-context values to final publication evidence.
 
 ## Module 2 - Algebraic Worlds
 
@@ -107,13 +110,10 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next oxygen-ion source pass:
+Prepare the next primary-reference pass:
 
-1. fill ROOT-18 evidence cards for `O2+`, `O2-`, and peroxide-context O-O
-   distances from technical sources;
-2. decide whether bond dissociation energies are comparable enough for a later
-   evidence table;
-3. keep magnetic susceptibility quantitative claims deferred until a physics
-   source is added;
-4. preserve ROOT-16/17 as qualitative and measured-trend bridges, not full
-   computational chemistry.
+1. trace `O2+` constants to the original experimental source;
+2. find primary crystal-structure references for KO2/superoxide and
+   BaO2/peroxide or equivalent context-specific sources;
+3. decide whether peroxide should remain a single row or split by compound;
+4. keep bond energy and magnetic susceptibility out of the length trend.

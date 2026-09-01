@@ -49,6 +49,7 @@ That separation lets the repo study wonder without losing rigor.
 | 31 | Oxygen-family magnetic evidence | complete | Add ROOT-16 oxygen-family MO count draft, figure, sources, findings, and role review. |
 | 32 | Oxygen-family measured trend | complete | Add ROOT-17 measured-trend draft, figure, sources, findings, and role review. |
 | 33 | Molecular measurement evidence cards | complete | Add ROOT-18 measurement-card protocol, starter cards, SVG gate, and navigation links. |
+| 34 | Oxygen ion source pass | complete | Add ROOT-19 source-pass draft and update oxygen-family evidence-card context. |
 
 ## Success criteria
 

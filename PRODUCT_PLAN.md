@@ -64,6 +64,7 @@ review roles, source map, and first question set.
 | 31 | Oxygen-family magnetic evidence | Deepen atomic geometry with an oxygen-family MO counting case. |
 | 32 | Oxygen-family measured trend | Add measured bond-length trend bridge for the oxygen-family count. |
 | 33 | Molecular measurement evidence cards | Add source-custody cards for molecular measurement claims. |
+| 34 | Oxygen ion source pass | Grade technical source candidates for oxygen ion and peroxide-context O-O distances. |
 
 ## Later Waves
 

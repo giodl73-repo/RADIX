@@ -46,23 +46,23 @@ State: not source-gated yet
 Phase: not source-gated yet
 Temperature: not source-gated yet
 Method: teaching summary
-Source: LibreTexts oxygen MO page
-Source class: open educational text
+Source: LibreTexts oxygen MO page; JCP/AIP `O2+` source candidate
+Source class: open educational text plus peer-reviewed technical candidate
 Retrieval path: https://chem.libretexts.org/Courses/Pacific_Union_College/Quantum_Chemistry/09:_Chemical_Bonding_in_Diatomic_Molecules/9.10:_Molecular_Orbital_Theory_Predicts_that_Molecular_Oxygen_is_Paramagnetic
 Date checked: 2026-08-31
-Context: used only for private trend draft
+Context: used only for private trend draft; ROOT-19 found a technical molecular-data candidate near the same length scale
 Allowed claim: teaching sources report O2+ as shorter than neutral O2 in the oxygen-family trend
-Not allowed: this card does not make the ion value publication-ready
-Publication status: draft only
-Reviewer notes: needs technical source
+Not allowed: this card does not make the ion value publication-ready until exact table field and source chain are checked
+Publication status: technical candidate
+Reviewer notes: follow JCP/AIP source chain to original constants
 ```
 
 ## ROOT17-O2MINUS-LENGTH
 
 ```text
 Claim ID: ROOT17-O2MINUS-LENGTH
-Species: superoxide
-Charge: anion
+Species: superoxide-context oxygen pair
+Charge: anion notation in teaching model
 Formula notation: O2-
 Property: O-O bond length
 Value: 128
@@ -76,11 +76,11 @@ Source: LibreTexts oxygen MO page
 Source class: open educational text
 Retrieval path: https://chem.libretexts.org/Courses/Pacific_Union_College/Quantum_Chemistry/09:_Chemical_Bonding_in_Diatomic_Molecules/9.10:_Molecular_Orbital_Theory_Predicts_that_Molecular_Oxygen_is_Paramagnetic
 Date checked: 2026-08-31
-Context: used only for private trend draft
-Allowed claim: teaching sources report O2- as longer than neutral O2 and shorter than peroxide-context O-O distance
+Context: used only for private trend draft; likely salt, complex, or material context unless a source states gas-phase anion
+Allowed claim: teaching and technical-context sources report superoxide O-O distances near the middle of the oxygen-family trend
 Not allowed: this card does not define a universal superoxide bond length
 Publication status: draft only
-Reviewer notes: needs technical source and context field
+Reviewer notes: needs primary KO2/superoxide or gas-phase anion source
 ```
 
 ## ROOT17-O2DIA-LENGTH
@@ -98,12 +98,12 @@ State: not source-gated yet
 Phase: likely compound-context; unresolved
 Temperature: not source-gated yet
 Method: teaching summary
-Source: LibreTexts oxygen MO page
-Source class: open educational text
+Source: LibreTexts oxygen MO page; technical peroxide-context candidates
+Source class: open educational text plus peer-reviewed technical-context candidate
 Retrieval path: https://chem.libretexts.org/Courses/Pacific_Union_College/Quantum_Chemistry/09:_Chemical_Bonding_in_Diatomic_Molecules/9.10:_Molecular_Orbital_Theory_Predicts_that_Molecular_Oxygen_is_Paramagnetic
 Date checked: 2026-08-31
-Context: highest-risk value in ROOT-17 because peroxide often appears in compounds
-Allowed claim: teaching sources place peroxide-context O-O length at the long end of the trend
+Context: highest-risk value in ROOT-17 because peroxide appears in compounds, salts, and peroxo complexes
+Allowed claim: teaching and technical-context sources place peroxide O-O distances at the long end of the oxygen-pair trend
 Not allowed: this card does not claim a free gas-phase O2^2- measurement
 Publication status: draft only
 Reviewer notes: needs technical source and chemistry context before publication
