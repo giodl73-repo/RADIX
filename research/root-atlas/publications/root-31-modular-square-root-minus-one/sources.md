@@ -6,7 +6,7 @@ Status: source ledger
 
 | Claim | Type | Source posture | Status |
 |---|---|---|---|
-| Wilson's theorem: `(p - 1)! == -1 mod p` for prime `p`. | theorem | Standard number theory source target. | Cited/proof-needed. |
+| Wilson's theorem: `(p - 1)! == -1 mod p` for prime `p`. | theorem | ROOT-33 internal proof; standard number theory source target before publication. | Draft-proved internally. |
 | Upper-half factorial terms are negatives of lower-half terms modulo `p`. | calculation | Self-contained modular arithmetic. | Proved in draft. |
 | If `p == 1 mod 4`, then `(p - 1) / 2` is even. | calculation | Direct congruence arithmetic. | Proved in draft. |
 | `((p - 1) / 2)!^2 == -1 mod p` for primes `p == 1 mod 4`. | conditional lemma | Wilson plus self-contained sign count. | Draft-proved conditional on Wilson. |
@@ -16,9 +16,11 @@ Status: source ledger
 
 - `research/root-atlas/publications/root-27-gaussian-integer-proof-roadmap/`
 - `research/root-atlas/publications/root-30-gaussian-unique-factorization/`
+- `research/root-atlas/publications/root-33-wilson-theorem-proof/`
 
 ## Publication Debt
 
-- Cite or prove Wilson's theorem.
+- Cite Wilson's theorem externally before publication, or expand ROOT-33 to
+  publication-grade proof.
 - Use ROOT-30 and ROOT-31 together in a final assembly packet.
 - Return to ROOT-23 only after the final theorem chain is written clearly.

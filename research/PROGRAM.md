@@ -39,6 +39,7 @@ extension papers.
 | ROOT-30 | Gaussian Unique Factorization | Prove the UFD chain for `Z[i]` from norm descent and Bezout. | draft-started |
 | ROOT-31 | Modular Square Root of Minus One | Derive `x^2 == -1 mod p` for primes `p == 1 mod 4` from Wilson's theorem. | draft-started |
 | ROOT-32 | Two-Square Theorem Assembly | Assemble the hard direction of Fermat's two-square theorem from the Gaussian chain. | draft-started |
+| ROOT-33 | Wilson Theorem Proof | Prove Wilson's theorem by inverse-pairing nonzero residues modulo a prime. | draft-started |
 
 Dependency order:
 
@@ -97,6 +98,8 @@ Dependency order:
     `x^2 == -1 mod p` for primes `p == 1 mod 4`.
 32. ROOT-32 assembles the hard direction of Fermat's two-square theorem from
     ROOT-30 UFD machinery and ROOT-31's modular bridge.
+33. ROOT-33 proves Wilson's theorem by inverse-pairing nonzero residues modulo
+    a prime, closing the last unwritten internal theorem dependency.
 
 ## Module 2 - Algebraic Worlds
 
@@ -151,11 +154,11 @@ Every paper must answer:
 
 Prepare the next prime-root atlas decision slice:
 
-1. decide whether Wilson's theorem needs its own proof packet before
-   publication;
-2. decide whether ROOT-23 should be revised to cite ROOT-32 as internal draft
-   theorem support;
-3. decide whether ROOT-22 through ROOT-32 become a buyer-facing sample packet;
+1. decide whether ROOT-23 should be revised beyond its source ledger to cite
+   ROOT-32 and ROOT-33 in the main draft;
+2. decide whether ROOT-22 through ROOT-33 become a buyer-facing sample packet;
+3. decide whether ROOT-28 through ROOT-33 need publication-grade proof
+   expansion or external citation notes;
 4. choose whether the next non-proof depth move is constructible numbers or
    continued fractions;
 5. preserve the separation between theorem, construction, representation, and

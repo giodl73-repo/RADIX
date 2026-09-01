@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Wilson theorem inverse pairing</title>
+  <desc id="desc">Nonzero residues modulo a prime pair with inverses, leaving only one and minus one in the product.</desc>
+  <rect width="1080" height="560" fill="#f7f4ed"/>
+  <text x="42" y="56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">Wilson theorem proof</text>
+  <text x="42" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">Pair nonzero residues with inverses modulo prime p.</text>
+
+  <g transform="translate(70 132)">
+    <rect x="0" y="0" width="432" height="306" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="28" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">self-inverse residues</text>
+    <circle cx="90" cy="122" r="42" fill="#edf4f1" stroke="#8ba59b" stroke-width="3"/>
+    <text x="80" y="130" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">1</text>
+    <circle cx="232" cy="122" r="42" fill="#edf4f1" stroke="#8ba59b" stroke-width="3"/>
+    <text x="214" y="130" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">-1</text>
+    <text x="28" y="214" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">x^2 == 1 mod p</text>
+    <text x="28" y="254" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#52616b">only x == 1 or x == -1</text>
+  </g>
+
+  <g transform="translate(578 132)">
+    <rect x="0" y="0" width="432" height="306" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="28" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">inverse pairs</text>
+    <text x="52" y="104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">a</text>
+    <text x="154" y="104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">a^{-1}</text>
+    <path d="M 72 96 C 100 64, 140 64, 174 96" stroke="#b42318" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <text x="52" y="164" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">b</text>
+    <text x="154" y="164" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">b^{-1}</text>
+    <path d="M 72 156 C 100 124, 140 124, 174 156" stroke="#b42318" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <text x="28" y="234" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">each pair multiplies to 1</text>
+    <text x="28" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#b42318">(p - 1)! == -1 mod p</text>
+  </g>
+
+  <text x="248" y="506" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">Everything cancels into inverse pairs except 1 and -1.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b42318"/>
+    </marker>
+  </defs>
+</svg>
