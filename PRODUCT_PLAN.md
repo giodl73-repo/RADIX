@@ -74,6 +74,7 @@ review roles, source map, and first question set.
 | 41 | Non-rectangle companion packet | Add `sqrt(11)` and `sqrt(19)` mean-proportional rows. |
 | 42 | Gaussian integer proof roadmap | Add the norm/factorization route behind the two-square theorem debt. |
 | 43 | Gaussian Euclidean division | Prove the nearest-lattice division lemma for `Z[i]`. |
+| 44 | Gaussian GCD and Bezout | Derive gcds and Bezout identities from Euclidean division. |
 
 ## Later Waves
 
