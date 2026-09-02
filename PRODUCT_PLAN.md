@@ -93,6 +93,7 @@ review roles, source map, and first question set.
 | 60 | Generalized Pell scaffold | Separate `N = 1`, `N = -1`, and general `x^2 - D y^2 = N` branches. |
 | 61 | Real quadratic units | Explain norm-`1` unit action as Pell-style solution-ladder generation. |
 | 62 | Negative Pell obstructions | Add failure examples where the `N = -1` branch has no seed solution. |
+| 63 | Negative Pell period parity | Record the continued-fraction parity scaffold deciding the `N = -1` branch. |
 
 ## Later Waves
 

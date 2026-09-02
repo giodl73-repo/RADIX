@@ -52,6 +52,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-45-generalized-pell-scaffold/plan.md` | Generalized Pell taxonomy for `x^2 - D y^2 = N`. | active |
 | `research/algebraic-worlds/publications/root-46-real-quadratic-units/plan.md` | Real quadratic units as Pell-style solution-ladder generators. | active |
 | `research/algebraic-worlds/publications/root-47-negative-pell-obstructions/plan.md` | Negative Pell obstruction examples and source-gated parity criterion. | active |
+| `research/algebraic-worlds/publications/root-48-negative-pell-period-parity/plan.md` | Continued-fraction period parity as the negative Pell branch switch. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
