@@ -87,6 +87,7 @@ review roles, source map, and first question set.
 | 54 | Pell equation for sqrt(2) | Connect convergents to `x^2 - 2y^2 = +/-1` as norm equations. |
 | 55 | Comparative continued fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. |
 | 56 | Continued fraction derivations | Derive `sqrt(3)` and `sqrt(5)` patterns from exact remainder cycles. |
+| 57 | Periodic continued fraction scaffold | State the quadratic-irrational periodicity theorem target and proof gates. |
 
 ## Later Waves
 

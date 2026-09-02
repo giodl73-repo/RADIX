@@ -48,6 +48,7 @@ extension papers.
 | ROOT-39 | Pell Equation for sqrt(2) | Connect `sqrt(2)` convergents to the norm equation `x^2 - 2y^2 = +/-1`. | draft-started |
 | ROOT-40 | Comparative Continued Fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. | draft-started |
 | ROOT-41 | Continued Fraction Derivations | Derive the `sqrt(3)` and `sqrt(5)` continued fractions from exact remainder cycles. | draft-started |
+| ROOT-42 | Periodic Continued Fraction Scaffold | State the quadratic-irrational periodicity theorem target and proof obligations. | draft-started |
 
 Dependency order:
 
@@ -124,6 +125,8 @@ Dependency order:
     and `sqrt(5)` while keeping the periodicity theorem source-gated.
 41. ROOT-41 derives the `sqrt(3)` and `sqrt(5)` continued fractions by exact
     remainder cycles, strengthening ROOT-40's comparison rows.
+42. ROOT-42 scaffolds the theorem that real irrational numbers have eventually
+    periodic continued fractions iff they are quadratic irrationalities.
 
 ## Module 2 - Algebraic Worlds
 
@@ -139,6 +142,7 @@ Active papers:
 - ROOT-40: comparative continued fractions for `sqrt(2)`, `sqrt(3)`, and
   `sqrt(5)`.
 - ROOT-41: direct continued-fraction derivations for `sqrt(3)` and `sqrt(5)`.
+- ROOT-42: periodic continued-fraction theorem scaffold and source gate.
 
 Future papers:
 
@@ -190,8 +194,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-41 should lead into a general periodicity theorem
-   scaffold or a Pell/norm comparison table;
+1. decide whether ROOT-42 should lead into a forward-direction proof appendix
+   or a Pell/norm comparison table;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
