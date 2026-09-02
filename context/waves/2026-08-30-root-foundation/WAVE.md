@@ -71,6 +71,7 @@ That separation lets the repo study wonder without losing rigor.
 | 53 | Continued fractions for sqrt(2) | complete | Add ROOT-38 repeating continued-fraction packet, figure, sources, findings, and role review. |
 | 54 | Pell equation for sqrt(2) | complete | Add ROOT-39 norm-equation packet, figure, sources, findings, and role review. |
 | 55 | Comparative continued fractions | complete | Add ROOT-40 comparison packet for `sqrt(2)`, `sqrt(3)`, and `sqrt(5)`. |
+| 56 | Continued fraction derivations | complete | Add ROOT-41 derivations for `sqrt(3)` and `sqrt(5)`, figure, sources, findings, and role review. |
 
 ## Success criteria
 
