@@ -50,6 +50,7 @@ extension papers.
 | ROOT-41 | Continued Fraction Derivations | Derive the `sqrt(3)` and `sqrt(5)` continued fractions from exact remainder cycles. | draft-started |
 | ROOT-42 | Periodic Continued Fraction Scaffold | State the quadratic-irrational periodicity theorem target and proof obligations. | draft-started |
 | ROOT-43 | Square-Root Periodicity Proof | Draft the finite-state complete-quotient proof for nonsquare integer square roots. | draft-started |
+| ROOT-44 | Pell Norm Comparison | Compare `D = 2`, `D = 3`, and `D = 5` through `x^2 - D y^2` norm rows. | draft-started |
 
 Dependency order:
 
@@ -131,6 +132,8 @@ Dependency order:
 43. ROOT-43 drafts the forward proof that nonsquare integer square roots have
     eventually periodic continued fractions through finite complete-quotient
     states.
+44. ROOT-44 compares the norm values attached to continued-fraction
+    convergents for `D = 2`, `D = 3`, and `D = 5`.
 
 ## Module 2 - Algebraic Worlds
 
@@ -148,6 +151,7 @@ Active papers:
 - ROOT-41: direct continued-fraction derivations for `sqrt(3)` and `sqrt(5)`.
 - ROOT-42: periodic continued-fraction theorem scaffold and source gate.
 - ROOT-43: square-root periodicity forward proof through finite states.
+- ROOT-44: Pell/norm comparison for `D = 2`, `D = 3`, and `D = 5`.
 
 Future papers:
 
@@ -199,8 +203,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-43 should lead into a reverse-direction theorem scaffold
-   or a Pell/norm comparison table;
+1. decide whether ROOT-44 should lead into a generalized Pell scaffold or the
+   reverse continued-fraction theorem direction;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

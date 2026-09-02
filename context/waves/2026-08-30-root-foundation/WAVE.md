@@ -74,6 +74,7 @@ That separation lets the repo study wonder without losing rigor.
 | 56 | Continued fraction derivations | complete | Add ROOT-41 derivations for `sqrt(3)` and `sqrt(5)`, figure, sources, findings, and role review. |
 | 57 | Periodic continued fraction scaffold | complete | Add ROOT-42 theorem scaffold, figure, sources, findings, and role review. |
 | 58 | Square-root periodicity proof | complete | Add ROOT-43 finite-state complete-quotient proof draft, figure, sources, findings, and role review. |
+| 59 | Pell norm comparison | complete | Add ROOT-44 norm comparison for `D = 2`, `D = 3`, and `D = 5`, figure, sources, findings, and role review. |
 
 ## Success criteria
 
