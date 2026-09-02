@@ -65,6 +65,7 @@ That separation lets the repo study wonder without losing rigor.
 | 47 | Two-square theorem assembly | complete | Add ROOT-32 Gaussian assembly for the hard direction, figure, sources, findings, and role review. |
 | 48 | Wilson theorem proof | complete | Add ROOT-33 inverse-pairing proof, figure, sources, findings, and role review. |
 | 49 | Prime atlas theorem status | complete | Add ROOT-34 theorem-status audit, figure, sources, findings, and role review. |
+| 50 | Constructible root boundary | complete | Add ROOT-35 constructible-number boundary, figure, sources, findings, and role review. |
 
 ## Success criteria
 

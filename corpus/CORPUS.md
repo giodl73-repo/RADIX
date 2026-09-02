@@ -39,6 +39,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-32-two-square-theorem-assembly/plan.md` | Internal draft assembly of the hard direction of Fermat's two-square theorem. | active |
 | `research/root-atlas/publications/root-33-wilson-theorem-proof/plan.md` | Wilson theorem proof by inverse-pairing nonzero residues. | active |
 | `research/root-atlas/publications/root-34-prime-atlas-theorem-status/plan.md` | Prime-root atlas proof status and sample-readiness audit. | active |
+| `research/algebraic-worlds/publications/root-35-constructible-root-boundary/plan.md` | Constructible-number boundary for square-root extension towers. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

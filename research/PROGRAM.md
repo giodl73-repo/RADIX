@@ -41,6 +41,7 @@ extension papers.
 | ROOT-32 | Two-Square Theorem Assembly | Assemble the hard direction of Fermat's two-square theorem from the Gaussian chain. | draft-started |
 | ROOT-33 | Wilson Theorem Proof | Prove Wilson's theorem by inverse-pairing nonzero residues modulo a prime. | draft-started |
 | ROOT-34 | Prime Atlas Theorem Status | Audit which prime-root claims are examples, internal draft proofs, or publication debt. | draft-started |
+| ROOT-35 | Constructible Root Boundary | Open constructible numbers through field operations and square-root extension towers. | draft-started |
 
 Dependency order:
 
@@ -103,12 +104,18 @@ Dependency order:
     a prime, closing the last unwritten internal theorem dependency.
 34. ROOT-34 audits the prime-root atlas theorem status after ROOT-33 closes the
     Wilson dependency.
+35. ROOT-35 opens Module 2 by showing square roots as the native extension step
+    in straightedge-compass constructible geometry.
 
 ## Module 2 - Algebraic Worlds
 
+Active papers:
+
+- ROOT-35: constructible numbers and straightedge-compass square-root
+  extensions.
+
 Future papers:
 
-- constructible numbers and straightedge-compass limits;
 - continued fractions and rational approximation;
 - quadratic fields and conjugates;
 - roots of negative numbers and the entrance to complex numbers.
@@ -155,12 +162,14 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next prime-root atlas decision slice:
+Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-22 through ROOT-34 become a buyer-facing sample packet;
-2. decide whether ROOT-28 through ROOT-33 need publication-grade proof
+1. decide whether ROOT-35 should become a proof appendix or stay a boundary
+   essay;
+2. decide whether ROOT-22 through ROOT-34 become a buyer-facing sample packet;
+3. decide whether ROOT-28 through ROOT-33 need publication-grade proof
    expansion or external citation notes;
-3. choose whether the next non-proof depth move is constructible numbers or
-   continued fractions;
-4. preserve the separation between theorem, construction, representation, and
+4. choose whether the next algebraic depth move is cube duplication,
+   continued fractions, or quadratic fields;
+5. preserve the separation between theorem, construction, representation, and
    interpretation.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Constructible roots</title>
+  <desc id="desc">A diagram showing rational start, field operations, square-root extension, quadratic tower, and boundary for constructible roots.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">constructible roots</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">Straightedge-compass geometry as repeated quadratic extension</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="54" y="152" width="192" height="112" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="78" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#173e42">rational start</text>
+  <text x="78" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">unit segment</text>
+  <text x="78" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">rational lengths</text>
+
+  <line x1="246" y1="208" x2="316" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="316" y="152" width="208" height="112" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="340" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3e3518">field operations</text>
+  <text x="340" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">add subtract</text>
+  <text x="340" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">multiply divide</text>
+
+  <line x1="524" y1="208" x2="594" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="594" y="152" width="236" height="112" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="618" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#4b2b51">square-root extension</text>
+  <text x="618" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">K to K(sqrt(d))</text>
+  <text x="618" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">quadratic step</text>
+
+  <line x1="712" y1="264" x2="712" y2="336" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="472" y="336" width="480" height="112" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="496" y="372" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203f61">quadratic tower</text>
+  <text x="496" y="404" font-family="Arial, sans-serif" font-size="16" fill="#263238">Q = K0 subset K1 subset ... subset Kn</text>
+  <text x="496" y="428" font-family="Arial, sans-serif" font-size="16" fill="#263238">each step has degree one or two</text>
+
+  <rect x="54" y="336" width="310" height="112" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="78" y="372" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5e2323">boundary</text>
+  <text x="78" y="404" font-family="Arial, sans-serif" font-size="16" fill="#263238">not every algebraic length</text>
+  <text x="78" y="428" font-family="Arial, sans-serif" font-size="16" fill="#263238">is straightedge-compass constructible</text>
+
+  <line x1="472" y1="392" x2="364" y2="392" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
