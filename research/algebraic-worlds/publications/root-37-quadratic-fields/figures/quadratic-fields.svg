@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Quadratic field</title>
+  <desc id="desc">A diagram showing a plus b sqrt d, conjugate, norm, Q i, and two-coordinate world labels.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">quadratic field</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">A square root generates a two-coordinate world</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="68" y="154" width="312" height="122" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="96" y="194" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#173e42">a + b sqrt(d)</text>
+  <text x="96" y="230" font-family="Arial, sans-serif" font-size="16" fill="#263238">a and b are rational</text>
+  <text x="96" y="254" font-family="Arial, sans-serif" font-size="16" fill="#263238">two-coordinate world</text>
+
+  <line x1="380" y1="215" x2="472" y2="215" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="472" y="154" width="252" height="122" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="500" y="194" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3e3518">conjugate</text>
+  <text x="500" y="230" font-family="Arial, sans-serif" font-size="16" fill="#263238">a - b sqrt(d)</text>
+  <text x="500" y="254" font-family="Arial, sans-serif" font-size="16" fill="#263238">switch the root sign</text>
+
+  <line x1="598" y1="276" x2="598" y2="344" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="414" y="344" width="368" height="108" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="442" y="382" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203f61">norm</text>
+  <text x="442" y="418" font-family="Arial, sans-serif" font-size="16" fill="#263238">N(a + b sqrt(d)) = a^2 - d b^2</text>
+
+  <line x1="724" y1="215" x2="816" y2="215" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="816" y="154" width="206" height="122" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="844" y="194" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#4b2b51">Q(i)</text>
+  <text x="844" y="230" font-family="Arial, sans-serif" font-size="16" fill="#263238">d = -1</text>
+  <text x="844" y="254" font-family="Arial, sans-serif" font-size="16" fill="#263238">norm a^2 + b^2</text>
+
+  <rect x="68" y="344" width="250" height="108" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="96" y="382" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5e2323">boundary</text>
+  <text x="96" y="416" font-family="Arial, sans-serif" font-size="16" fill="#263238">not every radical</text>
+  <text x="96" y="440" font-family="Arial, sans-serif" font-size="16" fill="#263238">is quadratic</text>
+</svg>

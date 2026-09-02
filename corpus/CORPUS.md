@@ -41,6 +41,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-34-prime-atlas-theorem-status/plan.md` | Prime-root atlas proof status and sample-readiness audit. | active |
 | `research/algebraic-worlds/publications/root-35-constructible-root-boundary/plan.md` | Constructible-number boundary for square-root extension towers. | active |
 | `research/algebraic-worlds/publications/root-36-cube-duplication-boundary/plan.md` | `cuberoot(2)` as the first constructibility impossibility case. | active |
+| `research/algebraic-worlds/publications/root-37-quadratic-fields/plan.md` | Quadratic fields, conjugation, and norm as the algebraic home of square roots. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

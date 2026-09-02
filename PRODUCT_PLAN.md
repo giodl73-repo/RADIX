@@ -82,6 +82,7 @@ review roles, source map, and first question set.
 | 49 | Prime atlas theorem status | Audit proof, source, and sample readiness after Wilson proof. |
 | 50 | Constructible root boundary | Open constructible numbers through square-root extension towers. |
 | 51 | Cube duplication boundary | Add `cuberoot(2)` as a first constructibility impossibility case. |
+| 52 | Quadratic fields | Define `Q(sqrt(d))`, conjugation, and norm. |
 
 ## Later Waves
 

@@ -67,6 +67,7 @@ That separation lets the repo study wonder without losing rigor.
 | 49 | Prime atlas theorem status | complete | Add ROOT-34 theorem-status audit, figure, sources, findings, and role review. |
 | 50 | Constructible root boundary | complete | Add ROOT-35 constructible-number boundary, figure, sources, findings, and role review. |
 | 51 | Cube duplication boundary | complete | Add ROOT-36 `cuberoot(2)` impossibility boundary, figure, sources, findings, and role review. |
+| 52 | Quadratic fields | complete | Add ROOT-37 quadratic-field structure, figure, sources, findings, and role review. |
 
 ## Success criteria
 
