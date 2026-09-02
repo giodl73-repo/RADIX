@@ -53,6 +53,7 @@ extension papers.
 | ROOT-44 | Pell Norm Comparison | Compare `D = 2`, `D = 3`, and `D = 5` through `x^2 - D y^2` norm rows. | draft-started |
 | ROOT-45 | Generalized Pell Scaffold | Separate classical Pell, negative Pell, and generalized `x^2 - D y^2 = N` equations. | draft-started |
 | ROOT-46 | Real Quadratic Units | Explain norm-`1` unit action as solution-ladder generation in `Z[sqrt(D)]`. | draft-started |
+| ROOT-47 | Negative Pell Obstructions | Add examples where `x^2 - D y^2 = -1` has no seed solution. | draft-started |
 
 Dependency order:
 
@@ -140,6 +141,8 @@ Dependency order:
     general `N` branches so later solution theory can stay precise.
 46. ROOT-46 explains how norm-`1` units preserve Pell-style branches and
     generate solution ladders inside visible `Z[sqrt(D)]` examples.
+47. ROOT-47 adds negative Pell obstruction examples so unit ladders are not
+    confused with branch existence.
 
 ## Module 2 - Algebraic Worlds
 
@@ -160,6 +163,7 @@ Active papers:
 - ROOT-44: Pell/norm comparison for `D = 2`, `D = 3`, and `D = 5`.
 - ROOT-45: generalized Pell taxonomy and source-gated solution theory.
 - ROOT-46: real quadratic units and solution-ladder generation.
+- ROOT-47: negative Pell obstruction examples and parity-theorem source gate.
 
 Future papers:
 
@@ -211,8 +215,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-46 should lead into negative Pell failure examples or a
-   broader unit table;
+1. decide whether ROOT-47 should lead into a broader unit table or the
+   continued-fraction parity theorem scaffold;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

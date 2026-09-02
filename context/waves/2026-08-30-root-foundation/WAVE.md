@@ -77,6 +77,7 @@ That separation lets the repo study wonder without losing rigor.
 | 59 | Pell norm comparison | complete | Add ROOT-44 norm comparison for `D = 2`, `D = 3`, and `D = 5`, figure, sources, findings, and role review. |
 | 60 | Generalized Pell scaffold | complete | Add ROOT-45 Pell-family taxonomy, figure, sources, findings, and role review. |
 | 61 | Real quadratic units | complete | Add ROOT-46 unit-action scaffold, figure, sources, findings, and role review. |
+| 62 | Negative Pell obstructions | complete | Add ROOT-47 obstruction scaffold, figure, sources, findings, and role review. |
 
 ## Success criteria
 

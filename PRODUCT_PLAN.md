@@ -92,6 +92,7 @@ review roles, source map, and first question set.
 | 59 | Pell norm comparison | Compare `D = 2`, `D = 3`, and `D = 5` through norm rows. |
 | 60 | Generalized Pell scaffold | Separate `N = 1`, `N = -1`, and general `x^2 - D y^2 = N` branches. |
 | 61 | Real quadratic units | Explain norm-`1` unit action as Pell-style solution-ladder generation. |
+| 62 | Negative Pell obstructions | Add failure examples where the `N = -1` branch has no seed solution. |
 
 ## Later Waves
 
