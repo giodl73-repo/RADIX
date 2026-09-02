@@ -94,6 +94,7 @@ review roles, source map, and first question set.
 | 61 | Real quadratic units | Explain norm-`1` unit action as Pell-style solution-ladder generation. |
 | 62 | Negative Pell obstructions | Add failure examples where the `N = -1` branch has no seed solution. |
 | 63 | Negative Pell period parity | Record the continued-fraction parity scaffold deciding the `N = -1` branch. |
+| 64 | Negative Pell D table | Verify period parity and seed status for nonsquare `D = 2..30`. |
 
 ## Later Waves
 

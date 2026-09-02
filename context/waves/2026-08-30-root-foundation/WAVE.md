@@ -79,6 +79,7 @@ That separation lets the repo study wonder without losing rigor.
 | 61 | Real quadratic units | complete | Add ROOT-46 unit-action scaffold, figure, sources, findings, and role review. |
 | 62 | Negative Pell obstructions | complete | Add ROOT-47 obstruction scaffold, figure, sources, findings, and role review. |
 | 63 | Negative Pell period parity | complete | Add ROOT-48 period-parity scaffold, figure, sources, findings, and role review. |
+| 64 | Negative Pell D table | complete | Add ROOT-49 verified `D = 2..30` table, figure, sources, findings, and role review. |
 
 ## Success criteria
 

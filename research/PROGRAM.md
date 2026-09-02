@@ -55,6 +55,7 @@ extension papers.
 | ROOT-46 | Real Quadratic Units | Explain norm-`1` unit action as solution-ladder generation in `Z[sqrt(D)]`. | draft-started |
 | ROOT-47 | Negative Pell Obstructions | Add examples where `x^2 - D y^2 = -1` has no seed solution. | draft-started |
 | ROOT-48 | Negative Pell Period Parity | Record the continued-fraction parity scaffold for negative Pell solvability. | draft-started |
+| ROOT-49 | Negative Pell D Table | Verify period parity and seed status for nonsquare `D = 2..30`. | draft-started |
 
 Dependency order:
 
@@ -146,6 +147,7 @@ Dependency order:
     confused with branch existence.
 48. ROOT-48 records the period-parity switch for negative Pell and gates the
     full convergent-norm proof for publication.
+49. ROOT-49 turns the period-parity scaffold into a checked small-`D` table.
 
 ## Module 2 - Algebraic Worlds
 
@@ -168,6 +170,7 @@ Active papers:
 - ROOT-46: real quadratic units and solution-ladder generation.
 - ROOT-47: negative Pell obstruction examples and parity-theorem source gate.
 - ROOT-48: continued-fraction period parity as the negative Pell branch switch.
+- ROOT-49: verified small-`D` table for negative Pell period parity.
 
 Future papers:
 
@@ -219,8 +222,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-48 should lead into a broader verified `D` table or the
-   convergent norm identity proof appendix;
+1. decide whether ROOT-49 should lead into a reproducible computation script or
+   the convergent norm identity proof appendix;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
