@@ -59,6 +59,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-52-period-endpoint-sign/plan.md` | One-period endpoint sign scaffold for square-root continued fractions. | active |
 | `research/algebraic-worlds/publications/root-53-even-period-nonexistence/plan.md` | Even-period nonexistence direction for negative Pell. | active |
 | `research/algebraic-worlds/publications/root-54-complete-quotient-proof-route/plan.md` | Complete-quotient proof-route map for negative Pell period parity. | active |
+| `research/algebraic-worlds/publications/root-55-negative-pell-source-notes/plan.md` | External source custody for negative Pell period parity. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -79,6 +80,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | Vector | Description | Status |
 |---|---|---|
 | `docs/research/foundation-source-map.md` | Starting source map and source-custody rule. | active |
+| `docs/research/negative-pell-theorem-source-notes.md` | Source notes for negative Pell parity theorem, complete quotients, and indexing conventions. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

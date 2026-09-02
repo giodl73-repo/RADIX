@@ -100,6 +100,7 @@ review roles, source map, and first question set.
 | 67 | Period endpoint sign | Record the one-period endpoint norm sign `(-1)^L` for square-root continued fractions. |
 | 68 | Even period nonexistence | Record the negative Pell even-period nonexistence direction as proof-gated scaffold. |
 | 69 | Complete-quotient proof route | Map the lemma chain for proving the negative Pell period-parity theorem. |
+| 70 | Negative Pell source notes | Add external source custody for the negative Pell parity theorem and indexing gates. |
 
 ## Later Waves
 

@@ -61,6 +61,7 @@ extension papers.
 | ROOT-52 | Period Endpoint Sign | Record the one-period endpoint norm sign `(-1)^L` for square-root continued fractions. | draft-started |
 | ROOT-53 | Even Period Nonexistence | Record the negative Pell even-period nonexistence direction as proof-gated scaffold. | draft-started |
 | ROOT-54 | Complete-Quotient Proof Route | Map the lemma chain for proving the negative Pell period-parity theorem. | draft-started |
+| ROOT-55 | Negative Pell Source Notes | Add external source custody for the negative Pell parity theorem and indexing gates. | draft-started |
 
 Dependency order:
 
@@ -162,6 +163,8 @@ Dependency order:
     endpoint norm `1` from a global proof that the negative branch is empty.
 54. ROOT-54 maps the complete-quotient lemma chain needed to promote the
     negative Pell period-parity theorem from scaffold to proof.
+55. ROOT-55 converts negative Pell proof debt into a source-custody map, with
+    indexing translation notes for period conventions.
 
 ## Module 2 - Algebraic Worlds
 
@@ -190,6 +193,8 @@ Active papers:
 - ROOT-52: one-period endpoint sign scaffold.
 - ROOT-53: even-period nonexistence direction for negative Pell.
 - ROOT-54: complete-quotient proof-route map for negative Pell parity.
+- ROOT-55: external source custody for negative Pell parity and indexing
+  conventions.
 
 Future papers:
 
@@ -241,8 +246,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-54 should lead into external source notes for the
-   negative Pell theorem or an expanded generated table artifact;
+1. decide whether ROOT-55 should lead into a source-backed proof appendix or an
+   expanded generated table artifact;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

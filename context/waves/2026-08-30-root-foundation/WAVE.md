@@ -85,6 +85,7 @@ That separation lets the repo study wonder without losing rigor.
 | 67 | Period endpoint sign | complete | Add ROOT-52 endpoint-sign scaffold, figure, sources, findings, and role review. |
 | 68 | Even period nonexistence | complete | Add ROOT-53 nonexistence-direction scaffold, figure, sources, findings, and role review. |
 | 69 | Complete-quotient proof route | complete | Add ROOT-54 proof-route scaffold, figure, sources, findings, and role review. |
+| 70 | Negative Pell source notes | complete | Add ROOT-55 source-custody packet for negative Pell parity and indexing gates. |
 
 ## Success criteria
 
