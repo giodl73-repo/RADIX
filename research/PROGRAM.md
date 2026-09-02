@@ -49,6 +49,7 @@ extension papers.
 | ROOT-40 | Comparative Continued Fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. | draft-started |
 | ROOT-41 | Continued Fraction Derivations | Derive the `sqrt(3)` and `sqrt(5)` continued fractions from exact remainder cycles. | draft-started |
 | ROOT-42 | Periodic Continued Fraction Scaffold | State the quadratic-irrational periodicity theorem target and proof obligations. | draft-started |
+| ROOT-43 | Square-Root Periodicity Proof | Draft the finite-state complete-quotient proof for nonsquare integer square roots. | draft-started |
 
 Dependency order:
 
@@ -127,6 +128,9 @@ Dependency order:
     remainder cycles, strengthening ROOT-40's comparison rows.
 42. ROOT-42 scaffolds the theorem that real irrational numbers have eventually
     periodic continued fractions iff they are quadratic irrationalities.
+43. ROOT-43 drafts the forward proof that nonsquare integer square roots have
+    eventually periodic continued fractions through finite complete-quotient
+    states.
 
 ## Module 2 - Algebraic Worlds
 
@@ -143,6 +147,7 @@ Active papers:
   `sqrt(5)`.
 - ROOT-41: direct continued-fraction derivations for `sqrt(3)` and `sqrt(5)`.
 - ROOT-42: periodic continued-fraction theorem scaffold and source gate.
+- ROOT-43: square-root periodicity forward proof through finite states.
 
 Future papers:
 
@@ -194,7 +199,7 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-42 should lead into a forward-direction proof appendix
+1. decide whether ROOT-43 should lead into a reverse-direction theorem scaffold
    or a Pell/norm comparison table;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;

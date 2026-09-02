@@ -88,6 +88,7 @@ review roles, source map, and first question set.
 | 55 | Comparative continued fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. |
 | 56 | Continued fraction derivations | Derive `sqrt(3)` and `sqrt(5)` patterns from exact remainder cycles. |
 | 57 | Periodic continued fraction scaffold | State the quadratic-irrational periodicity theorem target and proof gates. |
+| 58 | Square-root periodicity proof | Draft finite-state complete-quotient proof for nonsquare integer square roots. |
 
 ## Later Waves
 

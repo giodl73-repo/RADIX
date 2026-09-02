@@ -47,6 +47,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-40-comparative-continued-fractions/plan.md` | Comparative continued fractions for `sqrt(2)`, `sqrt(3)`, and `sqrt(5)`. | active |
 | `research/algebraic-worlds/publications/root-41-continued-fraction-derivations/plan.md` | Direct continued-fraction derivations for `sqrt(3)` and `sqrt(5)`. | active |
 | `research/algebraic-worlds/publications/root-42-periodic-continued-fraction-scaffold/plan.md` | Theorem scaffold for quadratic irrationality and eventual periodicity. | active |
+| `research/algebraic-worlds/publications/root-43-square-root-periodicity-proof/plan.md` | Forward proof draft for square-root continued-fraction periodicity. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

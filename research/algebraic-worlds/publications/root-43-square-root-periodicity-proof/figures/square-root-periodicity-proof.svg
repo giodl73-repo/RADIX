@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Square-root periodicity</title>
+  <desc id="desc">A diagram showing sqrt D complete quotient states moving through finite states until a state repeats.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">square-root periodicity</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">Forward proof scaffold for nonsquare integer square roots</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="70" y="150" width="232" height="116" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="98" y="188" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#173e42">sqrt(D)</text>
+  <text x="98" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">D nonsquare integer</text>
+  <text x="98" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">continued fraction runs</text>
+
+  <line x1="302" y1="208" x2="376" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="376" y="150" width="330" height="116" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="404" y="188" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3e3518">complete quotient</text>
+  <text x="404" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">(sqrt(D) + P) / Q</text>
+  <text x="404" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">integer state pair</text>
+
+  <line x1="706" y1="208" x2="780" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="780" y="150" width="230" height="116" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="808" y="188" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203f61">finite states</text>
+  <text x="808" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">bounded P and Q</text>
+  <text x="808" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">fixed D</text>
+
+  <rect x="240" y="358" width="272" height="104" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="268" y="398" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#4b2b51">state repeats</text>
+  <text x="268" y="432" font-family="Arial, sans-serif" font-size="16" fill="#263238">same future quotients</text>
+
+  <rect x="612" y="358" width="278" height="104" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="640" y="398" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#5e2323">periodic tail</text>
+  <text x="640" y="432" font-family="Arial, sans-serif" font-size="16" fill="#263238">forward direction only</text>
+
+  <line x1="895" y1="266" x2="376" y2="358" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="512" y1="410" x2="612" y2="410" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
