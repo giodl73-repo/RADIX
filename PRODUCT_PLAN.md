@@ -91,6 +91,7 @@ review roles, source map, and first question set.
 | 58 | Square-root periodicity proof | Draft finite-state complete-quotient proof for nonsquare integer square roots. |
 | 59 | Pell norm comparison | Compare `D = 2`, `D = 3`, and `D = 5` through norm rows. |
 | 60 | Generalized Pell scaffold | Separate `N = 1`, `N = -1`, and general `x^2 - D y^2 = N` branches. |
+| 61 | Real quadratic units | Explain norm-`1` unit action as Pell-style solution-ladder generation. |
 
 ## Later Waves
 

@@ -52,6 +52,7 @@ extension papers.
 | ROOT-43 | Square-Root Periodicity Proof | Draft the finite-state complete-quotient proof for nonsquare integer square roots. | draft-started |
 | ROOT-44 | Pell Norm Comparison | Compare `D = 2`, `D = 3`, and `D = 5` through `x^2 - D y^2` norm rows. | draft-started |
 | ROOT-45 | Generalized Pell Scaffold | Separate classical Pell, negative Pell, and generalized `x^2 - D y^2 = N` equations. | draft-started |
+| ROOT-46 | Real Quadratic Units | Explain norm-`1` unit action as solution-ladder generation in `Z[sqrt(D)]`. | draft-started |
 
 Dependency order:
 
@@ -137,6 +138,8 @@ Dependency order:
     convergents for `D = 2`, `D = 3`, and `D = 5`.
 45. ROOT-45 classifies Pell-style norm equations into `N = 1`, `N = -1`, and
     general `N` branches so later solution theory can stay precise.
+46. ROOT-46 explains how norm-`1` units preserve Pell-style branches and
+    generate solution ladders inside visible `Z[sqrt(D)]` examples.
 
 ## Module 2 - Algebraic Worlds
 
@@ -156,6 +159,7 @@ Active papers:
 - ROOT-43: square-root periodicity forward proof through finite states.
 - ROOT-44: Pell/norm comparison for `D = 2`, `D = 3`, and `D = 5`.
 - ROOT-45: generalized Pell taxonomy and source-gated solution theory.
+- ROOT-46: real quadratic units and solution-ladder generation.
 
 Future papers:
 
@@ -207,8 +211,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-45 should lead into real-quadratic unit generation or
-   negative Pell failure examples;
+1. decide whether ROOT-46 should lead into negative Pell failure examples or a
+   broader unit table;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
