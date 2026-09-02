@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">convergent norm identity</title>
+  <desc id="desc">A diagram showing convergent norm, p n over q n, recurrence, determinant, p n squared minus D q n squared, and Pell candidate labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">convergent norm</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">continued fractions feed Pell norm candidates</text>
+
+  <rect x="72" y="154" width="210" height="128" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="116" y="202" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#27434d">p_n / q_n</text>
+  <text x="108" y="238" font-family="Arial, sans-serif" font-size="16" fill="#263238">convergent pair</text>
+
+  <path d="M292 218 L404 218" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M404 218 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="420" y="154" width="244" height="128" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="474" y="202" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">recurrence</text>
+  <text x="456" y="238" font-family="Arial, sans-serif" font-size="16" fill="#263238">p_n, q_n from a_n</text>
+
+  <path d="M674 218 L786 218" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M786 218 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="802" y="154" width="224" height="128" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="846" y="202" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#4f4117">determinant</text>
+  <text x="838" y="238" font-family="Arial, sans-serif" font-size="16" fill="#263238">adjacent pairs differ by 1</text>
+
+  <rect x="222" y="386" width="286" height="126" rx="6" fill="#e8e5f0" stroke="#6f6297" stroke-width="2"/>
+  <text x="260" y="432" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#40376e">p_n^2 - D q_n^2</text>
+  <text x="260" y="468" font-family="Arial, sans-serif" font-size="16" fill="#263238">quadratic-field norm</text>
+
+  <path d="M542 288 C502 334 450 366 410 386" fill="none" stroke="#6f6297" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <rect x="602" y="386" width="276" height="126" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="662" y="432" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1f4a35">Pell candidate</text>
+  <text x="638" y="468" font-family="Arial, sans-serif" font-size="16" fill="#263238">test for N = 1 or N = -1</text>
+
+  <path d="M508 449 L586 449" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M586 449 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: recurrence-to-norm bridge, not full period-parity proof</text>
+</svg>

@@ -96,6 +96,7 @@ review roles, source map, and first question set.
 | 63 | Negative Pell period parity | Record the continued-fraction parity scaffold deciding the `N = -1` branch. |
 | 64 | Negative Pell D table | Verify period parity and seed status for nonsquare `D = 2..30`. |
 | 65 | Negative Pell table script | Add a reproducible checker for the ROOT-49 `D = 2..30` table. |
+| 66 | Convergent norm identity | Scaffold the proof bridge from convergent recurrence to Pell norm candidates. |
 
 ## Later Waves
 
