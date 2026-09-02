@@ -49,6 +49,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-42-periodic-continued-fraction-scaffold/plan.md` | Theorem scaffold for quadratic irrationality and eventual periodicity. | active |
 | `research/algebraic-worlds/publications/root-43-square-root-periodicity-proof/plan.md` | Forward proof draft for square-root continued-fraction periodicity. | active |
 | `research/algebraic-worlds/publications/root-44-pell-norm-comparison/plan.md` | Pell/norm comparison for `D = 2`, `D = 3`, and `D = 5`. | active |
+| `research/algebraic-worlds/publications/root-45-generalized-pell-scaffold/plan.md` | Generalized Pell taxonomy for `x^2 - D y^2 = N`. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

@@ -90,6 +90,7 @@ review roles, source map, and first question set.
 | 57 | Periodic continued fraction scaffold | State the quadratic-irrational periodicity theorem target and proof gates. |
 | 58 | Square-root periodicity proof | Draft finite-state complete-quotient proof for nonsquare integer square roots. |
 | 59 | Pell norm comparison | Compare `D = 2`, `D = 3`, and `D = 5` through norm rows. |
+| 60 | Generalized Pell scaffold | Separate `N = 1`, `N = -1`, and general `x^2 - D y^2 = N` branches. |
 
 ## Later Waves
 

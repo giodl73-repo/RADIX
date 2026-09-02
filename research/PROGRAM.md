@@ -51,6 +51,7 @@ extension papers.
 | ROOT-42 | Periodic Continued Fraction Scaffold | State the quadratic-irrational periodicity theorem target and proof obligations. | draft-started |
 | ROOT-43 | Square-Root Periodicity Proof | Draft the finite-state complete-quotient proof for nonsquare integer square roots. | draft-started |
 | ROOT-44 | Pell Norm Comparison | Compare `D = 2`, `D = 3`, and `D = 5` through `x^2 - D y^2` norm rows. | draft-started |
+| ROOT-45 | Generalized Pell Scaffold | Separate classical Pell, negative Pell, and generalized `x^2 - D y^2 = N` equations. | draft-started |
 
 Dependency order:
 
@@ -134,6 +135,8 @@ Dependency order:
     states.
 44. ROOT-44 compares the norm values attached to continued-fraction
     convergents for `D = 2`, `D = 3`, and `D = 5`.
+45. ROOT-45 classifies Pell-style norm equations into `N = 1`, `N = -1`, and
+    general `N` branches so later solution theory can stay precise.
 
 ## Module 2 - Algebraic Worlds
 
@@ -152,6 +155,7 @@ Active papers:
 - ROOT-42: periodic continued-fraction theorem scaffold and source gate.
 - ROOT-43: square-root periodicity forward proof through finite states.
 - ROOT-44: Pell/norm comparison for `D = 2`, `D = 3`, and `D = 5`.
+- ROOT-45: generalized Pell taxonomy and source-gated solution theory.
 
 Future papers:
 
@@ -203,8 +207,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-44 should lead into a generalized Pell scaffold or the
-   reverse continued-fraction theorem direction;
+1. decide whether ROOT-45 should lead into real-quadratic unit generation or
+   negative Pell failure examples;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
