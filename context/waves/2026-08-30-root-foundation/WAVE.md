@@ -70,6 +70,7 @@ That separation lets the repo study wonder without losing rigor.
 | 52 | Quadratic fields | complete | Add ROOT-37 quadratic-field structure, figure, sources, findings, and role review. |
 | 53 | Continued fractions for sqrt(2) | complete | Add ROOT-38 repeating continued-fraction packet, figure, sources, findings, and role review. |
 | 54 | Pell equation for sqrt(2) | complete | Add ROOT-39 norm-equation packet, figure, sources, findings, and role review. |
+| 55 | Comparative continued fractions | complete | Add ROOT-40 comparison packet for `sqrt(2)`, `sqrt(3)`, and `sqrt(5)`. |
 
 ## Success criteria
 

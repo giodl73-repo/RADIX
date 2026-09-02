@@ -46,6 +46,7 @@ extension papers.
 | ROOT-37 | Quadratic Fields | Define `Q(sqrt(d))`, conjugation, and norm as the algebraic home of square roots. | draft-started |
 | ROOT-38 | Continued Fractions for sqrt(2) | Derive `[1; 2, 2, 2, ...]` and its convergents as structured rational approximation. | draft-started |
 | ROOT-39 | Pell Equation for sqrt(2) | Connect `sqrt(2)` convergents to the norm equation `x^2 - 2y^2 = +/-1`. | draft-started |
+| ROOT-40 | Comparative Continued Fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. | draft-started |
 
 Dependency order:
 
@@ -118,6 +119,8 @@ Dependency order:
     fraction of `sqrt(2)` and its Pell-linked convergents.
 39. ROOT-39 turns the `sqrt(2)` convergents into norm-equation solutions inside
     `Q(sqrt(2))`.
+40. ROOT-40 compares continued-fraction patterns for `sqrt(2)`, `sqrt(3)`,
+    and `sqrt(5)` while keeping the periodicity theorem source-gated.
 
 ## Module 2 - Algebraic Worlds
 
@@ -130,6 +133,8 @@ Active papers:
 - ROOT-38: continued fractions for `sqrt(2)` as structured rational
   approximation.
 - ROOT-39: Pell equation for `sqrt(2)` as a norm-equation bridge.
+- ROOT-40: comparative continued fractions for `sqrt(2)`, `sqrt(3)`, and
+  `sqrt(5)`.
 
 Future papers:
 
@@ -181,8 +186,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-39 should lead into comparative continued fractions for
-   `sqrt(3)`, `sqrt(5)`, and other roots or general real-quadratic units;
+1. decide whether ROOT-40 should lead into direct derivations for `sqrt(3)` and
+   `sqrt(5)` or a general periodicity theorem scaffold;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

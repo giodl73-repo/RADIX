@@ -44,6 +44,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-37-quadratic-fields/plan.md` | Quadratic fields, conjugation, and norm as the algebraic home of square roots. | active |
 | `research/algebraic-worlds/publications/root-38-continued-fractions-sqrt2/plan.md` | `sqrt(2)` continued fraction and Pell-linked convergents. | active |
 | `research/algebraic-worlds/publications/root-39-pell-equation-sqrt2/plan.md` | `sqrt(2)` convergents as Pell norm-equation solutions. | active |
+| `research/algebraic-worlds/publications/root-40-comparative-continued-fractions/plan.md` | Comparative continued fractions for `sqrt(2)`, `sqrt(3)`, and `sqrt(5)`. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

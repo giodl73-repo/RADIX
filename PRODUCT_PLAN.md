@@ -85,6 +85,7 @@ review roles, source map, and first question set.
 | 52 | Quadratic fields | Define `Q(sqrt(d))`, conjugation, and norm. |
 | 53 | Continued fractions for sqrt(2) | Derive the repeating continued fraction and convergent ladder. |
 | 54 | Pell equation for sqrt(2) | Connect convergents to `x^2 - 2y^2 = +/-1` as norm equations. |
+| 55 | Comparative continued fractions | Compare `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` by period and convergents. |
 
 ## Later Waves
 
