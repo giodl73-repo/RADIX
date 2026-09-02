@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">complete quotient proof route</title>
+  <desc id="desc">A diagram showing complete quotient, finite states, period symmetry, endpoint sign, reverse direction, and proof route labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">proof route</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">negative Pell period-parity theorem dependency map</text>
+
+  <rect x="62" y="162" width="180" height="116" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="88" y="207" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#27434d">complete quotient</text>
+  <text x="96" y="242" font-family="Arial, sans-serif" font-size="15" fill="#263238">state recurrence</text>
+
+  <path d="M252 220 L356 220" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M356 220 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="372" y="162" width="170" height="116" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="414" y="207" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f4a35">finite states</text>
+  <text x="414" y="242" font-family="Arial, sans-serif" font-size="15" fill="#263238">period return</text>
+
+  <path d="M552 220 L656 220" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M656 220 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="672" y="162" width="178" height="116" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="696" y="207" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#4f4117">period symmetry</text>
+  <text x="710" y="242" font-family="Arial, sans-serif" font-size="15" fill="#263238">source debt</text>
+
+  <path d="M860 220 L964 220" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M964 220 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="980" y="162" width="88" height="116" rx="6" fill="#e8e5f0" stroke="#6f6297" stroke-width="2"/>
+  <text x="1000" y="207" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#40376e">endpoint sign</text>
+  <text x="1000" y="242" font-family="Arial, sans-serif" font-size="14" fill="#263238">(-1)^L</text>
+
+  <rect x="248" y="402" width="250" height="102" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="298" y="445" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1f4a35">odd seed direction</text>
+  <text x="290" y="478" font-family="Arial, sans-serif" font-size="15" fill="#263238">constructive half</text>
+
+  <rect x="602" y="402" width="250" height="102" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="646" y="445" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#672d27">reverse direction</text>
+  <text x="658" y="478" font-family="Arial, sans-serif" font-size="15" fill="#263238">proof gate</text>
+
+  <path d="M1024 290 C916 352 766 378 727 402" fill="none" stroke="#9b584e" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M1024 290 C794 365 480 376 373 402" fill="none" stroke="#4d7962" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: dependency map only, proof completeness remains gated</text>
+</svg>

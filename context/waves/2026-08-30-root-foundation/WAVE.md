@@ -84,6 +84,7 @@ That separation lets the repo study wonder without losing rigor.
 | 66 | Convergent norm identity | complete | Add ROOT-51 recurrence-to-norm scaffold, figure, sources, findings, and role review. |
 | 67 | Period endpoint sign | complete | Add ROOT-52 endpoint-sign scaffold, figure, sources, findings, and role review. |
 | 68 | Even period nonexistence | complete | Add ROOT-53 nonexistence-direction scaffold, figure, sources, findings, and role review. |
+| 69 | Complete-quotient proof route | complete | Add ROOT-54 proof-route scaffold, figure, sources, findings, and role review. |
 
 ## Success criteria
 
