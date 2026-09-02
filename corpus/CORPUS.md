@@ -57,6 +57,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-50-negative-pell-table-script/plan.md` | Reproducible checker for the negative Pell `D = 2..30` table. | active |
 | `research/algebraic-worlds/publications/root-51-convergent-norm-identity/plan.md` | Convergent recurrence and Pell norm identity scaffold. | active |
 | `research/algebraic-worlds/publications/root-52-period-endpoint-sign/plan.md` | One-period endpoint sign scaffold for square-root continued fractions. | active |
+| `research/algebraic-worlds/publications/root-53-even-period-nonexistence/plan.md` | Even-period nonexistence direction for negative Pell. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations

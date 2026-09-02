@@ -59,6 +59,7 @@ extension papers.
 | ROOT-50 | Negative Pell Table Script | Add a reproducible checker for the ROOT-49 `D = 2..30` table. | draft-started |
 | ROOT-51 | Convergent Norm Identity | Scaffold the proof bridge from convergent recurrence to Pell norm candidates. | draft-started |
 | ROOT-52 | Period Endpoint Sign | Record the one-period endpoint norm sign `(-1)^L` for square-root continued fractions. | draft-started |
+| ROOT-53 | Even Period Nonexistence | Record the negative Pell even-period nonexistence direction as proof-gated scaffold. | draft-started |
 
 Dependency order:
 
@@ -156,6 +157,8 @@ Dependency order:
     candidates through recurrence and determinant identities.
 52. ROOT-52 records the one-period endpoint sign `(-1)^L`, giving the
     seed-producing half of the negative Pell parity mechanism.
+53. ROOT-53 records the even-period nonexistence direction and separates
+    endpoint norm `1` from a global proof that the negative branch is empty.
 
 ## Module 2 - Algebraic Worlds
 
@@ -182,6 +185,7 @@ Active papers:
 - ROOT-50: reproducible negative Pell table checker.
 - ROOT-51: convergent recurrence and Pell norm identity scaffold.
 - ROOT-52: one-period endpoint sign scaffold.
+- ROOT-53: even-period nonexistence direction for negative Pell.
 
 Future papers:
 
@@ -233,8 +237,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-52 should lead into the even-period nonexistence
-   direction or an expanded generated table artifact;
+1. decide whether ROOT-53 should lead into the complete-quotient proof route or
+   an expanded generated table artifact;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
