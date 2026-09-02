@@ -81,6 +81,7 @@ review roles, source map, and first question set.
 | 48 | Wilson theorem proof | Prove Wilson by inverse-pairing nonzero residues modulo a prime. |
 | 49 | Prime atlas theorem status | Audit proof, source, and sample readiness after Wilson proof. |
 | 50 | Constructible root boundary | Open constructible numbers through square-root extension towers. |
+| 51 | Cube duplication boundary | Add `cuberoot(2)` as a first constructibility impossibility case. |
 
 ## Later Waves
 

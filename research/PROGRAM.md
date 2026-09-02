@@ -42,6 +42,7 @@ extension papers.
 | ROOT-33 | Wilson Theorem Proof | Prove Wilson's theorem by inverse-pairing nonzero residues modulo a prime. | draft-started |
 | ROOT-34 | Prime Atlas Theorem Status | Audit which prime-root claims are examples, internal draft proofs, or publication debt. | draft-started |
 | ROOT-35 | Constructible Root Boundary | Open constructible numbers through field operations and square-root extension towers. | draft-started |
+| ROOT-36 | Cube Duplication Boundary | Use `cuberoot(2)` to show a simple exact root outside straightedge-compass constructibility. | draft-started |
 
 Dependency order:
 
@@ -106,6 +107,8 @@ Dependency order:
     Wilson dependency.
 35. ROOT-35 opens Module 2 by showing square roots as the native extension step
     in straightedge-compass constructible geometry.
+36. ROOT-36 adds cube duplication as the first negative constructibility case:
+    `cuberoot(2)` has degree `3`, not quadratic-tower degree.
 
 ## Module 2 - Algebraic Worlds
 
@@ -113,6 +116,7 @@ Active papers:
 
 - ROOT-35: constructible numbers and straightedge-compass square-root
   extensions.
+- ROOT-36: cube duplication and the `cuberoot(2)` constructibility boundary.
 
 Future papers:
 
@@ -166,10 +170,12 @@ Prepare the next algebraic-world decision slice:
 
 1. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
-2. decide whether ROOT-22 through ROOT-34 become a buyer-facing sample packet;
-3. decide whether ROOT-28 through ROOT-33 need publication-grade proof
+2. decide whether ROOT-36 should lead into angle trisection or quadratic
+   fields;
+3. decide whether ROOT-22 through ROOT-34 become a buyer-facing sample packet;
+4. decide whether ROOT-28 through ROOT-33 need publication-grade proof
    expansion or external citation notes;
-4. choose whether the next algebraic depth move is cube duplication,
-   continued fractions, or quadratic fields;
-5. preserve the separation between theorem, construction, representation, and
+5. choose whether the next algebraic depth move is continued fractions,
+   quadratic fields, or complex roots;
+6. preserve the separation between theorem, construction, representation, and
    interpretation.

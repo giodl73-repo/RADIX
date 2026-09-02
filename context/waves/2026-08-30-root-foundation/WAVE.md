@@ -66,6 +66,7 @@ That separation lets the repo study wonder without losing rigor.
 | 48 | Wilson theorem proof | complete | Add ROOT-33 inverse-pairing proof, figure, sources, findings, and role review. |
 | 49 | Prime atlas theorem status | complete | Add ROOT-34 theorem-status audit, figure, sources, findings, and role review. |
 | 50 | Constructible root boundary | complete | Add ROOT-35 constructible-number boundary, figure, sources, findings, and role review. |
+| 51 | Cube duplication boundary | complete | Add ROOT-36 `cuberoot(2)` impossibility boundary, figure, sources, findings, and role review. |
 
 ## Success criteria
 
