@@ -86,6 +86,7 @@ That separation lets the repo study wonder without losing rigor.
 | 68 | Even period nonexistence | complete | Add ROOT-53 nonexistence-direction scaffold, figure, sources, findings, and role review. |
 | 69 | Complete-quotient proof route | complete | Add ROOT-54 proof-route scaffold, figure, sources, findings, and role review. |
 | 70 | Negative Pell source notes | complete | Add ROOT-55 source-custody packet for negative Pell parity and indexing gates. |
+| 71 | Negative Pell proof ledger | complete | Add ROOT-56 proof-ledger packet separating endpoint derivation from reverse theorem debt. |
 
 ## Success criteria
 

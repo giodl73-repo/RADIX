@@ -101,6 +101,7 @@ review roles, source map, and first question set.
 | 68 | Even period nonexistence | Record the negative Pell even-period nonexistence direction as proof-gated scaffold. |
 | 69 | Complete-quotient proof route | Map the lemma chain for proving the negative Pell period-parity theorem. |
 | 70 | Negative Pell source notes | Add external source custody for the negative Pell parity theorem and indexing gates. |
+| 71 | Negative Pell proof ledger | Separate endpoint derivation from the reverse-direction theorem gate. |
 
 ## Later Waves
 

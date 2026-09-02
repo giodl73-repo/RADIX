@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc">
+  <title id="title">Negative Pell Proof Ledger</title>
+  <desc id="desc">A proof ledger showing the endpoint-sign route and reverse theorem gate for negative Pell period parity.</desc>
+  <rect width="1120" height="700" fill="#f5f1e6"/>
+  <rect x="70" y="58" width="980" height="584" rx="8" fill="#ffffff" stroke="#263238" stroke-width="3"/>
+  <text x="560" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1e2b2e">proof ledger</text>
+  <text x="560" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">negative Pell parity splits into local endpoint and reverse theorem routes</text>
+
+  <g font-family="Arial, sans-serif" font-size="20" fill="#263238">
+    <rect x="120" y="218" width="250" height="76" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="245" y="264" text-anchor="middle">complete quotient identity</text>
+
+    <rect x="435" y="218" width="250" height="76" rx="8" fill="#d7e7f7" stroke="#416f9f" stroke-width="2"/>
+    <text x="560" y="264" text-anchor="middle">Q_L = 1</text>
+
+    <rect x="750" y="218" width="250" height="76" rx="8" fill="#f8e3b5" stroke="#a06b20" stroke-width="2"/>
+    <text x="875" y="264" text-anchor="middle">endpoint sign</text>
+
+    <rect x="435" y="360" width="250" height="76" rx="8" fill="#ead8ef" stroke="#79528b" stroke-width="2"/>
+    <text x="560" y="406" text-anchor="middle">odd period seed</text>
+
+    <rect x="120" y="510" width="250" height="76" rx="8" fill="#f2dad7" stroke="#9d574d" stroke-width="2"/>
+    <text x="245" y="556" text-anchor="middle">negative Pell solution</text>
+
+    <rect x="435" y="510" width="250" height="76" rx="8" fill="#fff8da" stroke="#806f25" stroke-width="2"/>
+    <text x="560" y="556" text-anchor="middle">reverse gate</text>
+
+    <rect x="750" y="510" width="250" height="76" rx="8" fill="#e7edf0" stroke="#59676a" stroke-width="2"/>
+    <text x="875" y="556" text-anchor="middle">Stark target</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <g stroke="#263238" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M370 256 L435 256"/>
+    <path d="M685 256 L750 256"/>
+    <path d="M875 294 C875 344 690 358 620 376"/>
+    <path d="M370 548 L435 548"/>
+    <path d="M685 548 L750 548"/>
+  </g>
+
+  <text x="560" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#536164">A_(L-1)^2 - D B_(L-1)^2 = (-1)^L</text>
+  <text x="560" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#536164">local route is almost closed; reverse route stays source-gated</text>
+</svg>
