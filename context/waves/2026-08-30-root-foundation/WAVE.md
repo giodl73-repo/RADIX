@@ -82,6 +82,7 @@ That separation lets the repo study wonder without losing rigor.
 | 64 | Negative Pell D table | complete | Add ROOT-49 verified `D = 2..30` table, figure, sources, findings, and role review. |
 | 65 | Negative Pell table script | complete | Add ROOT-50 reproducible table checker, figure, sources, findings, and role review. |
 | 66 | Convergent norm identity | complete | Add ROOT-51 recurrence-to-norm scaffold, figure, sources, findings, and role review. |
+| 67 | Period endpoint sign | complete | Add ROOT-52 endpoint-sign scaffold, figure, sources, findings, and role review. |
 
 ## Success criteria
 

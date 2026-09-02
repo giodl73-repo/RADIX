@@ -97,6 +97,7 @@ review roles, source map, and first question set.
 | 64 | Negative Pell D table | Verify period parity and seed status for nonsquare `D = 2..30`. |
 | 65 | Negative Pell table script | Add a reproducible checker for the ROOT-49 `D = 2..30` table. |
 | 66 | Convergent norm identity | Scaffold the proof bridge from convergent recurrence to Pell norm candidates. |
+| 67 | Period endpoint sign | Record the one-period endpoint norm sign `(-1)^L` for square-root continued fractions. |
 
 ## Later Waves
 

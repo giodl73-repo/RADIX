@@ -58,6 +58,7 @@ extension papers.
 | ROOT-49 | Negative Pell D Table | Verify period parity and seed status for nonsquare `D = 2..30`. | draft-started |
 | ROOT-50 | Negative Pell Table Script | Add a reproducible checker for the ROOT-49 `D = 2..30` table. | draft-started |
 | ROOT-51 | Convergent Norm Identity | Scaffold the proof bridge from convergent recurrence to Pell norm candidates. | draft-started |
+| ROOT-52 | Period Endpoint Sign | Record the one-period endpoint norm sign `(-1)^L` for square-root continued fractions. | draft-started |
 
 Dependency order:
 
@@ -153,6 +154,8 @@ Dependency order:
 50. ROOT-50 adds a reproducible computation script for the ROOT-49 table.
 51. ROOT-51 connects continued-fraction convergents to quadratic-field norm
     candidates through recurrence and determinant identities.
+52. ROOT-52 records the one-period endpoint sign `(-1)^L`, giving the
+    seed-producing half of the negative Pell parity mechanism.
 
 ## Module 2 - Algebraic Worlds
 
@@ -178,6 +181,7 @@ Active papers:
 - ROOT-49: verified small-`D` table for negative Pell period parity.
 - ROOT-50: reproducible negative Pell table checker.
 - ROOT-51: convergent recurrence and Pell norm identity scaffold.
+- ROOT-52: one-period endpoint sign scaffold.
 
 Future papers:
 
@@ -229,8 +233,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-51 should lead into the period-endpoint sign formula or
-   an expanded generated table artifact;
+1. decide whether ROOT-52 should lead into the even-period nonexistence
+   direction or an expanded generated table artifact;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
