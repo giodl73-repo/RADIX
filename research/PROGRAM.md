@@ -63,6 +63,7 @@ extension papers.
 | ROOT-54 | Complete-Quotient Proof Route | Map the lemma chain for proving the negative Pell period-parity theorem. | draft-started |
 | ROOT-55 | Negative Pell Source Notes | Add external source custody for the negative Pell parity theorem and indexing gates. | draft-started |
 | ROOT-56 | Negative Pell Proof Ledger | Separate the local endpoint derivation from the reverse-direction theorem gate. | draft-started |
+| ROOT-57 | Stark Source Audit | Audit the Stark Theorem 7.26 citation trail for the negative Pell reverse direction. | draft-started |
 
 Dependency order:
 
@@ -169,6 +170,8 @@ Dependency order:
 56. ROOT-56 sharpens the negative Pell proof appendix by deriving the endpoint
     direction from the complete-quotient norm identity and isolating the
     reverse direction as the source gate.
+57. ROOT-57 audits Stark Theorem 7.26 as the reverse-direction source target
+    and keeps the theorem gated until direct text access is checked.
 
 ## Module 2 - Algebraic Worlds
 
@@ -201,6 +204,7 @@ Active papers:
   conventions.
 - ROOT-56: negative Pell proof ledger separating endpoint derivation from
   reverse-direction theorem debt.
+- ROOT-57: Stark source audit for the negative Pell reverse-direction gate.
 
 Future papers:
 
@@ -252,9 +256,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-56 should lead into a direct Stark/textbook source pass,
-   a least-unit reverse-direction proof, or an expanded generated table
-   artifact;
+1. decide whether ROOT-57 should lead into direct Stark acquisition, an
+   equivalent textbook source pass, or a least-unit reverse-direction proof;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

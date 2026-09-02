@@ -102,6 +102,7 @@ review roles, source map, and first question set.
 | 69 | Complete-quotient proof route | Map the lemma chain for proving the negative Pell period-parity theorem. |
 | 70 | Negative Pell source notes | Add external source custody for the negative Pell parity theorem and indexing gates. |
 | 71 | Negative Pell proof ledger | Separate endpoint derivation from the reverse-direction theorem gate. |
+| 72 | Stark source audit | Audit the Stark citation trail for the negative Pell reverse-direction theorem gate. |
 
 ## Later Waves
 
