@@ -68,6 +68,7 @@ That separation lets the repo study wonder without losing rigor.
 | 50 | Constructible root boundary | complete | Add ROOT-35 constructible-number boundary, figure, sources, findings, and role review. |
 | 51 | Cube duplication boundary | complete | Add ROOT-36 `cuberoot(2)` impossibility boundary, figure, sources, findings, and role review. |
 | 52 | Quadratic fields | complete | Add ROOT-37 quadratic-field structure, figure, sources, findings, and role review. |
+| 53 | Continued fractions for sqrt(2) | complete | Add ROOT-38 repeating continued-fraction packet, figure, sources, findings, and role review. |
 
 ## Success criteria
 

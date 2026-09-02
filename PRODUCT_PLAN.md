@@ -83,6 +83,7 @@ review roles, source map, and first question set.
 | 50 | Constructible root boundary | Open constructible numbers through square-root extension towers. |
 | 51 | Cube duplication boundary | Add `cuberoot(2)` as a first constructibility impossibility case. |
 | 52 | Quadratic fields | Define `Q(sqrt(d))`, conjugation, and norm. |
+| 53 | Continued fractions for sqrt(2) | Derive the repeating continued fraction and convergent ladder. |
 
 ## Later Waves
 
