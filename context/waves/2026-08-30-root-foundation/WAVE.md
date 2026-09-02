@@ -80,6 +80,7 @@ That separation lets the repo study wonder without losing rigor.
 | 62 | Negative Pell obstructions | complete | Add ROOT-47 obstruction scaffold, figure, sources, findings, and role review. |
 | 63 | Negative Pell period parity | complete | Add ROOT-48 period-parity scaffold, figure, sources, findings, and role review. |
 | 64 | Negative Pell D table | complete | Add ROOT-49 verified `D = 2..30` table, figure, sources, findings, and role review. |
+| 65 | Negative Pell table script | complete | Add ROOT-50 reproducible table checker, figure, sources, findings, and role review. |
 
 ## Success criteria
 

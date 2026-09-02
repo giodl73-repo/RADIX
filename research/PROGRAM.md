@@ -56,6 +56,7 @@ extension papers.
 | ROOT-47 | Negative Pell Obstructions | Add examples where `x^2 - D y^2 = -1` has no seed solution. | draft-started |
 | ROOT-48 | Negative Pell Period Parity | Record the continued-fraction parity scaffold for negative Pell solvability. | draft-started |
 | ROOT-49 | Negative Pell D Table | Verify period parity and seed status for nonsquare `D = 2..30`. | draft-started |
+| ROOT-50 | Negative Pell Table Script | Add a reproducible checker for the ROOT-49 `D = 2..30` table. | draft-started |
 
 Dependency order:
 
@@ -148,6 +149,7 @@ Dependency order:
 48. ROOT-48 records the period-parity switch for negative Pell and gates the
     full convergent-norm proof for publication.
 49. ROOT-49 turns the period-parity scaffold into a checked small-`D` table.
+50. ROOT-50 adds a reproducible computation script for the ROOT-49 table.
 
 ## Module 2 - Algebraic Worlds
 
@@ -171,6 +173,7 @@ Active papers:
 - ROOT-47: negative Pell obstruction examples and parity-theorem source gate.
 - ROOT-48: continued-fraction period parity as the negative Pell branch switch.
 - ROOT-49: verified small-`D` table for negative Pell period parity.
+- ROOT-50: reproducible negative Pell table checker.
 
 Future papers:
 
@@ -222,8 +225,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-49 should lead into a reproducible computation script or
-   the convergent norm identity proof appendix;
+1. decide whether ROOT-50 should lead into the convergent norm identity proof
+   appendix or an expanded generated table artifact;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

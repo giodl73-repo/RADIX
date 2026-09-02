@@ -54,6 +54,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-47-negative-pell-obstructions/plan.md` | Negative Pell obstruction examples and source-gated parity criterion. | active |
 | `research/algebraic-worlds/publications/root-48-negative-pell-period-parity/plan.md` | Continued-fraction period parity as the negative Pell branch switch. | active |
 | `research/algebraic-worlds/publications/root-49-negative-pell-d-table/plan.md` | Verified small-`D` table for negative Pell period parity. | active |
+| `research/algebraic-worlds/publications/root-50-negative-pell-table-script/plan.md` | Reproducible checker for the negative Pell `D = 2..30` table. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -82,6 +83,7 @@ Program documents about how ROOT is run.
 
 | Vector | Description | Status |
 |---|---|---|
+| `scripts/negative-pell-table.py` | Generates and checks the ROOT-49 negative Pell sample table. | active |
 | `research/METHODOLOGY.md` | ROOT paper workflow and claim-label discipline. | active |
 | `research/PROGRAM.md` | Research paper queue, dependencies, and gates. | active |
 
