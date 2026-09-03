@@ -106,6 +106,7 @@ review roles, source map, and first question set.
 | 73 | Least-unit reverse route | Map an internal least-unit route for proving negative Pell implies odd period. |
 | 74 | Convergent gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. |
 | 75 | Q-return gate | Reduce endpoint placement to the `Q_k = 1` return-divisibility lemma. |
+| 76 | Q-return divisibility | Prove the return-divisibility gate under the reduced-state invariant. |
 
 ## Later Waves
 

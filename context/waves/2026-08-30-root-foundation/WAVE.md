@@ -91,6 +91,7 @@ That separation lets the repo study wonder without losing rigor.
 | 73 | Least-unit reverse route | complete | Add ROOT-58 route for proving negative Pell solutions force odd period. |
 | 74 | Convergent gate | complete | Add ROOT-59 proof that negative Pell solutions are continued-fraction convergents. |
 | 75 | Q-return gate | complete | Add ROOT-60 reduction of endpoint placement to return divisibility. |
+| 76 | Q-return divisibility | complete | Add ROOT-61 conditional proof of Q-return divisibility under the reduced-state invariant. |
 
 ## Success criteria
 

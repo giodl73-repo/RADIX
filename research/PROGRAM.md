@@ -67,6 +67,7 @@ extension papers.
 | ROOT-58 | Least-Unit Reverse Route | Map an internal least-unit route for proving negative Pell implies odd period. | draft-started |
 | ROOT-59 | Convergent Gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. | draft-started |
 | ROOT-60 | Q-Return Gate | Reduce endpoint placement to the complete-quotient `Q_k = 1` return-divisibility lemma. | draft-started |
+| ROOT-61 | Q-Return Divisibility | Prove `Q_k = 1` implies period-return divisibility under the reduced-state invariant. | draft-started |
 
 Dependency order:
 
@@ -181,6 +182,8 @@ Dependency order:
     approximation identity with Legendre's theorem.
 60. ROOT-60 reduces endpoint placement to the complete-quotient lemma that
     `Q_k = 1` occurs only at period-return indices.
+61. ROOT-61 proves the Q-return divisibility gate under the reduced complete-
+    quotient invariant, leaving final source custody for that invariant open.
 
 ## Module 2 - Algebraic Worlds
 
@@ -217,6 +220,8 @@ Active papers:
 - ROOT-58: least-unit reverse route for negative Pell period parity.
 - ROOT-59: convergent-gate proof for negative Pell solutions.
 - ROOT-60: Q-return gate for negative Pell endpoint placement.
+- ROOT-61: Q-return divisibility proof under reduced complete-quotient
+  invariant.
 
 Future papers:
 
@@ -268,9 +273,9 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-60 should prove the `Q_k = 1` return-divisibility lemma,
-   add a preferred textbook citation for Legendre's theorem, or pause negative
-   Pell for a constructibility/transcendental branch;
+1. decide whether ROOT-61 should become a full negative Pell theorem assembly,
+   a complete-quotient source-custody pass, or a pause into a
+   constructibility/transcendental branch;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second
