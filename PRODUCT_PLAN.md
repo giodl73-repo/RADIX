@@ -110,6 +110,7 @@ review roles, source map, and first question set.
 | 77 | Negative Pell theorem assembly | Assemble the parity theorem structurally while keeping source custody pending. |
 | 78 | Algebraic worlds next decision | Select complete-quotient source custody as the next depth-first slice after ROOT-62. |
 | 79 | Complete-quotient source custody | Source-map the complete-quotient formulas, notation collisions, and publication gate for negative Pell. |
+| 80 | Complete-quotient theorem appendix | Write the negative Pell complete-quotient theorem route in ROOT notation. |
 
 ## Later Waves
 

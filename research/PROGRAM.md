@@ -70,7 +70,8 @@ extension papers.
 | ROOT-61 | Q-Return Divisibility | Prove `Q_k = 1` implies period-return divisibility under the reduced-state invariant. | draft-started |
 | ROOT-62 | Negative Pell Theorem Assembly | Assemble the negative Pell parity theorem structurally from the proof packets. | draft-started |
 | ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | draft-started |
-| ROOT-64 | Complete-Quotient Theorem Appendix | Write the complete-quotient norm identity, period return, and reverse-direction argument in ROOT notation. | queued |
+| ROOT-64 | Complete-Quotient Theorem Appendix | Write the complete-quotient norm identity, period return, and reverse-direction argument in ROOT notation. | draft-started |
+| ROOT-65 | Negative Pell Publication Rewrite | Rewrite the negative Pell theorem packet around the ROOT-notation appendix and final textbook-source check. | queued |
 
 Dependency order:
 
@@ -194,6 +195,8 @@ Dependency order:
     theorem rewrite claims publication readiness.
 64. ROOT-64 should turn ROOT-63 source custody into a theorem-support appendix
     in ROOT notation before ROOT-62 is promoted.
+65. ROOT-65 should decide whether the negative Pell theorem can be rewritten
+    for publication-facing use or must remain gated by a final textbook check.
 
 ## Module 2 - Algebraic Worlds
 
@@ -236,6 +239,7 @@ Active papers:
 - ROOT-63: queued complete-quotient source-custody pass for publication
   readiness.
 - ROOT-64: queued complete-quotient theorem appendix in ROOT notation.
+- ROOT-65: queued negative Pell publication rewrite and textbook-source check.
 
 Future papers:
 
@@ -285,12 +289,12 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Write the complete-quotient theorem appendix selected by
-`docs/research/complete-quotient-source-custody.md`:
+Prepare the negative Pell publication rewrite selected by
+`docs/research/complete-quotient-theorem-appendix.md`:
 
-1. define ROOT notation before importing any source formula;
-2. derive or cite `A_n^2 - D B_n^2 = (-1)^(n+1) Q_(n+1)`;
-3. derive or cite period return `Q_L = 1`;
-4. carry the reverse-direction argument in the same notation;
-5. decide whether ROOT-62 can be promoted from structural theorem assembly to
-   publication-ready theorem support.
+1. decide whether a final textbook source check is available now;
+2. rewrite the theorem statement with ROOT's `L` convention;
+3. cite ROOT-64 for the complete-quotient appendix;
+4. keep MathWorld index translation visible;
+5. either promote the theorem to publication-facing draft status or keep it
+   gated with a narrow source-debt statement.

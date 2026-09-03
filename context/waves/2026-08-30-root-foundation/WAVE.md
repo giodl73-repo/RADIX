@@ -95,6 +95,7 @@ That separation lets the repo study wonder without losing rigor.
 | 77 | Negative Pell theorem assembly | complete | Add ROOT-62 structural assembly of both directions with publication source custody pending. |
 | 78 | Algebraic worlds next decision | complete | Select complete-quotient source custody as the next depth-first slice after ROOT-62. |
 | 79 | Complete-quotient source custody | complete | Add ROOT-63 source ledger, notation map, and publication-gate decision for negative Pell. |
+| 80 | Complete-quotient theorem appendix | complete | Add ROOT-64 appendix with ROOT notation, norm identity, period-return route, and release caution. |
 
 ## Success criteria
 
