@@ -65,6 +65,7 @@ extension papers.
 | ROOT-56 | Negative Pell Proof Ledger | Separate the local endpoint derivation from the reverse-direction theorem gate. | draft-started |
 | ROOT-57 | Stark Source Audit | Audit the Stark Theorem 7.26 citation trail for the negative Pell reverse direction. | draft-started |
 | ROOT-58 | Least-Unit Reverse Route | Map an internal least-unit route for proving negative Pell implies odd period. | draft-started |
+| ROOT-59 | Convergent Gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. | draft-started |
 
 Dependency order:
 
@@ -175,6 +176,8 @@ Dependency order:
     and keeps the theorem gated until direct text access is checked.
 58. ROOT-58 opens the internal least-unit fallback route for the reverse
     direction, naming the convergent and endpoint-placement gates.
+59. ROOT-59 closes the convergent gate by combining the negative Pell
+    approximation identity with Legendre's theorem.
 
 ## Module 2 - Algebraic Worlds
 
@@ -209,6 +212,7 @@ Active papers:
   reverse-direction theorem debt.
 - ROOT-57: Stark source audit for the negative Pell reverse-direction gate.
 - ROOT-58: least-unit reverse route for negative Pell period parity.
+- ROOT-59: convergent-gate proof for negative Pell solutions.
 
 Future papers:
 
@@ -260,8 +264,9 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-58 should close the convergent gate, close the endpoint
-   gate, or pause negative Pell for a constructibility/transcendental branch;
+1. decide whether ROOT-59 should close the endpoint gate, add a preferred
+   textbook citation for Legendre's theorem, or pause negative Pell for a
+   constructibility/transcendental branch;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;
 3. decide whether ROOT-36 should lead into angle trisection as a second

@@ -104,6 +104,7 @@ review roles, source map, and first question set.
 | 71 | Negative Pell proof ledger | Separate endpoint derivation from the reverse-direction theorem gate. |
 | 72 | Stark source audit | Audit the Stark citation trail for the negative Pell reverse-direction theorem gate. |
 | 73 | Least-unit reverse route | Map an internal least-unit route for proving negative Pell implies odd period. |
+| 74 | Convergent gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. |
 
 ## Later Waves
 
