@@ -88,6 +88,7 @@ That separation lets the repo study wonder without losing rigor.
 | 70 | Negative Pell source notes | complete | Add ROOT-55 source-custody packet for negative Pell parity and indexing gates. |
 | 71 | Negative Pell proof ledger | complete | Add ROOT-56 proof-ledger packet separating endpoint derivation from reverse theorem debt. |
 | 72 | Stark source audit | complete | Add ROOT-57 audit separating Stark citation trail from direct theorem-text access. |
+| 73 | Least-unit reverse route | complete | Add ROOT-58 route for proving negative Pell solutions force odd period. |
 
 ## Success criteria
 

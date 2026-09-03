@@ -62,6 +62,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-55-negative-pell-source-notes/plan.md` | External source custody for negative Pell period parity. | active |
 | `research/algebraic-worlds/publications/root-56-negative-pell-proof-ledger/plan.md` | Proof ledger separating negative Pell endpoint derivation from reverse theorem debt. | active |
 | `research/algebraic-worlds/publications/root-57-stark-source-audit/plan.md` | Source audit for Stark Theorem 7.26 and the negative Pell reverse-direction gate. | active |
+| `research/algebraic-worlds/publications/root-58-least-unit-reverse-route/plan.md` | Least-unit route for proving negative Pell solutions force odd period. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -85,6 +86,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-theorem-source-notes.md` | Source notes for negative Pell parity theorem, complete quotients, and indexing conventions. | active |
 | `docs/research/negative-pell-proof-appendix-ledger.md` | Proof-appendix ledger for the negative Pell parity theorem route. | active |
 | `docs/research/negative-pell-stark-source-audit.md` | Source audit for Stark and related negative Pell parity theorem references. | active |
+| `docs/research/negative-pell-least-unit-reverse-route.md` | Least-unit reverse route for the negative Pell parity theorem. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program
