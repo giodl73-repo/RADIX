@@ -68,6 +68,7 @@ extension papers.
 | ROOT-59 | Convergent Gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. | draft-started |
 | ROOT-60 | Q-Return Gate | Reduce endpoint placement to the complete-quotient `Q_k = 1` return-divisibility lemma. | draft-started |
 | ROOT-61 | Q-Return Divisibility | Prove `Q_k = 1` implies period-return divisibility under the reduced-state invariant. | draft-started |
+| ROOT-62 | Negative Pell Theorem Assembly | Assemble the negative Pell parity theorem structurally from the proof packets. | draft-started |
 
 Dependency order:
 
@@ -184,6 +185,8 @@ Dependency order:
     `Q_k = 1` occurs only at period-return indices.
 61. ROOT-61 proves the Q-return divisibility gate under the reduced complete-
     quotient invariant, leaving final source custody for that invariant open.
+62. ROOT-62 assembles both directions of the negative Pell period-parity
+    theorem while keeping complete-quotient source custody pending.
 
 ## Module 2 - Algebraic Worlds
 
@@ -222,6 +225,7 @@ Active papers:
 - ROOT-60: Q-return gate for negative Pell endpoint placement.
 - ROOT-61: Q-return divisibility proof under reduced complete-quotient
   invariant.
+- ROOT-62: structural assembly of the negative Pell period-parity theorem.
 
 Future papers:
 
@@ -273,8 +277,8 @@ Every paper must answer:
 
 Prepare the next algebraic-world decision slice:
 
-1. decide whether ROOT-61 should become a full negative Pell theorem assembly,
-   a complete-quotient source-custody pass, or a pause into a
+1. decide whether ROOT-62 should lead into a complete-quotient source-custody
+   pass, a final ROOT-48 theorem rewrite, or a pause into a
    constructibility/transcendental branch;
 2. decide whether ROOT-35 should become a proof appendix or stay a boundary
    essay;

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc">
+  <title id="title">Negative Pell Theorem Assembly</title>
+  <desc id="desc">A theorem assembly diagram showing odd period seed direction, reverse direction, and pending source custody.</desc>
+  <rect width="1120" height="720" fill="#f5f1e6"/>
+  <rect x="64" y="58" width="992" height="604" rx="8" fill="#ffffff" stroke="#263238" stroke-width="3"/>
+  <text x="560" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1e2b2e">theorem assembly</text>
+  <text x="560" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">negative Pell parity is structurally assembled, with source custody pending</text>
+
+  <g font-family="Arial, sans-serif" fill="#263238">
+    <text x="290" y="214" text-anchor="middle" font-size="22" fill="#1f3f24">seed direction</text>
+    <rect x="118" y="244" width="160" height="82" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="198" y="292" text-anchor="middle" font-size="18">odd period seed</text>
+    <rect x="336" y="244" width="170" height="82" rx="8" fill="#d7e7f7" stroke="#416f9f" stroke-width="2"/>
+    <text x="421" y="292" text-anchor="middle" font-size="18">endpoint sign</text>
+    <rect x="564" y="244" width="170" height="82" rx="8" fill="#ead8ef" stroke="#79528b" stroke-width="2"/>
+    <text x="649" y="292" text-anchor="middle" font-size="18">negative seed</text>
+
+    <text x="290" y="410" text-anchor="middle" font-size="22" fill="#653d08">reverse direction</text>
+    <rect x="118" y="440" width="170" height="82" rx="8" fill="#f8e3b5" stroke="#a06b20" stroke-width="2"/>
+    <text x="203" y="488" text-anchor="middle" font-size="18">negative solution</text>
+    <rect x="346" y="440" width="145" height="82" rx="8" fill="#fff8da" stroke="#806f25" stroke-width="2"/>
+    <text x="418" y="488" text-anchor="middle" font-size="18">convergent</text>
+    <rect x="549" y="440" width="145" height="82" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="621" y="488" text-anchor="middle" font-size="18">Q-return</text>
+    <rect x="752" y="440" width="110" height="82" rx="8" fill="#e7edf0" stroke="#59676a" stroke-width="2"/>
+    <text x="807" y="488" text-anchor="middle" font-size="18">L odd</text>
+
+    <rect x="778" y="244" width="210" height="82" rx="8" fill="#f2dad7" stroke="#9d574d" stroke-width="3"/>
+    <text x="883" y="278" text-anchor="middle" font-size="18">source custody pending</text>
+    <text x="883" y="305" text-anchor="middle" font-size="14">complete quotients</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <g stroke="#263238" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M278 285 L336 285"/>
+    <path d="M506 285 L564 285"/>
+    <path d="M288 481 L346 481"/>
+    <path d="M491 481 L549 481"/>
+    <path d="M694 481 L752 481"/>
+    <path d="M807 440 C812 382 850 350 875 326"/>
+  </g>
+
+  <text x="560" y="615" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">status: structural proof assembled; publication source custody pending</text>
+</svg>

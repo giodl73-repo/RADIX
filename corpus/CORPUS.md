@@ -66,6 +66,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-59-convergent-gate/plan.md` | Proof that negative Pell solutions are continued-fraction convergents. | active |
 | `research/algebraic-worlds/publications/root-60-q-return-gate/plan.md` | Q-return gate reducing negative Pell endpoint placement to return divisibility. | active |
 | `research/algebraic-worlds/publications/root-61-q-return-divisibility/plan.md` | Conditional proof that Q-return implies period-return divisibility. | active |
+| `research/algebraic-worlds/publications/root-62-negative-pell-theorem-assembly/plan.md` | Structural assembly of the negative Pell period-parity theorem. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -93,6 +94,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-convergent-gate.md` | Proof note closing the negative Pell convergent gate via Legendre's theorem. | active |
 | `docs/research/negative-pell-q-return-gate.md` | Q-return proof-route note for negative Pell endpoint placement. | active |
 | `docs/research/negative-pell-q-return-divisibility.md` | Conditional proof note for Q-return period divisibility. | active |
+| `docs/research/negative-pell-theorem-assembly.md` | Structural proof assembly for the negative Pell period-parity theorem. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

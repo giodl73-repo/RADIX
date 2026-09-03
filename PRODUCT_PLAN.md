@@ -107,6 +107,7 @@ review roles, source map, and first question set.
 | 74 | Convergent gate | Prove negative Pell solutions are continued-fraction convergents of `sqrt(D)`. |
 | 75 | Q-return gate | Reduce endpoint placement to the `Q_k = 1` return-divisibility lemma. |
 | 76 | Q-return divisibility | Prove the return-divisibility gate under the reduced-state invariant. |
+| 77 | Negative Pell theorem assembly | Assemble the parity theorem structurally while keeping source custody pending. |
 
 ## Later Waves
 
