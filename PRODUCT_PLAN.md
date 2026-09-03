@@ -108,6 +108,7 @@ review roles, source map, and first question set.
 | 75 | Q-return gate | Reduce endpoint placement to the `Q_k = 1` return-divisibility lemma. |
 | 76 | Q-return divisibility | Prove the return-divisibility gate under the reduced-state invariant. |
 | 77 | Negative Pell theorem assembly | Assemble the parity theorem structurally while keeping source custody pending. |
+| 78 | Algebraic worlds next decision | Select complete-quotient source custody as the next depth-first slice after ROOT-62. |
 
 ## Later Waves
 

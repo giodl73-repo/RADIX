@@ -93,6 +93,7 @@ That separation lets the repo study wonder without losing rigor.
 | 75 | Q-return gate | complete | Add ROOT-60 reduction of endpoint placement to return divisibility. |
 | 76 | Q-return divisibility | complete | Add ROOT-61 conditional proof of Q-return divisibility under the reduced-state invariant. |
 | 77 | Negative Pell theorem assembly | complete | Add ROOT-62 structural assembly of both directions with publication source custody pending. |
+| 78 | Algebraic worlds next decision | complete | Select complete-quotient source custody as the next depth-first slice after ROOT-62. |
 
 ## Success criteria
 

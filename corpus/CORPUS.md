@@ -95,6 +95,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-q-return-gate.md` | Q-return proof-route note for negative Pell endpoint placement. | active |
 | `docs/research/negative-pell-q-return-divisibility.md` | Conditional proof note for Q-return period divisibility. | active |
 | `docs/research/negative-pell-theorem-assembly.md` | Structural proof assembly for the negative Pell period-parity theorem. | active |
+| `docs/research/algebraic-worlds-next-decision.md` | Decision record selecting complete-quotient source custody as the next depth-first slice. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

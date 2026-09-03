@@ -69,6 +69,7 @@ extension papers.
 | ROOT-60 | Q-Return Gate | Reduce endpoint placement to the complete-quotient `Q_k = 1` return-divisibility lemma. | draft-started |
 | ROOT-61 | Q-Return Divisibility | Prove `Q_k = 1` implies period-return divisibility under the reduced-state invariant. | draft-started |
 | ROOT-62 | Negative Pell Theorem Assembly | Assemble the negative Pell parity theorem structurally from the proof packets. | draft-started |
+| ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | queued |
 
 Dependency order:
 
@@ -187,6 +188,9 @@ Dependency order:
     quotient invariant, leaving final source custody for that invariant open.
 62. ROOT-62 assembles both directions of the negative Pell period-parity
     theorem while keeping complete-quotient source custody pending.
+63. ROOT-63 should source-map the complete-quotient norm identity, reduced-state
+    invariant, period-return condition, and indexing convention before any
+    theorem rewrite claims publication readiness.
 
 ## Module 2 - Algebraic Worlds
 
@@ -226,6 +230,8 @@ Active papers:
 - ROOT-61: Q-return divisibility proof under reduced complete-quotient
   invariant.
 - ROOT-62: structural assembly of the negative Pell period-parity theorem.
+- ROOT-63: queued complete-quotient source-custody pass for publication
+  readiness.
 
 Future papers:
 
@@ -275,17 +281,15 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the next algebraic-world decision slice:
+Execute the complete-quotient source-custody pass selected in
+`docs/research/algebraic-worlds-next-decision.md`:
 
-1. decide whether ROOT-62 should lead into a complete-quotient source-custody
-   pass, a final ROOT-48 theorem rewrite, or a pause into a
-   constructibility/transcendental branch;
-2. decide whether ROOT-35 should become a proof appendix or stay a boundary
-   essay;
-3. decide whether ROOT-36 should lead into angle trisection as a second
-   impossibility case;
-4. decide whether ROOT-22 through ROOT-34 become a buyer-facing sample packet;
-5. decide whether ROOT-28 through ROOT-33 need publication-grade proof
-   expansion or external citation notes;
-6. preserve the separation between theorem, construction, representation, and
-   interpretation.
+1. identify stable sources for simple continued fractions of quadratic
+   irrationals;
+2. map source notation to ROOT's `P_k`, `Q_k`, `a_k`, `A_k`, and `B_k`;
+3. extract support for the complete-quotient norm identity, reduced-state
+   invariant, `Q_L = 1` period return, and indexing convention;
+4. decide whether ROOT-62 can be promoted from structural theorem assembly to
+   publication-ready theorem support;
+5. keep constructibility, angle trisection, prime-root sample packets, and
+   transcendentals queued behind that publication gate.
