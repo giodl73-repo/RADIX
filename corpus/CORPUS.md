@@ -64,6 +64,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-57-stark-source-audit/plan.md` | Source audit for Stark Theorem 7.26 and the negative Pell reverse-direction gate. | active |
 | `research/algebraic-worlds/publications/root-58-least-unit-reverse-route/plan.md` | Least-unit route for proving negative Pell solutions force odd period. | active |
 | `research/algebraic-worlds/publications/root-59-convergent-gate/plan.md` | Proof that negative Pell solutions are continued-fraction convergents. | active |
+| `research/algebraic-worlds/publications/root-60-q-return-gate/plan.md` | Q-return gate reducing negative Pell endpoint placement to return divisibility. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -89,6 +90,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-stark-source-audit.md` | Source audit for Stark and related negative Pell parity theorem references. | active |
 | `docs/research/negative-pell-least-unit-reverse-route.md` | Least-unit reverse route for the negative Pell parity theorem. | active |
 | `docs/research/negative-pell-convergent-gate.md` | Proof note closing the negative Pell convergent gate via Legendre's theorem. | active |
+| `docs/research/negative-pell-q-return-gate.md` | Q-return proof-route note for negative Pell endpoint placement. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

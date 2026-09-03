@@ -90,6 +90,7 @@ That separation lets the repo study wonder without losing rigor.
 | 72 | Stark source audit | complete | Add ROOT-57 audit separating Stark citation trail from direct theorem-text access. |
 | 73 | Least-unit reverse route | complete | Add ROOT-58 route for proving negative Pell solutions force odd period. |
 | 74 | Convergent gate | complete | Add ROOT-59 proof that negative Pell solutions are continued-fraction convergents. |
+| 75 | Q-return gate | complete | Add ROOT-60 reduction of endpoint placement to return divisibility. |
 
 ## Success criteria
 
