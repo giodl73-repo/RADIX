@@ -69,7 +69,8 @@ extension papers.
 | ROOT-60 | Q-Return Gate | Reduce endpoint placement to the complete-quotient `Q_k = 1` return-divisibility lemma. | draft-started |
 | ROOT-61 | Q-Return Divisibility | Prove `Q_k = 1` implies period-return divisibility under the reduced-state invariant. | draft-started |
 | ROOT-62 | Negative Pell Theorem Assembly | Assemble the negative Pell parity theorem structurally from the proof packets. | draft-started |
-| ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | queued |
+| ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | draft-started |
+| ROOT-64 | Complete-Quotient Theorem Appendix | Write the complete-quotient norm identity, period return, and reverse-direction argument in ROOT notation. | queued |
 
 Dependency order:
 
@@ -191,6 +192,8 @@ Dependency order:
 63. ROOT-63 should source-map the complete-quotient norm identity, reduced-state
     invariant, period-return condition, and indexing convention before any
     theorem rewrite claims publication readiness.
+64. ROOT-64 should turn ROOT-63 source custody into a theorem-support appendix
+    in ROOT notation before ROOT-62 is promoted.
 
 ## Module 2 - Algebraic Worlds
 
@@ -232,6 +235,7 @@ Active papers:
 - ROOT-62: structural assembly of the negative Pell period-parity theorem.
 - ROOT-63: queued complete-quotient source-custody pass for publication
   readiness.
+- ROOT-64: queued complete-quotient theorem appendix in ROOT notation.
 
 Future papers:
 
@@ -281,15 +285,12 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Execute the complete-quotient source-custody pass selected in
-`docs/research/algebraic-worlds-next-decision.md`:
+Write the complete-quotient theorem appendix selected by
+`docs/research/complete-quotient-source-custody.md`:
 
-1. identify stable sources for simple continued fractions of quadratic
-   irrationals;
-2. map source notation to ROOT's `P_k`, `Q_k`, `a_k`, `A_k`, and `B_k`;
-3. extract support for the complete-quotient norm identity, reduced-state
-   invariant, `Q_L = 1` period return, and indexing convention;
-4. decide whether ROOT-62 can be promoted from structural theorem assembly to
-   publication-ready theorem support;
-5. keep constructibility, angle trisection, prime-root sample packets, and
-   transcendentals queued behind that publication gate.
+1. define ROOT notation before importing any source formula;
+2. derive or cite `A_n^2 - D B_n^2 = (-1)^(n+1) Q_(n+1)`;
+3. derive or cite period return `Q_L = 1`;
+4. carry the reverse-direction argument in the same notation;
+5. decide whether ROOT-62 can be promoted from structural theorem assembly to
+   publication-ready theorem support.
