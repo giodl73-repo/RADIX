@@ -128,6 +128,7 @@ review roles, source map, and first question set.
 | 95 | Constructible root proof ladder | Prove the square-root construction and `cuberoot(2)` obstruction boundary. |
 | 96 | Constructible root source hardening | Attach stable source custody to the constructible-root proof ladder. |
 | 97 | Constructible root rendered sheet | Render the source-hardened constructible-root boundary as a private PDF sample. |
+| 98 | Prime root buyer sample | Adapt the source-hardened prime-root atlas into a private buyer-facing sample. |
 
 ## Later Waves
 

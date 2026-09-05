@@ -14,6 +14,8 @@ Current artifact:
   brief for the proof-complete negative Pell period-parity packet.
 - `root-prime-root-atlas.pdf`: two-page private atlas sheet for prime-root
   rectangle visibility and proof custody.
+- `root-prime-root-buyer-sample.pdf`: two-page private buyer-facing sample for
+  the source-hardened prime-root atlas.
 - `root-constructible-root-boundary.pdf`: two-page private proof sample for
   constructible square roots and the `cuberoot(2)` obstruction.
 
@@ -25,5 +27,6 @@ python scripts/build-visual-geometry-sample-packet.py
 python scripts/build-offer-sheet-pdf.py
 python scripts/build-negative-pell-brief-pdf.py
 python scripts/build-prime-root-atlas-pdf.py
+python scripts/build-prime-root-buyer-sample-pdf.py
 python scripts/build-constructible-root-boundary-pdf.py
 ```
