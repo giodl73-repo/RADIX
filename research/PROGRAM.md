@@ -76,7 +76,8 @@ extension papers.
 | ROOT-67 | Negative Pell Source Acquisition | Locate direct stable textbook or monograph access for the complete-quotient public-release gate. | draft-started |
 | ROOT-68 | Negative Pell Release-Gate Decision | Decide whether peer-reviewed article support satisfies the public-release gate or whether direct textbook proof access remains required. | draft-started |
 | ROOT-69 | Negative Pell Proof Completion | Complete the ROOT-native proof ladder for the negative Pell period-parity theorem. | draft-started |
-| ROOT-70 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | queued |
+| ROOT-70 | Reduced-State Return Proof | Prove the reduced-state invariant and Q-return divisibility step self-contained. | draft-started |
+| ROOT-71 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | queued |
 
 Dependency order:
 
@@ -213,8 +214,9 @@ Dependency order:
 69. ROOT-69 should complete the ROOT-native proof ladder: complete-quotient
     recurrence, norm identity, period return, reverse direction, and parity
     assembly.
-70. ROOT-70 should package the theorem only after ROOT-69 decides which proof
-    gates are closed and which remain source-cited.
+70. ROOT-70 should remove the final proof gate by proving the reduced-state
+    invariant and Q-return divisibility step self-contained.
+71. ROOT-71 should package the theorem after ROOT-70 completes the proof.
 
 ## Module 2 - Algebraic Worlds
 
@@ -263,7 +265,9 @@ Active papers:
 - ROOT-68: release-gate decision after peer-reviewed article support was
   acquired.
 - ROOT-69: proof-completion pass for the negative Pell period-parity theorem.
-- ROOT-70: queued publication packaging after proof completion.
+- ROOT-70: reduced-state return proof completing the negative Pell theorem
+  ladder.
+- ROOT-71: queued publication packaging after proof completion.
 
 Future papers:
 
@@ -313,11 +317,11 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell proof-completion pass selected by
-`docs/research/negative-pell-release-gate-decision.md`:
+Run the negative Pell publication-packaging pass selected by
+`docs/research/negative-pell-reduced-state-return-proof.md`:
 
-1. prove the complete-quotient recurrence and finite reduced-state cycle;
-2. prove the convergent norm identity in ROOT notation;
-3. prove period return `Q_L = 1` and endpoint sign;
-4. prove or sharply isolate the reverse direction from a negative Pell
-   solution to odd period.
+1. prepare the citation and attribution block for Mollin/Srinivasan and ROOT
+   proof packets;
+2. write the reader-facing theorem/proof summary with appendix map;
+3. decide whether PROOF validation is required for the final packaged
+   artifact.

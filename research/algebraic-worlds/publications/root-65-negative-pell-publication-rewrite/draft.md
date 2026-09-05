@@ -1,6 +1,6 @@
 # Negative Pell Period Parity
 
-Status: release-candidate theorem packet, peer-reviewed article supported, internal proof completion pending
+Status: proof-complete theorem packet, peer-reviewed article checked, publication packaging pending
 Owner: ROOT-65
 
 ## Theorem
@@ -21,8 +21,8 @@ L is odd.
 ```
 
 This is a theorem claim. ROOT-68 later promotes this packet to
-release-candidate theorem status, peer-reviewed article supported, with
-internal proof completion pending.
+release-candidate theorem status, and ROOT-70 completes the remaining internal
+proof gate. Publication packaging remains pending.
 
 ## Notation
 
@@ -51,8 +51,9 @@ identity, but its period-index convention requires translation. Unger supplies
 a proof-route exposition and a source trail to Olds.
 
 ROOT-67 later adds direct peer-reviewed article support from
-Mollin/Srinivasan. ROOT-68 reframes the gate around internal proof completion
-while keeping Olds and Mollin textbook proof access as cross-check targets.
+Mollin/Srinivasan. ROOT-68 reframes the gate around internal proof completion,
+and ROOT-70 removes that proof gate while keeping Olds and Mollin textbook
+proof access as cross-check targets.
 
 ## Proof Route
 
@@ -122,14 +123,13 @@ ROOT can now treat the theorem as a publication-facing draft:
 | Reverse direction | appendix-supported through ROOT-59/60/61 |
 | External period-parity check | supported by Bosma/Kraaikamp and Ikenaga |
 | Formula support | supported by MathWorld plus ROOT-64 derivation sketch |
-| Final public release | release-candidate after ROOT-68; internal proof completion pending |
+| Final public release | proof-complete after ROOT-70; packaging pending |
 
 ## Public-Release Gate
 
-ROOT-68 keeps the public-release gate open and reframes it around internal
-proof completion. Direct peer-reviewed article support is strong source
-custody. Before final packaging, ROOT should complete the proof ladder and
-then prepare citation and attribution text for:
+ROOT-68 kept the public-release gate open and reframed it around internal
+proof completion. ROOT-70 later removes that proof gate. Before final
+packaging, ROOT should prepare citation and attribution text for:
 
 - Mollin/Srinivasan, "Pell Equations: Non-Principal Lagrange Criteria and
   Central Norms";

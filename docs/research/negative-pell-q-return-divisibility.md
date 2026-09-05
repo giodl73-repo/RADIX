@@ -12,7 +12,8 @@ Q_k = 1 -> L divides k.
 ```
 
 ROOT-61 proves this gate under the standard reduced complete-quotient invariant
-for square-root continued fractions.
+for square-root continued fractions. ROOT-70 later proves that reduced-state
+step self-contained.
 
 This closes the last local structural step needed by the negative Pell reverse
 route, while preserving the source gate for the reduced-state invariant itself.
@@ -95,17 +96,14 @@ negative Pell solution
 -> L odd
 ```
 
-This proves the reverse direction modulo the standard reduced-state invariant
-and the complete-quotient norm identity already source-gated in ROOT-56.
+This proves the reverse direction modulo the standard reduced-state invariant.
+ROOT-69/70 later make the norm identity and reduced-state return proof
+self-contained.
 
 ## Remaining Publication Gate
 
-Before ROOT promotes the full negative Pell theorem as publication-ready, it
-still needs either:
-
-1. a standard textbook source for the reduced-state invariant and norm
-   identity; or
-2. a fully written internal proof of those complete-quotient facts.
+ROOT-70 removes this publication gate by writing the reduced-state return proof
+self-contained. Publication packaging and attribution remain separate.
 
 ## Boundary
 

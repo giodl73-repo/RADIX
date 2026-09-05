@@ -101,6 +101,7 @@ That separation lets the repo study wonder without losing rigor.
 | 83 | Negative Pell source acquisition | complete | Add ROOT-67 peer-reviewed article support and a sharper release-gate decision target. |
 | 84 | Negative Pell release-gate decision | complete | Keep the public-release gate open and reframe it around internal proof completion. |
 | 85 | Negative Pell proof completion | complete | Add ROOT-69 proof ladder plan and first theorem-logic scaffold. |
+| 86 | Reduced-state return proof | complete | Add ROOT-70 self-contained reduced-state proof and mark theorem proof-complete. |
 
 ## Success criteria
 

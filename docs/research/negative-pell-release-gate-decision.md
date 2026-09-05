@@ -8,27 +8,26 @@ Owner packet: ROOT-68
 ROOT does not close the public-release gate for the negative Pell
 period-parity theorem yet.
 
-Direct peer-reviewed article support from Mollin/Srinivasan is strong enough
-to move ROOT-65 to release-candidate status, but ROOT wants a complete
-internal proof before calling the theorem packet public-release-ready.
+Direct peer-reviewed article support from Mollin/Srinivasan was strong enough
+to move ROOT-65 to release-candidate status. ROOT-70 later completed the
+internal proof gate, leaving publication packaging as the remaining work.
 
 ## New Label
 
 ROOT-65 is now:
 
 ```text
-release-candidate theorem packet, peer-reviewed article supported, internal
-proof completion pending
+proof-complete theorem packet, peer-reviewed article checked, publication
+packaging pending
 ```
 
 ## Remaining Work
 
-- Complete the internal proof ladder for complete quotients, norm identity,
-  period return, and reverse direction.
+- Use ROOT-70's completed reduced-state return proof in the final packet.
 - Keep Mollin/Srinivasan as direct peer-reviewed support.
 - Keep Mollin Corollary 5.7, page 236, and Olds as textbook cross-check
   targets.
-- Delay final packaging until the proof-completion packet is written.
+- Prepare final packaging and attribution.
 
 ## Boundary
 

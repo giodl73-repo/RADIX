@@ -1,12 +1,12 @@
 # Negative Pell Proof Completion
 
-Status: active proof-completion note
+Status: superseded proof-completion note
 Owner packet: ROOT-69
 
 ## Decision
 
-ROOT can prove most of the negative Pell period-parity theorem internally, but
-one reduced-state step remains the public-release gate:
+ROOT-69 proved most of the negative Pell period-parity theorem internally and
+isolated one reduced-state step:
 
 ```text
 write the reduced-state invariant and Q-return divisibility as one
@@ -23,20 +23,20 @@ self-contained proof
 - Reverse direction: reduced through Legendre's theorem and the norm identity
   to `Q_(n+1) = 1` at an odd index.
 
-## Remaining Internal Gate
+## ROOT-70 Update
 
-Prove the reduced-state invariant for square-root complete quotients and then
-prove that `Q_k = 1` is a true period-return position in ROOT's full-block
-convention. Once this is proved self-contained, a negative Pell solution
-forces `L` to divide an odd integer, hence `L` is odd.
+ROOT-70 proves the reduced-state invariant for square-root complete quotients
+and proves that `Q_k = 1` is a true period-return position in ROOT's full-block
+convention. A negative Pell solution therefore forces `L` to divide an odd
+integer, hence `L` is odd.
 
 ## Status Label
 
 ROOT-65 remains:
 
 ```text
-release-candidate theorem packet, peer-reviewed article supported, internal
-proof completion pending
+proof-complete theorem packet, peer-reviewed article checked, publication
+packaging pending
 ```
 
 ## Boundary
