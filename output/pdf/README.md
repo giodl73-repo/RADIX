@@ -10,6 +10,8 @@ Current artifact:
   packet covering `sqrt(2)`, `sqrt(3)`, and phi from `sqrt(5)`.
 - `root-offer-sheet.pdf`: one-page buyer-facing offer menu with options,
   test prices, boundaries, and next step.
+- `root-negative-pell-period-parity-brief.pdf`: two-page rendered theorem
+  brief for the proof-complete negative Pell period-parity packet.
 
 Build command:
 
@@ -17,4 +19,5 @@ Build command:
 python scripts/build-root01-sample-pdf.py
 python scripts/build-visual-geometry-sample-packet.py
 python scripts/build-offer-sheet-pdf.py
+python scripts/build-negative-pell-brief-pdf.py
 ```

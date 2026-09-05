@@ -118,6 +118,7 @@ review roles, source map, and first question set.
 | 85 | Negative Pell proof completion | Start the self-contained proof ladder for the negative Pell period-parity theorem. |
 | 86 | Reduced-state return proof | Complete the reduced-state return-divisibility proof for negative Pell. |
 | 87 | Negative Pell publication packaging | Package the proof-complete theorem as Markdown with citations and appendix map. |
+| 88 | Negative Pell rendered artifact | Create and visually check a private two-page PDF theorem brief. |
 
 ## Later Waves
 

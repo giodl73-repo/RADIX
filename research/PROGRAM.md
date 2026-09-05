@@ -78,7 +78,8 @@ extension papers.
 | ROOT-69 | Negative Pell Proof Completion | Complete the ROOT-native proof ladder for the negative Pell period-parity theorem. | draft-started |
 | ROOT-70 | Reduced-State Return Proof | Prove the reduced-state invariant and Q-return divisibility step self-contained. | draft-started |
 | ROOT-71 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | draft-started |
-| ROOT-72 | Negative Pell Rendered Artifact Decision | Decide whether the packaged theorem becomes PDF, site page, or short visual brief. | queued |
+| ROOT-72 | Negative Pell Rendered Artifact Decision | Decide whether the packaged theorem becomes PDF, site page, or short visual brief. | draft-started |
+| ROOT-73 | Negative Pell Publication Readiness Review | Decide what review, PROOF integration, and source-custody conditions are required before any external circulation. | queued |
 
 Dependency order:
 
@@ -219,7 +220,10 @@ Dependency order:
     invariant and Q-return divisibility step self-contained.
 71. ROOT-71 should package the theorem after ROOT-70 completes the proof.
 72. ROOT-72 should choose the first rendered artifact format for the negative
-    Pell theorem package.
+    Pell theorem package and visually check the generated PDF.
+73. ROOT-73 should decide whether the private rendered PDF can circulate as a
+    proof-complete sample, or whether PROOF integration and final source
+    custody must close first.
 
 ## Module 2 - Algebraic Worlds
 
@@ -271,8 +275,9 @@ Active papers:
 - ROOT-70: reduced-state return proof completing the negative Pell theorem
   ladder.
 - ROOT-71: Markdown publication package after proof completion.
-- ROOT-72: queued rendered artifact decision for PDF, site page, or visual
-  brief.
+- ROOT-72: private two-page PDF theorem brief generated and visually checked.
+- ROOT-73: queued publication-readiness review for external circulation,
+  PROOF integration, and final source-custody conditions.
 
 Future papers:
 
@@ -322,10 +327,10 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell rendered-artifact decision selected by
-`docs/research/negative-pell-publication-package.md`:
+Run the negative Pell publication-readiness review after
+`docs/research/negative-pell-rendered-artifact-decision.md`:
 
-1. choose PDF, site page, or short visual brief;
-2. decide whether a diagram is needed;
-3. decide whether PROOF validation is required for the chosen rendered
-   artifact.
+1. decide whether the private PDF can circulate internally as a sample;
+2. decide whether PROOF validation becomes mandatory for external release;
+3. decide whether remaining unchecked textbook cross-check targets block
+   public circulation.
