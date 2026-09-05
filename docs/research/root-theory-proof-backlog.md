@@ -43,7 +43,8 @@ and other radical worlds.
 
 Backlog shape:
 
-- promote ROOT-35 and ROOT-36 from draft starts into a proof ladder;
+- ROOT-78 promotes ROOT-35 and ROOT-36 from draft starts into an internal
+  proof-complete ladder;
 - add a diagram showing square-root extension towers versus cubic obstruction;
 - decide whether a field-degree appendix is needed for non-specialist readers.
 

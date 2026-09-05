@@ -92,6 +92,9 @@ geometry.
 
 ## 6. Publication Gate
 
+ROOT-78 later consolidates ROOT-35 and ROOT-36 into an internal proof-complete
+constructible-root ladder.
+
 ROOT-35 needs source hardening before publication:
 
 - cite a standard constructible-number theorem;

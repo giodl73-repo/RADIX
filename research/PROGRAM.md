@@ -84,6 +84,7 @@ extension papers.
 | ROOT-75 | Prime Root Atlas Rendered Sheet | Render the private proof-complete prime-root rectangle classification as a PDF atlas sheet. | draft-started |
 | ROOT-76 | Prime Root Source Hardening | Attach stable source custody to the prime-root theorem chain and preserve final public-release gates. | draft-started |
 | ROOT-77 | Prime Root Publication Polish | Promote the source-hardened prime-root theorem into private publication-facing prose. | draft-started |
+| ROOT-78 | Constructible Root Proof Ladder | Consolidate square-root constructibility and the `cuberoot(2)` obstruction as an internal proof-complete ladder. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -239,8 +240,10 @@ Dependency order:
     publication-facing use.
 78. ROOT-77 should polish the source-hardened prime-root theorem into private
     publication-facing prose.
-79. After ROOT-77, decide whether the next move is buyer-facing atlas
-    adaptation or constructible-root proof expansion.
+79. ROOT-78 should consolidate constructible square roots and the
+    `cuberoot(2)` obstruction into a proof-complete ladder.
+80. After ROOT-78, decide whether to source-harden constructibility, render a
+    constructible-root boundary sheet, or adapt the prime-root atlas for buyers.
 
 ## Module 2 - Algebraic Worlds
 
@@ -302,6 +305,7 @@ Active papers:
 - ROOT-76: prime-root theorem chain source-hardened for private
   publication-facing use.
 - ROOT-77: prime-root theorem polished as a private publication-facing note.
+- ROOT-78: constructible-root proof ladder completed for private internal use.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -364,9 +368,10 @@ Run the negative Pell publication-readiness review after
    public circulation.
 
 Then decide the next move after
-`docs/research/prime-root-publication-polish.md`:
+`docs/research/constructible-root-proof-ladder.md`:
 
-1. create a buyer-facing version of the private atlas sheet;
-2. extend the theorem packet into constructible-root boundaries;
-3. run final public-release licensing/visibility review only if publication is
+1. source-harden the constructible-root proof ladder;
+2. render a private constructible-root boundary sheet;
+3. create a buyer-facing version of the prime-root atlas sheet;
+4. run final public-release licensing/visibility review only if publication is
    explicitly requested.

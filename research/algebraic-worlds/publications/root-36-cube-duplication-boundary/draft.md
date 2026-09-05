@@ -112,6 +112,9 @@ compass from a unit segment.
 
 ## 7. Publication Gate
 
+ROOT-78 later consolidates this degree obstruction with the constructible-root
+quadratic tower into an internal proof-complete ladder.
+
 Before publication, ROOT-36 needs:
 
 - a cited constructible-number theorem;
