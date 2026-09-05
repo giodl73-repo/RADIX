@@ -63,6 +63,8 @@ fraction theory explains why those patterns exist at all.
 Backlog shape:
 
 - return to ROOT-42 and ROOT-43 for a publication-facing periodicity proof;
+- ROOT-83 completes the internal forward proof that nonsquare integer square
+  roots have eventually periodic continued fractions;
 - separate best-approximation proofs from Pell-specific norm proofs;
 - build a small rendered comparison sheet after the proof is stable.
 

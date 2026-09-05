@@ -1,7 +1,7 @@
 # ROOT-43: Square-Root Periodicity Proof
 
-Status: draft-started
-Claim stage: forward-proof draft, not publication-ready
+Status: internal proof-complete via ROOT-83
+Claim stage: forward square-root proof complete, not full Lagrange theorem
 
 ## 1. Why This Proof Comes Now
 
@@ -18,8 +18,8 @@ A real irrational number has an eventually periodic continued fraction iff it
 is a quadratic irrational.
 ```
 
-ROOT-43 does not prove the full theorem. It proves the direction ROOT needs
-most immediately:
+ROOT-43 does not prove the full theorem. With ROOT-83, it proves the direction
+ROOT needs most immediately:
 
 ```text
 sqrt(D) for nonsquare positive integer D -> eventually periodic continued
@@ -64,16 +64,13 @@ algorithm.
 
 ## 4. Finite State Return
 
-The proof obligation is to show that the normalized states stay bounded. The
-standard bounds have the form:
+ROOT-83 closes the proof obligation that the normalized states stay bounded.
+For `k >= 1`, the reduced-state invariant gives:
 
 ```text
-0 <= P_n < sqrt(D)
-0 < Q_n
-Q_n divides D - P_n^2
+-sqrt(D) < P_n < sqrt(D)
+0 < Q_n < 2 sqrt(D)
 ```
-
-with `Q_n` also bounded in the normalized process.
 
 For a fixed `D`, only finitely many integer pairs `(P_n, Q_n)` can satisfy
 these constraints.
@@ -110,8 +107,8 @@ on inspection:
 - ROOT-41: `sqrt(3)` and `sqrt(5)` repeat;
 - ROOT-43: nonsquare integer square roots repeat by finite-state return.
 
-This is still not the full `iff` theorem from ROOT-42. It is the forward
-square-root proof ROOT needs for the current branch.
+This is still not the full `iff` theorem from ROOT-42. It is the internal
+proof-complete forward square-root theorem ROOT needs for the current branch.
 
 ## 7. What ROOT Will Not Say
 
@@ -127,12 +124,10 @@ claim is made.
 
 ## 8. Publication Gate
 
-Before publication, ROOT-43 needs:
+Before publication, ROOT-43 still needs:
 
 - a standard citation for complete quotients;
-- a tighter proof of the `Q_n` bound;
-- a citation or internal proof that nonsquare integer square roots are
-  irrational;
+- source hardening against a standard continued-fraction reference;
 - cross-checking against the notation used in ROOT-38 through ROOT-42.
 
 ## 9. Next Move

@@ -89,6 +89,7 @@ extension papers.
 | ROOT-80 | Constructible Root Rendered Sheet | Render the source-hardened constructible-root boundary as a private PDF proof sample. | draft-started |
 | ROOT-81 | Prime Root Buyer Sample | Adapt the source-hardened prime-root atlas into a private buyer-facing sample. | draft-started |
 | ROOT-82 | Constructible Root Buyer Sample | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. | draft-started |
+| ROOT-83 | Square-Root Periodicity Completion | Prove nonsquare integer square roots have eventually periodic continued fractions by finite-state return. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -256,6 +257,8 @@ Dependency order:
     buyer-facing sample without changing visibility.
 84. ROOT-82 should adapt the source-hardened constructible-root boundary into
     a private buyer-facing sample without changing visibility.
+85. ROOT-83 should close the finite-state proof gap for nonsquare integer
+    square-root continued fractions.
 
 ## Module 2 - Algebraic Worlds
 
@@ -324,6 +327,8 @@ Active papers:
 - ROOT-81: prime-root atlas adapted into a private buyer-facing PDF sample.
 - ROOT-82: constructible-root boundary adapted into a private buyer-facing PDF
   sample.
+- ROOT-83: square-root continued-fraction periodicity completed internally by
+  finite-state return.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -388,7 +393,10 @@ Run the negative Pell publication-readiness review after
 Then decide the next move after
 `docs/research/constructible-root-proof-ladder.md`:
 
-1. choose the next deep proof domain: continued fractions, quadratic fields,
-   phi/Fibonacci, complex roots, or SPDF math;
-2. run final public-release licensing/visibility review only if publication is
+1. source-harden the square-root periodicity theorem against a standard
+   continued-fraction reference;
+2. decide whether to render a continued-fraction comparison sheet;
+3. choose the next deep proof domain after continued fractions: quadratic
+   fields, phi/Fibonacci, complex roots, or SPDF math;
+4. run final public-release licensing/visibility review only if publication is
    explicitly requested.

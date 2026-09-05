@@ -115,6 +115,7 @@ That separation lets the repo study wonder without losing rigor.
 | 97 | Constructible root rendered sheet | complete | Render the source-hardened constructible-root boundary as a private PDF sample. |
 | 98 | Prime root buyer sample | complete | Adapt the source-hardened prime-root atlas into a private buyer-facing sample. |
 | 99 | Constructible root buyer sample | complete | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. |
+| 100 | Square-root periodicity completion | complete | Prove nonsquare integer square roots have eventually periodic continued fractions. |
 
 ## Success criteria
 
