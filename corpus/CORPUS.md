@@ -39,6 +39,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-32-two-square-theorem-assembly/plan.md` | Internal draft assembly of the hard direction of Fermat's two-square theorem. | active |
 | `research/root-atlas/publications/root-33-wilson-theorem-proof/plan.md` | Wilson theorem proof by inverse-pairing nonzero residues. | active |
 | `research/root-atlas/publications/root-34-prime-atlas-theorem-status/plan.md` | Prime-root atlas proof status and sample-readiness audit. | active |
+| `research/root-atlas/publications/root-74-prime-root-theorem-consolidation/plan.md` | Consolidated private proof-complete packet for the prime-root rectangle classification. | active |
 | `research/algebraic-worlds/publications/root-35-constructible-root-boundary/plan.md` | Constructible-number boundary for square-root extension towers. | active |
 | `research/algebraic-worlds/publications/root-36-cube-duplication-boundary/plan.md` | `cuberoot(2)` as the first constructibility impossibility case. | active |
 | `research/algebraic-worlds/publications/root-37-quadratic-fields/plan.md` | Quadratic fields, conjugation, and norm as the algebraic home of square roots. | active |
@@ -116,6 +117,8 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-reduced-state-return-proof.md` | Self-contained proof of the reduced-state return-divisibility step for negative Pell. | active |
 | `docs/research/negative-pell-publication-package.md` | Markdown publication package status, theorem statement, and attribution posture for negative Pell. | active |
 | `docs/research/negative-pell-rendered-artifact-decision.md` | Rendered-artifact decision and private PDF validation posture for negative Pell. | active |
+| `docs/research/negative-pell-publication-readiness-review.md` | Circulation, PROOF, and source-custody readiness decision for the rendered negative Pell PDF. | active |
+| `docs/research/prime-root-theorem-consolidation.md` | Theorem consolidation for prime-root rectangle visibility through two-square classification. | active |
 | `docs/research/root-theory-proof-backlog.md` | Backlog of next provable ROOT theory domains after negative Pell. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 

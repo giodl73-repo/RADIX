@@ -121,6 +121,7 @@ review roles, source map, and first question set.
 | 88 | Negative Pell rendered artifact | Create and visually check a private two-page PDF theorem brief. |
 | 89 | Negative Pell publication readiness | Decide internal, private-review, client, and public circulation gates for the PDF. |
 | 90 | ROOT theory proof backlog | Record prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math as next proof domains. |
+| 91 | Prime root theorem consolidation | Consolidate the prime-root rectangle classification as private proof-complete. |
 
 ## Later Waves
 

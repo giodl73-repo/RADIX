@@ -106,6 +106,7 @@ That separation lets the repo study wonder without losing rigor.
 | 88 | Negative Pell rendered artifact | complete | Generate and visually check the private two-page PDF theorem brief. |
 | 89 | Negative Pell publication readiness | complete | Decide circulation levels, PROOF posture, and remaining source/visibility gates. |
 | 90 | ROOT theory proof backlog | complete | Record prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math as next proof domains. |
+| 91 | Prime root theorem consolidation | complete | Consolidate the prime-root rectangle classification as private proof-complete through the Gaussian-integer chain. |
 
 ## Success criteria
 
