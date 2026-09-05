@@ -1,6 +1,6 @@
 # Constructible Root Proof Ladder
 
-Status: active theorem note
+Status: source-hardened for private publication-facing use via ROOT-79
 Owner packet: ROOT-78
 
 ## Decision
@@ -27,10 +27,13 @@ constructible.
 The cube-root boundary is different. `cuberoot(2)` is exact, but it does not
 fit the quadratic-tower algebra of straightedge and compass.
 
+ROOT-79 later source-hardened this proof ladder against standard
+constructible-number references.
+
 ## Publication Gate
 
-Public release still requires source hardening for constructible-number
-theorems, cube duplication, and the coordinate-intersection proof.
+Public release still requires proof-polish review, citation formatting,
+rights/licensing review, and portfolio visibility approval.
 
 ## Boundary
 

@@ -111,6 +111,7 @@ That separation lets the repo study wonder without losing rigor.
 | 93 | Prime root source hardening | complete | Attach stable source custody to the prime-root theorem chain while preserving public-release gates. |
 | 94 | Prime root publication polish | complete | Promote the source-hardened theorem into private publication-facing prose. |
 | 95 | Constructible root proof ladder | complete | Prove the square-root construction and `cuberoot(2)` obstruction boundary. |
+| 96 | Constructible root source hardening | complete | Attach stable source custody to the constructible-root proof ladder. |
 
 ## Success criteria
 

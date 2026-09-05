@@ -126,6 +126,7 @@ review roles, source map, and first question set.
 | 93 | Prime root source hardening | Attach stable source custody to the prime-root theorem chain while preserving public-release gates. |
 | 94 | Prime root publication polish | Promote the source-hardened theorem into private publication-facing prose. |
 | 95 | Constructible root proof ladder | Prove the square-root construction and `cuberoot(2)` obstruction boundary. |
+| 96 | Constructible root source hardening | Attach stable source custody to the constructible-root proof ladder. |
 
 ## Later Waves
 

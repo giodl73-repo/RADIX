@@ -1,6 +1,6 @@
 # Constructible Root Proof Ladder
 
-Status: internal proof-complete ladder
+Status: source-hardened for private publication-facing use via ROOT-79
 Owner: ROOT-78
 
 ## Theorem Ladder
@@ -134,11 +134,12 @@ engine.
 
 ## Publication Posture
 
-ROOT-78 is proof-complete for private internal use. Public release still needs:
+ROOT-78 is proof-complete and source-hardened for private publication-facing
+use after ROOT-79. Public release still needs:
 
-- standard constructible-number references;
 - proof-polish review of the coordinate-intersection argument;
-- source support for the cube-duplication impossibility framing;
+- final citation formatting;
+- rights/licensing review for any quoted or adapted material;
 - final role and licensing/visibility review.
 
 ## Boundary

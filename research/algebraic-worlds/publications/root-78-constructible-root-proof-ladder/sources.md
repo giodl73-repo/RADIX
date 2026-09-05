@@ -1,6 +1,6 @@
 # ROOT-78 Sources
 
-Status: internal proof ladder ledger
+Status: superseded by ROOT-79 source-hardening ledger
 
 ## Internal Inputs
 
@@ -14,10 +14,10 @@ Status: internal proof ladder ledger
 
 ## Source Posture
 
-ROOT-78 is an internal proof-completion pass. It does not newly acquire
-external references.
+ROOT-78 was an internal proof-completion pass. ROOT-79 later acquired external
+source custody for publication-facing private use.
 
-Publication source hardening should later check standard sources for:
+ROOT-79 checked standard sources for:
 
 - constructible numbers and quadratic extension towers;
 - straightedge-compass line/circle intersection coordinate algebra;
@@ -26,6 +26,6 @@ Publication source hardening should later check standard sources for:
 
 ## Source Decision
 
-Internal proof support is enough for private ROOT navigation and sample
-planning. Public release remains gated by source hardening and proof-polish
-review.
+ROOT-79 upgrades this packet to source-hardened for private publication-facing
+use. Public release remains gated by proof-polish review, citation formatting,
+rights/licensing review, and portfolio visibility approval.
