@@ -1,12 +1,13 @@
 # Square-Root Periodicity Completion
 
-Status: active theorem note
+Status: source-hardened for private publication-facing use via ROOT-84
 Owner packet: ROOT-83
 
 ## Decision
 
 ROOT promotes the forward square-root periodicity theorem to internal
-proof-complete status.
+proof-complete status. ROOT-84 later source-hardens the theorem against
+standard continued-fraction references.
 
 ## Theorem
 

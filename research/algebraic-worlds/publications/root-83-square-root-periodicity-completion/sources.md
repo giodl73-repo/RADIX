@@ -1,6 +1,6 @@
 # ROOT-83 Sources
 
-Status: internal proof completion ledger
+Status: superseded by ROOT-84 source-hardening ledger
 
 ## Internal Inputs
 
@@ -14,10 +14,10 @@ Status: internal proof completion ledger
 
 ## Source Posture
 
-ROOT-83 is an internal proof-completion pass. It does not newly acquire
-external references.
+ROOT-83 was an internal proof-completion pass. ROOT-84 later acquired external
+source custody for publication-facing private use.
 
-Publication source hardening should later check standard references for:
+ROOT-84 checked standard references for:
 
 - Lagrange's theorem on periodic continued fractions;
 - complete-quotient notation and reduced-state conventions;
@@ -25,7 +25,6 @@ Publication source hardening should later check standard references for:
 
 ## Source Decision
 
-Internal proof support is enough for private ROOT navigation and proof
-development. Public release remains gated by source hardening, proof-polish
-review, citation formatting, rights/licensing review, and portfolio visibility
-approval.
+ROOT-84 upgrades this packet to source-hardened for private publication-facing
+use. Public release remains gated by proof-polish review, citation formatting,
+rights/licensing review, and portfolio visibility approval.

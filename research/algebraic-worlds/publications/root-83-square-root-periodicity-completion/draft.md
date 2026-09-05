@@ -1,6 +1,6 @@
 # Square-Root Periodicity Completion
 
-Status: internal proof-complete
+Status: source-hardened for private publication-facing use via ROOT-84
 Owner: ROOT-83
 
 ## Result
@@ -8,7 +8,9 @@ Owner: ROOT-83
 Let `D` be a positive nonsquare integer. Then the simple continued fraction
 for `sqrt(D)` is eventually periodic.
 
-ROOT-83 completes the finite-state proof route opened by ROOT-43.
+ROOT-83 completes the finite-state proof route opened by ROOT-43. ROOT-84
+later source-hardens the theorem against standard continued-fraction
+references.
 
 ## Setup
 
