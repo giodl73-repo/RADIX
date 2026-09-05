@@ -104,6 +104,8 @@ That separation lets the repo study wonder without losing rigor.
 | 86 | Reduced-state return proof | complete | Add ROOT-70 self-contained reduced-state proof and mark theorem proof-complete. |
 | 87 | Negative Pell publication packaging | complete | Add ROOT-71 Markdown publication package with citations, attribution, and appendix map. |
 | 88 | Negative Pell rendered artifact | complete | Generate and visually check the private two-page PDF theorem brief. |
+| 89 | Negative Pell publication readiness | complete | Decide circulation levels, PROOF posture, and remaining source/visibility gates. |
+| 90 | ROOT theory proof backlog | complete | Record prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math as next proof domains. |
 
 ## Success criteria
 

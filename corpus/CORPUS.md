@@ -116,6 +116,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-reduced-state-return-proof.md` | Self-contained proof of the reduced-state return-divisibility step for negative Pell. | active |
 | `docs/research/negative-pell-publication-package.md` | Markdown publication package status, theorem statement, and attribution posture for negative Pell. | active |
 | `docs/research/negative-pell-rendered-artifact-decision.md` | Rendered-artifact decision and private PDF validation posture for negative Pell. | active |
+| `docs/research/root-theory-proof-backlog.md` | Backlog of next provable ROOT theory domains after negative Pell. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

@@ -119,13 +119,22 @@ review roles, source map, and first question set.
 | 86 | Reduced-state return proof | Complete the reduced-state return-divisibility proof for negative Pell. |
 | 87 | Negative Pell publication packaging | Package the proof-complete theorem as Markdown with citations and appendix map. |
 | 88 | Negative Pell rendered artifact | Create and visually check a private two-page PDF theorem brief. |
+| 89 | Negative Pell publication readiness | Decide internal, private-review, client, and public circulation gates for the PDF. |
+| 90 | ROOT theory proof backlog | Record prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math as next proof domains. |
 
 ## Later Waves
 
 - Root atlas: small square roots, geometric constructions, continued
   fractions, field extensions, and visual identities.
+- Prime-root theorem consolidation: classify prime roots by irrationality,
+  rectangle visibility, two-square representation, and Gaussian-integer proof
+  support.
+- Constructible-root boundary: prove square-root constructibility and separate
+  it from cubic impossibility cases such as `cuberoot(2)`.
 - Phi and pentagonal geometry: `sqrt(5)`, pentagrams, phyllotaxis claims, and
   aesthetic overreach boundaries.
+- Complex roots: use `sqrt(-1)`, roots of unity, and De Moivre as the bridge
+  from radical worlds to circular geometry.
 - Nature and morphology: Fibonacci, growth, branching, spirals, topology, and
   biological analogies only after root and phi foundations make the question
   natural.

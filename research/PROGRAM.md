@@ -79,7 +79,8 @@ extension papers.
 | ROOT-70 | Reduced-State Return Proof | Prove the reduced-state invariant and Q-return divisibility step self-contained. | draft-started |
 | ROOT-71 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | draft-started |
 | ROOT-72 | Negative Pell Rendered Artifact Decision | Decide whether the packaged theorem becomes PDF, site page, or short visual brief. | draft-started |
-| ROOT-73 | Negative Pell Publication Readiness Review | Decide what review, PROOF integration, and source-custody conditions are required before any external circulation. | queued |
+| ROOT-73 | Negative Pell Publication Readiness Review | Decide what review, PROOF integration, and source-custody conditions are required before any external circulation. | draft-started |
+| BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
 
@@ -224,6 +225,9 @@ Dependency order:
 73. ROOT-73 should decide whether the private rendered PDF can circulate as a
     proof-complete sample, or whether PROOF integration and final source
     custody must close first.
+74. After ROOT-73, ROOT should run a source-hardening pass for negative Pell
+    public release, then return to the prime-root/Gaussian-integer theorem
+    packet as the strongest next proof domain.
 
 ## Module 2 - Algebraic Worlds
 
@@ -276,11 +280,15 @@ Active papers:
   ladder.
 - ROOT-71: Markdown publication package after proof completion.
 - ROOT-72: private two-page PDF theorem brief generated and visually checked.
-- ROOT-73: queued publication-readiness review for external circulation,
+- ROOT-73: publication-readiness review started for external circulation,
   PROOF integration, and final source-custody conditions.
+- Proof backlog: prime roots and Gaussian integers first; constructible roots,
+  continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
+  SPDF mathematics remain queued as later domains.
 
 Future papers:
 
+- prime-root theorem consolidation and rendered atlas;
 - continued fractions and rational approximation;
 - quadratic fields and conjugates;
 - roots of negative numbers and the entrance to complex numbers.
@@ -334,3 +342,7 @@ Run the negative Pell publication-readiness review after
 2. decide whether PROOF validation becomes mandatory for external release;
 3. decide whether remaining unchecked textbook cross-check targets block
    public circulation.
+
+Then use `docs/research/root-theory-proof-backlog.md` to choose the next
+proof-complete domain. The current recommended route is prime roots and
+Gaussian integers.
