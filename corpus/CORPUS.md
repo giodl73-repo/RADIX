@@ -70,6 +70,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-63-complete-quotient-source-custody/plan.md` | Source custody for complete-quotient formulas, notation, and negative-Pell publication gates. | active |
 | `research/algebraic-worlds/publications/root-64-complete-quotient-theorem-appendix/plan.md` | Theorem-support appendix for complete quotients and negative Pell period parity in ROOT notation. | active |
 | `research/algebraic-worlds/publications/root-65-negative-pell-publication-rewrite/plan.md` | Private publication-facing rewrite of the negative Pell period-parity theorem. | active |
+| `research/algebraic-worlds/publications/root-66-negative-pell-textbook-source-check/plan.md` | Textbook-source check for negative Pell public-release readiness. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -102,6 +103,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/complete-quotient-source-custody.md` | Source-custody outcome for the complete-quotient facts behind negative Pell. | active |
 | `docs/research/complete-quotient-theorem-appendix.md` | Theorem-support outcome for the complete-quotient route in ROOT notation. | active |
 | `docs/research/negative-pell-publication-status.md` | Publication-facing draft status and final textbook-source gate for negative Pell. | active |
+| `docs/research/negative-pell-textbook-source-check.md` | Textbook-source check preserving the negative Pell public-release gate and next acquisition target. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

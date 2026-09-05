@@ -72,7 +72,8 @@ extension papers.
 | ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | draft-started |
 | ROOT-64 | Complete-Quotient Theorem Appendix | Write the complete-quotient norm identity, period return, and reverse-direction argument in ROOT notation. | draft-started |
 | ROOT-65 | Negative Pell Publication Rewrite | Rewrite the negative Pell theorem packet around the ROOT-notation appendix and final textbook-source check. | draft-started |
-| ROOT-66 | Negative Pell Textbook Source Check | Directly check a stable textbook source for complete-quotient algebra and period-return facts. | queued |
+| ROOT-66 | Negative Pell Textbook Source Check | Directly check a stable textbook source for complete-quotient algebra and period-return facts. | draft-started |
+| ROOT-67 | Negative Pell Source Acquisition | Locate direct stable textbook or monograph access for the complete-quotient public-release gate. | queued |
 
 Dependency order:
 
@@ -200,6 +201,9 @@ Dependency order:
     for publication-facing use or must remain gated by a final textbook check.
 66. ROOT-66 should close or preserve the final public-release gate by checking
     a stable textbook source for the complete-quotient facts used in ROOT-64.
+67. ROOT-67 should acquire direct access to Olds, Niven/Zuckerman/Montgomery,
+    or an equivalent stable source if ROOT-66 preserves the public-release
+    gate.
 
 ## Module 2 - Algebraic Worlds
 
@@ -239,12 +243,13 @@ Active papers:
 - ROOT-61: Q-return divisibility proof under reduced complete-quotient
   invariant.
 - ROOT-62: structural assembly of the negative Pell period-parity theorem.
-- ROOT-63: queued complete-quotient source-custody pass for publication
+- ROOT-63: complete-quotient source-custody pass for publication readiness.
+- ROOT-64: complete-quotient theorem appendix in ROOT notation.
+- ROOT-65: negative Pell publication rewrite and textbook-source check.
+- ROOT-66: final textbook-source check for negative Pell public-release
   readiness.
-- ROOT-64: queued complete-quotient theorem appendix in ROOT notation.
-- ROOT-65: queued negative Pell publication rewrite and textbook-source check.
-- ROOT-66: queued final textbook-source check for negative Pell public-release
-  readiness.
+- ROOT-67: queued direct-source acquisition for the remaining public-release
+  gate.
 
 Future papers:
 
@@ -294,13 +299,12 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell textbook-source check selected by
-`docs/research/negative-pell-publication-status.md`:
+Run the negative Pell source-acquisition follow-up selected by
+`docs/research/negative-pell-textbook-source-check.md`:
 
-1. try to directly access Olds or a comparable stable continued-fractions
-   textbook;
-2. check the complete-quotient norm identity and period-return facts;
-3. record exact notation translation into ROOT's `A_n`, `B_n`, `P_k`, `Q_k`,
-   and `L`;
-4. decide whether ROOT-65 can become public-release-ready or remains private
-   publication-facing draft.
+1. secure direct access to Olds, Niven/Zuckerman/Montgomery, or an equivalent
+   stable continued-fractions textbook or monograph;
+2. extract/check the complete-quotient norm identity, period-return facts, and
+   negative Pell parity theorem in ROOT notation;
+3. either close the ROOT-65 public-release gate or preserve it with an exact
+   missing-source statement.
