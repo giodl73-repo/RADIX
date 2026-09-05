@@ -77,7 +77,8 @@ extension papers.
 | ROOT-68 | Negative Pell Release-Gate Decision | Decide whether peer-reviewed article support satisfies the public-release gate or whether direct textbook proof access remains required. | draft-started |
 | ROOT-69 | Negative Pell Proof Completion | Complete the ROOT-native proof ladder for the negative Pell period-parity theorem. | draft-started |
 | ROOT-70 | Reduced-State Return Proof | Prove the reduced-state invariant and Q-return divisibility step self-contained. | draft-started |
-| ROOT-71 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | queued |
+| ROOT-71 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | draft-started |
+| ROOT-72 | Negative Pell Rendered Artifact Decision | Decide whether the packaged theorem becomes PDF, site page, or short visual brief. | queued |
 
 Dependency order:
 
@@ -217,6 +218,8 @@ Dependency order:
 70. ROOT-70 should remove the final proof gate by proving the reduced-state
     invariant and Q-return divisibility step self-contained.
 71. ROOT-71 should package the theorem after ROOT-70 completes the proof.
+72. ROOT-72 should choose the first rendered artifact format for the negative
+    Pell theorem package.
 
 ## Module 2 - Algebraic Worlds
 
@@ -267,7 +270,9 @@ Active papers:
 - ROOT-69: proof-completion pass for the negative Pell period-parity theorem.
 - ROOT-70: reduced-state return proof completing the negative Pell theorem
   ladder.
-- ROOT-71: queued publication packaging after proof completion.
+- ROOT-71: Markdown publication package after proof completion.
+- ROOT-72: queued rendered artifact decision for PDF, site page, or visual
+  brief.
 
 Future papers:
 
@@ -317,11 +322,10 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell publication-packaging pass selected by
-`docs/research/negative-pell-reduced-state-return-proof.md`:
+Run the negative Pell rendered-artifact decision selected by
+`docs/research/negative-pell-publication-package.md`:
 
-1. prepare the citation and attribution block for Mollin/Srinivasan and ROOT
-   proof packets;
-2. write the reader-facing theorem/proof summary with appendix map;
-3. decide whether PROOF validation is required for the final packaged
+1. choose PDF, site page, or short visual brief;
+2. decide whether a diagram is needed;
+3. decide whether PROOF validation is required for the chosen rendered
    artifact.

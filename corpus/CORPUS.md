@@ -75,6 +75,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-68-negative-pell-release-gate-decision/plan.md` | Release-gate decision reframing the negative Pell public-release gate around proof completion. | active |
 | `research/algebraic-worlds/publications/root-69-negative-pell-proof-completion/plan.md` | Proof-completion pass for the negative Pell period-parity theorem. | active |
 | `research/algebraic-worlds/publications/root-70-reduced-state-return-proof/plan.md` | Self-contained reduced-state return proof completing the negative Pell theorem ladder. | active |
+| `research/algebraic-worlds/publications/root-71-negative-pell-publication-packaging/plan.md` | Markdown publication packaging for the proof-complete negative Pell theorem. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -112,6 +113,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-release-gate-decision.md` | Decision keeping the public-release gate open and reframing it around internal proof completion. | active |
 | `docs/research/negative-pell-proof-completion.md` | Proof-completion scaffold for the negative Pell period-parity theorem. | active |
 | `docs/research/negative-pell-reduced-state-return-proof.md` | Self-contained proof of the reduced-state return-divisibility step for negative Pell. | active |
+| `docs/research/negative-pell-publication-package.md` | Markdown publication package status, theorem statement, and attribution posture for negative Pell. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

@@ -35,9 +35,10 @@ integer, hence `L` is odd.
 ROOT-65 remains:
 
 ```text
-proof-complete theorem packet, peer-reviewed article checked, publication
-packaging pending
+Markdown publication package ready; rendered artifact pending
 ```
+
+ROOT-71 adds that Markdown publication package.
 
 ## Boundary
 

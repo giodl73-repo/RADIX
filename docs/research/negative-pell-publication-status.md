@@ -1,13 +1,13 @@
 # Negative Pell Publication Status
 
-Status: proof-complete theorem packet, peer-reviewed article checked, publication packaging pending
+Status: Markdown publication package ready; rendered artifact pending
 Owner packet: ROOT-65
 
 ## Current Status
 
 ROOT can now state the negative Pell period-parity theorem in its own notation
-as a proof-complete theorem packet, peer-reviewed article checked, with
-publication packaging pending:
+as a Markdown publication package, peer-reviewed article checked, with rendered
+artifact work pending:
 
 ```text
 x^2 - D y^2 = -1 has integer solutions
@@ -34,9 +34,11 @@ directly supports:
 - negative Pell period-parity classification;
 - indexing convention compatibility.
 
-Direct textbook access to Mollin Corollary 5.7, Olds, or an equivalent source
-remains a useful cross-check target. The remaining work is publication
-packaging, attribution, and validation, not theorem proof.
+ROOT-71 adds the reader-facing Markdown package, citation block, attribution
+posture, and proof appendix map. Direct textbook access to Mollin Corollary
+5.7, Olds, or an equivalent source remains a useful cross-check target. The
+remaining work is rendered artifact production and validation, not theorem
+proof.
 
 ## Boundary
 

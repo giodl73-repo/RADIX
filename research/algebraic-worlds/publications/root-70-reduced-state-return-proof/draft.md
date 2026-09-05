@@ -270,6 +270,9 @@ proof-complete theorem packet, peer-reviewed article checked, publication
 packaging pending
 ```
 
+ROOT-71 later packages the theorem as a Markdown publication source, leaving
+only rendered artifact work pending.
+
 ## Boundary
 
 This is a mathematical proof draft. It adds no symbolic, mystical, biological,

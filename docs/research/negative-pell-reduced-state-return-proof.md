@@ -34,11 +34,10 @@ Q_k = 1 -> L divides k.
 
 ## Theorem Status
 
-ROOT-65 can now be labeled:
+ROOT-65 can now be labeled through ROOT-71:
 
 ```text
-proof-complete theorem packet, peer-reviewed article checked, publication
-packaging pending
+Markdown publication package ready; rendered artifact pending
 ```
 
 ## Remaining Work

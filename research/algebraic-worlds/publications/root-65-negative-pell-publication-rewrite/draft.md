@@ -1,6 +1,6 @@
 # Negative Pell Period Parity
 
-Status: proof-complete theorem packet, peer-reviewed article checked, publication packaging pending
+Status: Markdown publication package ready; rendered artifact pending
 Owner: ROOT-65
 
 ## Theorem
@@ -21,8 +21,8 @@ L is odd.
 ```
 
 This is a theorem claim. ROOT-68 later promotes this packet to
-release-candidate theorem status, and ROOT-70 completes the remaining internal
-proof gate. Publication packaging remains pending.
+release-candidate theorem status, ROOT-70 completes the remaining internal
+proof gate, and ROOT-71 packages it as a Markdown publication source.
 
 ## Notation
 
@@ -53,7 +53,8 @@ a proof-route exposition and a source trail to Olds.
 ROOT-67 later adds direct peer-reviewed article support from
 Mollin/Srinivasan. ROOT-68 reframes the gate around internal proof completion,
 and ROOT-70 removes that proof gate while keeping Olds and Mollin textbook
-proof access as cross-check targets.
+proof access as cross-check targets. ROOT-71 adds the reader-facing package
+and citation block.
 
 ## Proof Route
 
@@ -123,13 +124,13 @@ ROOT can now treat the theorem as a publication-facing draft:
 | Reverse direction | appendix-supported through ROOT-59/60/61 |
 | External period-parity check | supported by Bosma/Kraaikamp and Ikenaga |
 | Formula support | supported by MathWorld plus ROOT-64 derivation sketch |
-| Final public release | proof-complete after ROOT-70; packaging pending |
+| Final public release | Markdown package ready after ROOT-71; rendered artifact pending |
 
 ## Public-Release Gate
 
 ROOT-68 kept the public-release gate open and reframed it around internal
-proof completion. ROOT-70 later removes that proof gate. Before final
-packaging, ROOT should prepare citation and attribution text for:
+proof completion. ROOT-70 later removes that proof gate. ROOT-71 adds the
+Markdown publication package and citation block for:
 
 - Mollin/Srinivasan, "Pell Equations: Non-Principal Lagrange Criteria and
   Central Norms";
