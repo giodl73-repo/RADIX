@@ -1,12 +1,13 @@
 # Negative Pell Publication Status
 
-Status: publication-facing draft, final release gated
+Status: release-candidate theorem packet, peer-reviewed article supported, internal proof completion pending
 Owner packet: ROOT-65
 
 ## Current Status
 
 ROOT can now state the negative Pell period-parity theorem in its own notation
-as a private publication-facing draft:
+as a release-candidate theorem packet, peer-reviewed article supported, with
+internal proof completion pending:
 
 ```text
 x^2 - D y^2 = -1 has integer solutions
@@ -21,14 +22,20 @@ sqrt(D) has odd full-block continued-fraction period.
 - ROOT-64 wrote the complete-quotient appendix in ROOT notation.
 - ROOT-65 rewrote the theorem as a publication-facing draft.
 
-## Remaining Gate
+## Source Gate Decision
 
-Public release still requires a direct stable textbook-source check for:
+ROOT-68 keeps the public-release gate open and reframes it. The previous
+direct-textbook gate is replaced by an internal proof-completion gate. The
+checked external source is Mollin/Srinivasan, which directly supports:
 
 - the complete-quotient norm identity;
 - period return `Q_L = 1`;
 - negative Pell period-parity classification;
 - indexing convention compatibility.
+
+Direct textbook access to Mollin Corollary 5.7, Olds, or an equivalent source
+remains a useful cross-check target. The main release blocker is now a
+self-contained ROOT-native proof.
 
 ## Boundary
 

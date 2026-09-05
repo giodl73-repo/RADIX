@@ -99,6 +99,8 @@ That separation lets the repo study wonder without losing rigor.
 | 81 | Negative Pell publication rewrite | complete | Add ROOT-65 private publication-facing rewrite and final textbook-source gate. |
 | 82 | Negative Pell textbook source check | complete | Add ROOT-66 source check preserving the public-release gate while narrowing the remaining source target. |
 | 83 | Negative Pell source acquisition | complete | Add ROOT-67 peer-reviewed article support and a sharper release-gate decision target. |
+| 84 | Negative Pell release-gate decision | complete | Keep the public-release gate open and reframe it around internal proof completion. |
+| 85 | Negative Pell proof completion | complete | Add ROOT-69 proof ladder plan and first theorem-logic scaffold. |
 
 ## Success criteria
 

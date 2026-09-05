@@ -114,6 +114,8 @@ review roles, source map, and first question set.
 | 81 | Negative Pell publication rewrite | Promote the theorem to private publication-facing draft while keeping public release gated. |
 | 82 | Negative Pell textbook source check | Preserve the public-release gate after Bosma/Kraaikamp support and Olds/Niven remain bibliographic targets. |
 | 83 | Negative Pell source acquisition | Add peer-reviewed article support and narrow the remaining textbook proof target. |
+| 84 | Negative Pell release-gate decision | Keep the public-release gate open and reframe it around internal proof completion. |
+| 85 | Negative Pell proof completion | Start the self-contained proof ladder for the negative Pell period-parity theorem. |
 
 ## Later Waves
 

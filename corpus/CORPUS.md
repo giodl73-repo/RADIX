@@ -72,6 +72,8 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-65-negative-pell-publication-rewrite/plan.md` | Private publication-facing rewrite of the negative Pell period-parity theorem. | active |
 | `research/algebraic-worlds/publications/root-66-negative-pell-textbook-source-check/plan.md` | Textbook-source check for negative Pell public-release readiness. | active |
 | `research/algebraic-worlds/publications/root-67-negative-pell-source-acquisition/plan.md` | Source-acquisition pass for direct negative Pell theorem support and release-gate targeting. | active |
+| `research/algebraic-worlds/publications/root-68-negative-pell-release-gate-decision/plan.md` | Release-gate decision reframing the negative Pell public-release gate around proof completion. | active |
+| `research/algebraic-worlds/publications/root-69-negative-pell-proof-completion/plan.md` | Proof-completion pass for the negative Pell period-parity theorem. | active |
 | `research/atomic-geometry/publications/` | ROOT-07 through ROOT-21 atomic-geometry sequence: orbitals, nodes, shell evidence, molecular orbitals, bond order, oxygen-family magnetism, measured trends, molecular evidence cards, oxygen ion source grading, primary-reference matrixing, and exact-field extraction. | active |
 
 ## Tier 3 - Hypotheses and Interpretations
@@ -106,6 +108,8 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-publication-status.md` | Publication-facing draft status and final textbook-source gate for negative Pell. | active |
 | `docs/research/negative-pell-textbook-source-check.md` | Textbook-source check preserving the negative Pell public-release gate and next acquisition target. | active |
 | `docs/research/negative-pell-source-acquisition.md` | Source-acquisition outcome adding direct peer-reviewed support and a sharper release-gate target. | active |
+| `docs/research/negative-pell-release-gate-decision.md` | Decision keeping the public-release gate open and reframing it around internal proof completion. | active |
+| `docs/research/negative-pell-proof-completion.md` | Proof-completion scaffold for the negative Pell period-parity theorem. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
 ## Tier 5 - Program

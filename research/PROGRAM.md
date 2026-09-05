@@ -74,7 +74,9 @@ extension papers.
 | ROOT-65 | Negative Pell Publication Rewrite | Rewrite the negative Pell theorem packet around the ROOT-notation appendix and final textbook-source check. | draft-started |
 | ROOT-66 | Negative Pell Textbook Source Check | Directly check a stable textbook source for complete-quotient algebra and period-return facts. | draft-started |
 | ROOT-67 | Negative Pell Source Acquisition | Locate direct stable textbook or monograph access for the complete-quotient public-release gate. | draft-started |
-| ROOT-68 | Negative Pell Release-Gate Decision | Decide whether peer-reviewed article support satisfies the public-release gate or whether direct textbook proof access remains required. | queued |
+| ROOT-68 | Negative Pell Release-Gate Decision | Decide whether peer-reviewed article support satisfies the public-release gate or whether direct textbook proof access remains required. | draft-started |
+| ROOT-69 | Negative Pell Proof Completion | Complete the ROOT-native proof ladder for the negative Pell period-parity theorem. | draft-started |
+| ROOT-70 | Negative Pell Publication Packaging | Prepare citation, attribution, theorem summary, and appendix map after the proof-completion pass. | queued |
 
 Dependency order:
 
@@ -208,6 +210,11 @@ Dependency order:
 68. ROOT-68 should decide whether Mollin/Srinivasan's direct peer-reviewed
     support is sufficient for release criteria or whether ROOT still requires
     direct access to Mollin Corollary 5.7, Olds, or another textbook proof.
+69. ROOT-69 should complete the ROOT-native proof ladder: complete-quotient
+    recurrence, norm identity, period return, reverse direction, and parity
+    assembly.
+70. ROOT-70 should package the theorem only after ROOT-69 decides which proof
+    gates are closed and which remain source-cited.
 
 ## Module 2 - Algebraic Worlds
 
@@ -253,8 +260,10 @@ Active papers:
 - ROOT-66: final textbook-source check for negative Pell public-release
   readiness.
 - ROOT-67: direct-source acquisition for the remaining public-release gate.
-- ROOT-68: queued release-gate decision after peer-reviewed article support
-  was acquired.
+- ROOT-68: release-gate decision after peer-reviewed article support was
+  acquired.
+- ROOT-69: proof-completion pass for the negative Pell period-parity theorem.
+- ROOT-70: queued publication packaging after proof completion.
 
 Future papers:
 
@@ -304,11 +313,11 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell release-gate decision selected by
-`docs/research/negative-pell-source-acquisition.md`:
+Run the negative Pell proof-completion pass selected by
+`docs/research/negative-pell-release-gate-decision.md`:
 
-1. decide whether Mollin/Srinivasan's direct peer-reviewed article support is
-   enough for ROOT's public-release criteria;
-2. if not, keep the gate fixed on Mollin Corollary 5.7, page 236, Olds through
-   official access, or an equivalent textbook proof;
-3. update ROOT-65's release label without changing the theorem statement.
+1. prove the complete-quotient recurrence and finite reduced-state cycle;
+2. prove the convergent norm identity in ROOT notation;
+3. prove period return `Q_L = 1` and endpoint sign;
+4. prove or sharply isolate the reverse direction from a negative Pell
+   solution to odd period.

@@ -1,15 +1,19 @@
 # Negative Pell Textbook Source Check
 
-Status: active source-gate audit
+Status: superseded source-gate audit
 Owner packet: ROOT-66
 
 ## Decision
 
-The public-release gate remains open.
+The public-release gate remained open at ROOT-66.
 
 ROOT-65 stays a private publication-facing draft. ROOT did not directly check
 a stable textbook theorem passage from Olds, Niven/Zuckerman/Montgomery, or an
 equivalent published continued-fractions text.
+
+ROOT-67 later acquired direct peer-reviewed article support from
+Mollin/Srinivasan, and ROOT-68 reframed the gate around internal proof
+completion while keeping direct textbook access as a cross-check target.
 
 ## Directly Checked Support
 
@@ -23,12 +27,16 @@ equivalent published continued-fractions text.
 
 ## Remaining Gate
 
-Directly check a stable textbook passage for:
+At ROOT-66, the remaining gate was to directly check a stable textbook passage
+for:
 
 - complete-quotient norm identity;
 - period return `Q_L = 1`;
 - negative Pell period-parity classification;
 - indexing convention compatibility.
+
+ROOT-68 later reclassified this as a cross-check target. The main release
+blocker became a self-contained ROOT-native proof.
 
 ## Boundary
 

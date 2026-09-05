@@ -5,7 +5,7 @@ Owner packet: ROOT-67
 
 ## Decision
 
-The negative Pell source gate is narrowed, not closed.
+The negative Pell source gate was narrowed by ROOT-67 and reframed by ROOT-68.
 
 ROOT acquired direct peer-reviewed article support from Mollin/Srinivasan for
 the complete-quotient setup, norm identity, period return, and period-parity
@@ -17,13 +17,14 @@ the PDF endpoint routed to institutional access in this session.
 ROOT-65 can now be described as:
 
 ```text
-publication-facing draft, peer-reviewed article supported, textbook proof
-check still pending
+release-candidate theorem packet, peer-reviewed article supported, internal
+proof completion pending
 ```
 
-## Remaining Gate
+## Remaining Cross-Check Target
 
-Directly check one of:
+Directly check one of the following only as source strengthening, not as a
+the main release blocker:
 
 - Mollin, "Fundamental Number Theory with Applications," second edition,
   Corollary 5.7, page 236;

@@ -41,10 +41,10 @@ negative Pell solution
 
 ## Status
 
-ROOT-64 supports a publication rewrite of the negative Pell theorem, but it
-does not by itself make the theorem public-ready. Before public release, ROOT
-should check a stable textbook source for the detailed complete-quotient
-algebra and period-return facts.
+ROOT-64 supports a publication rewrite of the negative Pell theorem. ROOT-68
+later reframes the release gate around internal proof completion while keeping
+direct peer-reviewed support from Mollin/Srinivasan as strong external source
+custody.
 
 ## Boundary
 

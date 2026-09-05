@@ -1,6 +1,6 @@
 # Negative Pell Period Parity
 
-Status: publication-facing draft, final release gated
+Status: release-candidate theorem packet, peer-reviewed article supported, internal proof completion pending
 Owner: ROOT-65
 
 ## Theorem
@@ -20,8 +20,9 @@ iff
 L is odd.
 ```
 
-This is a theorem claim. ROOT-65 treats it as publication-facing draft status,
-not final public-release status.
+This is a theorem claim. ROOT-68 later promotes this packet to
+release-candidate theorem status, peer-reviewed article supported, with
+internal proof completion pending.
 
 ## Notation
 
@@ -49,8 +50,9 @@ convention. MathWorld gives formula support for the complete-quotient norm
 identity, but its period-index convention requires translation. Unger supplies
 a proof-route exposition and a source trail to Olds.
 
-Olds remains the preferred final textbook target. ROOT has checked its
-bibliographic metadata, but not the theorem passage directly.
+ROOT-67 later adds direct peer-reviewed article support from
+Mollin/Srinivasan. ROOT-68 reframes the gate around internal proof completion
+while keeping Olds and Mollin textbook proof access as cross-check targets.
 
 ## Proof Route
 
@@ -120,11 +122,21 @@ ROOT can now treat the theorem as a publication-facing draft:
 | Reverse direction | appendix-supported through ROOT-59/60/61 |
 | External period-parity check | supported by Bosma/Kraaikamp and Ikenaga |
 | Formula support | supported by MathWorld plus ROOT-64 derivation sketch |
-| Final public release | gated by direct textbook-source check |
+| Final public release | release-candidate after ROOT-68; internal proof completion pending |
 
 ## Public-Release Gate
 
-Before public release, ROOT should check a stable textbook passage for:
+ROOT-68 keeps the public-release gate open and reframes it around internal
+proof completion. Direct peer-reviewed article support is strong source
+custody. Before final packaging, ROOT should complete the proof ladder and
+then prepare citation and attribution text for:
+
+- Mollin/Srinivasan, "Pell Equations: Non-Principal Lagrange Criteria and
+  Central Norms";
+- ROOT-64 complete-quotient appendix;
+- ROOT-59 through ROOT-61 reverse-direction proof gates.
+
+Textbook cross-checks remain useful for source strengthening:
 
 1. the complete-quotient norm identity;
 2. period return `Q_L = 1`;

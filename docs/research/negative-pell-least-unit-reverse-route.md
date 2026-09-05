@@ -13,7 +13,9 @@ negative Pell solution -> odd period.
 ```
 
 This document is not the finished proof. It is a pressure map for the proof
-that ROOT would need if direct textbook access remains unavailable.
+that ROOT needs for a self-contained proof. ROOT-67/68 later added direct
+peer-reviewed support through Mollin/Srinivasan, but ROOT-69 should still
+complete the internal logic.
 
 ## Reverse-Direction Target
 
@@ -104,16 +106,20 @@ least negative unit
 
 ## Source Needs
 
-ROOT needs sources or full internal proofs for:
+At ROOT-58, ROOT needed sources or full internal proofs for:
 
 1. the convergent criterion from strong approximation;
 2. the theorem that Pell minima occur at continued-fraction endpoints;
 3. the relation between least negative-norm unit and odd period endpoint;
 4. period-index translation against ROOT's `L` convention.
 
+ROOT-67/68 later provide direct peer-reviewed support. These items remain
+active because ROOT now wants internal proof completion before public-release-
+ready status.
+
 ## Boundary
 
-- This route does not prove the reverse direction yet.
-- It does not replace the Stark source target.
+- This route does not by itself prove the reverse direction.
+- It feeds the ROOT-69 proof-completion pass.
 - It makes no symbolic, mystical, biological, medical, fertility, pregnancy,
   embryology, or developmental claim.
