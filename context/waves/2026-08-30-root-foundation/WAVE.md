@@ -98,6 +98,7 @@ That separation lets the repo study wonder without losing rigor.
 | 80 | Complete-quotient theorem appendix | complete | Add ROOT-64 appendix with ROOT notation, norm identity, period-return route, and release caution. |
 | 81 | Negative Pell publication rewrite | complete | Add ROOT-65 private publication-facing rewrite and final textbook-source gate. |
 | 82 | Negative Pell textbook source check | complete | Add ROOT-66 source check preserving the public-release gate while narrowing the remaining source target. |
+| 83 | Negative Pell source acquisition | complete | Add ROOT-67 peer-reviewed article support and a sharper release-gate decision target. |
 
 ## Success criteria
 

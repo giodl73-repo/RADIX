@@ -113,6 +113,7 @@ review roles, source map, and first question set.
 | 80 | Complete-quotient theorem appendix | Write the negative Pell complete-quotient theorem route in ROOT notation. |
 | 81 | Negative Pell publication rewrite | Promote the theorem to private publication-facing draft while keeping public release gated. |
 | 82 | Negative Pell textbook source check | Preserve the public-release gate after Bosma/Kraaikamp support and Olds/Niven remain bibliographic targets. |
+| 83 | Negative Pell source acquisition | Add peer-reviewed article support and narrow the remaining textbook proof target. |
 
 ## Later Waves
 
