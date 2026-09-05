@@ -81,6 +81,7 @@ extension papers.
 | ROOT-72 | Negative Pell Rendered Artifact Decision | Decide whether the packaged theorem becomes PDF, site page, or short visual brief. | draft-started |
 | ROOT-73 | Negative Pell Publication Readiness Review | Decide what review, PROOF integration, and source-custody conditions are required before any external circulation. | draft-started |
 | ROOT-74 | Prime Root Theorem Consolidation | Consolidate the `sqrt(p)` integer-rectangle classification through the ROOT Gaussian-integer chain. | draft-started |
+| ROOT-75 | Prime Root Atlas Rendered Sheet | Render the private proof-complete prime-root rectangle classification as a PDF atlas sheet. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -230,6 +231,10 @@ Dependency order:
     as the strongest next proof domain.
 75. After ROOT-74, decide whether to source-harden the prime-root theorem for
     publication or render a private prime-root atlas sheet.
+76. ROOT-75 should render the private prime-root atlas sheet and visually check
+    the generated PDF.
+77. After ROOT-75, decide whether the next move is publication source
+    hardening or constructible-root proof expansion.
 
 ## Module 2 - Algebraic Worlds
 
@@ -286,6 +291,8 @@ Active papers:
   PROOF integration, and final source-custody conditions.
 - ROOT-74: prime-root rectangle classification consolidated through the
   Gaussian-integer proof chain.
+- ROOT-75: private two-page prime-root atlas PDF generated and visually
+  checked.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -347,9 +354,9 @@ Run the negative Pell publication-readiness review after
 3. decide whether remaining unchecked textbook cross-check targets block
    public circulation.
 
-Then decide the next prime-root move after
-`docs/research/prime-root-theorem-consolidation.md`:
+Then decide the next move after
+`docs/research/prime-root-atlas-rendered-sheet.md`:
 
-1. source-harden ROOT-74 for publication;
-2. render a private prime-root atlas sheet;
+1. source-harden ROOT-74/ROOT-75 for publication;
+2. create a buyer-facing version of the private atlas sheet;
 3. extend the theorem packet into constructible-root boundaries.

@@ -12,6 +12,8 @@ Current artifact:
   test prices, boundaries, and next step.
 - `root-negative-pell-period-parity-brief.pdf`: two-page rendered theorem
   brief for the proof-complete negative Pell period-parity packet.
+- `root-prime-root-atlas.pdf`: two-page private atlas sheet for prime-root
+  rectangle visibility and proof custody.
 
 Build command:
 
@@ -20,4 +22,5 @@ python scripts/build-root01-sample-pdf.py
 python scripts/build-visual-geometry-sample-packet.py
 python scripts/build-offer-sheet-pdf.py
 python scripts/build-negative-pell-brief-pdf.py
+python scripts/build-prime-root-atlas-pdf.py
 ```
