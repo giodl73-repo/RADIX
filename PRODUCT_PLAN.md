@@ -127,6 +127,7 @@ review roles, source map, and first question set.
 | 94 | Prime root publication polish | Promote the source-hardened theorem into private publication-facing prose. |
 | 95 | Constructible root proof ladder | Prove the square-root construction and `cuberoot(2)` obstruction boundary. |
 | 96 | Constructible root source hardening | Attach stable source custody to the constructible-root proof ladder. |
+| 97 | Constructible root rendered sheet | Render the source-hardened constructible-root boundary as a private PDF sample. |
 
 ## Later Waves
 

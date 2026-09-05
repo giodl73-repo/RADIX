@@ -86,6 +86,7 @@ extension papers.
 | ROOT-77 | Prime Root Publication Polish | Promote the source-hardened prime-root theorem into private publication-facing prose. | draft-started |
 | ROOT-78 | Constructible Root Proof Ladder | Consolidate square-root constructibility and the `cuberoot(2)` obstruction as an internal proof-complete ladder. | draft-started |
 | ROOT-79 | Constructible Root Source Hardening | Attach stable source custody to the constructible-root proof ladder. | draft-started |
+| ROOT-80 | Constructible Root Rendered Sheet | Render the source-hardened constructible-root boundary as a private PDF proof sample. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -247,6 +248,8 @@ Dependency order:
     constructible-root boundary sheet, or adapt the prime-root atlas for buyers.
 81. ROOT-79 should source-harden the constructible-root proof ladder before any
     rendered or publication-facing constructibility artifact.
+82. ROOT-80 should render the source-hardened constructible-root boundary as a
+    private proof sample.
 
 ## Module 2 - Algebraic Worlds
 
@@ -311,6 +314,7 @@ Active papers:
 - ROOT-78: constructible-root proof ladder completed for private internal use.
 - ROOT-79: constructible-root proof ladder source-hardened for private
   publication-facing use.
+- ROOT-80: constructible-root boundary rendered as a private PDF proof sample.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -375,7 +379,8 @@ Run the negative Pell publication-readiness review after
 Then decide the next move after
 `docs/research/constructible-root-proof-ladder.md`:
 
-1. render a private constructible-root boundary sheet;
-2. create a buyer-facing version of the prime-root atlas sheet;
+1. create a buyer-facing version of the prime-root atlas sheet;
+2. decide whether to create a buyer-facing constructibility sample from
+   ROOT-80;
 3. run final public-release licensing/visibility review only if publication is
    explicitly requested.
