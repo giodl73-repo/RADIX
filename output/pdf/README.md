@@ -18,6 +18,8 @@ Current artifact:
   the source-hardened prime-root atlas.
 - `root-constructible-root-boundary.pdf`: two-page private proof sample for
   constructible square roots and the `cuberoot(2)` obstruction.
+- `root-constructible-root-buyer-sample.pdf`: two-page private buyer-facing
+  sample for the constructible-root boundary.
 
 Build command:
 
@@ -29,4 +31,5 @@ python scripts/build-negative-pell-brief-pdf.py
 python scripts/build-prime-root-atlas-pdf.py
 python scripts/build-prime-root-buyer-sample-pdf.py
 python scripts/build-constructible-root-boundary-pdf.py
+python scripts/build-constructible-root-buyer-sample-pdf.py
 ```

@@ -88,6 +88,7 @@ extension papers.
 | ROOT-79 | Constructible Root Source Hardening | Attach stable source custody to the constructible-root proof ladder. | draft-started |
 | ROOT-80 | Constructible Root Rendered Sheet | Render the source-hardened constructible-root boundary as a private PDF proof sample. | draft-started |
 | ROOT-81 | Prime Root Buyer Sample | Adapt the source-hardened prime-root atlas into a private buyer-facing sample. | draft-started |
+| ROOT-82 | Constructible Root Buyer Sample | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -253,6 +254,8 @@ Dependency order:
     private proof sample.
 83. ROOT-81 should adapt the source-hardened prime-root atlas into a private
     buyer-facing sample without changing visibility.
+84. ROOT-82 should adapt the source-hardened constructible-root boundary into
+    a private buyer-facing sample without changing visibility.
 
 ## Module 2 - Algebraic Worlds
 
@@ -319,6 +322,8 @@ Active papers:
   publication-facing use.
 - ROOT-80: constructible-root boundary rendered as a private PDF proof sample.
 - ROOT-81: prime-root atlas adapted into a private buyer-facing PDF sample.
+- ROOT-82: constructible-root boundary adapted into a private buyer-facing PDF
+  sample.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -383,9 +388,7 @@ Run the negative Pell publication-readiness review after
 Then decide the next move after
 `docs/research/constructible-root-proof-ladder.md`:
 
-1. decide whether to create a buyer-facing constructibility sample from
-   ROOT-80;
-2. choose the next deep proof domain: continued fractions, quadratic fields,
+1. choose the next deep proof domain: continued fractions, quadratic fields,
    phi/Fibonacci, complex roots, or SPDF math;
-3. run final public-release licensing/visibility review only if publication is
+2. run final public-release licensing/visibility review only if publication is
    explicitly requested.

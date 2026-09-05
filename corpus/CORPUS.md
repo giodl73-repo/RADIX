@@ -49,6 +49,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/algebraic-worlds/publications/root-78-constructible-root-proof-ladder/plan.md` | Internal proof-complete ladder for square-root constructibility and the `cuberoot(2)` obstruction. | active |
 | `research/algebraic-worlds/publications/root-79-constructible-root-source-hardening/plan.md` | Source-hardening pass for the constructible-root proof ladder. | active |
 | `research/algebraic-worlds/publications/root-80-constructible-root-rendered-sheet/plan.md` | Private rendered constructible-root boundary proof sample. | active |
+| `research/algebraic-worlds/publications/root-82-constructible-root-buyer-sample/plan.md` | Private buyer-facing sample for the constructible-root boundary. | active |
 | `research/algebraic-worlds/publications/root-37-quadratic-fields/plan.md` | Quadratic fields, conjugation, and norm as the algebraic home of square roots. | active |
 | `research/algebraic-worlds/publications/root-38-continued-fractions-sqrt2/plan.md` | `sqrt(2)` continued fraction and Pell-linked convergents. | active |
 | `research/algebraic-worlds/publications/root-39-pell-equation-sqrt2/plan.md` | `sqrt(2)` convergents as Pell norm-equation solutions. | active |
@@ -133,6 +134,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/constructible-root-proof-ladder.md` | Proof ladder for constructible square roots and the `cuberoot(2)` obstruction. | active |
 | `docs/research/constructible-root-source-hardening.md` | Source custody for the constructible-root proof ladder. | active |
 | `docs/research/constructible-root-rendered-sheet.md` | Rendered artifact note for the constructible-root boundary PDF. | active |
+| `docs/research/constructible-root-buyer-sample.md` | Rendered artifact note for the private constructible-root buyer sample. | active |
 | `docs/research/root-theory-proof-backlog.md` | Backlog of next provable ROOT theory domains after negative Pell. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 
