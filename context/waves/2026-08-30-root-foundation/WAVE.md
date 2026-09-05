@@ -108,6 +108,7 @@ That separation lets the repo study wonder without losing rigor.
 | 90 | ROOT theory proof backlog | complete | Record prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math as next proof domains. |
 | 91 | Prime root theorem consolidation | complete | Consolidate the prime-root rectangle classification as private proof-complete through the Gaussian-integer chain. |
 | 92 | Prime root atlas rendered sheet | complete | Generate and visually check a private two-page PDF atlas sheet. |
+| 93 | Prime root source hardening | complete | Attach stable source custody to the prime-root theorem chain while preserving public-release gates. |
 
 ## Success criteria
 

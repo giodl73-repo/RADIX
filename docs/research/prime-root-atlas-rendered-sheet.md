@@ -24,7 +24,8 @@ python scripts/build-prime-root-atlas-pdf.py
 
 ROOT-75 completed local visual inspection by rendering both PDF pages to PNG
 with PyMuPDF. The artifact is readable and remains private/local. Public
-release remains gated by ROOT-74's source-hardening requirements.
+release remains gated by ROOT-76's remaining proof-polish, citation-format,
+rights/licensing, and portfolio-visibility requirements.
 
 ## Boundary
 

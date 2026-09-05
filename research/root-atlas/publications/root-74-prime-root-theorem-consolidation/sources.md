@@ -19,10 +19,10 @@ Status: internal proof consolidation ledger
 
 ## External Source Posture
 
-ROOT-74 does not newly acquire external sources. It records internal proof
-completion for private research and sample planning.
+ROOT-74 did not newly acquire external sources. ROOT-76 later source-hardened
+the chain for private publication-facing use.
 
-Publication still needs standard references for:
+ROOT-76 checked standard references for:
 
 - Fermat's two-square theorem;
 - Wilson's theorem;
@@ -31,6 +31,7 @@ Publication still needs standard references for:
 
 ## Source Decision
 
-Internal proof support is enough for a private ROOT theorem packet. It is not
-enough for final public release until standard citations and proof-polish review
-are attached.
+Internal proof support plus ROOT-76 source hardening is enough for a private
+publication-facing theorem packet. Final public release still requires
+proof-polish review, final citation formatting, rights/licensing review, and
+portfolio visibility approval.

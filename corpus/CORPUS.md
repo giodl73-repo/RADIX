@@ -41,6 +41,7 @@ Paper-specific or theme-specific research that has not yet become canon.
 | `research/root-atlas/publications/root-34-prime-atlas-theorem-status/plan.md` | Prime-root atlas proof status and sample-readiness audit. | active |
 | `research/root-atlas/publications/root-74-prime-root-theorem-consolidation/plan.md` | Consolidated private proof-complete packet for the prime-root rectangle classification. | active |
 | `research/root-atlas/publications/root-75-prime-root-atlas-rendered-sheet/plan.md` | Rendered private PDF atlas sheet for prime-root rectangle visibility. | active |
+| `research/root-atlas/publications/root-76-prime-root-source-hardening/plan.md` | Source-hardening pass for the prime-root theorem chain. | active |
 | `research/algebraic-worlds/publications/root-35-constructible-root-boundary/plan.md` | Constructible-number boundary for square-root extension towers. | active |
 | `research/algebraic-worlds/publications/root-36-cube-duplication-boundary/plan.md` | `cuberoot(2)` as the first constructibility impossibility case. | active |
 | `research/algebraic-worlds/publications/root-37-quadratic-fields/plan.md` | Quadratic fields, conjugation, and norm as the algebraic home of square roots. | active |
@@ -121,6 +122,7 @@ Source maps, literature reviews, citation clusters, and rights notes.
 | `docs/research/negative-pell-publication-readiness-review.md` | Circulation, PROOF, and source-custody readiness decision for the rendered negative Pell PDF. | active |
 | `docs/research/prime-root-theorem-consolidation.md` | Theorem consolidation for prime-root rectangle visibility through two-square classification. | active |
 | `docs/research/prime-root-atlas-rendered-sheet.md` | Rendered-artifact decision and validation posture for the private prime-root atlas PDF. | active |
+| `docs/research/prime-root-source-hardening.md` | Stable source-custody pass for the prime-root theorem chain. | active |
 | `docs/research/root-theory-proof-backlog.md` | Backlog of next provable ROOT theory domains after negative Pell. | active |
 | `research/notes/natural-form-deferred-questions.md` | Parked natural-form questions for later Fibonacci/phi work. | deferred |
 

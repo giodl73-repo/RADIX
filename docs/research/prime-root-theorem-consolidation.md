@@ -41,10 +41,19 @@ ROOT can now build a proof-complete private prime-root atlas packet that shows:
 - the theorem boundary that separates rectangle visibility from general
   constructibility.
 
+## Source Hardening
+
+ROOT-76 attaches stable source custody to the theorem chain. ROOT-74 is now:
+
+```text
+private proof-complete; source-hardened; final public release still gated
+```
+
 ## Publication Gate
 
-Public release still requires standard citations and proof-polish review for
-the Gaussian integer route, Wilson's theorem, and Fermat's two-square theorem.
+Public release still requires proof-polish review, final citation formatting,
+rights/licensing review for quoted or adapted material, and portfolio approval
+before public visibility or publication.
 
 ## Boundary
 

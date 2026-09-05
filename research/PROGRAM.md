@@ -82,6 +82,7 @@ extension papers.
 | ROOT-73 | Negative Pell Publication Readiness Review | Decide what review, PROOF integration, and source-custody conditions are required before any external circulation. | draft-started |
 | ROOT-74 | Prime Root Theorem Consolidation | Consolidate the `sqrt(p)` integer-rectangle classification through the ROOT Gaussian-integer chain. | draft-started |
 | ROOT-75 | Prime Root Atlas Rendered Sheet | Render the private proof-complete prime-root rectangle classification as a PDF atlas sheet. | draft-started |
+| ROOT-76 | Prime Root Source Hardening | Attach stable source custody to the prime-root theorem chain and preserve final public-release gates. | draft-started |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -233,8 +234,11 @@ Dependency order:
     publication or render a private prime-root atlas sheet.
 76. ROOT-75 should render the private prime-root atlas sheet and visually check
     the generated PDF.
-77. After ROOT-75, decide whether the next move is publication source
-    hardening or constructible-root proof expansion.
+77. ROOT-76 should source-harden the prime-root theorem chain for private
+    publication-facing use.
+78. After ROOT-76, decide whether the next move is proof-polish/publication
+    packaging, buyer-facing atlas adaptation, or constructible-root proof
+    expansion.
 
 ## Module 2 - Algebraic Worlds
 
@@ -293,6 +297,8 @@ Active papers:
   Gaussian-integer proof chain.
 - ROOT-75: private two-page prime-root atlas PDF generated and visually
   checked.
+- ROOT-76: prime-root theorem chain source-hardened for private
+  publication-facing use.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -357,6 +363,6 @@ Run the negative Pell publication-readiness review after
 Then decide the next move after
 `docs/research/prime-root-atlas-rendered-sheet.md`:
 
-1. source-harden ROOT-74/ROOT-75 for publication;
+1. proof-polish ROOT-74/ROOT-75 for publication-facing packaging;
 2. create a buyer-facing version of the private atlas sheet;
 3. extend the theorem packet into constructible-root boundaries.

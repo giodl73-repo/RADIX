@@ -11,5 +11,6 @@ Status: rendered artifact source ledger
 ## Source Decision
 
 ROOT-75 uses internal proof-complete support for a private rendered sample.
-Public release remains gated by the source-hardening requirements named in
-ROOT-74.
+ROOT-76 later source-hardened the theorem chain. Public release remains gated
+by proof-polish, citation-format, rights/licensing, and portfolio-visibility
+requirements.
