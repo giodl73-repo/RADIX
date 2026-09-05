@@ -109,6 +109,7 @@ That separation lets the repo study wonder without losing rigor.
 | 91 | Prime root theorem consolidation | complete | Consolidate the prime-root rectangle classification as private proof-complete through the Gaussian-integer chain. |
 | 92 | Prime root atlas rendered sheet | complete | Generate and visually check a private two-page PDF atlas sheet. |
 | 93 | Prime root source hardening | complete | Attach stable source custody to the prime-root theorem chain while preserving public-release gates. |
+| 94 | Prime root publication polish | complete | Promote the source-hardened theorem into private publication-facing prose. |
 
 ## Success criteria
 

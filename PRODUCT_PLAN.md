@@ -124,6 +124,7 @@ review roles, source map, and first question set.
 | 91 | Prime root theorem consolidation | Consolidate the prime-root rectangle classification as private proof-complete. |
 | 92 | Prime root atlas rendered sheet | Render and visually check a private two-page PDF atlas sheet. |
 | 93 | Prime root source hardening | Attach stable source custody to the prime-root theorem chain while preserving public-release gates. |
+| 94 | Prime root publication polish | Promote the source-hardened theorem into private publication-facing prose. |
 
 ## Later Waves
 
