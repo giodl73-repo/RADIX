@@ -71,7 +71,8 @@ extension papers.
 | ROOT-62 | Negative Pell Theorem Assembly | Assemble the negative Pell parity theorem structurally from the proof packets. | draft-started |
 | ROOT-63 | Complete-Quotient Source Custody | Source-map the complete-quotient foundations needed to promote the negative Pell theorem assembly. | draft-started |
 | ROOT-64 | Complete-Quotient Theorem Appendix | Write the complete-quotient norm identity, period return, and reverse-direction argument in ROOT notation. | draft-started |
-| ROOT-65 | Negative Pell Publication Rewrite | Rewrite the negative Pell theorem packet around the ROOT-notation appendix and final textbook-source check. | queued |
+| ROOT-65 | Negative Pell Publication Rewrite | Rewrite the negative Pell theorem packet around the ROOT-notation appendix and final textbook-source check. | draft-started |
+| ROOT-66 | Negative Pell Textbook Source Check | Directly check a stable textbook source for complete-quotient algebra and period-return facts. | queued |
 
 Dependency order:
 
@@ -197,6 +198,8 @@ Dependency order:
     in ROOT notation before ROOT-62 is promoted.
 65. ROOT-65 should decide whether the negative Pell theorem can be rewritten
     for publication-facing use or must remain gated by a final textbook check.
+66. ROOT-66 should close or preserve the final public-release gate by checking
+    a stable textbook source for the complete-quotient facts used in ROOT-64.
 
 ## Module 2 - Algebraic Worlds
 
@@ -240,6 +243,8 @@ Active papers:
   readiness.
 - ROOT-64: queued complete-quotient theorem appendix in ROOT notation.
 - ROOT-65: queued negative Pell publication rewrite and textbook-source check.
+- ROOT-66: queued final textbook-source check for negative Pell public-release
+  readiness.
 
 Future papers:
 
@@ -289,12 +294,13 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Prepare the negative Pell publication rewrite selected by
-`docs/research/complete-quotient-theorem-appendix.md`:
+Run the negative Pell textbook-source check selected by
+`docs/research/negative-pell-publication-status.md`:
 
-1. decide whether a final textbook source check is available now;
-2. rewrite the theorem statement with ROOT's `L` convention;
-3. cite ROOT-64 for the complete-quotient appendix;
-4. keep MathWorld index translation visible;
-5. either promote the theorem to publication-facing draft status or keep it
-   gated with a narrow source-debt statement.
+1. try to directly access Olds or a comparable stable continued-fractions
+   textbook;
+2. check the complete-quotient norm identity and period-return facts;
+3. record exact notation translation into ROOT's `A_n`, `B_n`, `P_k`, `Q_k`,
+   and `L`;
+4. decide whether ROOT-65 can become public-release-ready or remains private
+   publication-facing draft.
