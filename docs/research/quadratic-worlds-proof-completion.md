@@ -20,3 +20,6 @@ and exact checker `scripts/check-quadratic-worlds-cases.py`.
 
 The result is private proof-complete, not cleared for publication or a
 TRACKER pointer update.
+
+For the later full-ring and matrix interfaces, use the private
+[ROOT-87/88/89 reader map](../../research/algebraic-worlds/publications/root-90-quadratic-sequence-hardening/coherence-sheet.md).

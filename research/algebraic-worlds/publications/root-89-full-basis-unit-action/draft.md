@@ -38,9 +38,8 @@ Take `u=r+s omega` and `z=x+y omega` in `O_K`. Using (2),
 ```text
 zu = (rx-k s y) + (s x+(r+s)y) omega.
 
-       [ r  -k s ] [ x ]
-A_u =  [         ],  A_u [   ] = [x',y']^T.     (4)
-       [ s   r+s ] [ y ]
+A_u = [[r,-ks],[s,r+s]],
+[x',y']^T = A_u [x,y]^T.                          (4)
 ```
 
 Every entry is integral. Its determinant is

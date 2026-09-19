@@ -15,3 +15,7 @@ and exact checker `scripts/check-quadratic-integer-ring-cases.py`.
 
 This is private proof completion, not approval for external release or a
 TRACKER pointer update.
+
+The private [three-layer reader map](../../research/algebraic-worlds/publications/root-90-quadratic-sequence-hardening/coherence-sheet.md)
+shows how this full ring relates to ROOT-87's visible order and ROOT-89's
+unit matrix.

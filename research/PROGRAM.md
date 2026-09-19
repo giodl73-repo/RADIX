@@ -96,6 +96,7 @@ extension papers.
 | ROOT-87 | Quadratic Worlds and Norm-Preserving Ladders | Consolidate field conjugation/norm/inverse and visible-order unit action. | private proof-complete |
 | ROOT-88 | The Full Quadratic Integer Ring | Classify all algebraic integers in `Q(sqrt(d))` by the squarefree `d mod 4` split. | private proof-complete |
 | ROOT-89 | Unit Actions in the Full Quadratic Integer Basis | Extend norm-`±1` unit matrices to the full half-integral basis and compare with ROOT-87. | private proof-complete |
+| ROOT-90 | Quadratic Sequence Source and Visual Coherence | Pin direct source anchors and reconcile ROOT-87/88/89 coordinates before rendering. | private source-hardened |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -277,6 +278,8 @@ Dependency order:
     bases and the index-two visible-order relation.
 91. ROOT-89 derives unit action in the full `d=1 mod 4` basis and identifies
     norm-one preservation versus norm-minus-one branch swapping.
+92. ROOT-90 audits direct source anchors and reconciles the three-layer
+    field/order/full-ring reader map without widening theorem scope.
 
 ## Module 2 - Algebraic Worlds
 
@@ -358,6 +361,8 @@ Active papers:
   negative squarefree parameters, with exact parity checks.
 - ROOT-89: full-basis unit action proved privately, including visible-order
   conjugacy and real/imaginary examples.
+- ROOT-90: the ROOT-87/88/89 sequence source-hardened and mapped in one
+  private three-layer coherence sheet.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -411,7 +416,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-89 closes the elementary full-basis unit-action interface. The next
-algebraic-worlds move is a source-hardening and visual-coherence pass across
-ROOT-87/88/89, or a separately scoped orbit-classification theorem. Do not
-infer public-release or TRACKER pointer approval.
+ROOT-90 closes the private source/coherence pass across ROOT-87/88/89. The
+next low-risk artifact is a rendered private comparison sheet based on the
+checked reader map; an orbit-classification theorem is a separate research
+track. Do not infer public-release or TRACKER pointer approval.

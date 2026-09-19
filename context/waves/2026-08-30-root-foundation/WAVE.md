@@ -122,6 +122,7 @@ That separation lets the repo study wonder without losing rigor.
 | 104 | Quadratic worlds proof packet | complete | Prove conjugation, norm, inverse, and norm-one action in the visible order while preserving the maximal-order boundary. |
 | 105 | Full quadratic integer ring | complete | Prove the mod-four classification, including the squarefree denominator and additive index-two steps. |
 | 106 | Full-basis unit action | complete | Derive the full-integer-basis unit matrix, determinant/norm identity, and visible-order basis conjugacy. |
+| 107 | Quadratic sequence source and visual coherence | complete | Audit direct anchors and add one consistent three-layer reader map for ROOT-87/88/89. |
 
 ## Success criteria
 
