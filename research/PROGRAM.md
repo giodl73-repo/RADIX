@@ -100,6 +100,7 @@ extension papers.
 | ROOT-91 | Quadratic Worlds Comparison Sheet | Render the checked three-layer and unit-matrix map as a private two-page PDF. | private rendered sample |
 | ROOT-92 | Full Q(sqrt(5)) Unit Classification | Prove `Z[phi]^×={±phi^n}` and the even-exponent norm-one subgroup. | private proof-complete |
 | ROOT-93 | Q(sqrt(5)) Norm-Orbit Representatives | Classify each full-ring fixed-norm set into finitely searchable norm-one unit orbits. | private proof-complete |
+| ROOT-94 | Visible/Full Q(sqrt(5)) Orbit Crosswalk | Relate full-ring and visible-order fixed-norm orbits through exact unit and parity cycles. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -289,6 +290,9 @@ Dependency order:
     proof, without asserting transitivity for generalized norm equations.
 95. ROOT-93 uses that complete group to give one canonical representative
     per full-ring fixed-norm orbit and an exact finite seed search.
+96. ROOT-94 determines how those full orbits meet the visible order and
+    why odd norms yield one, but nonzero multiples of four yield three,
+    visible orbits per full orbit.
 
 ## Module 2 - Algebraic Worlds
 
@@ -378,6 +382,8 @@ Active papers:
   proved privately by exact interval descent; orbit classification remains open.
 - ROOT-93: full `Q(sqrt(5))` fixed-norm orbit representatives classified
   privately by exact finite reduction; norm existence and orbit counts vary.
+- ROOT-94: visible `Z[sqrt(5)]` unit subgroup and fixed-norm orbit
+  crosswalk proved privately; parity controls one-versus-three splitting.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -431,7 +437,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-93 closes the specific full-ring `Q(sqrt(5))` norm-orbit gap. The next
-decision is whether to seek independent mathematical/publication review of
-ROOT-87–93 or choose a different quadratic field/order for comparison.
+ROOT-94 closes the specific visible/full `Q(sqrt(5))` orbit crosswalk.
+The next decision is whether to seek independent mathematical/publication
+review of ROOT-87–94 or choose a different quadratic field for comparison.
 Do not infer public-release or TRACKER pointer approval.

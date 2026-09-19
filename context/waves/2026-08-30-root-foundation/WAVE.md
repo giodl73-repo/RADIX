@@ -126,6 +126,7 @@ That separation lets the repo study wonder without losing rigor.
 | 108 | Quadratic worlds rendered comparison | complete | Render and inspect a private two-page comparison with exact matrix and lattice checks. |
 | 109 | Full Q(sqrt(5)) unit classification | complete | Prove the complete full-ring unit group and norm-one subgroup with exact interval cases. |
 | 110 | Q(sqrt(5)) norm-orbit representatives | complete | Prove finite canonical representatives and exact solvability/orbit count for each full-ring norm equation. |
+| 111 | Visible/full Q(sqrt(5)) orbit crosswalk | complete | Prove the visible unit subgroup and one-versus-three orbit split by norm parity. |
 
 ## Success criteria
 

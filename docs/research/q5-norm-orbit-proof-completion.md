@@ -18,3 +18,6 @@ orbits, so neither universal existence nor single-orbit transitivity is
 asserted. This is specific to the full `Z[phi]` ring and private
 internal proof status; external circulation and a TRACKER pointer update
 remain unapproved.
+
+The later [ROOT-94 crosswalk](q5-visible-full-orbit-crosswalk.md) shows
+how these full-ring orbits subdivide when viewed in `Z[sqrt(5)]`.
