@@ -91,6 +91,7 @@ extension papers.
 | ROOT-82 | Constructible Root Buyer Sample | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. | draft-started |
 | ROOT-83 | Square-Root Periodicity Completion | Prove nonsquare integer square roots have eventually periodic continued fractions by finite-state return. | draft-started |
 | ROOT-84 | Square-Root Periodicity Source Hardening | Attach stable source custody to the square-root periodicity proof. | draft-started |
+| ROOT-85 | Continued-Fractions Comparison Sheet | Render an exact private comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` after ROOT-84. | private rendered sample |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -262,6 +263,8 @@ Dependency order:
     square-root continued fractions.
 86. ROOT-84 should source-harden the square-root periodicity proof before any
     rendered continued-fraction comparison sheet.
+87. ROOT-85 renders the comparison sheet using ROOT-40/44 rows and ROOT-83/84
+    proof and source boundaries.
 
 ## Module 2 - Algebraic Worlds
 
@@ -334,6 +337,7 @@ Active papers:
   finite-state return.
 - ROOT-84: square-root periodicity theorem source-hardened for private
   publication-facing use.
+- ROOT-85: exact continued-fractions comparison rendered as a private PDF.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
