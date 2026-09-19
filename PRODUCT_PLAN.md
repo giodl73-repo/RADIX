@@ -132,6 +132,7 @@ review roles, source map, and first question set.
 | 99 | Constructible root buyer sample | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. |
 | 100 | Square-root periodicity completion | Prove nonsquare integer square roots have eventually periodic continued fractions. |
 | 101 | Square-root periodicity source hardening | Attach stable source custody to the square-root periodicity proof. |
+| 102 | Continued-fractions comparison sheet | Render a private, exact comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` cycles, convergents, and norms. |
 
 ## Later Waves
 

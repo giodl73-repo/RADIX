@@ -117,6 +117,7 @@ That separation lets the repo study wonder without losing rigor.
 | 99 | Constructible root buyer sample | complete | Adapt the source-hardened constructible-root boundary into a private buyer-facing sample. |
 | 100 | Square-root periodicity completion | complete | Prove nonsquare integer square roots have eventually periodic continued fractions. |
 | 101 | Square-root periodicity source hardening | complete | Attach stable source custody to the square-root periodicity proof. |
+| 102 | Continued-fractions comparison sheet | complete | Render a private two-page comparison of three exact cycles and convergent norms. |
 
 ## Success criteria
 

@@ -20,6 +20,8 @@ Current artifact:
   constructible square roots and the `cuberoot(2)` obstruction.
 - `root-constructible-root-buyer-sample.pdf`: two-page private buyer-facing
   sample for the constructible-root boundary.
+- `root-continued-fractions-comparison.pdf`: two-page private comparison of
+  `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` periods, convergents, and integer norms.
 
 Build command:
 
@@ -32,4 +34,5 @@ python scripts/build-prime-root-atlas-pdf.py
 python scripts/build-prime-root-buyer-sample-pdf.py
 python scripts/build-constructible-root-boundary-pdf.py
 python scripts/build-constructible-root-buyer-sample-pdf.py
+python scripts/build-continued-fractions-comparison-pdf.py
 ```
