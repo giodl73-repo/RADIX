@@ -98,6 +98,7 @@ extension papers.
 | ROOT-89 | Unit Actions in the Full Quadratic Integer Basis | Extend norm-`±1` unit matrices to the full half-integral basis and compare with ROOT-87. | private proof-complete |
 | ROOT-90 | Quadratic Sequence Source and Visual Coherence | Pin direct source anchors and reconcile ROOT-87/88/89 coordinates before rendering. | private source-hardened |
 | ROOT-91 | Quadratic Worlds Comparison Sheet | Render the checked three-layer and unit-matrix map as a private two-page PDF. | private rendered sample |
+| ROOT-92 | Full Q(sqrt(5)) Unit Classification | Prove `Z[phi]^×={±phi^n}` and the even-exponent norm-one subgroup. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -283,6 +284,8 @@ Dependency order:
     field/order/full-ring reader map without widening theorem scope.
 93. ROOT-91 renders the source-hardened map as a private comparison sheet
     with an inspected index-two lattice diagram and unit-matrix crosswalk.
+94. ROOT-92 closes the `d=5` fundamental-unit gap with an exact interval
+    proof, without asserting transitivity for generalized norm equations.
 
 ## Module 2 - Algebraic Worlds
 
@@ -368,6 +371,8 @@ Active papers:
   private three-layer coherence sheet.
 - ROOT-91: private two-page quadratic-worlds comparison rendered and
   visually inspected; no external-release status change.
+- ROOT-92: full `Q(sqrt(5))` integer-ring unit group and norm-one subgroup
+  proved privately by exact interval descent; orbit classification remains open.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -421,7 +426,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-91 supplies the private rendered comparison sheet. The next decision
-is whether to seek independent mathematical/publication review of the
-ROOT-87–91 sequence or open a separately scoped unit-orbit theorem. Do not
-infer public-release or TRACKER pointer approval.
+ROOT-92 closes the specific `Q(sqrt(5))` fundamental-unit gap. The next
+decision is whether to seek independent mathematical/publication review of
+ROOT-87–92 or separately study generalized norm-equation orbit classes.
+Do not infer public-release or TRACKER pointer approval.

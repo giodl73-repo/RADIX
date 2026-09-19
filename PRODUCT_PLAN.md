@@ -139,6 +139,7 @@ review roles, source map, and first question set.
 | 106 | Full-basis unit action | Extend norm-preserving matrices to the full half-integral basis and separate norm-one preservation from norm-minus-one branch swaps. |
 | 107 | Quadratic sequence source and visual coherence | Pin direct theorem anchors and reconcile the field, visible-order, and full-ring diagrams before rendering. |
 | 108 | Quadratic worlds rendered comparison | Render and visually inspect a private two-page field/order/full-ring and unit-action comparison. |
+| 109 | Full Q(sqrt(5)) unit classification | Prove every full-ring unit is `±phi^n`, with norm-one subgroup `±phi^(2n)`, without claiming generalized norm-orbit completeness. |
 
 ## Later Waves
 
