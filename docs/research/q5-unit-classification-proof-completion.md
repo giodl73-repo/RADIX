@@ -17,3 +17,6 @@ This classifies units and their generated actions, not seeds or the number
 of orbits for arbitrary `N(z)=M`. It is privately proof-complete, not
 independently reviewed or approved for publication. ROOT remains private;
 TRACKER's pointer is unchanged.
+
+The later [ROOT-93 norm-orbit packet](q5-norm-orbit-proof-completion.md)
+addresses that separate question for this specific full ring.
