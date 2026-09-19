@@ -73,9 +73,10 @@ Backlog shape:
 
 ## Priority 4 - Quadratic Fields As Root Worlds
 
-ROOT-87 now proves the elementary field, norm, inverse, and visible-order
-unit-action chain privately. The full ring-of-integers classification,
-fundamental units, and all-orbit solution theory remain open.
+ROOT-87 proves the elementary field, norm, inverse, and visible-order
+unit-action chain privately. ROOT-88 closes the full ring-of-integers
+classification and identifies the index-two case. Fundamental units,
+full-ring unit actions, and all-orbit solution theory remain open.
 
 Core questions:
 
@@ -89,8 +90,9 @@ adjoining a root creates a new arithmetic world.
 
 Backlog shape:
 
-- expand ROOT-37 and ROOT-46 into a reader-facing proof packet;
-- add examples for `Q(sqrt(2))`, `Q(sqrt(3))`, `Q(sqrt(5))`, and `Q(i)`;
+- use ROOT-87's reader-facing field/unit packet and ROOT-88's full-ring proof
+  as the basis for a later rendered or source-hardened sequence;
+- adapt the norm-one matrix action to the full `d=1 mod 4` integer basis;
 - keep philosophical "world generator" language labeled as interpretation.
 
 ## Priority 5 - Phi, Pentagons, And Fibonacci

@@ -120,6 +120,7 @@ That separation lets the repo study wonder without losing rigor.
 | 102 | Continued-fractions comparison sheet | complete | Render a private two-page comparison of three exact cycles and convergent norms. |
 | 103 | Best approximation of the second kind | complete | Prove strict scaled-error optimality before the next convergent denominator and record a first-kind counterexample. |
 | 104 | Quadratic worlds proof packet | complete | Prove conjugation, norm, inverse, and norm-one action in the visible order while preserving the maximal-order boundary. |
+| 105 | Full quadratic integer ring | complete | Prove the mod-four classification, including the squarefree denominator and additive index-two steps. |
 
 ## Success criteria
 
