@@ -102,6 +102,7 @@ extension papers.
 | ROOT-93 | Q(sqrt(5)) Norm-Orbit Representatives | Classify each full-ring fixed-norm set into finitely searchable norm-one unit orbits. | private proof-complete |
 | ROOT-94 | Visible/Full Q(sqrt(5)) Orbit Crosswalk | Relate full-ring and visible-order fixed-norm orbits through exact unit and parity cycles. | private proof-complete |
 | ROOT-95 | Q(sqrt(3)) Units and Norm Orbits | Classify all units and fixed-norm unit orbits in the full-equals-visible d=3 ring. | private proof-complete |
+| ROOT-96 | Q(sqrt(3)) / Q(sqrt(5)) Unit-Orbit Comparison | Render the exact ring, unit, and fixed-norm orbit contrasts as a private two-page PDF. | private rendered sample |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -296,6 +297,8 @@ Dependency order:
     visible orbits per full orbit.
 97. ROOT-95 tests the sequence against `Q(sqrt(3))`, proving its full
     unit group, absent norm-minus-one branch, and finite norm-M orbits.
+98. ROOT-96 renders the exact `d=3`/`d=5` unit and orbit contrasts as a
+    private two-page comparison, with the visible/full split isolated.
 
 ## Module 2 - Algebraic Worlds
 
@@ -389,6 +392,8 @@ Active papers:
   crosswalk proved privately; parity controls one-versus-three splitting.
 - ROOT-95: `Q(sqrt(3))` full-equals-visible unit group and fixed-norm
   orbit search proved privately; norm-minus-one remains obstructed.
+- ROOT-96: private two-page `Q(sqrt(3))`/`Q(sqrt(5))` unit-orbit comparison
+  rendered and visually inspected; external mathematical review remains open.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -442,7 +447,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-95 adds the `Q(sqrt(3))` contrast to the `Q(sqrt(5))` sequence.
-The next decision is whether to seek independent mathematical/publication
-review of ROOT-87–95 or render a private comparison of the two fields.
-Do not infer public-release or TRACKER pointer approval.
+ROOT-96 renders the two-field comparison privately. The next hard gate is
+independent mathematical/publication review of ROOT-87–96, particularly
+the complete-unit and all-orbit claims. Do not infer public-release or
+TRACKER pointer approval.
