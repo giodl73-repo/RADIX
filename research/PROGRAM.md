@@ -93,6 +93,7 @@ extension papers.
 | ROOT-84 | Square-Root Periodicity Source Hardening | Attach stable source custody to the square-root periodicity proof. | draft-started |
 | ROOT-85 | Continued-Fractions Comparison Sheet | Render an exact private comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` after ROOT-84. | private rendered sample |
 | ROOT-86 | Best Approximation of the Second Kind | Prove the denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. | private proof-complete |
+| ROOT-87 | Quadratic Worlds and Norm-Preserving Ladders | Consolidate field conjugation/norm/inverse and visible-order unit action. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -268,6 +269,8 @@ Dependency order:
     proof and source boundaries.
 88. ROOT-86 proves the second-kind best-approximation threshold before
     choosing the next deep algebraic-worlds domain.
+89. ROOT-87 consolidates ROOT-37 and ROOT-46 into an exact private proof
+    packet, separating the field from its visible integer order.
 
 ## Module 2 - Algebraic Worlds
 
@@ -343,6 +346,8 @@ Active papers:
 - ROOT-85: exact continued-fractions comparison rendered as a private PDF.
 - ROOT-86: strict second-kind denominator threshold proved privately, with an
   exact first-kind counterexample and source/role custody.
+- ROOT-87: quadratic-field and visible-order unit ladder proved privately,
+  with exact checks and a full-integer-ring boundary.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -396,8 +401,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-85 now provides the private comparison sheet; ROOT-86 supplies the
-second-kind approximation proof behind it. The next research decision is
-whether to expand ROOT-37/46 into a reader-facing quadratic-field proof
-packet or close a specific remaining continued-fraction theorem gate. Do not
-infer public-release or TRACKER pointer approval from these private proofs.
+ROOT-87 closes the reader-facing field-to-unit proof packet. The next
+algebraic-worlds decision is whether to prove the full quadratic integer-ring
+classification or source-harden/render ROOT-87 first. Do not infer
+public-release or TRACKER pointer approval from these private proofs.

@@ -134,6 +134,7 @@ review roles, source map, and first question set.
 | 101 | Square-root periodicity source hardening | Attach stable source custody to the square-root periodicity proof. |
 | 102 | Continued-fractions comparison sheet | Render a private, exact comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` cycles, convergents, and norms. |
 | 103 | Best approximation of the second kind | Prove the exact denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. |
+| 104 | Quadratic worlds proof packet | Consolidate quadratic-field norm and visible-order unit action into a private proof-complete packet. |
 
 ## Later Waves
 

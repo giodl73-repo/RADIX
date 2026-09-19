@@ -73,6 +73,10 @@ Backlog shape:
 
 ## Priority 4 - Quadratic Fields As Root Worlds
 
+ROOT-87 now proves the elementary field, norm, inverse, and visible-order
+unit-action chain privately. The full ring-of-integers classification,
+fundamental units, and all-orbit solution theory remain open.
+
 Core questions:
 
 - prove conjugation and norm laws in `Q(sqrt(d))`;
