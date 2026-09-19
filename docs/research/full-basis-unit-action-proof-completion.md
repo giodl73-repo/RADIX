@@ -16,3 +16,6 @@ and exact checker `scripts/check-full-basis-unit-action.py`.
 
 This is private proof completion, not approval for external release or a
 TRACKER pointer update.
+
+The private [three-layer reader map](../../research/algebraic-worlds/publications/root-90-quadratic-sequence-hardening/coherence-sheet.md)
+keeps the full-basis action separate from the earlier visible-order matrix.
