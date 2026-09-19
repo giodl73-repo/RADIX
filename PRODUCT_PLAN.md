@@ -143,6 +143,7 @@ review roles, source map, and first question set.
 | 110 | Q(sqrt(5)) norm-orbit representatives | Use the full unit group to classify fixed-norm orbits by an exact finite seed interval, including empty and multiple-orbit cases. |
 | 111 | Visible/full Q(sqrt(5)) orbit crosswalk | Determine exactly how full-ring norm-one orbits meet `Z[sqrt(5)]` and split under its smaller unit group. |
 | 112 | Q(sqrt(3)) units and norm orbits | Contrast the d=5 order split with a full-equals-visible field, no norm-minus-one unit, and finite generalized-norm orbit search. |
+| 113 | Q(sqrt(3)) / Q(sqrt(5)) unit-orbit comparison | Render and visually inspect a private two-page comparison of integer rings, unit actions, finite norm-orbit seeds, and the visible/full split. |
 
 ## Later Waves
 
