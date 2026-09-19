@@ -77,7 +77,8 @@ ROOT-87 proves the elementary field, norm, inverse, and visible-order
 unit-action chain privately. ROOT-88 closes the full ring-of-integers
 classification and identifies the index-two case. ROOT-89 extends unit
 actions to the full basis. ROOT-90 source-hardens and visually reconciles
-the sequence. Fundamental units and all-orbit solution theory remain open.
+the sequence. ROOT-91 renders a private comparison sheet. Fundamental units
+and all-orbit solution theory remain open.
 
 Core questions:
 
@@ -91,7 +92,8 @@ adjoining a root creates a new arithmetic world.
 
 Backlog shape:
 
-- use ROOT-90's source-hardened reader map for any private rendered sheet;
+- seek independent review before external circulation of ROOT-91's private
+  rendered sheet;
 - keep fundamental-unit and all-orbit classification as separate theorem
   targets rather than consequences of norm-preserving matrices;
 - keep philosophical "world generator" language labeled as interpretation.

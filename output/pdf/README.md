@@ -22,6 +22,8 @@ Current artifact:
   sample for the constructible-root boundary.
 - `root-continued-fractions-comparison.pdf`: two-page private comparison of
   `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` periods, convergents, and integer norms.
+- `root-quadratic-worlds-comparison.pdf`: two-page private comparison of the
+  quadratic field, visible order, full integer ring, and unit matrices.
 
 Build command:
 
@@ -35,4 +37,5 @@ python scripts/build-prime-root-buyer-sample-pdf.py
 python scripts/build-constructible-root-boundary-pdf.py
 python scripts/build-constructible-root-buyer-sample-pdf.py
 python scripts/build-continued-fractions-comparison-pdf.py
+python scripts/build-quadratic-worlds-comparison-pdf.py
 ```
