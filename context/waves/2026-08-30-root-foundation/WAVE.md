@@ -118,6 +118,7 @@ That separation lets the repo study wonder without losing rigor.
 | 100 | Square-root periodicity completion | complete | Prove nonsquare integer square roots have eventually periodic continued fractions. |
 | 101 | Square-root periodicity source hardening | complete | Attach stable source custody to the square-root periodicity proof. |
 | 102 | Continued-fractions comparison sheet | complete | Render a private two-page comparison of three exact cycles and convergent norms. |
+| 103 | Best approximation of the second kind | complete | Prove strict scaled-error optimality before the next convergent denominator and record a first-kind counterexample. |
 
 ## Success criteria
 
