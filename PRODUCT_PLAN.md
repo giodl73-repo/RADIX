@@ -140,6 +140,7 @@ review roles, source map, and first question set.
 | 107 | Quadratic sequence source and visual coherence | Pin direct theorem anchors and reconcile the field, visible-order, and full-ring diagrams before rendering. |
 | 108 | Quadratic worlds rendered comparison | Render and visually inspect a private two-page field/order/full-ring and unit-action comparison. |
 | 109 | Full Q(sqrt(5)) unit classification | Prove every full-ring unit is `±phi^n`, with norm-one subgroup `±phi^(2n)`, without claiming generalized norm-orbit completeness. |
+| 110 | Q(sqrt(5)) norm-orbit representatives | Use the full unit group to classify fixed-norm orbits by an exact finite seed interval, including empty and multiple-orbit cases. |
 
 ## Later Waves
 

@@ -75,6 +75,9 @@ proved. They do **not** imply that a given generalized norm equation
 Neither such orbit classification nor a classification for other quadratic
 fields is asserted here.
 
+The later ROOT-93 packet studies the fixed-norm orbit question in this
+specific full ring; that result is not a premise of the present proof.
+
 ## Release gate
 
 The proof is private and internally checked, not independently refereed.

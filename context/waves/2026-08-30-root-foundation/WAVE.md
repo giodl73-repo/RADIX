@@ -125,6 +125,7 @@ That separation lets the repo study wonder without losing rigor.
 | 107 | Quadratic sequence source and visual coherence | complete | Audit direct anchors and add one consistent three-layer reader map for ROOT-87/88/89. |
 | 108 | Quadratic worlds rendered comparison | complete | Render and inspect a private two-page comparison with exact matrix and lattice checks. |
 | 109 | Full Q(sqrt(5)) unit classification | complete | Prove the complete full-ring unit group and norm-one subgroup with exact interval cases. |
+| 110 | Q(sqrt(5)) norm-orbit representatives | complete | Prove finite canonical representatives and exact solvability/orbit count for each full-ring norm equation. |
 
 ## Success criteria
 
