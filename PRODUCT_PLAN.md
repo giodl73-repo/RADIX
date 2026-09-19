@@ -141,6 +141,7 @@ review roles, source map, and first question set.
 | 108 | Quadratic worlds rendered comparison | Render and visually inspect a private two-page field/order/full-ring and unit-action comparison. |
 | 109 | Full Q(sqrt(5)) unit classification | Prove every full-ring unit is `±phi^n`, with norm-one subgroup `±phi^(2n)`, without claiming generalized norm-orbit completeness. |
 | 110 | Q(sqrt(5)) norm-orbit representatives | Use the full unit group to classify fixed-norm orbits by an exact finite seed interval, including empty and multiple-orbit cases. |
+| 111 | Visible/full Q(sqrt(5)) orbit crosswalk | Determine exactly how full-ring norm-one orbits meet `Z[sqrt(5)]` and split under its smaller unit group. |
 
 ## Later Waves
 
