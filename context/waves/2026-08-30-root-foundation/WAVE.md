@@ -129,6 +129,7 @@ That separation lets the repo study wonder without losing rigor.
 | 111 | Visible/full Q(sqrt(5)) orbit crosswalk | complete | Prove the visible unit subgroup and one-versus-three orbit split by norm parity. |
 | 112 | Q(sqrt(3)) units and norm orbits | complete | Prove the complete unit group, norm-minus-one obstruction, and finite fixed-norm orbit representatives. |
 | 113 | Q(sqrt(3)) / Q(sqrt(5)) unit-orbit comparison | complete | Render and inspect a private two-page comparison with exact branch, basis, and orbit checks. |
+| 114 | Quadratic-worlds independent-review handoff | complete | Pin ROOT-87–96 claims and evidence for an outside mathematical/publication review without claiming signoff. |
 
 ## Success criteria
 
