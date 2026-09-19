@@ -97,6 +97,7 @@ extension papers.
 | ROOT-88 | The Full Quadratic Integer Ring | Classify all algebraic integers in `Q(sqrt(d))` by the squarefree `d mod 4` split. | private proof-complete |
 | ROOT-89 | Unit Actions in the Full Quadratic Integer Basis | Extend norm-`±1` unit matrices to the full half-integral basis and compare with ROOT-87. | private proof-complete |
 | ROOT-90 | Quadratic Sequence Source and Visual Coherence | Pin direct source anchors and reconcile ROOT-87/88/89 coordinates before rendering. | private source-hardened |
+| ROOT-91 | Quadratic Worlds Comparison Sheet | Render the checked three-layer and unit-matrix map as a private two-page PDF. | private rendered sample |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -280,6 +281,8 @@ Dependency order:
     norm-one preservation versus norm-minus-one branch swapping.
 92. ROOT-90 audits direct source anchors and reconciles the three-layer
     field/order/full-ring reader map without widening theorem scope.
+93. ROOT-91 renders the source-hardened map as a private comparison sheet
+    with an inspected index-two lattice diagram and unit-matrix crosswalk.
 
 ## Module 2 - Algebraic Worlds
 
@@ -363,6 +366,8 @@ Active papers:
   conjugacy and real/imaginary examples.
 - ROOT-90: the ROOT-87/88/89 sequence source-hardened and mapped in one
   private three-layer coherence sheet.
+- ROOT-91: private two-page quadratic-worlds comparison rendered and
+  visually inspected; no external-release status change.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -416,7 +421,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-90 closes the private source/coherence pass across ROOT-87/88/89. The
-next low-risk artifact is a rendered private comparison sheet based on the
-checked reader map; an orbit-classification theorem is a separate research
-track. Do not infer public-release or TRACKER pointer approval.
+ROOT-91 supplies the private rendered comparison sheet. The next decision
+is whether to seek independent mathematical/publication review of the
+ROOT-87–91 sequence or open a separately scoped unit-orbit theorem. Do not
+infer public-release or TRACKER pointer approval.
