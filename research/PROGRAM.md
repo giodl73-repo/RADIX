@@ -92,6 +92,7 @@ extension papers.
 | ROOT-83 | Square-Root Periodicity Completion | Prove nonsquare integer square roots have eventually periodic continued fractions by finite-state return. | draft-started |
 | ROOT-84 | Square-Root Periodicity Source Hardening | Attach stable source custody to the square-root periodicity proof. | draft-started |
 | ROOT-85 | Continued-Fractions Comparison Sheet | Render an exact private comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` after ROOT-84. | private rendered sample |
+| ROOT-86 | Best Approximation of the Second Kind | Prove the denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -265,6 +266,8 @@ Dependency order:
     rendered continued-fraction comparison sheet.
 87. ROOT-85 renders the comparison sheet using ROOT-40/44 rows and ROOT-83/84
     proof and source boundaries.
+88. ROOT-86 proves the second-kind best-approximation threshold before
+    choosing the next deep algebraic-worlds domain.
 
 ## Module 2 - Algebraic Worlds
 
@@ -338,6 +341,8 @@ Active papers:
 - ROOT-84: square-root periodicity theorem source-hardened for private
   publication-facing use.
 - ROOT-85: exact continued-fractions comparison rendered as a private PDF.
+- ROOT-86: strict second-kind denominator threshold proved privately, with an
+  exact first-kind counterexample and source/role custody.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -391,19 +396,8 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-Run the negative Pell publication-readiness review after
-`docs/research/negative-pell-rendered-artifact-decision.md`:
-
-1. decide whether the private PDF can circulate internally as a sample;
-2. decide whether PROOF validation becomes mandatory for external release;
-3. decide whether remaining unchecked textbook cross-check targets block
-   public circulation.
-
-Then decide the next move after
-`docs/research/constructible-root-proof-ladder.md`:
-
-1. decide whether to render a continued-fraction comparison sheet;
-2. choose the next deep proof domain after continued fractions: quadratic
-   fields, phi/Fibonacci, complex roots, or SPDF math;
-3. run final public-release licensing/visibility review only if publication is
-   explicitly requested.
+ROOT-85 now provides the private comparison sheet; ROOT-86 supplies the
+second-kind approximation proof behind it. The next research decision is
+whether to expand ROOT-37/46 into a reader-facing quadratic-field proof
+packet or close a specific remaining continued-fraction theorem gate. Do not
+infer public-release or TRACKER pointer approval from these private proofs.

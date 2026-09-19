@@ -65,8 +65,11 @@ Backlog shape:
 - return to ROOT-42 and ROOT-43 for a publication-facing periodicity proof;
 - ROOT-83 completes the internal forward proof that nonsquare integer square
   roots have eventually periodic continued fractions;
+- ROOT-86 completes the internal second-kind best-approximation proof with an
+  explicit denominator threshold; first-kind claims remain separate;
 - separate best-approximation proofs from Pell-specific norm proofs;
-- build a small rendered comparison sheet after the proof is stable.
+- ROOT-85 provides the private rendered comparison sheet after the
+  square-root periodicity proof was source-hardened.
 
 ## Priority 4 - Quadratic Fields As Root Worlds
 
