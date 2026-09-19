@@ -136,6 +136,7 @@ review roles, source map, and first question set.
 | 103 | Best approximation of the second kind | Prove the exact denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. |
 | 104 | Quadratic worlds proof packet | Consolidate quadratic-field norm and visible-order unit action into a private proof-complete packet. |
 | 105 | Full quadratic integer ring | Prove the mod-four classification of algebraic integers in quadratic fields and locate the visible order. |
+| 106 | Full-basis unit action | Extend norm-preserving matrices to the full half-integral basis and separate norm-one preservation from norm-minus-one branch swaps. |
 
 ## Later Waves
 
