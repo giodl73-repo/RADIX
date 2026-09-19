@@ -101,6 +101,7 @@ extension papers.
 | ROOT-92 | Full Q(sqrt(5)) Unit Classification | Prove `Z[phi]^×={±phi^n}` and the even-exponent norm-one subgroup. | private proof-complete |
 | ROOT-93 | Q(sqrt(5)) Norm-Orbit Representatives | Classify each full-ring fixed-norm set into finitely searchable norm-one unit orbits. | private proof-complete |
 | ROOT-94 | Visible/Full Q(sqrt(5)) Orbit Crosswalk | Relate full-ring and visible-order fixed-norm orbits through exact unit and parity cycles. | private proof-complete |
+| ROOT-95 | Q(sqrt(3)) Units and Norm Orbits | Classify all units and fixed-norm unit orbits in the full-equals-visible d=3 ring. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -293,6 +294,8 @@ Dependency order:
 96. ROOT-94 determines how those full orbits meet the visible order and
     why odd norms yield one, but nonzero multiples of four yield three,
     visible orbits per full orbit.
+97. ROOT-95 tests the sequence against `Q(sqrt(3))`, proving its full
+    unit group, absent norm-minus-one branch, and finite norm-M orbits.
 
 ## Module 2 - Algebraic Worlds
 
@@ -384,6 +387,8 @@ Active papers:
   privately by exact finite reduction; norm existence and orbit counts vary.
 - ROOT-94: visible `Z[sqrt(5)]` unit subgroup and fixed-norm orbit
   crosswalk proved privately; parity controls one-versus-three splitting.
+- ROOT-95: `Q(sqrt(3))` full-equals-visible unit group and fixed-norm
+  orbit search proved privately; norm-minus-one remains obstructed.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -437,7 +442,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-94 closes the specific visible/full `Q(sqrt(5))` orbit crosswalk.
+ROOT-95 adds the `Q(sqrt(3))` contrast to the `Q(sqrt(5))` sequence.
 The next decision is whether to seek independent mathematical/publication
-review of ROOT-87–94 or choose a different quadratic field for comparison.
+review of ROOT-87–95 or render a private comparison of the two fields.
 Do not infer public-release or TRACKER pointer approval.

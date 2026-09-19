@@ -127,6 +127,7 @@ That separation lets the repo study wonder without losing rigor.
 | 109 | Full Q(sqrt(5)) unit classification | complete | Prove the complete full-ring unit group and norm-one subgroup with exact interval cases. |
 | 110 | Q(sqrt(5)) norm-orbit representatives | complete | Prove finite canonical representatives and exact solvability/orbit count for each full-ring norm equation. |
 | 111 | Visible/full Q(sqrt(5)) orbit crosswalk | complete | Prove the visible unit subgroup and one-versus-three orbit split by norm parity. |
+| 112 | Q(sqrt(3)) units and norm orbits | complete | Prove the complete unit group, norm-minus-one obstruction, and finite fixed-norm orbit representatives. |
 
 ## Success criteria
 
