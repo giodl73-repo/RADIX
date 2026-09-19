@@ -94,6 +94,7 @@ extension papers.
 | ROOT-85 | Continued-Fractions Comparison Sheet | Render an exact private comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` after ROOT-84. | private rendered sample |
 | ROOT-86 | Best Approximation of the Second Kind | Prove the denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. | private proof-complete |
 | ROOT-87 | Quadratic Worlds and Norm-Preserving Ladders | Consolidate field conjugation/norm/inverse and visible-order unit action. | private proof-complete |
+| ROOT-88 | The Full Quadratic Integer Ring | Classify all algebraic integers in `Q(sqrt(d))` by the squarefree `d mod 4` split. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -271,6 +272,8 @@ Dependency order:
     choosing the next deep algebraic-worlds domain.
 89. ROOT-87 consolidates ROOT-37 and ROOT-46 into an exact private proof
     packet, separating the field from its visible integer order.
+90. ROOT-88 closes the full-ring boundary by deriving the mod-four integer
+    bases and the index-two visible-order relation.
 
 ## Module 2 - Algebraic Worlds
 
@@ -348,6 +351,8 @@ Active papers:
   exact first-kind counterexample and source/role custody.
 - ROOT-87: quadratic-field and visible-order unit ladder proved privately,
   with exact checks and a full-integer-ring boundary.
+- ROOT-88: full quadratic integer ring classified privately for positive and
+  negative squarefree parameters, with exact parity checks.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -401,7 +406,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-87 closes the reader-facing field-to-unit proof packet. The next
-algebraic-worlds decision is whether to prove the full quadratic integer-ring
-classification or source-harden/render ROOT-87 first. Do not infer
-public-release or TRACKER pointer approval from these private proofs.
+ROOT-88 closes the elementary full-integer-ring classification. The next
+algebraic-worlds decision is whether to adapt ROOT-87's norm-one action to
+the full `d=1 mod 4` integer basis or source-harden/render this two-packet
+sequence. Do not infer public-release or TRACKER pointer approval.

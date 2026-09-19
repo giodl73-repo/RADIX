@@ -135,6 +135,7 @@ review roles, source map, and first question set.
 | 102 | Continued-fractions comparison sheet | Render a private, exact comparison of `sqrt(2)`, `sqrt(3)`, and `sqrt(5)` cycles, convergents, and norms. |
 | 103 | Best approximation of the second kind | Prove the exact denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. |
 | 104 | Quadratic worlds proof packet | Consolidate quadratic-field norm and visible-order unit action into a private proof-complete packet. |
+| 105 | Full quadratic integer ring | Prove the mod-four classification of algebraic integers in quadratic fields and locate the visible order. |
 
 ## Later Waves
 
