@@ -103,6 +103,7 @@ extension papers.
 | ROOT-94 | Visible/Full Q(sqrt(5)) Orbit Crosswalk | Relate full-ring and visible-order fixed-norm orbits through exact unit and parity cycles. | private proof-complete |
 | ROOT-95 | Q(sqrt(3)) Units and Norm Orbits | Classify all units and fixed-norm unit orbits in the full-equals-visible d=3 ring. | private proof-complete |
 | ROOT-96 | Q(sqrt(3)) / Q(sqrt(5)) Unit-Orbit Comparison | Render the exact ring, unit, and fixed-norm orbit contrasts as a private two-page PDF. | private rendered sample |
+| ROOT-97 | Quadratic-Worlds Independent-Review Handoff | Pin ROOT-87–96 claims, proofs, diagnostics, and reviewer questions without claiming external signoff. | private review packet prepared |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -299,6 +300,8 @@ Dependency order:
     unit group, absent norm-minus-one branch, and finite norm-M orbits.
 98. ROOT-96 renders the exact `d=3`/`d=5` unit and orbit contrasts as a
     private two-page comparison, with the visible/full split isolated.
+99. ROOT-97 freezes those theorem claims and supplies a review handoff;
+    independent mathematical and publication verdicts are still pending.
 
 ## Module 2 - Algebraic Worlds
 
@@ -394,6 +397,8 @@ Active papers:
   orbit search proved privately; norm-minus-one remains obstructed.
 - ROOT-96: private two-page `Q(sqrt(3))`/`Q(sqrt(5))` unit-orbit comparison
   rendered and visually inspected; external mathematical review remains open.
+- ROOT-97: private external-review handoff prepared with pinned theorem
+  baseline, claim ledger, adversarial questions, and blank response template.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -447,7 +452,8 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-96 renders the two-field comparison privately. The next hard gate is
-independent mathematical/publication review of ROOT-87–96, particularly
-the complete-unit and all-orbit claims. Do not infer public-release or
-TRACKER pointer approval.
+ROOT-97 prepares the private handoff. The next hard gate is selecting a
+qualified independent mathematical reviewer and a publication/source
+reviewer, then recording their actual verdicts against the pinned theorem
+baseline. The packet does not authorize outreach, public release, or a
+TRACKER pointer update by itself.
