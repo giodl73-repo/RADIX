@@ -95,6 +95,7 @@ extension papers.
 | ROOT-86 | Best Approximation of the Second Kind | Prove the denominator threshold for convergent scaled-error optimality and separate it from ordinary distance. | private proof-complete |
 | ROOT-87 | Quadratic Worlds and Norm-Preserving Ladders | Consolidate field conjugation/norm/inverse and visible-order unit action. | private proof-complete |
 | ROOT-88 | The Full Quadratic Integer Ring | Classify all algebraic integers in `Q(sqrt(d))` by the squarefree `d mod 4` split. | private proof-complete |
+| ROOT-89 | Unit Actions in the Full Quadratic Integer Basis | Extend norm-`±1` unit matrices to the full half-integral basis and compare with ROOT-87. | private proof-complete |
 | BACKLOG | ROOT Theory Proof Backlog | Record proof domains after negative Pell: prime roots, constructibility, continued fractions, quadratic fields, phi/Fibonacci, complex roots, and SPDF math. | active |
 
 Dependency order:
@@ -274,6 +275,8 @@ Dependency order:
     packet, separating the field from its visible integer order.
 90. ROOT-88 closes the full-ring boundary by deriving the mod-four integer
     bases and the index-two visible-order relation.
+91. ROOT-89 derives unit action in the full `d=1 mod 4` basis and identifies
+    norm-one preservation versus norm-minus-one branch swapping.
 
 ## Module 2 - Algebraic Worlds
 
@@ -353,6 +356,8 @@ Active papers:
   with exact checks and a full-integer-ring boundary.
 - ROOT-88: full quadratic integer ring classified privately for positive and
   negative squarefree parameters, with exact parity checks.
+- ROOT-89: full-basis unit action proved privately, including visible-order
+  conjugacy and real/imaginary examples.
 - Proof backlog: prime roots and Gaussian integers first; constructible roots,
   continued fractions, quadratic fields, phi/Fibonacci, complex roots, and
   SPDF mathematics remain queued as later domains.
@@ -406,7 +411,7 @@ Every paper must answer:
 
 ## Immediate Next Move
 
-ROOT-88 closes the elementary full-integer-ring classification. The next
-algebraic-worlds decision is whether to adapt ROOT-87's norm-one action to
-the full `d=1 mod 4` integer basis or source-harden/render this two-packet
-sequence. Do not infer public-release or TRACKER pointer approval.
+ROOT-89 closes the elementary full-basis unit-action interface. The next
+algebraic-worlds move is a source-hardening and visual-coherence pass across
+ROOT-87/88/89, or a separately scoped orbit-classification theorem. Do not
+infer public-release or TRACKER pointer approval.

@@ -75,8 +75,9 @@ Backlog shape:
 
 ROOT-87 proves the elementary field, norm, inverse, and visible-order
 unit-action chain privately. ROOT-88 closes the full ring-of-integers
-classification and identifies the index-two case. Fundamental units,
-full-ring unit actions, and all-orbit solution theory remain open.
+classification and identifies the index-two case. ROOT-89 extends unit
+actions to the full basis. Fundamental units and all-orbit solution theory
+remain open.
 
 Core questions:
 
@@ -90,9 +91,9 @@ adjoining a root creates a new arithmetic world.
 
 Backlog shape:
 
-- use ROOT-87's reader-facing field/unit packet and ROOT-88's full-ring proof
-  as the basis for a later rendered or source-hardened sequence;
-- adapt the norm-one matrix action to the full `d=1 mod 4` integer basis;
+- source-harden and visually coordinate the ROOT-87/88/89 proof sequence;
+- keep fundamental-unit and all-orbit classification as separate theorem
+  targets rather than consequences of norm-preserving matrices;
 - keep philosophical "world generator" language labeled as interpretation.
 
 ## Priority 5 - Phi, Pentagons, And Fibonacci
