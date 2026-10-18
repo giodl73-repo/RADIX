@@ -19,3 +19,7 @@
 - **F09 Cloning a baseline can erase its spare capacity.** Vec::clone may construct
   a tightly sized buffer. Countermeasure: measure original direct construction;
   do not optimize the baseline accidentally while preparing the comparison.
+
+- **F10 Compact append-only stores can grow during refresh.** Countermeasure: test
+  present/absent replacement, remove and window eviction; count live records, growth
+  capacity and owned strings separately, and repair back-references on swap removal.

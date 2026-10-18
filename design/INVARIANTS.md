@@ -12,3 +12,9 @@
 
 The current lab measures direct construction. Migration from a resident baseline,
 serialization, process startup, and teardown are outside EXP-001 measurements.
+
+EXP-006 adds private mutable-store checks: dense payload records must bijectively
+match row slots and owner indices; swap removal repairs both directions; keyed
+lookups match rows after relocation; season/type eviction leaves no matching key.
+Full-reference transition tests and measured post-drop zero requested bytes cover
+the bounded harness, not production roster/LRU/engine behavior.

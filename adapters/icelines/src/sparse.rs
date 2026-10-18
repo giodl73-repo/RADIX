@@ -3,6 +3,12 @@ use super::*;
 use std::num::NonZeroU32;
 #[path = "sparse_access.rs"]
 mod access;
+#[path = "sparse_lifecycle.rs"]
+mod lifecycle;
+
+pub(super) fn run_lifecycle(args: &[String]) -> Result<(), String> {
+    lifecycle::run(args)
+}
 
 pub(super) fn run_access(args: &[String]) -> Result<(), String> {
     access::run(args)

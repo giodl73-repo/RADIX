@@ -57,9 +57,16 @@ pub struct Scope {
     requested: u64,
 }
 
+/// Read the current process-wide requested allocation count without allocating
+/// or resetting the peak. Callers subtract a baseline captured after inputs and
+/// observation buffers are prepared; this is not allocator overhead or RSS.
+pub fn live_requested_bytes() -> u64 {
+    LIVE.load(Relaxed)
+}
+
 impl Scope {
     pub fn start() -> Self {
-        let live = LIVE.load(Relaxed);
+        let live = live_requested_bytes();
         PEAK.store(live, Relaxed);
         Self {
             live,

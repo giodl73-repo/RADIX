@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-006",
+  "title": "Dense sparse-payload replacement and eviction lifecycle",
+  "status": "implemented",
+  "scope": "Native private mutable indexed-row/window harness; no consumer backend adoption",
+  "baseline": "Equivalent mutable inline indexed rows; identical synthetic-rich/base refresh and eight-window workload",
+  "candidate": "Dense typed payload tables with owner back-references; swap removal repairs payload slots and row indices",
+  "parity": [
+    "Full field, keyed lookup, complete sorted row JSON and all owner-slot invariants across refresh and eviction",
+    "All eight payload families exercised by synthetic rich transitions and dense mixed-operation fixtures",
+    "No stale lookup after eviction; all measured requested allocation released after dropping owners"
+  ],
+  "metrics": [
+    "post-window retained requested bytes and payload record/capacity counts",
+    "full four-sweep construction/mutation peak requested bytes",
+    "allocation/reallocation calls and elapsed time",
+    "post-drop requested bytes before allocating the reporting digest String"
+  ],
+  "artifacts": [
+    "adapters/icelines/src/sparse_lifecycle.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-09.md"
+  ],
+  "owner_role": ".roles/parliament/safety.md"
+}

@@ -20,3 +20,5 @@ Pulse 06 retains actual native/WASM/browser integration evidence and the consume
 Pulse 07 prototypes native typed sparse indexed row stores (EXP-004); synthetic enrichment stays separate from real base data.
 
 Pulse 08 compares direct/eager/lazy borrowed access with partial actual cached reports (EXP-005); consumer API migration remains unimplemented.
+
+Pulse 09 tests dense mutable sparse ownership through repeated refresh/removal/window eviction (EXP-006); actual repository migration remains separate.

@@ -222,3 +222,57 @@ memory. The proposed PlayerRef size includes identity/contract pointers but thos
 owners and their lookup/render work are not part of these queries.
 
 See the [borrowed API migration design](../../docs/research/2026-10-17-borrowed-storage-seam.md).
+
+
+## EXP-006 mutable dense payload ownership
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe lifecycle C:/path/to/catalog 5 target/lifecycle-001.json
+target/icelines-probe/release/miser-icelines.exe validate-lifecycle target/lifecycle-001.json
+```
+
+A new private mutable store pairs each dense typed payload with a usize row-owner
+back-reference. Slots retain checked NonZeroU32 widths; payload types are unchanged.
+Replacement checks every affected table length before mutation, drops old payloads,
+and repairs the moved payload's row slot after swap removal. Row removal also repairs
+the row-key lookup and all payload owner indices when the last hot row moves.
+Window eviction removes matching season AND type rows. This is not the immutable
+EXP-004/005 table implementation and has additional owner/padding costs.
+
+The equivalent inline arm owns mutable Vec<SeasonStats> and a full key index, with
+the same replacement/row-swap/window semantics. Both arms clone source-owned stints
+and strings identically. Identities, roster/contract/fetched-report maps, actual
+StatsRepository LRU/API and BrowserEngine source/export owners are absent from both.
+
+The workload sweeps the pinned 75-package corpus four times. Each package window
+receives base -> synthetic rich -> base -> synthetic rich rows (778,784 total
+upserts). Synthetic enrichment exercises all typed payload families, including
+owned goalie-bio strings, but is not actual fetched rich data. Retain eight windows,
+staging a ninth before eviction. This outer harness policy is explicit, not a claim
+that StatsRepository's internal eviction order is reproduced.
+
+Before measurement, a full sweep compares every typed field, indexed row and
+complete sorted JSON through every transition and eviction, checks private owner-slot
+invariants, and verifies evicted keys are absent. Unit tests mix inserts/refreshes/
+removals/regular-playoff eviction with all-fields synthetic stress and check full
+reference parity after every step. A 1,000-refresh test checks bounded record/capacity
+counts. Checked slot-width failures happen before mutating replacement; panic/OOM
+rollback is not promised.
+
+Each fresh child records 300 checkpoints after eviction, including allocated
+requested bytes, row capacity, payload live counts and table capacities. Observation
+storage is preallocated outside the measured scope; counter reads do not allocate
+or reset the peak. Mutation scopes include cloned contents, index/table/vector
+capacity, window bookkeeping and checkpoints. The ninth-window transients are
+included in the scope's peak, although not a post-eviction checkpoint. Native
+elapsed time includes diagnostic collection: inline scans rows for payload counts,
+sparse reads table lengths. It is not a pure or equivalent-probe update-latency
+benchmark. No speed threshold or speedup claim is made.
+
+Full final semantic verification runs outside mutation timing/allocation scopes.
+After dropping the store and window deque, requested-byte count must return exactly
+to the preconstruction baseline. The digest stays stack-owned until this observation;
+its reporting String is allocated afterward. Retained spare capacity while a store
+is alive is distinguished from leaked live payloads; requested allocations exclude
+allocator metadata, process RSS and WASM/browser infrastructure. Repeated snapshots
+bound this workload, not arbitrary future inputs or all forms of leaks.
