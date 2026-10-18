@@ -8,9 +8,11 @@ measurement boundaries, and a clear IceLines onboarding plan.
 | 01 | Safe structures, CLI, checks, roles, doctrine | implemented, validation recorded in review |
 | 02 | Clean-revision native synthetic sparse/dense evidence | measured; see evidence/README.md |
 | 03 | Real IceLines corpus adapter and ownership inventory | base-data measured; richer-native/private-capacity coverage remains in MISER-003 |
-| 04 | First real consumer representation adoption | planned, MISER-004 |
+| 04 | First real consumer representation adoption | local engine/browser checks pass; PR #110 open, external gates remain in MISER-004 |
 | 05 | Right-sized stint capacity experiment | measured in native harness, MISER-009 / EXP-003 |
 
 Success requires passing local checks, raw evidence with tradeoffs, all six role
 lenses, and a published private source repository. Do not infer consumer gains.
 Portfolio intake and interactive WASM delivery remain separate tracked work.
+
+Pulse 06 retains actual native/WASM/browser integration evidence and the consumer PR; the full resource criterion remains unmet.

@@ -29,9 +29,9 @@ Acceptance: Pinned sources/corpus; layout, ownership, capacity, cardinality and 
 
 ## MISER-004: IceLines native and WASM adoption
 
-Status: **planned**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
+Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
 
-Artifact: [docs/ICELINES-STUDY.md](docs/ICELINES-STUDY.md).
+Artifact: [evidence/EXP-003-INTEGRATION.md](evidence/EXP-003-INTEGRATION.md).
 
 Acceptance: Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration.
 

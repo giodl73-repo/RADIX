@@ -594,6 +594,14 @@ fn validate_report(report: &Value) -> Result<(), String> {
         if !ids.insert(entry.id) || !hex(&package["manifest"]["sha256"], 64) {
             return Err("invalid/duplicate package manifest".into());
         }
+        if let Some(semantics) = package.get("engine_semantics")
+            && (semantics["query_cases"] != 2
+                || semantics["revision"] != entry.sha256
+                || !hex(&semantics["canonical_export_sha256"], 64)
+                || !hex(&semantics["query_results_sha256"], 64))
+        {
+            return Err("invalid actual engine semantic fingerprint".into());
+        }
         input_bytes = input_bytes
             .checked_add(entry.bytes as u64)
             .ok_or("input byte overflow")?;
@@ -779,6 +787,9 @@ mod tests {
     #[test]
     fn report_rejects_bad_provenance_counts_occupancy_bounds_and_residency() {
         assert!(validate_report(&validator_fixture()).is_ok());
+        let mut malformed = validator_fixture();
+        malformed["packages"][0]["engine_semantics"] = json!({});
+        assert!(validate_report(&malformed).is_err());
         for (path, value) in [
             ("/scope", json!("whole-browser")),
             ("/package_count", json!(74)),

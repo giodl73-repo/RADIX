@@ -65,3 +65,5 @@ Real IceLines baseline: [EXP-002 results](evidence/EXP-002.md), [next storage de
 First real-data candidate: [EXP-003 stint-vector results](evidence/EXP-003.md) measure native normalized-repository savings with full normalized parity; production/WASM adoption is still pending.
 
 [EXP-003 six-role review](signals/roles/check/icelines-stint-capacity-roles-check-2026-10-17.md) approves the native experiment evidence; adoption remains a separate gate.
+
+Actual integration: [native/WASM/browser results](evidence/EXP-003-INTEGRATION.md) and [consumer PR #110](https://github.com/giodl73-repo/ICELINES/pull/110). The private-byte browser criterion remains unmet.

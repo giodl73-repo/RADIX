@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-003",
+  "candidate": "c4232db05168c8f6c14853e84de2ac39ddb52953",
+  "browser_order": [
+    "control-1",
+    "candidate-1",
+    "candidate-2",
+    "control-2"
+  ],
+  "browser_runs": [
+    {
+      "label": "control-1",
+      "report": "exp003-browser-control-1.json",
+      "report_sha256": "04f1c34cfd9301a515bf8b981a6317a1ac00b8d1651493007489372f3851ca1e",
+      "trace": "exp003-browser-control-1.samples.json.gz",
+      "trace_uncompressed_sha256": "9e98d634e5fdaef7d4e73b5901b98dbc803d5f47373f1695d1f14000089bc261",
+      "peak_private_bytes": 409272320,
+      "peak_working_set_bytes": 728408064,
+      "artifact": {
+        "commit": "75e6ba9709e31e2cdeed633958f923f0ae36c01d",
+        "shell_build": "e575ec099d635615476610b46ec106b97e83d28b66fc3980bbdcbbf4292c1a36",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "browser": "153.0.8010.12",
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "candidate-1",
+      "report": "exp003-browser-candidate-1.json",
+      "report_sha256": "803b8e5607c1f77ba06eac2040b428677b6b62ba7598879db68025f76bb49f14",
+      "trace": "exp003-browser-candidate-1.samples.json.gz",
+      "trace_uncompressed_sha256": "77ffb104c473a08ce5d26587ef79f78316fb944cca8f639e418a5d0039a95ae1",
+      "peak_private_bytes": 401195008,
+      "peak_working_set_bytes": 708534272,
+      "artifact": {
+        "commit": "c4232db05168c8f6c14853e84de2ac39ddb52953",
+        "shell_build": "99ae2f78948b716e54c9cb51913c156f0e023f8e16d02a488e47b312b5dbaf05",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "browser": "153.0.8010.12",
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "candidate-2",
+      "report": "exp003-browser-candidate-2.json",
+      "report_sha256": "613b01fd33b8b5f2c68f2060b20c35a6082b2a6d664af11f016afaef557b5123",
+      "trace": "exp003-browser-candidate-2.samples.json.gz",
+      "trace_uncompressed_sha256": "9b3ef0216527c28e017492291119b34261b3e220b8bfa74eee4e9c5a50fa29d1",
+      "peak_private_bytes": 407212032,
+      "peak_working_set_bytes": 725942272,
+      "artifact": {
+        "commit": "c4232db05168c8f6c14853e84de2ac39ddb52953",
+        "shell_build": "99ae2f78948b716e54c9cb51913c156f0e023f8e16d02a488e47b312b5dbaf05",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "browser": "153.0.8010.12",
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "control-2",
+      "report": "exp003-browser-control-2.json",
+      "report_sha256": "5847062a026df14def4e656dfbc46501bfd01700243ffd184d69498c3a8e0d8a",
+      "trace": "exp003-browser-control-2.samples.json.gz",
+      "trace_uncompressed_sha256": "05a9c28b45b60ae8c7bca863ceae3a8730f733235a3ca1c7bb11ecdc1072f047",
+      "peak_private_bytes": 411025408,
+      "peak_working_set_bytes": 730841088,
+      "artifact": {
+        "commit": "75e6ba9709e31e2cdeed633958f923f0ae36c01d",
+        "shell_build": "e575ec099d635615476610b46ec106b97e83d28b66fc3980bbdcbbf4292c1a36",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "browser": "153.0.8010.12",
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    }
+  ],
+  "logs": [
+    {
+      "artifact": "exp003-integration-native-tests.log.gz",
+      "uncompressed_sha256": "6a505e4557ded27342da43aa093bb244e4e203df579c27f23ffd79965cdbc52d"
+    },
+    {
+      "artifact": "exp003-integration-native-tests-serialized.log.gz",
+      "uncompressed_sha256": "a8ce48ff1d7cf01bb2c5d6ce3ee368e9326b87c07440f5a8d16fad9eaa989d81"
+    },
+    {
+      "artifact": "exp003-integration-fetch-tests.log.gz",
+      "uncompressed_sha256": "a6886b41c69e3670ad3b1577ed7a1aabee2767edbbc6c09d16c4b8ef3415bd9d"
+    },
+    {
+      "artifact": "exp003-integration-fresh-native-wasm-parity.log.gz",
+      "uncompressed_sha256": "973aafd1877e3eafda275ff1612cd9cfd7953f7394965b271781b84eb488aeca"
+    },
+    {
+      "artifact": "exp003-integration-browser-tests.log.gz",
+      "uncompressed_sha256": "4996212a0a92243f2e952943ebf7425fded86f727784bb29d995b96c1a3422d2"
+    },
+    {
+      "artifact": "exp003-integration-offline.log.gz",
+      "uncompressed_sha256": "446eb8161b6a60d7afb35443e9675182b283b153a24f425e056ee56246c66442"
+    },
+    {
+      "artifact": "exp003-integration-viewport.log.gz",
+      "uncompressed_sha256": "4424fc36346c4b045ad45ce157ab0bc70098d41e8393e4fbd51ecde5b122b0cc"
+    },
+    {
+      "artifact": "exp003-integration-browser-build-clean.log.gz",
+      "uncompressed_sha256": "7b6c5177b17524de59f6b4105c8806d2ecbb22152cdafd51b84d898f8866e80f"
+    },
+    {
+      "artifact": "exp003-integration-final-capacity-test.log.gz",
+      "uncompressed_sha256": "5575c619d80fdc38ebcfe1c103d5cc0691b380be02977cc344dde978f9d8357c"
+    },
+    {
+      "artifact": "exp003-integration-clippy.log.gz",
+      "uncompressed_sha256": "2c4db30c333b482e4c7f0d5c300e11a87a62f6ea97c94c738e7c7f4c738515db"
+    },
+    {
+      "artifact": "exp003-integration-fmt.log.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "note": "All normal phases, unchanged workload/launch/sampler/budget; no forced GC, no baseline subtraction. Native parallel compiler failure retained alongside successful serialized run.",
+  "pr": "https://github.com/giodl73-repo/ICELINES/pull/110",
+  "review_head": "5f943f22a76b17daabc7a714da6ec6732ffa7753",
+  "production_prefix_sha256": "b02da454b9163244148fe04da213f1b8e9b6fa4fe8e9688cdd44cc85bc70fdeb"
+}

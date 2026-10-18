@@ -28,9 +28,9 @@
     {
       "id": "MISER-004",
       "title": "IceLines native and WASM adoption",
-      "status": "planned",
+      "status": "in-progress",
       "owner_role": ".roles/stakeholders/consumer.md",
-      "artifact": "docs/ICELINES-STUDY.md",
+      "artifact": "evidence/EXP-003-INTEGRATION.md",
       "acceptance": "Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration."
     },
     {
