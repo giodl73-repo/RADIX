@@ -71,3 +71,5 @@ Actual integration: [native/WASM/browser results](evidence/EXP-003-INTEGRATION.m
 Typed sparse rows: [EXP-004 native prototype](evidence/EXP-004.md) measures real-base savings, dense regression and conversion costs; consumer adoption remains pending.
 
 Borrowed access: [EXP-005](evidence/EXP-005.md) measures lazy query scratch, direct-reference overhead and partial actual cached reports; [API migration design](docs/research/2026-10-17-borrowed-storage-seam.md) keeps adoption gates explicit.
+
+Mutable lifecycle: [EXP-006](evidence/EXP-006.md) measures refresh/removal/window eviction, owner back-references, bounded repeated sweeps and exact post-drop requested-byte release; consumer integration remains pending.

@@ -69,3 +69,5 @@ saves by strength, goals-for/against and MoneyPuck are not newly covered here.
 Native private query scratch can improve without an actual engine/browser gain.
 EXP-004's dense memory regression remains relevant; a smaller handle does not fix
 sparse-table growth capacity or settle the storage choice.
+
+Update 2026-10-18: [EXP-006](../../evidence/EXP-006.md) now exercises private dense mutable replacement/removal/window eviction with owner/slot repair, full reference parity and bounded repeated-sweep/drop measurements. This advances the lifecycle prototype in stage 3; actual repository rosters/fetched-report LRU and consumer integration remain pending.

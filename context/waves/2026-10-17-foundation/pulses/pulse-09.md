@@ -20,3 +20,5 @@ Owner metadata and retained growth capacity are costs, not assumed free.
 
 This is a row/window harness: no identity, roster, contract or fetched-report maps,
 actual repository LRU implementation, native/WASM consumer API or browser acceptance.
+
+Measured: evidence/EXP-006.md. Five pairs / 778,784 upserts per sample / four 75-package sweeps. Final retained requested bytes 7,622,045 inline versus 5,270,941 sparse (-30.85%); all sweep endpoints flat; all post-drop counts zero. Owner/slot/reference parity passes. MISER-010 remains in-progress for actual consumer API/backend/native/WASM gates.

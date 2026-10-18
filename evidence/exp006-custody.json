@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-006",
+  "recorded_at_utc": "2026-10-18T13:37:03.826126+00:00",
+  "measurement_revision": "b552712783fddce4d554fe41f6c5aa84dc6d6a4f",
+  "measurement_dirty": false,
+  "binary_sha256": "7d66015d9f5cc8f169f642b092b64ab4fc709ac86101782f7b5592959f39d369",
+  "command": "target/icelines-probe/release/miser-icelines.exe lifecycle C:/Users/giodl/.codex/worktrees/browser-wasm/icelines/target/wasm-validation-75e6ba97 5 target/exp006-lifecycle-windows-001.json",
+  "artifacts": [
+    {
+      "path": "adapters/icelines/src/sparse_lifecycle.rs",
+      "bytes": 31696,
+      "sha256": "4877a3f64a164a32ab21f782f8205e35b9052046f609f2264bdbc0786af0d730"
+    },
+    {
+      "path": "adapters/icelines/src/sparse.rs",
+      "bytes": 29391,
+      "sha256": "b55f230844d59ed0ae07e1200d0a5f478de205b063425c2acab7f3e891235a27"
+    },
+    {
+      "path": "adapters/icelines/src/main.rs",
+      "bytes": 34502,
+      "sha256": "f3763d62c4296ff372f9a3c4e1e2c44e9b3524bfe404260fbbdf1a68ea3230f8"
+    },
+    {
+      "path": "adapters/icelines/Cargo.lock",
+      "bytes": 25452,
+      "sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace"
+    },
+    {
+      "path": "src/allocator.rs",
+      "bytes": 3090,
+      "sha256": "d66ef900436ef13ed49980bb78800aa8d971da587624ba940b033e62e6bb0a8c"
+    },
+    {
+      "path": "evidence/exp006-lifecycle-windows-001.json",
+      "bytes": 1796160,
+      "sha256": "fa2dd9cb59b58741a3e71423007360695d6d53e252b33bddd0dd436516baa81b"
+    }
+  ],
+  "note": "Raw report retained unchanged. Executable and source inputs are not redistributed. Source hashes identify local bytes; commit is authoritative. Existing allocator forwarding unchanged; read-only live counter added."
+}

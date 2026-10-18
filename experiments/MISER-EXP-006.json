@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-006",
   "title": "Dense sparse-payload replacement and eviction lifecycle",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Native private mutable indexed-row/window harness; no consumer backend adoption",
   "baseline": "Equivalent mutable inline indexed rows; identical synthetic-rich/base refresh and eight-window workload",
   "candidate": "Dense typed payload tables with owner back-references; swap removal repairs payload slots and row indices",
@@ -19,7 +19,9 @@
   ],
   "artifacts": [
     "adapters/icelines/src/sparse_lifecycle.rs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-09.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-09.md",
+    "evidence/EXP-006.md",
+    "evidence/exp006-lifecycle-windows-001.json"
   ],
   "owner_role": ".roles/parliament/safety.md"
 }

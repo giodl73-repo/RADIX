@@ -59,3 +59,7 @@ EXP-004: [native typed sparse row stores](EXP-004.md), [raw repeated samples](ex
 EXP-005: [lazy borrowed access and actual cached reports](EXP-005.md), [raw samples](exp005-access-windows-001.json), [source audit](exp005-api-audit.json), and [custody](exp005-custody.json).
 
 EXP-005 [six-role review](../signals/roles/check/icelines-lazy-access-roles-check-2026-10-17.md) scopes approval to native lab evidence and preserves lifecycle/API gates.
+
+EXP-006: [mutable lifecycle evidence](EXP-006.md), [all raw samples/checkpoints](exp006-lifecycle-windows-001.json), [custody](exp006-custody.json).
+
+EXP-006 [six-role review](../signals/roles/check/icelines-lifecycle-roles-check-2026-10-18.md) approves scoped lab evidence; actual repository/API/native/WASM gates stay open.
