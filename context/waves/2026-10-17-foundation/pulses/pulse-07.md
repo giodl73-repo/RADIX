@@ -17,3 +17,5 @@ preflight parity; measure the same first-eight row set in each isolated sample.
 Use alternating fresh processes, full-field equality and full JSON comparison.
 Keep original widths/missingness. No consumer adoption, API changes, WASM/browser
 acceptance, actual rich-report-loader claim, or 250 MiB criterion change.
+
+Measured: evidence/EXP-004.md and exp004-sparse-windows-001.json. Base retained allocations fall 63.59%; synthetic rich 25.27%; dense stress rises 23.01%. Rich-query median rises about 25% in five noisy pairs. MISER-010 stays in progress for actual rich inputs, API/update seam, native/WASM consumer parity. PR #110 CI is green, still open.

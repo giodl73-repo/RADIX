@@ -79,7 +79,7 @@ Acceptance: Direct baseline/candidate construction on pinned real corpus; full r
 
 Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
-Artifact: [experiments/MISER-EXP-004.json](experiments/MISER-EXP-004.json).
+Artifact: [evidence/EXP-004.md](evidence/EXP-004.md).
 
 Acceptance: Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption.
 

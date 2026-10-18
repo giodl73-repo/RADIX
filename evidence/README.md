@@ -53,3 +53,5 @@ checks requested bytes and allocation calls across 18 variant/workload combinati
 This is a measured synthetic native result. No IceLines, WASM, Chrome, Android,
 RSS, allocator metadata, or serialization saving has been established. Complete
 measurement boundaries and attestation limits are in [MEASUREMENT](../docs/MEASUREMENT.md).
+
+EXP-004: [native typed sparse row stores](EXP-004.md), [raw repeated samples](exp004-sparse-windows-001.json), [custody](exp004-custody.json), and [six-role review](../signals/roles/check/icelines-sparse-rows-roles-check-2026-10-17.md). Real-base benefit, dense memory regression and rich-query timing tradeoff are retained; adoption stays open.
