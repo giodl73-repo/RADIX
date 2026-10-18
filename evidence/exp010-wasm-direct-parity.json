@@ -1,0 +1,11 @@
+{
+  "experiment": "MISER-EXP-010",
+  "scope": "direct full-output byte/string comparison of actual original/sparse WASM engines; no memory measurement",
+  "states": 78,
+  "query_results_compared": 1560,
+  "player_details_compared": 51435,
+  "canonical_exports_compared": 78,
+  "metadata_and_resident_sequences_compared": 78,
+  "invalid_refresh_preserved": true,
+  "complete_output_comparison": true
+}

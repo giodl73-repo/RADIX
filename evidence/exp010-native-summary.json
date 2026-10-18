@@ -1,0 +1,307 @@
+{
+  "experiment": "MISER-EXP-010",
+  "native_complete_semantic_parity": true,
+  "states_per_sample": 78,
+  "queries_per_state": 20,
+  "fresh_process_orders": [
+    [
+      "control",
+      "inline",
+      "sparse"
+    ],
+    [
+      "sparse",
+      "inline",
+      "control"
+    ],
+    [
+      "control",
+      "sparse",
+      "inline"
+    ]
+  ],
+  "variants": {
+    "control": {
+      "first_eight": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 247274,
+            "median": 247274,
+            "max": 247274
+          },
+          "cumulative_requested_bytes": {
+            "min": 37975009,
+            "median": 37975009,
+            "max": 37975009
+          },
+          "peak_requested_bytes": {
+            "min": 21278653,
+            "median": 21278653,
+            "max": 21278653
+          },
+          "retained_requested_bytes": {
+            "min": 20479341,
+            "median": 20479341,
+            "max": 20479341
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 28909,
+            "median": 28909,
+            "max": 28909
+          },
+          "cumulative_requested_bytes": {
+            "min": 7085044,
+            "median": 7085044,
+            "max": 7085044
+          },
+          "peak_requested_bytes": {
+            "min": 455821,
+            "median": 455821,
+            "max": 455821
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      },
+      "all_75": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 1857224,
+            "median": 1857224,
+            "max": 1857224
+          },
+          "cumulative_requested_bytes": {
+            "min": 285175584,
+            "median": 285175584,
+            "max": 285175584
+          },
+          "peak_requested_bytes": {
+            "min": 23255110,
+            "median": 23255110,
+            "max": 23255110
+          },
+          "retained_requested_bytes": {
+            "min": 12660316,
+            "median": 12660316,
+            "max": 12660316
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 8770,
+            "median": 8770,
+            "max": 8770
+          },
+          "cumulative_requested_bytes": {
+            "min": 2589977,
+            "median": 2589977,
+            "max": 2589977
+          },
+          "peak_requested_bytes": {
+            "min": 201533,
+            "median": 201533,
+            "max": 201533
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      }
+    },
+    "inline": {
+      "first_eight": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 247274,
+            "median": 247274,
+            "max": 247274
+          },
+          "cumulative_requested_bytes": {
+            "min": 37975009,
+            "median": 37975009,
+            "max": 37975009
+          },
+          "peak_requested_bytes": {
+            "min": 21278653,
+            "median": 21278653,
+            "max": 21278653
+          },
+          "retained_requested_bytes": {
+            "min": 20479341,
+            "median": 20479341,
+            "max": 20479341
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 28874,
+            "median": 28874,
+            "max": 28874
+          },
+          "cumulative_requested_bytes": {
+            "min": 7139132,
+            "median": 7139132,
+            "max": 7139132
+          },
+          "peak_requested_bytes": {
+            "min": 455821,
+            "median": 455821,
+            "max": 455821
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      },
+      "all_75": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 1857224,
+            "median": 1857224,
+            "max": 1857224
+          },
+          "cumulative_requested_bytes": {
+            "min": 285175584,
+            "median": 285175584,
+            "max": 285175584
+          },
+          "peak_requested_bytes": {
+            "min": 23255110,
+            "median": 23255110,
+            "max": 23255110
+          },
+          "retained_requested_bytes": {
+            "min": 12660316,
+            "median": 12660316,
+            "max": 12660316
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 8738,
+            "median": 8738,
+            "max": 8738
+          },
+          "cumulative_requested_bytes": {
+            "min": 2541681,
+            "median": 2541681,
+            "max": 2541681
+          },
+          "peak_requested_bytes": {
+            "min": 201533,
+            "median": 201533,
+            "max": 201533
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      }
+    },
+    "sparse": {
+      "first_eight": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 232045,
+            "median": 232045,
+            "max": 232045
+          },
+          "cumulative_requested_bytes": {
+            "min": 22386438,
+            "median": 22386438,
+            "max": 22386438
+          },
+          "peak_requested_bytes": {
+            "min": 12723409,
+            "median": 12723409,
+            "max": 12723409
+          },
+          "retained_requested_bytes": {
+            "min": 12678257,
+            "median": 12678257,
+            "max": 12678257
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 28874,
+            "median": 28874,
+            "max": 28874
+          },
+          "cumulative_requested_bytes": {
+            "min": 7139132,
+            "median": 7139132,
+            "max": 7139132
+          },
+          "peak_requested_bytes": {
+            "min": 455821,
+            "median": 455821,
+            "max": 455821
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      },
+      "all_75": {
+        "allocation": {
+          "allocation_calls": {
+            "min": 1742509,
+            "median": 1742509,
+            "max": 1742509
+          },
+          "cumulative_requested_bytes": {
+            "min": 169462503,
+            "median": 169462503,
+            "max": 169462503
+          },
+          "peak_requested_bytes": {
+            "min": 14043457,
+            "median": 14043457,
+            "max": 14043457
+          },
+          "retained_requested_bytes": {
+            "min": 8784976,
+            "median": 8784976,
+            "max": 8784976
+          }
+        },
+        "query_20": {
+          "allocation_calls": {
+            "min": 8738,
+            "median": 8738,
+            "max": 8738
+          },
+          "cumulative_requested_bytes": {
+            "min": 2541681,
+            "median": 2541681,
+            "max": 2541681
+          },
+          "peak_requested_bytes": {
+            "min": 201533,
+            "median": 201533,
+            "max": 201533
+          },
+          "retained_requested_bytes": {
+            "min": 0,
+            "median": 0,
+            "max": 0
+          }
+        }
+      }
+    }
+  }
+}

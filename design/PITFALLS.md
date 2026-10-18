@@ -23,3 +23,11 @@
 - **F10 Compact append-only stores can grow during refresh.** Countermeasure: test
   present/absent replacement, remove and window eviction; count live records, growth
   capacity and owned strings separately, and repair back-references on swap removal.
+
+- **F11 Shared Cargo output can conceal a worktree switch.** EXP010's second WASM
+  build reused an older core artifact across workspace roots with relative paths
+  and older candidate source mtimes. Missing candidate APIs exposed the mismatch.
+  Countermeasure: prefer source-specific target directories when comparing roots;
+  otherwise explicitly rebuild workspace crates and retain the compiler's actual
+  source paths, clean revision, lock, features and output hashes. A clean Git status
+  alone does not prove the compiler rebuilt the intended dependency graph.

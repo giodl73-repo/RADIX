@@ -31,7 +31,7 @@ Acceptance: Pinned sources/corpus; layout, ownership, capacity, cardinality and 
 
 Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
 
-Artifact: [evidence/EXP-003-INTEGRATION.md](evidence/EXP-003-INTEGRATION.md).
+Artifact: [evidence/EXP-010.md](evidence/EXP-010.md).
 
 Acceptance: Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration.
 
@@ -79,7 +79,7 @@ Acceptance: Direct baseline/candidate construction on pinned real corpus; full r
 
 Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
-Artifact: [evidence/EXP-009.md](evidence/EXP-009.md).
+Artifact: [evidence/EXP-010.md](evidence/EXP-010.md).
 
 Acceptance: Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption.
 

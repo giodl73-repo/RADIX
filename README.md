@@ -83,3 +83,5 @@ Actual mutable catalog binding: [EXP-008](evidence/EXP-008.md) passes the real c
 Actual borrowed query evaluator: [PR #112](evidence/ICELINES-QUERY-READ.md) supports identity-aware Constraint evaluation with independent original-outcome parity; EXP009 now connects MISER's mutable store to it.
 
 Actual mutable query binding: [EXP-009](evidence/EXP-009.md) passes 273 constraints at all 81 corpus/churn checkpoints. Production repository/BrowserEngine ownership and full native/WASM/browser resource acceptance remain next.
+
+Actual prepared-engine adoption: [EXP010](evidence/EXP-010.md) compares immutable original/default/sparse BrowserEngine implementations. Nine native processes preserve complete outputs and measure 38.09%/30.61% retained savings for initial/final eight-window states. The opt-in backend, actual WASM evidence and full browser/device gates have separate review boundaries.

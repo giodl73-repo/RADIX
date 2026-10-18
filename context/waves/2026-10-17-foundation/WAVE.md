@@ -32,3 +32,5 @@ Pulse 12 binds the existing mutable sparse reader to the real core trait/catalog
 Pulse 13 adds actual borrowed identity-aware Constraint evaluation (PR112). Independent original results and 677 selected tests/docs pass, with native/WASM compilation. MISER mutable full-query replay and production repository/resource adoption remain next.
 
 Pulse 14 connects actual Constraint evaluation to the existing mutable sparse store (EXP009). All 81 real-input mutation/window checkpoints, 273 constraints, 70 test executions and validator/negative checks pass. Next actual repository/BrowserEngine compatibility, ownership and native/WASM/browser gates.
+
+Pulse15 ports actual sparse prepared ownership into production core/BrowserEngine behind an opt-in feature. EXP010 compares original/default/sparse native engines with full lifecycle/output parity, repeated owner/query measurements and separately recorded actual WASM results. Full repository/rich-density/browser/device acceptance and merge remain separate.

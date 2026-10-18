@@ -30,7 +30,7 @@
       "title": "IceLines native and WASM adoption",
       "status": "in-progress",
       "owner_role": ".roles/stakeholders/consumer.md",
-      "artifact": "evidence/EXP-003-INTEGRATION.md",
+      "artifact": "evidence/EXP-010.md",
       "acceptance": "Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration."
     },
     {
@@ -78,7 +78,7 @@
       "title": "Prototype typed hot rows and sparse report stores",
       "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
-      "artifact": "evidence/EXP-009.md",
+      "artifact": "evidence/EXP-010.md",
       "acceptance": "Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption."
     }
   ]

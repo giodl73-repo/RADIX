@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-010",
   "title": "Actual prepared BrowserEngine sparse storage candidate",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Native BrowserEngine retained/construction/query requested allocations and full output parity; separate browser resource gates",
   "baseline": "Unchanged PR112 BrowserEngine and new default inline backend using identical source bytes",
   "candidate": "Opt-in sparse prepared-season owner with common borrowed reads, retaining existing source-package ownership",
@@ -18,7 +18,15 @@
   ],
   "artifacts": [
     "experiments/EXP-010-browser-storage.md",
-    "adapters/icelines/src/engine_storage.rs"
+    "adapters/icelines/src/engine_storage.rs",
+    "evidence/EXP-010.md",
+    "evidence/exp010-native-summary.json",
+    "evidence/exp010-custody.json",
+    "evidence/exp010-negatives.json",
+    "context/waves/2026-10-17-foundation/pulses/pulse-15.md",
+    "signals/roles/check/browser-storage-roles-check-2026-10-18.md",
+    "evidence/exp010-wasm-summary.json",
+    "evidence/exp010-wasm-direct-parity.json"
   ],
   "owner_role": ".roles/stakeholders/consumer.md"
 }

@@ -1,0 +1,28 @@
+{
+  "variant": "control",
+  "consumer_revision": "43629445b8cfa349bac77bd3acf86d940933e5e8",
+  "source_clean": true,
+  "profile": "browser-release",
+  "features": [],
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "bindgen": "wasm-bindgen 0.2.118",
+  "consumer_lock_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+  "raw_wasm_sha256": "2df6d83e64a0ac06977c697dd31032f984c180bca5b7c4a0b76ae1dea0630aad",
+  "bound_wasm_sha256": "41f309fe90c1ffacf086ba08a9b4ccffe7ddd0d506bc50f0da5a842b9f77ca27",
+  "bound_wasm_bytes": 638794,
+  "javascript_sha256": "7680176d0b6e7cc9a692b4e3754435798f197a26151bf5d70308a472efaedac7",
+  "command": [
+    "cargo",
+    "+1.95.0",
+    "build",
+    "-p",
+    "icelines-wasm",
+    "--target",
+    "wasm32-unknown-unknown",
+    "--profile",
+    "browser-release",
+    "--locked",
+    "-j",
+    "1"
+  ]
+}
