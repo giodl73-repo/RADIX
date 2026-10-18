@@ -47,7 +47,7 @@ struct Report {
     samples: Vec<Sample>,
 }
 
-fn corpus(root: &Path) -> Result<Vec<SeasonPackage>, String> {
+pub(super) fn corpus(root: &Path) -> Result<Vec<SeasonPackage>, String> {
     let root = root.canonicalize().map_err(|e| e.to_string())?;
     let bytes = fs::read(root.join("catalog.json")).map_err(|e| e.to_string())?;
     if hash(&bytes) != CATALOG_SHA256 {

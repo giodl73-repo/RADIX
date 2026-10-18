@@ -76,7 +76,7 @@
     {
       "id": "MISER-010",
       "title": "Prototype typed hot rows and sparse report stores",
-      "status": "planned",
+      "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
       "artifact": "experiments/MISER-EXP-004.json",
       "acceptance": "Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption."

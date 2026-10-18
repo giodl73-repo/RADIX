@@ -77,7 +77,7 @@ Acceptance: Direct baseline/candidate construction on pinned real corpus; full r
 
 ## MISER-010: Prototype typed hot rows and sparse report stores
 
-Status: **planned**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
 Artifact: [experiments/MISER-EXP-004.json](experiments/MISER-EXP-004.json).
 

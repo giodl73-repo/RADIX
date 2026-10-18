@@ -2,6 +2,7 @@
 #[path = "../../../src/allocator.rs"]
 mod allocator;
 mod consumer;
+mod sparse;
 mod stints;
 
 use icelines_core::{
@@ -695,6 +696,11 @@ fn main() {
         .is_some_and(|s| s == "stints" || s == "__stints" || s == "validate-stints")
     {
         stints::run(&args)
+    } else if args
+        .first()
+        .is_some_and(|s| matches!(s.as_str(), "sparse" | "__sparse" | "validate-sparse"))
+    {
+        sparse::run(&args)
     } else if args.len() == 2 && args[0] == "validate" {
         fs::read(&args[1]).map_err(|e|e.to_string()).and_then(|bytes|serde_json::from_slice(&bytes).map_err(|e|e.to_string()))
             .and_then(|report|validate_report(&report)).map(|()|println!("Inventory structure and cross-field bounds valid; source measurements are not attested."))

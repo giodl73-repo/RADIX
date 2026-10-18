@@ -136,3 +136,42 @@ I/O/source buffers and measure actual native BrowserEngine construction/retentio
 Browser/WASM evidence is recorded separately; no forced garbage collection or changed
 resource criterion is implied by this native comparison.
 
+
+
+## EXP-004 private typed sparse row stores
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe sparse C:/path/to/catalog-directory 5 target/sparse-001.json
+target/icelines-probe/release/miser-icelines.exe validate-sparse target/sparse-001.json
+```
+
+This is a private native prototype using pinned actual SeasonStats and payload
+field types. It compares an indexed Vec<SeasonStats> with indexed hot rows and
+eight separately typed payload vectors. Both own the same key-to-row HashMap,
+keys, cloned strings and stints. Table Vec capacity and all measured heap lookup
+costs are included; table owner metadata size is reported separately (stack).
+Input normalization and original source owners are outside both measured scopes.
+Cloned inner buffer capacities are standardized deliberately in both arms, so this
+is neither an unchanged production-repository baseline nor an EXP-003 benchmark.
+
+All 75 real packages undergo full-field, index and complete row-JSON parity before
+measurement. Each fresh child measures the same 6,304 first-eight rows. Cases are
+`base` (unchanged real rows), `rich-synthetic` (synthetic skater/goalie report fields
+on the corresponding row kinds), and `dense-stress-synthetic` (all payload kinds
+on all rows, deliberately unrealistic, only a layout stress boundary). Enrichment
+is not fetched NHL report data and does not validate loader rules or domain legality.
+Each case alternates inline/sparse process order across 2..10 repetitions.
+
+Measurements cover direct construction, 20 key-lookup/points-sort/stint traversals,
+complete borrowed-view JSON serialization, and full materialization into owned
+SeasonStats rows. The candidate's extra conversion scope builds and retains both
+indexed stores simultaneously, including duplicate strings/stints. Input buffers
+remain excluded equally; allocator metadata and internal realloc copying are not
+observed. Requested allocation bytes and timings are not RSS or browser memory.
+
+The borrowed view preserves field access without a per-query full-row clone, but
+cannot supply existing public &SeasonStats references. Both benchmark arms use this
+view seam; results do not establish the cost versus current PlayerView consumers.
+Production source/export/revision parity, real rich reports, actual engine queries,
+WASM and browser effects, migration/API design, and physical Android remain gates.
+No speed or memory-improvement threshold is imposed by the report checker.
