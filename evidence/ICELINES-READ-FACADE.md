@@ -37,3 +37,7 @@ catalog/query checks, then address identity/contract-aware executor, repository
 roster/fetched-report eviction, native/WASM export/revision and browser resource
 acceptance. EXP-004..007 remain private prototype observations. This PR alone claims
 no memory or latency saving. PR #110 (stint capacity) remains a separate change.
+
+Update 2026-10-18: PR #111 now has 29 successful checks and one skipped deployment
+check at the same fdd9f9b9 head. It remains open. Hosted consumer CI is green;
+merge and deployment are separate actions.

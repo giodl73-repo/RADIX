@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-008",
+  "title": "Actual IceLines catalog over mutable sparse ownership",
+  "status": "implemented",
+  "scope": "Native actual core read/sort/filter semantic parity; no full executor or engine adoption",
+  "baseline": "Inline SeasonStats evaluated by actual PR111 core catalog",
+  "candidate": "Existing mutable sparse RowRef implementing actual SeasonStatsRead without formula copies",
+  "parity": [
+    "Every optional catalog f64 bit pattern through generic and dynamic borrowed reads",
+    "Complete full-key stable sort orders and eight actual boolean filters",
+    "Typed row and JSON parity with owner/slot/index validation after cached report churn and base-package eviction"
+  ],
+  "metrics": [
+    "Semantic checkpoint row, catalog-cell, filter-cell and sorted-catalog counts",
+    "Normalized checkpoint digests and exact source/manifest/lock/input provenance; no memory or timing benchmark"
+  ],
+  "artifacts": [
+    "experiments/EXP-008-core-catalog.md",
+    "adapters/icelines-read/README.md",
+    "adapters/icelines-read/Cargo.toml",
+    "adapters/icelines/src/sparse_core_read.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-12.md"
+  ],
+  "owner_role": ".roles/stakeholders/consumer.md"
+}

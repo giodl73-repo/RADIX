@@ -661,7 +661,9 @@ fn validate_report(report: &Value) -> Result<(), String> {
 
 fn main() {
     let args: Vec<_> = env::args().skip(1).collect();
-    let result = if args.len() == 3 && args[0] == "build-consumer" {
+    let result = if let Some(result) = sparse::core_read_command(&args) {
+        result
+    } else if args.len() == 3 && args[0] == "build-consumer" {
         consumer::build(Path::new(&args[1]), Path::new(&args[2]))
     } else if args.len() == 3 && args[0] == "compare-engines" {
         (|| {

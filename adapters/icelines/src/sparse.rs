@@ -8,6 +8,22 @@ mod bridge;
 #[path = "sparse_lifecycle.rs"]
 mod lifecycle;
 
+#[cfg(miser_core_read)]
+#[path = "sparse_core_read.rs"]
+mod core_read;
+
+pub(super) fn core_read_command(args: &[String]) -> Option<Result<(), String>> {
+    #[cfg(miser_core_read)]
+    {
+        Some(core_read::run(args))
+    }
+    #[cfg(not(miser_core_read))]
+    {
+        let _ = args;
+        None
+    }
+}
+
 pub(super) fn run_bridge(args: &[String]) -> Result<(), String> {
     bridge::run(args)
 }
