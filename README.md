@@ -69,3 +69,5 @@ First real-data candidate: [EXP-003 stint-vector results](evidence/EXP-003.md) m
 Actual integration: [native/WASM/browser results](evidence/EXP-003-INTEGRATION.md) and [consumer PR #110](https://github.com/giodl73-repo/ICELINES/pull/110). The private-byte browser criterion remains unmet.
 
 Typed sparse rows: [EXP-004 native prototype](evidence/EXP-004.md) measures real-base savings, dense regression and conversion costs; consumer adoption remains pending.
+
+Borrowed access: [EXP-005](evidence/EXP-005.md) measures lazy query scratch, direct-reference overhead and partial actual cached reports; [API migration design](docs/research/2026-10-17-borrowed-storage-seam.md) keeps adoption gates explicit.

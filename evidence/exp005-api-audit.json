@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "source_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "scope": "selected concrete borrowed API/type references, lexical source survey; not exhaustive consumer migration analysis",
+  "files": [
+    {
+      "path": "icelines-core/src/stats_repository.rs",
+      "git_blob": "c41f2f1926207033b414bd2722b6f869b0f8a19b",
+      "selected_type_reference_lines": [
+        1,
+        216,
+        224,
+        228,
+        271,
+        272,
+        295,
+        302,
+        317,
+        325,
+        370,
+        412,
+        519,
+        644,
+        670,
+        675,
+        681,
+        945,
+        1800,
+        2134,
+        2596
+      ]
+    },
+    {
+      "path": "icelines-core/src/stats_catalog.rs",
+      "git_blob": "05a02a21a1310df5cce3ffbbaaed627542de1359",
+      "selected_type_reference_lines": [
+        29,
+        1382,
+        1668,
+        1716,
+        1750,
+        2198,
+        2226,
+        2256,
+        3355,
+        3446,
+        3501,
+        3530,
+        3592,
+        3709,
+        3714,
+        3733,
+        3738,
+        3771,
+        3776,
+        3802,
+        3822,
+        3863,
+        3868,
+        3913
+      ]
+    },
+    {
+      "path": "icelines-query/src/executor.rs",
+      "git_blob": "d7d4727158dc9dbfda2577932a1273044030f57c",
+      "selected_type_reference_lines": [
+        3,
+        14,
+        43,
+        71,
+        174,
+        372,
+        413,
+        441,
+        610
+      ]
+    },
+    {
+      "path": "icelines-query/src/lib.rs",
+      "git_blob": "a9aa4ae83a3780c5f4d00c640469eaab660e848e",
+      "selected_type_reference_lines": [
+        36,
+        73,
+        326
+      ]
+    }
+  ]
+}

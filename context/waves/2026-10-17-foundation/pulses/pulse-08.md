@@ -17,3 +17,5 @@ query scratch, but separate native allocation from RSS/WASM/browser. Validate fu
 row/keyed/JSON parity and complete query projections before timing. Preserve all
 samples and regressions. Production PlayerView migration remains a design gate;
 no public API or consumer storage changes in this pulse.
+
+Measured: evidence/EXP-005.md. Native lazy handle 16 bytes versus eager 112 and direct 8. Query scratch 205,584 versus eager 1,439,088 and direct 102,792 bytes. Cached-report private sparse store retained bytes fall 62.38%. Timings noisy; no speed conclusion. MISER-010 remains in progress for lifecycle and real consumer/native/WASM gates.

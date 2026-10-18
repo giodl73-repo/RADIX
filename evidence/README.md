@@ -55,3 +55,7 @@ RSS, allocator metadata, or serialization saving has been established. Complete
 measurement boundaries and attestation limits are in [MEASUREMENT](../docs/MEASUREMENT.md).
 
 EXP-004: [native typed sparse row stores](EXP-004.md), [raw repeated samples](exp004-sparse-windows-001.json), [custody](exp004-custody.json), and [six-role review](../signals/roles/check/icelines-sparse-rows-roles-check-2026-10-17.md). Real-base benefit, dense memory regression and rich-query timing tradeoff are retained; adoption stays open.
+
+EXP-005: [lazy borrowed access and actual cached reports](EXP-005.md), [raw samples](exp005-access-windows-001.json), [source audit](exp005-api-audit.json), and [custody](exp005-custody.json).
+
+EXP-005 [six-role review](../signals/roles/check/icelines-lazy-access-roles-check-2026-10-17.md) scopes approval to native lab evidence and preserves lifecycle/API gates.

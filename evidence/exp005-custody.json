@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-005",
+  "recorded_at_utc": "2026-10-18T03:20:10.490604+00:00",
+  "measurement_revision": "c8018140f2caa331901f0c74ff6986a3955d3d13",
+  "measurement_dirty": false,
+  "binary_sha256": "3ec41eac590ce309c7f7260f65a52fe02fdc859bab918c18bd96148e254935b8",
+  "command": "target/icelines-probe/release/miser-icelines.exe access CORPUS REALTIME_FILE TOI_FILE 5 target/exp005-access-windows-001.json",
+  "input_reports": [
+    {
+      "kind": "realtime",
+      "bytes": 99672,
+      "rows": 940,
+      "distinct_ids": 917,
+      "sha256": "048d8b6c9c7e30f01f0e1f137210c49321b78c27789f705656a884396dc12b65",
+      "context": "20252026 regular from cache path, no row seasonId"
+    },
+    {
+      "kind": "timeonice",
+      "bytes": 613463,
+      "rows": 940,
+      "distinct_ids": 902,
+      "sha256": "117487479617cd07c8c3f0bbfa5ec4af3d1be6c85861abf79f9626cd13e5c689",
+      "context": "all 940 row seasonId values checked as 20252026"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "adapters/icelines/src/sparse_access.rs",
+      "bytes": 27233,
+      "sha256": "be51e35e28c1ce58537650a901882f851539be17ace06ed0d50b567473d1f5c0"
+    },
+    {
+      "path": "adapters/icelines/src/sparse.rs",
+      "bytes": 29247,
+      "sha256": "828d200e2a5a1052c68e2f99a8c0abe0a233535249c616b20d66b3db356dfe1b"
+    },
+    {
+      "path": "adapters/icelines/src/main.rs",
+      "bytes": 34296,
+      "sha256": "67190044d4d9f752ca3145ad64286287c183032cf0fcb340ba8986350daa57cb"
+    },
+    {
+      "path": "adapters/icelines/Cargo.lock",
+      "bytes": 25452,
+      "sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace"
+    },
+    {
+      "path": "evidence/exp005-access-windows-001.json",
+      "bytes": 45260,
+      "sha256": "6235cb94c84e209236683e1e9589c4bcde6669ccc05d9967cb692046a13b3317"
+    },
+    {
+      "path": "evidence/exp005-api-audit.json",
+      "bytes": 1771,
+      "sha256": "6555404794f7c0fe14c9b3b64b4587a9de5a8c43483556196611a139e7102b7e"
+    },
+    {
+      "path": "evidence/exp005-smoke-coverage-mismatch.log",
+      "bytes": 60,
+      "sha256": "bdc07a008026007f1597eb17960105d381a76ec4559d2ede5b5f58b293a9fe87"
+    }
+  ],
+  "note": "Unchanged raw reports; cache inputs and executable are not redistributed. Source hashes identify local bytes; commit is authoritative. Smoke rejection predates the corrected measured code."
+}
