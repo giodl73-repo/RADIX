@@ -1,6 +1,7 @@
 //! Pinned native consumer adapter. No consumer source is modified.
 #[path = "../../../src/allocator.rs"]
 mod allocator;
+mod stints;
 
 use icelines_core::{
     identity::{PlayerBio, PlayerId, PlayerIdentity},
@@ -108,6 +109,13 @@ fn local_file(root: &Path, url: &str) -> Result<std::path::PathBuf, String> {
 /// Same public normalization calls and duplicate policy as pinned load_bytes.
 /// This is a decomposition adapter, not a replacement implementation.
 fn normalize(package: &SeasonPackage) -> Result<StatsRepository, String> {
+    normalize_with_capacity(package, false)
+}
+
+fn normalize_with_capacity(
+    package: &SeasonPackage,
+    tighten: bool,
+) -> Result<StatsRepository, String> {
     let stats: HashMap<_, _> = package.stats.iter().map(|s| (s.player_id, s)).collect();
     let mut repository = StatsRepository::with_lru_cap(8);
     let mut seen = HashSet::new();
@@ -128,7 +136,7 @@ fn normalize(package: &SeasonPackage) -> Result<StatsRepository, String> {
             .upsert_identity(build_identity(id, bio))
             .map_err(|e| e.to_string())?;
         repository
-            .upsert_stats(
+            .upsert_stats(finalized(
                 build_skater_stats(
                     id,
                     Season(package.season),
@@ -141,7 +149,8 @@ fn normalize(package: &SeasonPackage) -> Result<StatsRepository, String> {
                     None,
                 )
                 .map_err(|e| e.to_string())?,
-            )
+                tighten,
+            ))
             .map_err(|e| e.to_string())?;
     }
     for goalie in &package.goalies {
@@ -152,13 +161,21 @@ fn normalize(package: &SeasonPackage) -> Result<StatsRepository, String> {
                 .map_err(|e| e.to_string())?;
         }
         repository
-            .upsert_stats(
+            .upsert_stats(finalized(
                 build_goalie_season_stats(id, Season(package.season), package.season_type, goalie)
                     .map_err(|e| e.to_string())?,
-            )
+                tighten,
+            ))
             .map_err(|e| e.to_string())?;
     }
     Ok(repository)
+}
+
+fn finalized(mut stats: SeasonStats, tighten: bool) -> SeasonStats {
+    if tighten {
+        stats.team_stints.shrink_to_fit();
+    }
+    stats
 }
 
 fn layouts() -> Vec<Value> {
@@ -621,7 +638,12 @@ fn validate_report(report: &Value) -> Result<(), String> {
 
 fn main() {
     let args: Vec<_> = env::args().skip(1).collect();
-    let result = if args.len() == 2 && args[0] == "validate" {
+    let result = if args
+        .first()
+        .is_some_and(|s| s == "stints" || s == "__stints" || s == "validate-stints")
+    {
+        stints::run(&args)
+    } else if args.len() == 2 && args[0] == "validate" {
         fs::read(&args[1]).map_err(|e|e.to_string()).and_then(|bytes|serde_json::from_slice(&bytes).map_err(|e|e.to_string()))
             .and_then(|report|validate_report(&report)).map(|()|println!("Inventory structure and cross-field bounds valid; source measurements are not attested."))
     } else if args.len() == 3 && args[0] == "sources" {

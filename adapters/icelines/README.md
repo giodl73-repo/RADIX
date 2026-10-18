@@ -76,3 +76,38 @@ cargo test --manifest-path adapters/icelines/Cargo.toml --locked --target-dir ta
 Native end-to-end loading of richer reports, private map-capacity accounting,
 consumer migration parity, and WASM/browser measurements are separate gates.
 
+## EXP-003 stint capacity comparison
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe stints C:/path/to/catalog-directory 5 target/stints-001.json
+target/icelines-probe/release/miser-icelines.exe validate-stints target/stints-001.json
+```
+
+Before timing, construct both variants from original source and compare every
+SeasonStats field plus sorted, complete identity/stats JSON for all 75 packages.
+The only candidate change is `team_stints.shrink_to_fit()` on each finalized row,
+before repository insertion. No cloned baseline is used for measurement.
+
+Each AB/BA round launches a fresh process per variant. Source packages are parsed
+and hashed outside all allocation/timing scopes. One scope constructs the first
+eight repositories; another sweeps all 75 while retaining eight and staging a
+ninth before eviction. This is a normalized-repository window harness, not the
+actual BrowserEngine or its source export/revision/refresh implementation. It
+preserves the same repository APIs, data and lookup/index behavior for both arms.
+The source package owners remain outside both measured scopes equally.
+
+Construction records requested allocations and peaks. A separate scope measures
+20 sorted row/stint traversals with borrowed rows; another serializes complete
+normalized identities/stats, including output buffers. The query checksum and
+normalized serialization hash must match across variants and repetitions.
+Normalized serialization is not interchange package export. Snapshot sorting and
+temporary pointer vectors are included in serialization measurements.
+
+First-eight measurement precedes the sweep in each child; any shared initialization
+inside a scope is included. Realloc counts are included as successful allocation
+calls; allocator-internal copying/metadata remains invisible. There is no migration
+of a previously loaded baseline into a candidate: each variant constructs directly.
+No savings or timing threshold is enforced; a regression remains valid evidence.
+Native rich reports, WASM allocator/linear memory, real engine end-to-end loading,
+and browser acceptance remain adoption gates.
+
