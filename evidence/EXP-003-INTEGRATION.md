@@ -112,3 +112,5 @@ tests, including generated-manifest and malformed-fingerprint rejection checks.
 The consumer and lab role reviews approve this scoped optimization with external
 acceptance conditions. CI/account billing, physical Android and the overall 250 MiB
 criterion are still open. MISER-004 stays in progress through adoption/release gates.
+
+CI distinction: [publication snapshot](exp003-ci-publication-snapshot.json) records public IceLines checks running with successful checks already present. Private MISER CI run 39090468391 was rejected before steps for billing. These are separate outcomes; public CI is not claimed complete.
