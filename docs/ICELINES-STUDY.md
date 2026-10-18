@@ -1,6 +1,10 @@
 # MISER-EXP-002: IceLines whole-crate space inventory
 
-Status: planned. No consumer savings claimed and no consumer source changed by MISER.
+Status: baseline inventory measured for the pinned 75-package base-data corpus.
+All-nine-crate source ownership is mapped. Full rich-native/TUI/web/WASM runtime
+coverage remains pending; no consumer savings claimed and no consumer source changed.
+
+See [results](../evidence/EXP-002.md) and [next storage designs](research/2026-10-17-optimized-storage-design.md).
 Initial source inspection: ICELINES master 663c4f29 and isolated implementation f84a4a33.
 Pin a full source revision and data corpus hashes when executing this study.
 

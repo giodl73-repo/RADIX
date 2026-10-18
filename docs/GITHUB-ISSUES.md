@@ -11,3 +11,7 @@ Acceptance and canonical task status remain in tracker.json. These issues provid
 Portfolio registration follow-up: [TRACKER #197](https://github.com/giodl73-repo/TRACKER/issues/197).
 
 - [MISER-008: Hosted CI billing blocker](https://github.com/giodl73-repo/MISER/issues/6)
+
+- [MISER-009: Measure right-sized finalized stint vectors](https://github.com/giodl73-repo/MISER/issues/7)
+
+- [MISER-010: Prototype typed hot rows and sparse report stores](https://github.com/giodl73-repo/MISER/issues/8)

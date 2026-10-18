@@ -22,7 +22,7 @@
       "title": "IceLines full-crate inventory and corpus adapter",
       "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
-      "artifact": "docs/ICELINES-STUDY.md",
+      "artifact": "evidence/EXP-002.md",
       "acceptance": "Pinned sources/corpus; layout, ownership, capacity, cardinality and native allocation baseline across the crate."
     },
     {
@@ -64,6 +64,22 @@
       "owner_role": ".roles/stakeholders/keeper.md",
       "artifact": "evidence/PUBLICATION.md",
       "acceptance": "Account permits GitHub Actions jobs; run current-main CI and retain actual Linux test, parity, checker, and release-smoke results."
+    },
+    {
+      "id": "MISER-009",
+      "title": "Measure right-sized finalized stint vectors",
+      "status": "planned",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "experiments/MISER-EXP-003.json",
+      "acceptance": "Direct baseline/candidate construction on pinned real corpus; full row/serialization parity; allocation, load/query and conversion-peak tradeoffs; no cloned-baseline capacity loss."
+    },
+    {
+      "id": "MISER-010",
+      "title": "Prototype typed hot rows and sparse report stores",
+      "status": "planned",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "experiments/MISER-EXP-004.json",
+      "acceptance": "Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption."
     }
   ]
 }

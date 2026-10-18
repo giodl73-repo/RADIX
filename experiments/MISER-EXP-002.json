@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-002",
   "title": "IceLines ownership and representation inventory",
-  "status": "implemented",
+  "status": "measured",
   "scope": "all-nine-crate source ownership and native real 75-package base-data inventory; rich native reports and WASM allocation baselines remain unmeasured",
   "baseline": "IceLines 663c4f2909905c9e1d3258e26478d36355d30f4a; catalog sha256 8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
   "candidate": "Select after full ownership/type-size inventory",
@@ -11,17 +11,23 @@
     "Native/WASM serialization and borrowed view parity required for consumer adoption"
   ],
   "metrics": [
-    "retained requested bytes",
-    "peak requested bytes during declared interval",
-    "allocation calls",
-    "construction and representative query time"
+    "native type size/alignment and field offsets",
+    "source/stint vector capacities and string cardinality",
+    "optional report occupancy and identity version counts",
+    "native retained/peak/cumulative requested allocation bytes and calls",
+    "instrumented parsing/normalization/engine loading time; full query timing deferred"
   ],
   "artifacts": [
     "docs/ICELINES-STUDY.md",
     "adapters/icelines/README.md",
     "adapters/icelines/src/main.rs",
     "adapters/icelines/Cargo.lock",
-    "docs/research/2026-10-17-icelines-ownership.md"
+    "docs/research/2026-10-17-icelines-ownership.md",
+    "evidence/EXP-002.md",
+    "evidence/exp002-source-inventory.json",
+    "evidence/exp002-native-windows-001.json",
+    "evidence/exp002-native-windows-002.json",
+    "evidence/exp002-native-windows-003.json"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

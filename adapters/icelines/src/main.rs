@@ -503,9 +503,43 @@ fn validate_report(report: &Value) -> Result<(), String> {
         || !hex(&report["adapter_lock_sha256"], 64)
         || !report["miser_dirty"].is_boolean()
         || report["package_count"] != 75
+        || report["allocator"] != "std::alloc::System with requested-byte counters"
+        || !report["rustc"]
+            .as_str()
+            .is_some_and(|s| s.starts_with("rustc "))
+        || report["platform"].as_str().is_none_or(|s| s.is_empty())
+        || !["debug", "release"].contains(&report["profile"].as_str().unwrap_or(""))
         || ![32, 64].contains(&report["pointer_bits"].as_u64().unwrap_or(0))
     {
         return Err("invalid inventory report identity/provenance".into());
+    }
+    let layouts = report["layouts"].as_array().ok_or("missing layouts")?;
+    let row_size = layouts
+        .iter()
+        .find(|v| v["type"] == "SeasonStats")
+        .and_then(|v| v["inline_bytes"].as_u64())
+        .ok_or("missing SeasonStats layout")?;
+    for layout in layouts {
+        let size = layout["inline_bytes"]
+            .as_u64()
+            .ok_or("invalid inline size")?;
+        let alignment = layout["alignment"].as_u64().ok_or("invalid alignment")?;
+        if !alignment.is_power_of_two() || !size.is_multiple_of(alignment) {
+            return Err("invalid type layout".into());
+        }
+    }
+    let fields = report["season_stats_fields"]
+        .as_array()
+        .ok_or("missing SeasonStats fields")?;
+    if fields.len() != 15 {
+        return Err("incomplete SeasonStats field inventory".into());
+    }
+    for field in fields {
+        let size = field["inline_bytes"].as_u64().ok_or("invalid field size")?;
+        let offset = field["offset"].as_u64().ok_or("invalid field offset")?;
+        if offset.checked_add(size).is_none_or(|end| end > row_size) {
+            return Err("field outside SeasonStats layout".into());
+        }
     }
     let allocation = |value: &Value| -> Result<(), String> {
         let a: Allocation = serde_json::from_value(value.clone()).map_err(|e| e.to_string())?;
@@ -669,6 +703,8 @@ mod tests {
         json!({"schema_version":1,"experiment":"MISER-EXP-002","scope":"native-real-corpus-inventory",
             "icelines_revision":SOURCE,"miser_revision":"b".repeat(40),"catalog_sha256":CATALOG_SHA256,
             "adapter_lock_sha256":"d".repeat(64),"miser_dirty":false,"pointer_bits":64,"package_count":75,
+            "allocator":"std::alloc::System with requested-byte counters","rustc":"rustc fixture","platform":"fixture","profile":"release",
+            "layouts":layouts(),"season_stats_fields":season_fields(),
             "input_buffers_bytes_excluded":75,"cross_package_identities":{"observations":75},"packages":packages,
             "engine_first_eight":{"packages_loaded":8,"allocation":allocation,"resident":["a".repeat(64)]},
             "engine_all_75":{"packages_loaded":75,"allocation":allocation,"resident":["b".repeat(64)]}})
@@ -685,6 +721,8 @@ mod tests {
             ("/packages/0/normalization/peak_requested_bytes", json!(9)),
             ("/engine_all_75/resident", json!(vec!["a".repeat(64); 9])),
             ("/packages/1/manifest/id", json!("fixture-0")),
+            ("/season_stats_fields/0/offset", json!(u64::MAX)),
+            ("/profile", json!("browser")),
         ] {
             let mut report = validator_fixture();
             *report.pointer_mut(path).unwrap() = value;

@@ -15,3 +15,7 @@
   digest is a reproducibility aid, not cryptographic attestation.
 - **F08 A median can hide noise and regressions.** Countermeasure: commit raw runs, alternate
   variants, and inspect query cost as well as retained and peak bytes.
+
+- **F09 Cloning a baseline can erase its spare capacity.** Vec::clone may construct
+  a tightly sized buffer. Countermeasure: measure original direct construction;
+  do not optimize the baseline accidentally while preparing the comparison.

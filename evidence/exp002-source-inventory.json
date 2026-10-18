@@ -1,0 +1,2907 @@
+{
+  "crates": [
+    {
+      "crate": "icelines-core",
+      "direct_icelines_dependencies": [],
+      "files": [
+        {
+          "git_blob": "2fb15739e53c01d6ecb80e7685d56972762499be",
+          "path": "icelines-core/examples/fantasy_draft_card_fixture.rs",
+          "source_bytes": 6150
+        },
+        {
+          "git_blob": "476e9ee1db8874091e779ce7ecb577039b6e767e",
+          "path": "icelines-core/examples/fantasy_morning_card_fixture.rs",
+          "source_bytes": 10963
+        },
+        {
+          "git_blob": "42bebcf7c4cd0db19daa65775abf1186099f9b7a",
+          "path": "icelines-core/examples/fantasy_roster_card_fixture.rs",
+          "source_bytes": 9982
+        },
+        {
+          "git_blob": "24db37c7afa66582790f592e3b77bc2a601d9f86",
+          "path": "icelines-core/examples/fantasy_trade_card_fixture.rs",
+          "source_bytes": 4069
+        },
+        {
+          "git_blob": "f37dd263b84f362011f834298483aaa1a72fd21f",
+          "path": "icelines-core/examples/reseal_card_document.rs",
+          "source_bytes": 1964
+        },
+        {
+          "git_blob": "b74d9114f400ddd75a5e3b1cc7eda355bf0183f7",
+          "path": "icelines-core/examples/season_simulation_card_fixture.rs",
+          "source_bytes": 2069
+        },
+        {
+          "git_blob": "78870c685fd2cdaccbd591b4c397b57dbd6cb9b1",
+          "path": "icelines-core/src/analytics_cache.rs",
+          "source_bytes": 23943
+        },
+        {
+          "git_blob": "b04d63e44a2a40ecc09c70486e8b762c396620e9",
+          "path": "icelines-core/src/career_history.rs",
+          "source_bytes": 14260
+        },
+        {
+          "git_blob": "4b788b1d387ca2dd29232ecec2676c3b6ad0ecaf",
+          "path": "icelines-core/src/contract.rs",
+          "source_bytes": 2806
+        },
+        {
+          "git_blob": "6267c52b195d08ff13bf0c8a66aa7747b471c1f8",
+          "path": "icelines-core/src/cross_team.rs",
+          "source_bytes": 23043
+        },
+        {
+          "git_blob": "3368e135e203c058f97e0c9836c1a45815f4cb7e",
+          "path": "icelines-core/src/depth_chart.rs",
+          "source_bytes": 13037
+        },
+        {
+          "git_blob": "5ce5c4a624eebb1be5357e3735751ea0cd17d069",
+          "path": "icelines-core/src/entity.rs",
+          "source_bytes": 8791
+        },
+        {
+          "git_blob": "6a01229ac68c183df5e0f9009cd86cf53dfdc881",
+          "path": "icelines-core/src/error.rs",
+          "source_bytes": 392
+        },
+        {
+          "git_blob": "7180b85efce3dc7ca6bd6dd41f5c25a98ce58ee5",
+          "path": "icelines-core/src/event_stream.rs",
+          "source_bytes": 13561
+        },
+        {
+          "git_blob": "044a0fe548b0745143a5c529b50c2b0d1f136f3b",
+          "path": "icelines-core/src/favorites.rs",
+          "source_bytes": 18420
+        },
+        {
+          "git_blob": "14e92e17e230b0844754d2dd2e84756d33c220fb",
+          "path": "icelines-core/src/filter.rs",
+          "source_bytes": 24919
+        },
+        {
+          "git_blob": "b2745b482c84df651ebf4b1da03926ee33362f06",
+          "path": "icelines-core/src/fixtures.rs",
+          "source_bytes": 42422
+        },
+        {
+          "git_blob": "b1effe3dbd2e504ba23a1b547341529e4249a853",
+          "path": "icelines-core/src/freshness.rs",
+          "source_bytes": 8372
+        },
+        {
+          "git_blob": "093598e5985d706d3bff52dd5d8243e56a51678b",
+          "path": "icelines-core/src/history.rs",
+          "source_bytes": 4583
+        },
+        {
+          "git_blob": "dc5043cef87e8451eab45ee2804067c094486105",
+          "path": "icelines-core/src/identity.rs",
+          "source_bytes": 22243
+        },
+        {
+          "git_blob": "3e95e3c1e9d6b73d8c5a5752e9b0ecf8901f590e",
+          "path": "icelines-core/src/lib.rs",
+          "source_bytes": 55077
+        },
+        {
+          "git_blob": "c21b6e4089a17c2cee84039f4c5a11abc0a5edf9",
+          "path": "icelines-core/src/live_game.rs",
+          "source_bytes": 5217
+        },
+        {
+          "git_blob": "bac638bdd3189a7270e1c2fa043c38d81a297873",
+          "path": "icelines-core/src/model.rs",
+          "source_bytes": 19041
+        },
+        {
+          "git_blob": "27cc287201586e8bd46e129f242f4e17dcea5a6a",
+          "path": "icelines-core/src/name/aliases.rs",
+          "source_bytes": 5672
+        },
+        {
+          "git_blob": "7636f7edaf92f1b32f97ccc0f14454fe24b67a99",
+          "path": "icelines-core/src/name/mod.rs",
+          "source_bytes": 3969
+        },
+        {
+          "git_blob": "4db41338fa49025a530a944e2fb1647678351bc9",
+          "path": "icelines-core/src/playoff_run.rs",
+          "source_bytes": 8262
+        },
+        {
+          "git_blob": "2fa48aa90aca5e4edbaa886b8c9fb7cba50753d2",
+          "path": "icelines-core/src/position.rs",
+          "source_bytes": 3054
+        },
+        {
+          "git_blob": "630ffd950b49f86b68b240a4b9edcfe43788be2b",
+          "path": "icelines-core/src/position_profile.rs",
+          "source_bytes": 5305
+        },
+        {
+          "git_blob": "fc7d7f2a76e118a5c37275cadcdcf9ad842df108",
+          "path": "icelines-core/src/projection.rs",
+          "source_bytes": 12585
+        },
+        {
+          "git_blob": "502583ba99933899dcf7ff60bc87976fa40c691c",
+          "path": "icelines-core/src/roster_shape.rs",
+          "source_bytes": 17935
+        },
+        {
+          "git_blob": "9ed06c84035e038ce28ede325e7c2302fe655115",
+          "path": "icelines-core/src/scheme.rs",
+          "source_bytes": 19266
+        },
+        {
+          "git_blob": "39cfaabb2fe8947eaee71f04dcc6841004513bc2",
+          "path": "icelines-core/src/scoring.rs",
+          "source_bytes": 7768
+        },
+        {
+          "git_blob": "bf789a086679d4444ff091d77318d9d2c5cea984",
+          "path": "icelines-core/src/season_stats.rs",
+          "source_bytes": 48098
+        },
+        {
+          "git_blob": "0d752bf35161f7fe49316eeed63589c40bcf1365",
+          "path": "icelines-core/src/series_momentum.rs",
+          "source_bytes": 10311
+        },
+        {
+          "git_blob": "0f69ef058c254e03f1ee8c006b4238f9cf586c15",
+          "path": "icelines-core/src/signal_metrics.rs",
+          "source_bytes": 12083
+        },
+        {
+          "git_blob": "3c8714cbdd0baddbc5d35a78f5efad2f2810db31",
+          "path": "icelines-core/src/source_facts.rs",
+          "source_bytes": 58008
+        },
+        {
+          "git_blob": "05a02a21a1310df5cce3ffbbaaed627542de1359",
+          "path": "icelines-core/src/stats_catalog.rs",
+          "source_bytes": 172766
+        },
+        {
+          "git_blob": "c41f2f1926207033b414bd2722b6f869b0f8a19b",
+          "path": "icelines-core/src/stats_repository.rs",
+          "source_bytes": 100707
+        },
+        {
+          "git_blob": "6c56095f50d2da8acb18428e8ff402440adc090a",
+          "path": "icelines-core/src/teams.rs",
+          "source_bytes": 4015
+        },
+        {
+          "git_blob": "38969517249afaaa481d5f37d26a2b2600b211c3",
+          "path": "icelines-core/src/timeframe.rs",
+          "source_bytes": 4900
+        },
+        {
+          "git_blob": "5ae9001f9101d6f11328b69603a9eb09235cd732",
+          "path": "icelines-core/src/transactions/classifier.rs",
+          "source_bytes": 17779
+        },
+        {
+          "git_blob": "b7fcd934cae302dd3fad1eb1db3e91dfb5286a85",
+          "path": "icelines-core/src/transactions/grouping.rs",
+          "source_bytes": 4504
+        },
+        {
+          "git_blob": "d7c4863a627a2f1a327989094eaeeaff19d5884b",
+          "path": "icelines-core/src/transactions/mod.rs",
+          "source_bytes": 8932
+        },
+        {
+          "git_blob": "576c116dd223a7f557cea7deac5bd65a2955460c",
+          "path": "icelines-core/src/transactions/sanitize.rs",
+          "source_bytes": 4013
+        },
+        {
+          "git_blob": "bdf145da11ec699363f1b53defe473c4d19df6f8",
+          "path": "icelines-core/src/transactions/search.rs",
+          "source_bytes": 8299
+        },
+        {
+          "git_blob": "ce6215e351267809c7b21df3c3adc96e022507c3",
+          "path": "icelines-core/src/view_model/ahl_affiliate.rs",
+          "source_bytes": 40034
+        },
+        {
+          "git_blob": "c8ec1039f81192cad4f065476ed15636babfc3ab",
+          "path": "icelines-core/src/view_model/ahl_cross_league_value.rs",
+          "source_bytes": 17492
+        },
+        {
+          "git_blob": "6947f8f0541728a33cb55118b9919c29e321119d",
+          "path": "icelines-core/src/view_model/ahl_player_value.rs",
+          "source_bytes": 6474
+        },
+        {
+          "git_blob": "c619e58bb0963cb88a4608ce986b960de0ff0b58",
+          "path": "icelines-core/src/view_model/ahl_recall_readiness.rs",
+          "source_bytes": 10000
+        },
+        {
+          "git_blob": "b9cdb9215f49d42c147b17d281122248f9a0736e",
+          "path": "icelines-core/src/view_model/analytics_cache_consumer.rs",
+          "source_bytes": 7949
+        },
+        {
+          "git_blob": "f4a6e79ad522fa63d3d4f214086e3b2fc7eb77d0",
+          "path": "icelines-core/src/view_model/awards.rs",
+          "source_bytes": 4841
+        },
+        {
+          "git_blob": "546b0e8b529ff5a6ef98718514aaa52347b25340",
+          "path": "icelines-core/src/view_model/cap_projection.rs",
+          "source_bytes": 25960
+        },
+        {
+          "git_blob": "ae36ac9ab0254156043927181eda78c4ec165da3",
+          "path": "icelines-core/src/view_model/card/fantasy_draft.rs",
+          "source_bytes": 25490
+        },
+        {
+          "git_blob": "351403579ad2a111d2db25379995957929cf6287",
+          "path": "icelines-core/src/view_model/card/fantasy_morning.rs",
+          "source_bytes": 29175
+        },
+        {
+          "git_blob": "703a0a9616d9f392bc038f2eaa2360c223009a73",
+          "path": "icelines-core/src/view_model/card/fantasy_roster.rs",
+          "source_bytes": 32994
+        },
+        {
+          "git_blob": "338adc73a4bbe88fa1e01681c4ff482a368777d1",
+          "path": "icelines-core/src/view_model/card/fantasy_trade.rs",
+          "source_bytes": 22086
+        },
+        {
+          "git_blob": "ce10932fa4929b80141d39826aa3ca1ddbddd868",
+          "path": "icelines-core/src/view_model/card/forecast_history.rs",
+          "source_bytes": 40265
+        },
+        {
+          "git_blob": "fc61cc74588411c3dadd314b1540f7362e366fb9",
+          "path": "icelines-core/src/view_model/card/forecast_movement.rs",
+          "source_bytes": 17561
+        },
+        {
+          "git_blob": "bd149bd0d0f9e6040b48d880babe32f2b378e763",
+          "path": "icelines-core/src/view_model/card/mod.rs",
+          "source_bytes": 70135
+        },
+        {
+          "git_blob": "a1eb640f10f5e15c9346072ea13848d05251eb4d",
+          "path": "icelines-core/src/view_model/card/organization_profile_history.rs",
+          "source_bytes": 17152
+        },
+        {
+          "git_blob": "d4824283f8da26e91a86dc849f7b4378f22a126c",
+          "path": "icelines-core/src/view_model/card/organization_window.rs",
+          "source_bytes": 24202
+        },
+        {
+          "git_blob": "d19b7d7a38b1e4fd5cbdf63d6937d78d0a294172",
+          "path": "icelines-core/src/view_model/card/player_line_matchup.rs",
+          "source_bytes": 51736
+        },
+        {
+          "git_blob": "64524edabd30312ec6bc858d78afd85f5510e3bc",
+          "path": "icelines-core/src/view_model/card/prospect_arrival.rs",
+          "source_bytes": 21904
+        },
+        {
+          "git_blob": "404be21b2c21f991fc83fd02ac851a5de57575e0",
+          "path": "icelines-core/src/view_model/card/season_simulation.rs",
+          "source_bytes": 34341
+        },
+        {
+          "git_blob": "4388345e966d72546ca860007ad0a8287669d52a",
+          "path": "icelines-core/src/view_model/card/team_game_prediction_edge.rs",
+          "source_bytes": 32122
+        },
+        {
+          "git_blob": "eb91a8520463563d26928e269827a5e8622eb0fc",
+          "path": "icelines-core/src/view_model/card/team_prognosis.rs",
+          "source_bytes": 46652
+        },
+        {
+          "git_blob": "89458cfd44c95d6e477557fb6151282f14e84ad2",
+          "path": "icelines-core/src/view_model/career.rs",
+          "source_bytes": 6114
+        },
+        {
+          "git_blob": "96d406097d9c35da70691af39e15930c6bbe3f58",
+          "path": "icelines-core/src/view_model/compare.rs",
+          "source_bytes": 12302
+        },
+        {
+          "git_blob": "c33de8df49a2535bf4a0d3a7e4b855042195b01a",
+          "path": "icelines-core/src/view_model/config.rs",
+          "source_bytes": 7085
+        },
+        {
+          "git_blob": "437ab880960b5559b05a59f63cf84b09613c2099",
+          "path": "icelines-core/src/view_model/context.rs",
+          "source_bytes": 6251
+        },
+        {
+          "git_blob": "64e1b3880e02a9b9e1c30d3b6482dfc303792554",
+          "path": "icelines-core/src/view_model/data_status.rs",
+          "source_bytes": 11267
+        },
+        {
+          "git_blob": "60b900a7d32f12187daf5e365b1c29ca6241821c",
+          "path": "icelines-core/src/view_model/development_calibration.rs",
+          "source_bytes": 15922
+        },
+        {
+          "git_blob": "a3cb03c4b558f75fa4f93e98a49d4c3b4e621ce8",
+          "path": "icelines-core/src/view_model/docs.rs",
+          "source_bytes": 1131
+        },
+        {
+          "git_blob": "c26e3ceccc4069746bcff2837fa5db9d45ac81ab",
+          "path": "icelines-core/src/view_model/fantasy_assistant.rs",
+          "source_bytes": 195371
+        },
+        {
+          "git_blob": "ef0349eadd90f966accf2e548f786c803614316e",
+          "path": "icelines-core/src/view_model/fantasy_bench_coverage.rs",
+          "source_bytes": 12243
+        },
+        {
+          "git_blob": "aeedf8d248ae4dd4166a79c58204c25662dff0c8",
+          "path": "icelines-core/src/view_model/fantasy_category_matchup.rs",
+          "source_bytes": 38451
+        },
+        {
+          "git_blob": "989563171e4d967210670f87ea10dde8b4580ab6",
+          "path": "icelines-core/src/view_model/fantasy_competition.rs",
+          "source_bytes": 5952
+        },
+        {
+          "git_blob": "c52d8b0133e1e0aa220e990512f1ae0067778454",
+          "path": "icelines-core/src/view_model/fantasy_daily.rs",
+          "source_bytes": 18317
+        },
+        {
+          "git_blob": "257b31449f7cedde3a46349128a98f2ae8620ebe",
+          "path": "icelines-core/src/view_model/fantasy_daily_decisions.rs",
+          "source_bytes": 8171
+        },
+        {
+          "git_blob": "91deb4c6d13aabf3c921d503ba8c45cd22620caa",
+          "path": "icelines-core/src/view_model/fantasy_decision_review.rs",
+          "source_bytes": 37821
+        },
+        {
+          "git_blob": "3a4752a6ad8617d048851eb065c458b1ab50f382",
+          "path": "icelines-core/src/view_model/fantasy_gap.rs",
+          "source_bytes": 21131
+        },
+        {
+          "git_blob": "c9cca01fc80e2513d1aeacfe6cb816343a8ffe78",
+          "path": "icelines-core/src/view_model/fantasy_goalie_plan.rs",
+          "source_bytes": 54472
+        },
+        {
+          "git_blob": "6ad0784239b110076ceabba8df5e7fd2390df063",
+          "path": "icelines-core/src/view_model/fantasy_import.rs",
+          "source_bytes": 17689
+        },
+        {
+          "git_blob": "f06900ae6a80a5593f43e8cb970030f326687cff",
+          "path": "icelines-core/src/view_model/fantasy_league.rs",
+          "source_bytes": 4572
+        },
+        {
+          "git_blob": "cd2d51c65cd73fef523f002ff54ab24eb207d1b3",
+          "path": "icelines-core/src/view_model/fantasy_matchup.rs",
+          "source_bytes": 17459
+        },
+        {
+          "git_blob": "855051d9b8718ea3f81ef156742f24f1d873e401",
+          "path": "icelines-core/src/view_model/fantasy_matchup_strategy.rs",
+          "source_bytes": 21849
+        },
+        {
+          "git_blob": "5662bd60041c023c0f4e2d2fcff25132dbc5f353",
+          "path": "icelines-core/src/view_model/fantasy_pickup_sequence.rs",
+          "source_bytes": 40209
+        },
+        {
+          "git_blob": "ebbe98ea83a516735ebdb018a0ae203d1f504e6e",
+          "path": "icelines-core/src/view_model/fantasy_platform_snapshot.rs",
+          "source_bytes": 8829
+        },
+        {
+          "git_blob": "d5bbbc3d139d9f0a018e20803991e49a39128cb5",
+          "path": "icelines-core/src/view_model/fantasy_playoff_portfolio.rs",
+          "source_bytes": 24617
+        },
+        {
+          "git_blob": "3964ce4cf1ee33f27f5c9376c4d6ac9eb2ecbaf3",
+          "path": "icelines-core/src/view_model/fantasy_provider.rs",
+          "source_bytes": 11466
+        },
+        {
+          "git_blob": "45c6fdbbc98fd6bfa18e4a5a767e75cfd359132d",
+          "path": "icelines-core/src/view_model/fantasy_readiness.rs",
+          "source_bytes": 12454
+        },
+        {
+          "git_blob": "12fd5af13fd05b39ebe7d9afba19ba3ef42409aa",
+          "path": "icelines-core/src/view_model/fantasy_replacement_lookahead.rs",
+          "source_bytes": 13954
+        },
+        {
+          "git_blob": "90766c228cc2decb7309f851b15b6dffa8d8643c",
+          "path": "icelines-core/src/view_model/fantasy_schedule.rs",
+          "source_bytes": 19421
+        },
+        {
+          "git_blob": "bcae64fd52e81f126d3ed4ad0104463ac36e8775",
+          "path": "icelines-core/src/view_model/fantasy_season_sim.rs",
+          "source_bytes": 84111
+        },
+        {
+          "git_blob": "9adce591b467379735ef662c51b29f9944f0cc3c",
+          "path": "icelines-core/src/view_model/fantasy_sim.rs",
+          "source_bytes": 27860
+        },
+        {
+          "git_blob": "fe0929230b76fcc587ad63909d2cd6bca2e04706",
+          "path": "icelines-core/src/view_model/fantasy_today.rs",
+          "source_bytes": 39846
+        },
+        {
+          "git_blob": "c59f45f91b6604f5406cd9e3f1417b2f952e3ced",
+          "path": "icelines-core/src/view_model/fantasy_trade.rs",
+          "source_bytes": 3278
+        },
+        {
+          "git_blob": "f6dc4a92a4b77825b006acf3d0b29a559aaf092b",
+          "path": "icelines-core/src/view_model/favorites.rs",
+          "source_bytes": 6839
+        },
+        {
+          "git_blob": "e036b1777acf69994198f18a28f0a3ebbb1600e3",
+          "path": "icelines-core/src/view_model/game.rs",
+          "source_bytes": 6603
+        },
+        {
+          "git_blob": "1ee4cec5c3da184f71e70bd18cc579d998c81237",
+          "path": "icelines-core/src/view_model/goalies.rs",
+          "source_bytes": 15557
+        },
+        {
+          "git_blob": "5e446c700238480713a86e876f71e4c9b257c8d1",
+          "path": "icelines-core/src/view_model/home.rs",
+          "source_bytes": 4318
+        },
+        {
+          "git_blob": "da3e987bc227f34855e0c2388a3194a5c43dd233",
+          "path": "icelines-core/src/view_model/identity_review_workboard.rs",
+          "source_bytes": 8936
+        },
+        {
+          "git_blob": "964942d0cb43e087d13179bad7d24741cd206578",
+          "path": "icelines-core/src/view_model/isolated_impact.rs",
+          "source_bytes": 21696
+        },
+        {
+          "git_blob": "f29c59054ea5a7b716458233a8715257dce1b3d9",
+          "path": "icelines-core/src/view_model/leaders.rs",
+          "source_bytes": 9995
+        },
+        {
+          "git_blob": "a86261c8c2eaf62d14f06f45abef61bcc51add31",
+          "path": "icelines-core/src/view_model/line_combination.rs",
+          "source_bytes": 45781
+        },
+        {
+          "git_blob": "75ab82beb449b812ab01adf8c14338e759165b85",
+          "path": "icelines-core/src/view_model/management_behavior.rs",
+          "source_bytes": 78054
+        },
+        {
+          "git_blob": "5486e16c8c21a66337f79449746eeeb5bd01419b",
+          "path": "icelines-core/src/view_model/matchup_evidence.rs",
+          "source_bytes": 22028
+        },
+        {
+          "git_blob": "3f0a12b186f3eca841c9fe1db037ab16b12e6dd2",
+          "path": "icelines-core/src/view_model/mod.rs",
+          "source_bytes": 112791
+        },
+        {
+          "git_blob": "f99e450fdc6dc9ab8cc7b5c2b4106db914dad204",
+          "path": "icelines-core/src/view_model/mutation.rs",
+          "source_bytes": 1524
+        },
+        {
+          "git_blob": "19c0c8df4a91ee4f874f37a3ce5fa380c8bc816c",
+          "path": "icelines-core/src/view_model/nhl_goalie_translation.rs",
+          "source_bytes": 10959
+        },
+        {
+          "git_blob": "cb5ff8a3d7428df2d5fcbad7c450509a0c3b7bc7",
+          "path": "icelines-core/src/view_model/official_identity_candidates.rs",
+          "source_bytes": 9352
+        },
+        {
+          "git_blob": "d2f983cc58b8af538824cff802c5c20b242f3678",
+          "path": "icelines-core/src/view_model/organization_lineup.rs",
+          "source_bytes": 24908
+        },
+        {
+          "git_blob": "04a8f645534a50b85375dc7eaa124037d3204792",
+          "path": "icelines-core/src/view_model/organization_profile_history.rs",
+          "source_bytes": 53152
+        },
+        {
+          "git_blob": "4d2713cc030cd92dde1f53413ba52af341b9b8dc",
+          "path": "icelines-core/src/view_model/organization_window.rs",
+          "source_bytes": 94993
+        },
+        {
+          "git_blob": "9c5f6da394dc9ba6e434dd03b978dbaeab8cb15a",
+          "path": "icelines-core/src/view_model/organization_window_adapters.rs",
+          "source_bytes": 102525
+        },
+        {
+          "git_blob": "ba0979a5da15eb12008ce3a6a97c4c036c41c141",
+          "path": "icelines-core/src/view_model/organization_window_calibration.rs",
+          "source_bytes": 57057
+        },
+        {
+          "git_blob": "29cd0fe8ca9b644c6bc9311e4fece8aa4a59fb9b",
+          "path": "icelines-core/src/view_model/organization_window_comparison.rs",
+          "source_bytes": 110740
+        },
+        {
+          "git_blob": "ccb3a01ec96b6a2497e999a63345756a32a05904",
+          "path": "icelines-core/src/view_model/organization_window_registry.rs",
+          "source_bytes": 29634
+        },
+        {
+          "git_blob": "553ae552cd00ea90f300fe310d5f5e2d27d55e76",
+          "path": "icelines-core/src/view_model/organization_window_scenario_distribution.rs",
+          "source_bytes": 40215
+        },
+        {
+          "git_blob": "54fa1a0214dc22a1dec94b6d9bd330977a986310",
+          "path": "icelines-core/src/view_model/organizational_prospect.rs",
+          "source_bytes": 6518
+        },
+        {
+          "git_blob": "cfdd4939281226b4d56342d40d2bc6e905e349be",
+          "path": "icelines-core/src/view_model/player_card.rs",
+          "source_bytes": 12895
+        },
+        {
+          "git_blob": "97e9edfae07685454be493c9dfd9fafa888efde8",
+          "path": "icelines-core/src/view_model/player_line_matchup.rs",
+          "source_bytes": 76377
+        },
+        {
+          "git_blob": "9f528024cd5d2c715e1636fcf9ba14dc4ff2ac8e",
+          "path": "icelines-core/src/view_model/player_line_matchup_validation.rs",
+          "source_bytes": 29071
+        },
+        {
+          "git_blob": "56c8902ebd88b15679f083b5d16b5d4f306c9ca8",
+          "path": "icelines-core/src/view_model/playoffs.rs",
+          "source_bytes": 6206
+        },
+        {
+          "git_blob": "37e7e690460254b34101b4ccc98d23f5acd1ae0b",
+          "path": "icelines-core/src/view_model/poach.rs",
+          "source_bytes": 66893
+        },
+        {
+          "git_blob": "b382d0cba778860883650a30f14909b65795e985",
+          "path": "icelines-core/src/view_model/prospect_arrival_board.rs",
+          "source_bytes": 20295
+        },
+        {
+          "git_blob": "1e1c8a255829a9c3d6826672d6872471affb6d8a",
+          "path": "icelines-core/src/view_model/prospect_arrival_calibration.rs",
+          "source_bytes": 46166
+        },
+        {
+          "git_blob": "eedb290382e12b7f2036dfbc1fffbbe9d7f31a9b",
+          "path": "icelines-core/src/view_model/prospect_authority_closure.rs",
+          "source_bytes": 22144
+        },
+        {
+          "git_blob": "73a2de2cc8608c7b1121e6703343f59ee3add280",
+          "path": "icelines-core/src/view_model/prospect_authority_progress.rs",
+          "source_bytes": 13939
+        },
+        {
+          "git_blob": "6f7dfab43cc6ae3623b1310a5adc53e8b0a72f24",
+          "path": "icelines-core/src/view_model/prospect_census.rs",
+          "source_bytes": 28612
+        },
+        {
+          "git_blob": "00f32e64b5fa5a208a7d6b8591aa66f8d8500a55",
+          "path": "icelines-core/src/view_model/prospect_census_readiness.rs",
+          "source_bytes": 14458
+        },
+        {
+          "git_blob": "7adf5752964b6fef6bdf27948aa3a0f4c05730ce",
+          "path": "icelines-core/src/view_model/prospect_conversion.rs",
+          "source_bytes": 76850
+        },
+        {
+          "git_blob": "b861bd9ecbd26af2e83cd5910da75f8f7547a70a",
+          "path": "icelines-core/src/view_model/prospect_study.rs",
+          "source_bytes": 116446
+        },
+        {
+          "git_blob": "028d289c7180b5883ccbfb50e4bad77918e5df86",
+          "path": "icelines-core/src/view_model/records.rs",
+          "source_bytes": 18015
+        },
+        {
+          "git_blob": "4d8fa43a0e6446a8863ebeb6b3c8a78e0dc1afaa",
+          "path": "icelines-core/src/view_model/report.rs",
+          "source_bytes": 3118
+        },
+        {
+          "git_blob": "7e3a153bd62e92cc74dab5a3f12926f35b02a16b",
+          "path": "icelines-core/src/view_model/scenario_development_calibration.rs",
+          "source_bytes": 28806
+        },
+        {
+          "git_blob": "c615a1ef8cb329f3fa1ad9dae281b76a589b277c",
+          "path": "icelines-core/src/view_model/scenario_registry.rs",
+          "source_bytes": 11381
+        },
+        {
+          "git_blob": "c9c73197624e1542a476080185398523186b6c20",
+          "path": "icelines-core/src/view_model/schedule.rs",
+          "source_bytes": 35372
+        },
+        {
+          "git_blob": "7d9f3c04f802be7c9a236c119a920a9602c04bf4",
+          "path": "icelines-core/src/view_model/scores.rs",
+          "source_bytes": 7693
+        },
+        {
+          "git_blob": "f9c7c34fab5e299103e1fec161b39a699dfc715d",
+          "path": "icelines-core/src/view_model/scoring.rs",
+          "source_bytes": 42146
+        },
+        {
+          "git_blob": "9c41d6dce1aebc37598063606911cd71ce9a50d4",
+          "path": "icelines-core/src/view_model/scoring_outlook.rs",
+          "source_bytes": 16297
+        },
+        {
+          "git_blob": "b4a31ed1c4890ece83efc90759ef7e5f2a43389a",
+          "path": "icelines-core/src/view_model/scoring_pace.rs",
+          "source_bytes": 11881
+        },
+        {
+          "git_blob": "aa12e12b37f40f2b97c6aaa784fde01467b63170",
+          "path": "icelines-core/src/view_model/signals.rs",
+          "source_bytes": 13090
+        },
+        {
+          "git_blob": "22829712da10fb61015353b8933464d0457d0cef",
+          "path": "icelines-core/src/view_model/snapshot.rs",
+          "source_bytes": 7099
+        },
+        {
+          "git_blob": "437e1a992ac4fef292effc54b3196717a8171f6e",
+          "path": "icelines-core/src/view_model/streaks.rs",
+          "source_bytes": 23892
+        },
+        {
+          "git_blob": "f84cbcb1e5205445b71d7202062c0f7393117783",
+          "path": "icelines-core/src/view_model/team_ceiling.rs",
+          "source_bytes": 20247
+        },
+        {
+          "git_blob": "26757c25237f9d4f6b29bb72c605f5f60cd92f0c",
+          "path": "icelines-core/src/view_model/team_depth.rs",
+          "source_bytes": 30765
+        },
+        {
+          "git_blob": "11a6fdf936833e9be5d6a5904296adffa32cb74d",
+          "path": "icelines-core/src/view_model/team_game_forecast.rs",
+          "source_bytes": 149391
+        },
+        {
+          "git_blob": "b4eb2f474e31bb021e800df3572ad4b083b836a4",
+          "path": "icelines-core/src/view_model/team_game_prediction_edge.rs",
+          "source_bytes": 53202
+        },
+        {
+          "git_blob": "43b2b9ba5c293a40f1b096ff40e7ba091c25c907",
+          "path": "icelines-core/src/view_model/team_game_prediction_training.rs",
+          "source_bytes": 60962
+        },
+        {
+          "git_blob": "677ea47107a14192612249f7ddc3b3bc6c0c811c",
+          "path": "icelines-core/src/view_model/team_lineup.rs",
+          "source_bytes": 51836
+        },
+        {
+          "git_blob": "fbe8ddbe5ecbf837592ac4ba5a3af84c40111837",
+          "path": "icelines-core/src/view_model/team_season_forecast.rs",
+          "source_bytes": 200718
+        },
+        {
+          "git_blob": "220b9c28f5ebd6e36b52c131ad7a97c83bbde0b3",
+          "path": "icelines-core/src/view_model/tokens.rs",
+          "source_bytes": 6192
+        },
+        {
+          "git_blob": "8192529390d52dcba18893cdb5014a471839c4f3",
+          "path": "icelines-core/src/view_model/trade_completion_calibration.rs",
+          "source_bytes": 11593
+        },
+        {
+          "git_blob": "afc17e02b5b4e8186e6a941346228034f772e9ab",
+          "path": "icelines-core/src/view_model/trade_completion_features.rs",
+          "source_bytes": 9725
+        },
+        {
+          "git_blob": "16b53b4c505745649cbf8b09639d7106154d9687",
+          "path": "icelines-core/src/view_model/trade_market.rs",
+          "source_bytes": 226244
+        },
+        {
+          "git_blob": "88928698020d6d9b0783aed9e308e7d4f3feceaa",
+          "path": "icelines-core/src/view_model/training_camp.rs",
+          "source_bytes": 116898
+        },
+        {
+          "git_blob": "f47ed9eefb2494087e14da1d73bb6c857f1ef984",
+          "path": "icelines-core/src/view_model/transactions.rs",
+          "source_bytes": 6061
+        },
+        {
+          "git_blob": "ddefa9d029abfd779c4a6ced4a5c12b31edc3d81",
+          "path": "icelines-core/src/workbench.rs",
+          "source_bytes": 58276
+        },
+        {
+          "git_blob": "dd73171cac10f390a30aac5ba9c6764bd133e687",
+          "path": "icelines-core/src/workbench_layout.rs",
+          "source_bytes": 15797
+        },
+        {
+          "git_blob": "66d8b408b82d1b0f41f874c5b6ad06c4c9d7f799",
+          "path": "icelines-core/tests/fantasy_draft_card_fixtures.rs",
+          "source_bytes": 1170
+        },
+        {
+          "git_blob": "b751017e2e8b0da8613fc3940ff854a2c2f62aed",
+          "path": "icelines-core/tests/fantasy_morning_card_fixtures.rs",
+          "source_bytes": 1189
+        },
+        {
+          "git_blob": "519b35325a85f60c1cfec2ae94256216285985e6",
+          "path": "icelines-core/tests/fantasy_roster_card_fixtures.rs",
+          "source_bytes": 1241
+        },
+        {
+          "git_blob": "faf0556706a1db4fc76f6abab849188886805269",
+          "path": "icelines-core/tests/fantasy_trade_card_fixtures.rs",
+          "source_bytes": 1262
+        },
+        {
+          "git_blob": "8030bf8f2d0dcbef2e55c65f0af98b03c9090870",
+          "path": "icelines-core/tests/prospect_arrival_card_fixtures.rs",
+          "source_bytes": 1356
+        },
+        {
+          "git_blob": "5fee132e264df27e1d558651a39f2e42cb4c848a",
+          "path": "icelines-core/tests/season_simulation_card.rs",
+          "source_bytes": 8189
+        },
+        {
+          "git_blob": "bac3037928c1e813d879b82317162d113e7b80f9",
+          "path": "icelines-core/tests/stat_catalog_variants.rs",
+          "source_bytes": 7486
+        },
+        {
+          "git_blob": "782f8f7f000f4ec88d51fbb57c801b3d4f7c7532",
+          "path": "icelines-core/tests/team_lineup_fixtures.rs",
+          "source_bytes": 2724
+        },
+        {
+          "git_blob": "b210c98d9725b02e2dc7f72004efd960b5248a8a",
+          "path": "icelines-core/tests/team_prognosis_card_fixtures.rs",
+          "source_bytes": 2919
+        },
+        {
+          "git_blob": "62ea30180fc00fe054a8544c9cb54b0d9c33e7ec",
+          "path": "icelines-core/tests/trade_synthetic_fixture.rs",
+          "source_bytes": 9102
+        },
+        {
+          "git_blob": "7314c501c115aa0afb97ac3b4af432f8d22b8bdb",
+          "path": "icelines-core/tests/training_camp_exposure_fixture.rs",
+          "source_bytes": 5590
+        },
+        {
+          "git_blob": "5255c9159d11a1bce2da32d243a5fe28fe7bce8b",
+          "path": "icelines-core/tests/training_camp_league_fixture.rs",
+          "source_bytes": 5537
+        },
+        {
+          "git_blob": "acde6af7a8219e232a32a5ec449459283b6c216f",
+          "path": "icelines-core/tests/transactions_fixture.rs",
+          "source_bytes": 5228
+        }
+      ],
+      "rust_file_count": 173,
+      "rust_source_bytes": 4945952,
+      "trimmed_manifest_sha256": "e5dc02ecc70f1e6472712166d85584a8654eefff5f3d3fa470ce2228f3c73d7c"
+    },
+    {
+      "crate": "icelines-data",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-sources"
+      ],
+      "files": [
+        {
+          "git_blob": "abfd0ee409a7fef136add6b1547762ef9f070c38",
+          "path": "icelines-data/src/lib.rs",
+          "source_bytes": 14676
+        }
+      ],
+      "rust_file_count": 1,
+      "rust_source_bytes": 14676,
+      "trimmed_manifest_sha256": "27867e521aba136bf7768f77cd79bf28be4a0295a0d23515f9bdcf1629ee46ad"
+    },
+    {
+      "crate": "icelines-wasm",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-data",
+        "icelines-query",
+        "icelines-sources"
+      ],
+      "files": [
+        {
+          "git_blob": "a6cedb5129bef2dfc59be7f47fd41e1152e2251d",
+          "path": "icelines-wasm/examples/package_storage_sizes.rs",
+          "source_bytes": 2227
+        },
+        {
+          "git_blob": "099535a402609df5fc858c6948a6ec4a8755b4cb",
+          "path": "icelines-wasm/examples/verify_catalog.rs",
+          "source_bytes": 1375
+        },
+        {
+          "git_blob": "a9eb329d95b34c2b64a62ede0b19557bf1608321",
+          "path": "icelines-wasm/src/lib.rs",
+          "source_bytes": 34392
+        },
+        {
+          "git_blob": "9a85e6b630535e57e6ad6ca1f787c6b2a71e7f68",
+          "path": "icelines-wasm/src/package_limits.rs",
+          "source_bytes": 5430
+        }
+      ],
+      "rust_file_count": 4,
+      "rust_source_bytes": 43424,
+      "trimmed_manifest_sha256": "323a4c3429cc80eb2982cd1e95993bfc964c4674f213f478d397286708713ce0"
+    },
+    {
+      "crate": "icelines-query",
+      "direct_icelines_dependencies": [
+        "icelines-core"
+      ],
+      "files": [
+        {
+          "git_blob": "7b72321b0b13042ee34d8abb5f425851288365f2",
+          "path": "icelines-query/src/data_provider.rs",
+          "source_bytes": 11740
+        },
+        {
+          "git_blob": "2b65a698edf65fac990e22ddca51c75d60d290fb",
+          "path": "icelines-query/src/errors.rs",
+          "source_bytes": 4373
+        },
+        {
+          "git_blob": "d7d4727158dc9dbfda2577932a1273044030f57c",
+          "path": "icelines-query/src/executor.rs",
+          "source_bytes": 33840
+        },
+        {
+          "git_blob": "921a23cbc14979bbc0d10074cbc494c742cf3ee4",
+          "path": "icelines-query/src/input.rs",
+          "source_bytes": 4284
+        },
+        {
+          "git_blob": "a9aa4ae83a3780c5f4d00c640469eaab660e848e",
+          "path": "icelines-query/src/lib.rs",
+          "source_bytes": 29586
+        },
+        {
+          "git_blob": "aa957c2187cf89faa876d82d0f944fbd5247ae59",
+          "path": "icelines-query/src/parser.rs",
+          "source_bytes": 79347
+        },
+        {
+          "git_blob": "8f5947a3d3293a3bb59905b59a4b7789982e9b00",
+          "path": "icelines-query/src/plan.rs",
+          "source_bytes": 22796
+        },
+        {
+          "git_blob": "9f6bf8f3d6566efd0e599051d11323be807c01da",
+          "path": "icelines-query/src/planner.rs",
+          "source_bytes": 10355
+        },
+        {
+          "git_blob": "1c08d3a74d6de3f5886530cfa632a9614f789880",
+          "path": "icelines-query/src/slice_selectors.rs",
+          "source_bytes": 12938
+        },
+        {
+          "git_blob": "79c994891f96739a56ee319e92b02b5aefc52368",
+          "path": "icelines-query/src/sliding_window.rs",
+          "source_bytes": 21335
+        },
+        {
+          "git_blob": "4ccbac10f73374dfcc28f3b704eaf1a81a09bce0",
+          "path": "icelines-query/src/tokenizer.rs",
+          "source_bytes": 12534
+        },
+        {
+          "git_blob": "ebefc59a14ece5aea6d4412c0f4dd67aca4280c9",
+          "path": "icelines-query/src/url.rs",
+          "source_bytes": 3720
+        },
+        {
+          "git_blob": "e5b0a9f032ae8cc18196fdcabb808aae23ac3ecd",
+          "path": "icelines-query/tests/art_ross_a2_sliding.rs",
+          "source_bytes": 5156
+        },
+        {
+          "git_blob": "88436f0de663bc89ff9ecf3500759f9f458a652e",
+          "path": "icelines-query/tests/art_ross_a3_career.rs",
+          "source_bytes": 13371
+        },
+        {
+          "git_blob": "c036de4ccdf655434f77a865752f51a9dcabaaf1",
+          "path": "icelines-query/tests/art_ross_a4_league.rs",
+          "source_bytes": 11919
+        },
+        {
+          "git_blob": "30a8f7a507a293196067b2356a2fd77cb1088bc0",
+          "path": "icelines-query/tests/persona_wave12.rs",
+          "source_bytes": 47750
+        },
+        {
+          "git_blob": "b50637b581054c3d9bec1f3228a3a00344baddbc",
+          "path": "icelines-query/tests/persona_wave13.rs",
+          "source_bytes": 24169
+        },
+        {
+          "git_blob": "0306432e9ee732678edbfe1feedc1eb45b3c8d86",
+          "path": "icelines-query/tests/slice_simple_selector.rs",
+          "source_bytes": 2943
+        }
+      ],
+      "rust_file_count": 18,
+      "rust_source_bytes": 352156,
+      "trimmed_manifest_sha256": "0a9f5007a3418833909f3ba293c8cabac77731dd1d2194dbec786bdc4c602ed2"
+    },
+    {
+      "crate": "icelines-sources",
+      "direct_icelines_dependencies": [
+        "icelines-core"
+      ],
+      "files": [
+        {
+          "git_blob": "77e23b99fc5db389bd49c7da6c4e76b6af2cae5e",
+          "path": "icelines-sources/src/adapter.rs",
+          "source_bytes": 3286
+        },
+        {
+          "git_blob": "d80aeab5566ff99f6b8bd8e98839956fac45207f",
+          "path": "icelines-sources/src/ahl/hockeytech.rs",
+          "source_bytes": 24697
+        },
+        {
+          "git_blob": "3a5d83772a92d88be553cc26de3e540cf4318a5e",
+          "path": "icelines-sources/src/ahl/identity.rs",
+          "source_bytes": 14064
+        },
+        {
+          "git_blob": "d150c2531fcda62988bf86a089dcf2f07a25dc0c",
+          "path": "icelines-sources/src/ahl/mod.rs",
+          "source_bytes": 82
+        },
+        {
+          "git_blob": "0d55cd092a12a243cb8fa3bff23d28bf69192628",
+          "path": "icelines-sources/src/ahl/roster_stats.rs",
+          "source_bytes": 12423
+        },
+        {
+          "git_blob": "ee9bde77d024b0b909923d2e207c04795b10defd",
+          "path": "icelines-sources/src/ahl/transactions.rs",
+          "source_bytes": 10385
+        },
+        {
+          "git_blob": "770f89ed956209f640c1995d61bf4aeb50762708",
+          "path": "icelines-sources/src/bundled_artifact.rs",
+          "source_bytes": 2545
+        },
+        {
+          "git_blob": "e1f351f40f6721f9b91dadbceeafc572b2dc0598",
+          "path": "icelines-sources/src/capwages.rs",
+          "source_bytes": 3360
+        },
+        {
+          "git_blob": "8ba34e05067b199f13c5e36f0edbd3639efd6bbb",
+          "path": "icelines-sources/src/compat/ahl_identity_review_v1.rs",
+          "source_bytes": 10226
+        },
+        {
+          "git_blob": "bc0a59e49e9dae78b82731572c2ce09219535bc7",
+          "path": "icelines-sources/src/compat/mod.rs",
+          "source_bytes": 64
+        },
+        {
+          "git_blob": "d038fab0d7bfc67342a2d87863779ee5bb029e0b",
+          "path": "icelines-sources/src/compat/prospect_population_v1.rs",
+          "source_bytes": 11268
+        },
+        {
+          "git_blob": "8bee6c824cf0612034c0d368f8f3d4bbe3d542e5",
+          "path": "icelines-sources/src/contracts_csv.rs",
+          "source_bytes": 6526
+        },
+        {
+          "git_blob": "6a7099ca019ec2e5c73925e96c7107ca736ca007",
+          "path": "icelines-sources/src/current_state.rs",
+          "source_bytes": 19665
+        },
+        {
+          "git_blob": "39fa79d02f9d2426afcd7c93886c5835289a0b94",
+          "path": "icelines-sources/src/draft_pick_ownership_csv.rs",
+          "source_bytes": 6913
+        },
+        {
+          "git_blob": "f9c4065500b34b0a3b2f5a7efca279d6420f1885",
+          "path": "icelines-sources/src/fragment.rs",
+          "source_bytes": 4176
+        },
+        {
+          "git_blob": "d893849224d5fad96822995d2a397f85b881c93b",
+          "path": "icelines-sources/src/identity_review.rs",
+          "source_bytes": 14708
+        },
+        {
+          "git_blob": "81e179af1160d94b6c56881cf47e3f4ce77bb42b",
+          "path": "icelines-sources/src/lib.rs",
+          "source_bytes": 1105
+        },
+        {
+          "git_blob": "c3aecf12e3431db75b4468631664a5bfcc3922cc",
+          "path": "icelines-sources/src/moneypuck.rs",
+          "source_bytes": 4941
+        },
+        {
+          "git_blob": "9973b47449890c2a84b5e2375bded7009ac15502",
+          "path": "icelines-sources/src/moneypuck_goalie_game.rs",
+          "source_bytes": 4857
+        },
+        {
+          "git_blob": "f86bf44ff26d927f78f1d4e81828cdf3eaeffd3c",
+          "path": "icelines-sources/src/moneypuck_line_game.rs",
+          "source_bytes": 12321
+        },
+        {
+          "git_blob": "db2e94d6d6f50128b76029bf0b2eae72ccbe7690",
+          "path": "icelines-sources/src/moneypuck_skater_game.rs",
+          "source_bytes": 6219
+        },
+        {
+          "git_blob": "e9ca793d18215cfc20b2703fda84a8dcb582683c",
+          "path": "icelines-sources/src/moneypuck_team_game.rs",
+          "source_bytes": 5513
+        },
+        {
+          "git_blob": "e047da89ceb8e96fe38a3f209ed79e44f2773a6d",
+          "path": "icelines-sources/src/nhl/camp_participation.rs",
+          "source_bytes": 14797
+        },
+        {
+          "git_blob": "abfe6cc2e973c11808e3f8463561bc1595aa5b43",
+          "path": "icelines-sources/src/nhl/club_publication.rs",
+          "source_bytes": 35192
+        },
+        {
+          "git_blob": "3272da4639c5b46146022e958ca0b8fba6eb891c",
+          "path": "icelines-sources/src/nhl/contract_control.rs",
+          "source_bytes": 13935
+        },
+        {
+          "git_blob": "06eea825e0f41059ced415aab5320ce481385176",
+          "path": "icelines-sources/src/nhl/contract_publication.rs",
+          "source_bytes": 8970
+        },
+        {
+          "git_blob": "15027dd84b7ef323f22aecdadb64d44e351ab0aa",
+          "path": "icelines-sources/src/nhl/draft_picks.rs",
+          "source_bytes": 14277
+        },
+        {
+          "git_blob": "47ff3b279efed21d19e914f59396923a580cb8d4",
+          "path": "icelines-sources/src/nhl/gamecenter.rs",
+          "source_bytes": 24135
+        },
+        {
+          "git_blob": "1d2901a9a9bde7157f09ddafabdfe60f55c72b34",
+          "path": "icelines-sources/src/nhl/mod.rs",
+          "source_bytes": 392
+        },
+        {
+          "git_blob": "49fac59ba8bde3cfd68c6290dd049a83bafa9ad2",
+          "path": "icelines-sources/src/nhl/official_identity_landing.rs",
+          "source_bytes": 4647
+        },
+        {
+          "git_blob": "3a157aee200e8f3a34a91b85011baebcaf36ef1f",
+          "path": "icelines-sources/src/nhl/player_landing.rs",
+          "source_bytes": 18370
+        },
+        {
+          "git_blob": "a293edae1cd8aadfd73c78865adf6d3d5afb11d2",
+          "path": "icelines-sources/src/nhl/playoff_bracket.rs",
+          "source_bytes": 12136
+        },
+        {
+          "git_blob": "89bf6dbd46eca7b30c17325ad58f1163f7ee5b1d",
+          "path": "icelines-sources/src/nhl/position_boxscore.rs",
+          "source_bytes": 2286
+        },
+        {
+          "git_blob": "d2e66d6e0512285b39a3a4c6dc57a619e70bf99d",
+          "path": "icelines-sources/src/nhl/roster.rs",
+          "source_bytes": 8847
+        },
+        {
+          "git_blob": "9f241fa3d2499d77c460edc023e7b18b0e685204",
+          "path": "icelines-sources/src/nhl/schedule.rs",
+          "source_bytes": 10074
+        },
+        {
+          "git_blob": "4721b86383aa36cedbc1085ed059753cac8c8d79",
+          "path": "icelines-sources/src/nhl/shift_chart.rs",
+          "source_bytes": 1728
+        },
+        {
+          "git_blob": "30eb30d54913060e7bb0c1b0ec560c2d70ae0f33",
+          "path": "icelines-sources/src/nhl/standings.rs",
+          "source_bytes": 6541
+        },
+        {
+          "git_blob": "d8f05216b218c79bab17ea54f60cc9536440685f",
+          "path": "icelines-sources/src/nhl/termination_publication.rs",
+          "source_bytes": 10026
+        },
+        {
+          "git_blob": "cee8d3edd4e1b43aa77e1d90e274cb16d1deac5a",
+          "path": "icelines-sources/src/nhl/trade_tracker.rs",
+          "source_bytes": 18935
+        },
+        {
+          "git_blob": "32332947f8a6f631385d4cc331c4c3b59c348d36",
+          "path": "icelines-sources/src/playoffs_bundle.rs",
+          "source_bytes": 15851
+        },
+        {
+          "git_blob": "ca94a87dcee7f971de12346f2af4d393575d2d69",
+          "path": "icelines-sources/src/prospect_population.rs",
+          "source_bytes": 5732
+        },
+        {
+          "git_blob": "8a2d09f812bf8d1ed715b0b6bbd672990a3a5c26",
+          "path": "icelines-sources/src/reconciliation.rs",
+          "source_bytes": 20497
+        },
+        {
+          "git_blob": "96921c068f0483fa46aae6b2025216787278b4ec",
+          "path": "icelines-sources/src/schema.rs",
+          "source_bytes": 17544
+        },
+        {
+          "git_blob": "7a7e989f0ccd0396f9353ffc53594745303c96ec",
+          "path": "icelines-sources/src/teams.rs",
+          "source_bytes": 2334
+        },
+        {
+          "git_blob": "13d880735bf23b456d9e97f14bcd4f1f80740c72",
+          "path": "icelines-sources/src/transactions/convert.rs",
+          "source_bytes": 10796
+        },
+        {
+          "git_blob": "9bee9f191334a89bc3915441202ddccc2c99fd6d",
+          "path": "icelines-sources/src/transactions/espn.rs",
+          "source_bytes": 5196
+        },
+        {
+          "git_blob": "2c611959ded73bdf7937a08c696319074c5f9e55",
+          "path": "icelines-sources/src/transactions/mod.rs",
+          "source_bytes": 31
+        },
+        {
+          "git_blob": "2ac78768209ee21c9ee7445b38273a6f45444cba",
+          "path": "icelines-sources/src/yahoo_eligibility.rs",
+          "source_bytes": 4346
+        },
+        {
+          "git_blob": "09f4ba706af8dba01d1e73b57e135269ac7ccc71",
+          "path": "icelines-sources/tests/ahl_roster_review.rs",
+          "source_bytes": 3524
+        },
+        {
+          "git_blob": "d4d3c6eaf1bfb983fab10eb235d78d23a64395c9",
+          "path": "icelines-sources/tests/architecture_dependencies.rs",
+          "source_bytes": 1978
+        },
+        {
+          "git_blob": "51ab2ab2aa68ae553ba36f62c963ec630d05fcc4",
+          "path": "icelines-sources/tests/current_state.rs",
+          "source_bytes": 9702
+        },
+        {
+          "git_blob": "cdb0806463ffea5b9edb0c83382e77b5394587b8",
+          "path": "icelines-sources/tests/draft_picks.rs",
+          "source_bytes": 4714
+        },
+        {
+          "git_blob": "4e619f64e20b1b1fa28c1dd14503dbd274e935d7",
+          "path": "icelines-sources/tests/official_nhl_facts.rs",
+          "source_bytes": 13551
+        },
+        {
+          "git_blob": "cf40406ceebd655736703b081912c773002b48a8",
+          "path": "icelines-sources/tests/player_landing.rs",
+          "source_bytes": 2113
+        },
+        {
+          "git_blob": "a43c3eecf04a866c4f3af6ded2316f1f33109f0d",
+          "path": "icelines-sources/tests/prospect_population_scope.rs",
+          "source_bytes": 3114
+        },
+        {
+          "git_blob": "6fc45d59d2f421e3df67c2a68f9c690afba53995",
+          "path": "icelines-sources/tests/reconciliation.rs",
+          "source_bytes": 8792
+        },
+        {
+          "git_blob": "c8ce3d1db85f99ac59d15830c4719aafce696091",
+          "path": "icelines-sources/tests/trade_tracker.rs",
+          "source_bytes": 5242
+        }
+      ],
+      "rust_file_count": 57,
+      "rust_source_bytes": 519689,
+      "trimmed_manifest_sha256": "c2a0f42cb73af41037243165dd25872b198e66c06e92dc31e5c697aa69643dd0"
+    },
+    {
+      "crate": "icelines-fetch",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-data",
+        "icelines-query",
+        "icelines-sources"
+      ],
+      "files": [
+        {
+          "git_blob": "5e3263199f9fb40be1969900687c790a1178827e",
+          "path": "icelines-fetch/examples/browser_parity_goldens.rs",
+          "source_bytes": 4302
+        },
+        {
+          "git_blob": "05d9210c3d66588bc80c7d36accf59e9fef5cae9",
+          "path": "icelines-fetch/examples/identity_review_workboard.rs",
+          "source_bytes": 634
+        },
+        {
+          "git_blob": "780d5fd3163870ecbf172fe8e6e20b852c60e677",
+          "path": "icelines-fetch/examples/probe_espn_seasons.rs",
+          "source_bytes": 4999
+        },
+        {
+          "git_blob": "24e4c1999ba7c37a5189b53f3c77418b2df1e2b0",
+          "path": "icelines-fetch/src/aggregate.rs",
+          "source_bytes": 11953
+        },
+        {
+          "git_blob": "d16a29f2b85c2fb119100de7ddb8aeed8cbda64f",
+          "path": "icelines-fetch/src/ahl.rs",
+          "source_bytes": 190212
+        },
+        {
+          "git_blob": "f6ba74cc576afe3ff2623b52948cb617387f66db",
+          "path": "icelines-fetch/src/ahl_cross_league_value.rs",
+          "source_bytes": 34601
+        },
+        {
+          "git_blob": "91c258fc370e331d31c8584f65b30fcb557be6d7",
+          "path": "icelines-fetch/src/ahl_organization_status.rs",
+          "source_bytes": 26910
+        },
+        {
+          "git_blob": "bb45962ecd2f13ce5038fd2680265ec24d591723",
+          "path": "icelines-fetch/src/ahl_player_value.rs",
+          "source_bytes": 25632
+        },
+        {
+          "git_blob": "504d0d52b1a35d6ca0dc5196e6138a7cb9b26285",
+          "path": "icelines-fetch/src/ahl_preseason_facts.rs",
+          "source_bytes": 77169
+        },
+        {
+          "git_blob": "5dfff6c3c0ddd385a48cb5d7ec2289a080306ed7",
+          "path": "icelines-fetch/src/ahl_professional_games.rs",
+          "source_bytes": 46806
+        },
+        {
+          "git_blob": "a85f241a54b0d28e8ae5f86a1bacb135d3d9cedd",
+          "path": "icelines-fetch/src/ahl_prospect_status.rs",
+          "source_bytes": 20819
+        },
+        {
+          "git_blob": "9f799ae78af73086e846bcfc51954e7aa49b6b94",
+          "path": "icelines-fetch/src/ahl_recall_readiness.rs",
+          "source_bytes": 35395
+        },
+        {
+          "git_blob": "d96df626a7b12e5c0afc550e9ba5709738c42856",
+          "path": "icelines-fetch/src/ahl_rollover.rs",
+          "source_bytes": 79569
+        },
+        {
+          "git_blob": "6956d5747498d23445e00fd47be1ad6f5c508322",
+          "path": "icelines-fetch/src/ahl_transaction_state.rs",
+          "source_bytes": 39681
+        },
+        {
+          "git_blob": "90bce6b05c8964a79086dbcee03fff6cc6b6f32c",
+          "path": "icelines-fetch/src/ahl_transactions.rs",
+          "source_bytes": 8871
+        },
+        {
+          "git_blob": "cc64486c9a39492deba5d3356415f7012420dca4",
+          "path": "icelines-fetch/src/ahl_waiver_clearance.rs",
+          "source_bytes": 24936
+        },
+        {
+          "git_blob": "18d18ca20b228f380eef23decdb2e503c00f11bc",
+          "path": "icelines-fetch/src/analytics_cache_store.rs",
+          "source_bytes": 18876
+        },
+        {
+          "git_blob": "b21131e9fe790a72ff67db2fab444c360e9af0ba",
+          "path": "icelines-fetch/src/atomic_write.rs",
+          "source_bytes": 2203
+        },
+        {
+          "git_blob": "bb10bc8c0ada7b1770b219cda47114d4543753ee",
+          "path": "icelines-fetch/src/boxscore_client.rs",
+          "source_bytes": 9737
+        },
+        {
+          "git_blob": "0c5c49bb513bd5ebcd81fa8ea1cc6bf3e65f1a02",
+          "path": "icelines-fetch/src/boxscore_to_night_line.rs",
+          "source_bytes": 15764
+        },
+        {
+          "git_blob": "31c72546fe908590fec606418f32901bcd6efbb0",
+          "path": "icelines-fetch/src/bundled.rs",
+          "source_bytes": 53081
+        },
+        {
+          "git_blob": "fcb2238e47a37b43bf4c83708068de85cb28c7f4",
+          "path": "icelines-fetch/src/cache.rs",
+          "source_bytes": 3763
+        },
+        {
+          "git_blob": "2ed2417be5422bdd39df76a80ca6382cce1ca442",
+          "path": "icelines-fetch/src/capwages.rs",
+          "source_bytes": 9013
+        },
+        {
+          "git_blob": "ca1dbf3d099c7b9a8b6cc66fdbff189e7c1054ee",
+          "path": "icelines-fetch/src/card_publication_store.rs",
+          "source_bytes": 15685
+        },
+        {
+          "git_blob": "5f687b98d7867d8f25493d474d54c03dbcdfb219",
+          "path": "icelines-fetch/src/career.rs",
+          "source_bytes": 2169
+        },
+        {
+          "git_blob": "0a25e10563a22540952b6b74791b63cb97f6ba59",
+          "path": "icelines-fetch/src/career_landing.rs",
+          "source_bytes": 35166
+        },
+        {
+          "git_blob": "fd1e4eee11334a2527505af4e5eac9f492b2573e",
+          "path": "icelines-fetch/src/chunkstore.rs",
+          "source_bytes": 10024
+        },
+        {
+          "git_blob": "c28af4db4ee617bfba108a2a124726d8aa5365b5",
+          "path": "icelines-fetch/src/contracts_csv.rs",
+          "source_bytes": 7459
+        },
+        {
+          "git_blob": "9f5942243d5835b02b7c5583c50deda33b7f9400",
+          "path": "icelines-fetch/src/csv_loader.rs",
+          "source_bytes": 3029
+        },
+        {
+          "git_blob": "d5a450b1e13394528e0ae284d17e327fb28b4d55",
+          "path": "icelines-fetch/src/datastore.rs",
+          "source_bytes": 42278
+        },
+        {
+          "git_blob": "3726724cc56c64d6e59f0d5e51d05026842b3cf3",
+          "path": "icelines-fetch/src/draft_pick_history.rs",
+          "source_bytes": 17621
+        },
+        {
+          "git_blob": "8f59ca45ec55b29f1a9fc38fc2376d90d6a18c05",
+          "path": "icelines-fetch/src/error.rs",
+          "source_bytes": 2580
+        },
+        {
+          "git_blob": "5e99381526c9f909bf7fb7ef2de9592bce515276",
+          "path": "icelines-fetch/src/fantasy_daily.rs",
+          "source_bytes": 14279
+        },
+        {
+          "git_blob": "c1f43658071810aca88014c1ba31f5eb22b11856",
+          "path": "icelines-fetch/src/fantasy_db.rs",
+          "source_bytes": 147564
+        },
+        {
+          "git_blob": "9492e1e31e508e6af51a1f1167fb9bee5328779a",
+          "path": "icelines-fetch/src/fantasy_decision_review_service.rs",
+          "source_bytes": 9054
+        },
+        {
+          "git_blob": "c72cd018a70c0a194b2637d65b7466291be496c8",
+          "path": "icelines-fetch/src/fantasy_import.rs",
+          "source_bytes": 48065
+        },
+        {
+          "git_blob": "e43e00437a2c8f7718a14f070965ec1714e1bab6",
+          "path": "icelines-fetch/src/fantasy_matchup.rs",
+          "source_bytes": 12776
+        },
+        {
+          "git_blob": "892d82a2cbc19e222d0a15d7857f292c524c5c57",
+          "path": "icelines-fetch/src/fantasy_readiness_service.rs",
+          "source_bytes": 14187
+        },
+        {
+          "git_blob": "cbdb5a8bf3a83154a09e83d7114ebb6e75120f72",
+          "path": "icelines-fetch/src/fantasy_today_service.rs",
+          "source_bytes": 84831
+        },
+        {
+          "git_blob": "aac77f316b6a89c61163bb28977d6d18d968fa9e",
+          "path": "icelines-fetch/src/fantasy_week_plan_service.rs",
+          "source_bytes": 3589
+        },
+        {
+          "git_blob": "0aa4fba76f28df42cf8b4988b347243a9865de4d",
+          "path": "icelines-fetch/src/fetch_lock.rs",
+          "source_bytes": 11852
+        },
+        {
+          "git_blob": "1777643688a9789792944597a4626f67e8863c3e",
+          "path": "icelines-fetch/src/fletch.rs",
+          "source_bytes": 97800
+        },
+        {
+          "git_blob": "fdc3a1a3f701c707affc614fd8237be66bf1930a",
+          "path": "icelines-fetch/src/game_cache.rs",
+          "source_bytes": 16368
+        },
+        {
+          "git_blob": "4effeebc02ffa90953553dece487f64ca0d3ad06",
+          "path": "icelines-fetch/src/game_prediction_edge_assembler.rs",
+          "source_bytes": 28591
+        },
+        {
+          "git_blob": "d41e9a7bc16ce37b2dbf9a377f720f8e6b68b645",
+          "path": "icelines-fetch/src/game_prediction_edge_package.rs",
+          "source_bytes": 24891
+        },
+        {
+          "git_blob": "1706efb39a5b2206d692b889efaf9a3b2147adff",
+          "path": "icelines-fetch/src/game_prediction_outcomes.rs",
+          "source_bytes": 7288
+        },
+        {
+          "git_blob": "ff742a7cca1b48e5b5340abddc8cfa0eae3d04e7",
+          "path": "icelines-fetch/src/goal_visualizer.rs",
+          "source_bytes": 19741
+        },
+        {
+          "git_blob": "794fe566f1fbf224adbad75bc13cf8cf565c7aa5",
+          "path": "icelines-fetch/src/historical_goalie_prediction_edge.rs",
+          "source_bytes": 12807
+        },
+        {
+          "git_blob": "1630447ec9ba74c461ae4d8ba7490ada5b124cdc",
+          "path": "icelines-fetch/src/historical_official_prediction_edge.rs",
+          "source_bytes": 23379
+        },
+        {
+          "git_blob": "b784d20d2f951bec02e8b7c5dea96b58790b4144",
+          "path": "icelines-fetch/src/historical_prediction_edge.rs",
+          "source_bytes": 15160
+        },
+        {
+          "git_blob": "8bebdf71361d660fc7ae09cf46aa82bf10cf54bf",
+          "path": "icelines-fetch/src/identity_review_workboard.rs",
+          "source_bytes": 10597
+        },
+        {
+          "git_blob": "07d257662efbea9c30092d2e9451e828a4978313",
+          "path": "icelines-fetch/src/lib.rs",
+          "source_bytes": 13280
+        },
+        {
+          "git_blob": "f17dfbbfe60566b1383532e10a32c943495d51f8",
+          "path": "icelines-fetch/src/line_chemistry_outcome.rs",
+          "source_bytes": 7943
+        },
+        {
+          "git_blob": "88789e7194b006c48e5118bafe299b03e6b121c6",
+          "path": "icelines-fetch/src/management_behavior_source.rs",
+          "source_bytes": 14981
+        },
+        {
+          "git_blob": "6a330a44c94468052416a8399be38a1b8995e0db",
+          "path": "icelines-fetch/src/manifest.rs",
+          "source_bytes": 19636
+        },
+        {
+          "git_blob": "0d6f9a68d1fe133423bb608bd4b7129de8d4ad69",
+          "path": "icelines-fetch/src/moneypuck.rs",
+          "source_bytes": 8879
+        },
+        {
+          "git_blob": "3a36f8ba7a5f36a79003e68ab175e44cf5a935a1",
+          "path": "icelines-fetch/src/moneypuck_goalie_game.rs",
+          "source_bytes": 6874
+        },
+        {
+          "git_blob": "200d321ba0979feb1e1319f08a17e564701ad1cc",
+          "path": "icelines-fetch/src/moneypuck_line_acquisition.rs",
+          "source_bytes": 11985
+        },
+        {
+          "git_blob": "d8ffa753d5ea21f5ccebe356624973d952686f25",
+          "path": "icelines-fetch/src/moneypuck_line_baseline.rs",
+          "source_bytes": 14882
+        },
+        {
+          "git_blob": "63a6f140f62053427cfac53b969b404b1a14c244",
+          "path": "icelines-fetch/src/moneypuck_line_chemistry.rs",
+          "source_bytes": 13596
+        },
+        {
+          "git_blob": "aa1143c25e466cc793da7dcbee1512a2dc8e765f",
+          "path": "icelines-fetch/src/moneypuck_team_game.rs",
+          "source_bytes": 11731
+        },
+        {
+          "git_blob": "519b7ff8f3acaf435d7c5926d18838fabccdd851",
+          "path": "icelines-fetch/src/nhl_api.rs",
+          "source_bytes": 42993
+        },
+        {
+          "git_blob": "27a81f277d27fc83db3f179bdfcb1a416bef674a",
+          "path": "icelines-fetch/src/nhl_goalie_translation.rs",
+          "source_bytes": 20025
+        },
+        {
+          "git_blob": "18785684cbad674ebb9747b7f8e4b50ba801bc44",
+          "path": "icelines-fetch/src/official_identity_acquisition.rs",
+          "source_bytes": 43184
+        },
+        {
+          "git_blob": "6d50a5bf4ebad0cd986acee4d8b1f4ae0ed5ae60",
+          "path": "icelines-fetch/src/organization_window_completion.rs",
+          "source_bytes": 15940
+        },
+        {
+          "git_blob": "c2184b917f6b131a4f5e072d094f1e983fd88b0b",
+          "path": "icelines-fetch/src/organization_window_history.rs",
+          "source_bytes": 57135
+        },
+        {
+          "git_blob": "1b0ee1e88c7430c55e0825c6e942d87f7193e9f7",
+          "path": "icelines-fetch/src/player_line_matchup_profile.rs",
+          "source_bytes": 18489
+        },
+        {
+          "git_blob": "8e7c49a71ce4509962b1484393d837f9e8020427",
+          "path": "icelines-fetch/src/playoffs_bundle.rs",
+          "source_bytes": 124
+        },
+        {
+          "git_blob": "32b29c3e73f8106d0e48a32d3aded3945c562dbd",
+          "path": "icelines-fetch/src/prospect_career.rs",
+          "source_bytes": 43385
+        },
+        {
+          "git_blob": "ee89f711f92799124b3d49b06cb1e2cbdaa716e3",
+          "path": "icelines-fetch/src/prospect_census.rs",
+          "source_bytes": 41817
+        },
+        {
+          "git_blob": "5ccb40fd7282623e0aa743e9bddca58e1828add3",
+          "path": "icelines-fetch/src/prospect_discovery.rs",
+          "source_bytes": 56308
+        },
+        {
+          "git_blob": "fcc9357acacfac78675db17c9fd3f2140085d1ee",
+          "path": "icelines-fetch/src/prospect_population.rs",
+          "source_bytes": 12421
+        },
+        {
+          "git_blob": "8dc70080e5df291ef317df351d759dab1e4c126d",
+          "path": "icelines-fetch/src/prospect_source_audit.rs",
+          "source_bytes": 60598
+        },
+        {
+          "git_blob": "8d843f463a5982b68f1902cb72d40a1add698887",
+          "path": "icelines-fetch/src/query_provider.rs",
+          "source_bytes": 7104
+        },
+        {
+          "git_blob": "493f921cbea9cebcbec485330a06f05262ad3843",
+          "path": "icelines-fetch/src/records_provider.rs",
+          "source_bytes": 15832
+        },
+        {
+          "git_blob": "d68176fc32ed04f67f99391f5c1ddc6d241412ef",
+          "path": "icelines-fetch/src/resolver.rs",
+          "source_bytes": 5620
+        },
+        {
+          "git_blob": "f6de71c5205c69bcff8ec2ccef455c35407a0fa5",
+          "path": "icelines-fetch/src/scenario_registry.rs",
+          "source_bytes": 15341
+        },
+        {
+          "git_blob": "8f5c76a636b1b52c20993fca4bd62376466870f7",
+          "path": "icelines-fetch/src/schedule_remaining.rs",
+          "source_bytes": 7895
+        },
+        {
+          "git_blob": "2894c0166b6ded09beb4a3b1611ffa14d5a3eb33",
+          "path": "icelines-fetch/src/schema.rs",
+          "source_bytes": 110
+        },
+        {
+          "git_blob": "484ccb15356de31de8c037c7b21548170772a5fc",
+          "path": "icelines-fetch/src/scoring_outlook_provider.rs",
+          "source_bytes": 9952
+        },
+        {
+          "git_blob": "435850b95c15fb8afc1149fd937164ffbd4aae1c",
+          "path": "icelines-fetch/src/scoring_provider.rs",
+          "source_bytes": 22419
+        },
+        {
+          "git_blob": "d8a48dabdb2703e3078328480c27de8440034a4d",
+          "path": "icelines-fetch/src/series_momentum_builder.rs",
+          "source_bytes": 8532
+        },
+        {
+          "git_blob": "fff8cbbe94d274b0a9996310dad3ca5f0518dc72",
+          "path": "icelines-fetch/src/shift_chart.rs",
+          "source_bytes": 10139
+        },
+        {
+          "git_blob": "9e72609960cdd53c8318849380b4ebd56c1f7e3f",
+          "path": "icelines-fetch/src/shift_profile.rs",
+          "source_bytes": 8785
+        },
+        {
+          "git_blob": "7c249db95547c160bcebaca73621f11ad928ecd9",
+          "path": "icelines-fetch/src/snapshot.rs",
+          "source_bytes": 125548
+        },
+        {
+          "git_blob": "d208ead1dbb5f07b58ffded6e7b3e8d5d745bafb",
+          "path": "icelines-fetch/src/source_acquisition.rs",
+          "source_bytes": 14000
+        },
+        {
+          "git_blob": "04c4258f717e1e5c9dc860106b723a0c6cc421dd",
+          "path": "icelines-fetch/src/source_catalog.rs",
+          "source_bytes": 14614
+        },
+        {
+          "git_blob": "5009af4f638d7ae4290fb2ef89b7ab454505626f",
+          "path": "icelines-fetch/src/source_package_builder.rs",
+          "source_bytes": 6259
+        },
+        {
+          "git_blob": "633074bb2b012a8a4533c363f19030751018c04b",
+          "path": "icelines-fetch/src/source_package_store.rs",
+          "source_bytes": 9918
+        },
+        {
+          "git_blob": "33aac592941df6968d10bacd317fbe413c65290b",
+          "path": "icelines-fetch/src/stats_loader.rs",
+          "source_bytes": 70606
+        },
+        {
+          "git_blob": "c066f4b9a02de51ee0a5b1af348146e70342e0b2",
+          "path": "icelines-fetch/src/streaks_provider.rs",
+          "source_bytes": 22469
+        },
+        {
+          "git_blob": "ea25a36846ac8bda4cfdc5e32626a461b7422da2",
+          "path": "icelines-fetch/src/sync_engine.rs",
+          "source_bytes": 20199
+        },
+        {
+          "git_blob": "13925f0458ec810ca52594ed01fdd95693546118",
+          "path": "icelines-fetch/src/teams.rs",
+          "source_bytes": 8148
+        },
+        {
+          "git_blob": "0e126fd7e1bfdd1ec2ebed6cb442b0d343cf190a",
+          "path": "icelines-fetch/src/transactions/convert.rs",
+          "source_bytes": 162
+        },
+        {
+          "git_blob": "008dbcdb576e89863e51f0c0bda3d4783ae40df5",
+          "path": "icelines-fetch/src/transactions/espn.rs",
+          "source_bytes": 14360
+        },
+        {
+          "git_blob": "35ca2c26c5f917c9c6b4df43acef10ad2440c83f",
+          "path": "icelines-fetch/src/transactions/mod.rs",
+          "source_bytes": 2267
+        },
+        {
+          "git_blob": "d050b6338e60cd15d3b71d46780793e0e138bfbf",
+          "path": "icelines-fetch/tests/browser_native_parity.rs",
+          "source_bytes": 5464
+        },
+        {
+          "git_blob": "abb439e9ce2db72573cd5b4bad54f3814e33cb27",
+          "path": "icelines-fetch/tests/career_landing_mock.rs",
+          "source_bytes": 4873
+        },
+        {
+          "git_blob": "dac0dd12773b45f2f351c06c3400aefe096b61ea",
+          "path": "icelines-fetch/tests/fetch_retry_l15.rs",
+          "source_bytes": 6451
+        },
+        {
+          "git_blob": "5eb1dc82611f29ebd8c9b84228eee77a7bc29171",
+          "path": "icelines-fetch/tests/foster1_date_fetch.rs",
+          "source_bytes": 3857
+        },
+        {
+          "git_blob": "167e2de92fda1a73b8eaf3be52ea5e13a34fe610",
+          "path": "icelines-fetch/tests/foster_plus1_nhl_fetcher.rs",
+          "source_bytes": 4166
+        },
+        {
+          "git_blob": "7ca0e3b6461c8a1a21fc497e3ff0bf238ed115f5",
+          "path": "icelines-fetch/tests/foster_plus3_boxscore_persist.rs",
+          "source_bytes": 5265
+        },
+        {
+          "git_blob": "cf11334d9862bd42eedca4f20153e9b15d135873",
+          "path": "icelines-fetch/tests/integration_phase2.rs",
+          "source_bytes": 13987
+        },
+        {
+          "git_blob": "7a9da8aab959692e2eda9435f2f9d619b059ba1a",
+          "path": "icelines-fetch/tests/integration_pipeline.rs",
+          "source_bytes": 7955
+        },
+        {
+          "git_blob": "0ad6421dd473c951ea4ac71e44220dd4e4f7abdb",
+          "path": "icelines-fetch/tests/legacy_schemes_test.rs",
+          "source_bytes": 6422
+        },
+        {
+          "git_blob": "2d30a292c2114f5fbb0a68de4c3f6007289558ba",
+          "path": "icelines-fetch/tests/mock_nhl_api.rs",
+          "source_bytes": 47342
+        },
+        {
+          "git_blob": "755a6a911872083f5dfbcfa796dbb44028da2e9c",
+          "path": "icelines-fetch/tests/source_module_inventory.rs",
+          "source_bytes": 6048
+        },
+        {
+          "git_blob": "2352b7ffa3f1bcbfda726c1df271ea08046e632a",
+          "path": "icelines-fetch/tests/stats_loader.rs",
+          "source_bytes": 60701
+        },
+        {
+          "git_blob": "7322724b56f289977d6a8b51a57cbba653e7d5c4",
+          "path": "icelines-fetch/tests/transactions_mock.rs",
+          "source_bytes": 11759
+        },
+        {
+          "git_blob": "7a4ec5b7d4954ff8a38b4b95ebfbe447fda23cb3",
+          "path": "icelines-fetch/tests/transactions_storage.rs",
+          "source_bytes": 14688
+        }
+      ],
+      "rust_file_count": 110,
+      "rust_source_bytes": 2639219,
+      "trimmed_manifest_sha256": "dd183c095d12e4fa9374e55264812670a7bd94579b76a5053834906ba662e197"
+    },
+    {
+      "crate": "icelines-site",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-fetch"
+      ],
+      "files": [
+        {
+          "git_blob": "bbe1f4eeea46398282c367506faea69712234925",
+          "path": "icelines-site/src/builder.rs",
+          "source_bytes": 20924
+        },
+        {
+          "git_blob": "39692c2ad9c5890c4e9b4a8e36c6530f2fbe59b6",
+          "path": "icelines-site/src/error.rs",
+          "source_bytes": 328
+        },
+        {
+          "git_blob": "a80549db60cda8c7fc9dea5714f46cafb6285ca0",
+          "path": "icelines-site/src/html.rs",
+          "source_bytes": 11050
+        },
+        {
+          "git_blob": "10bbce25b46d52873ca9bc7c9378708ddaaad81e",
+          "path": "icelines-site/src/lib.rs",
+          "source_bytes": 139
+        },
+        {
+          "git_blob": "766d44b40f1f36738357d28d0aeab52c60610d65",
+          "path": "icelines-site/src/nav.rs",
+          "source_bytes": 6394
+        },
+        {
+          "git_blob": "6ed6135c60d89d1daeebce2d2f3b99a7766af844",
+          "path": "icelines-site/tests/site_stat_name_grep.rs",
+          "source_bytes": 7156
+        }
+      ],
+      "rust_file_count": 6,
+      "rust_source_bytes": 45991,
+      "trimmed_manifest_sha256": "c41ac910ee7f01c705b83650ce9699fad00052b4ac7d88c7162e0faec3101ca1"
+    },
+    {
+      "crate": "icelines-web",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-fetch",
+        "icelines-query"
+      ],
+      "files": [
+        {
+          "git_blob": "5884bc30a04dce344ceee3cb11c75d0ebbbafa18",
+          "path": "icelines-web/src/api.rs",
+          "source_bytes": 1800
+        },
+        {
+          "git_blob": "6ee5f600c9040f1ca7c620b79ab50ed14a989843",
+          "path": "icelines-web/src/card_store.rs",
+          "source_bytes": 28875
+        },
+        {
+          "git_blob": "b6fc05815cff6b38d3ee9e8c883edde7b75d32f3",
+          "path": "icelines-web/src/config.rs",
+          "source_bytes": 5744
+        },
+        {
+          "git_blob": "63cc60aaae903386f809aab4c0a350064825b50d",
+          "path": "icelines-web/src/dashboard_command.rs",
+          "source_bytes": 30546
+        },
+        {
+          "git_blob": "d14269e1d16ac54eb00133046302332e5e0e42e1",
+          "path": "icelines-web/src/error.rs",
+          "source_bytes": 34425
+        },
+        {
+          "git_blob": "d32b63b18703c101f65f60ce24b9add42ace7063",
+          "path": "icelines-web/src/handlers/admin.rs",
+          "source_bytes": 48141
+        },
+        {
+          "git_blob": "3ada46bf5d87c223c8a145bb2dc25f55a0bca9aa",
+          "path": "icelines-web/src/handlers/analytics_cache_report.rs",
+          "source_bytes": 39009
+        },
+        {
+          "git_blob": "ebdf245502bbaad60f8e840593ec634b72886d6b",
+          "path": "icelines-web/src/handlers/awards.rs",
+          "source_bytes": 5841
+        },
+        {
+          "git_blob": "630dbbabaff893dabe655c84fd0672d2110d27b4",
+          "path": "icelines-web/src/handlers/behavior_rankings.rs",
+          "source_bytes": 3789
+        },
+        {
+          "git_blob": "2e90f74757ecc9b21422fcdda09d1a2dcae300a7",
+          "path": "icelines-web/src/handlers/career.rs",
+          "source_bytes": 7015
+        },
+        {
+          "git_blob": "c6275348ab553715d84be53a9a242544a09084f8",
+          "path": "icelines-web/src/handlers/coming_soon.rs",
+          "source_bytes": 1512
+        },
+        {
+          "git_blob": "17f5c9f1d9ed9d8671d8e1d8737b617a0115bd79",
+          "path": "icelines-web/src/handlers/compare.rs",
+          "source_bytes": 21577
+        },
+        {
+          "git_blob": "4bffb03aa505e899018f82755b2f0d6724bbe745",
+          "path": "icelines-web/src/handlers/dashboard.rs",
+          "source_bytes": 137454
+        },
+        {
+          "git_blob": "02f038bb355fbaf6bbbabd3ff9b9bcb7c8c217a5",
+          "path": "icelines-web/src/handlers/depth.rs",
+          "source_bytes": 5126
+        },
+        {
+          "git_blob": "acc2dae39beeaa424275921de27f06e2b768abad",
+          "path": "icelines-web/src/handlers/docs.rs",
+          "source_bytes": 2294
+        },
+        {
+          "git_blob": "c56d42b0ea7d0c68715d285ad926db0269b9c30d",
+          "path": "icelines-web/src/handlers/fantasy.rs",
+          "source_bytes": 57199
+        },
+        {
+          "git_blob": "0194572908cbd952454c5e7475be8c5f3e4b92ac",
+          "path": "icelines-web/src/handlers/favorites.rs",
+          "source_bytes": 25492
+        },
+        {
+          "git_blob": "3bd5f2103d132c937c40b4237239d73735b6ec2c",
+          "path": "icelines-web/src/handlers/favorites_data.rs",
+          "source_bytes": 19020
+        },
+        {
+          "git_blob": "70f14315a20ff8aa452b83d1266d22939d7f6e13",
+          "path": "icelines-web/src/handlers/game.rs",
+          "source_bytes": 8599
+        },
+        {
+          "git_blob": "c1bd827c9b729a23b366e029594e2d933edcdbf8",
+          "path": "icelines-web/src/handlers/goalies.rs",
+          "source_bytes": 16946
+        },
+        {
+          "git_blob": "256f579f6fb6898f821779899842cd40f9f03746",
+          "path": "icelines-web/src/handlers/home.rs",
+          "source_bytes": 5455
+        },
+        {
+          "git_blob": "1a836dedb6d6f55dda9969e92b15949807e1a22c",
+          "path": "icelines-web/src/handlers/leaders.rs",
+          "source_bytes": 78171
+        },
+        {
+          "git_blob": "bbb7fab936be77d170c49072827e6dc67bf0e18b",
+          "path": "icelines-web/src/handlers/not_found.rs",
+          "source_bytes": 1071
+        },
+        {
+          "git_blob": "fcf8304827f7bbe3ef7a79b9acf095b2207d62bc",
+          "path": "icelines-web/src/handlers/player.rs",
+          "source_bytes": 27648
+        },
+        {
+          "git_blob": "61c245a744ad82aa72aab1cc2dc5915177870d89",
+          "path": "icelines-web/src/handlers/playoffs.rs",
+          "source_bytes": 7174
+        },
+        {
+          "git_blob": "466ffe0c716e3ad4881b04e1082fa5e24361efb1",
+          "path": "icelines-web/src/handlers/poach.rs",
+          "source_bytes": 35942
+        },
+        {
+          "git_blob": "ceca16496a4dedcb7074a42a20017faf3e4cf9ec",
+          "path": "icelines-web/src/handlers/prospect_arrival.rs",
+          "source_bytes": 4714
+        },
+        {
+          "git_blob": "a564befaad181f55813eaa687d75b6fe91d41b24",
+          "path": "icelines-web/src/handlers/prospect_census.rs",
+          "source_bytes": 15970
+        },
+        {
+          "git_blob": "91658503f022f2a1991514be57635a74ea9df8ed",
+          "path": "icelines-web/src/handlers/records.rs",
+          "source_bytes": 22415
+        },
+        {
+          "git_blob": "0fc0fa038bc77ed6f9c34237d2b718d980c3d20f",
+          "path": "icelines-web/src/handlers/schedule.rs",
+          "source_bytes": 6690
+        },
+        {
+          "git_blob": "c4f24ca27e965e278b575d1327bf590def6ad8dd",
+          "path": "icelines-web/src/handlers/scores.rs",
+          "source_bytes": 7473
+        },
+        {
+          "git_blob": "b79ed3f6c3b57167ecef03e645dd733c2ac337a0",
+          "path": "icelines-web/src/handlers/scoring.rs",
+          "source_bytes": 49424
+        },
+        {
+          "git_blob": "13412cb6a7fdbdc22e18c3add859a9efd2ce79be",
+          "path": "icelines-web/src/handlers/scouting.rs",
+          "source_bytes": 9539
+        },
+        {
+          "git_blob": "d670d907dea9c6a0688a9676bbd4a7b1448726fa",
+          "path": "icelines-web/src/handlers/season_type.rs",
+          "source_bytes": 779
+        },
+        {
+          "git_blob": "c8a5449d3ab513af20994341676671f07b89fab8",
+          "path": "icelines-web/src/handlers/shared.rs",
+          "source_bytes": 6079
+        },
+        {
+          "git_blob": "760bc6117df7cc9b916a80a2a8c501ef74554bee",
+          "path": "icelines-web/src/handlers/signals.rs",
+          "source_bytes": 23807
+        },
+        {
+          "git_blob": "58004505f4a9ab9696da6ed18213cb1a3a0925e6",
+          "path": "icelines-web/src/handlers/streaks.rs",
+          "source_bytes": 11679
+        },
+        {
+          "git_blob": "1c4ee2734264ed0d4ab98d617fe5ed7efd931b4e",
+          "path": "icelines-web/src/handlers/team.rs",
+          "source_bytes": 36282
+        },
+        {
+          "git_blob": "5b7cb7342eb1ec3f4f3c3dde681508e432409e3c",
+          "path": "icelines-web/src/handlers/team_card.rs",
+          "source_bytes": 41623
+        },
+        {
+          "git_blob": "4ea2171406c98d27802cdcbac7aabfd744201379",
+          "path": "icelines-web/src/handlers/transactions.rs",
+          "source_bytes": 9527
+        },
+        {
+          "git_blob": "7e9d3d9a4712a5d25b14a52d12c78eed94e89c52",
+          "path": "icelines-web/src/handlers/window.rs",
+          "source_bytes": 3866
+        },
+        {
+          "git_blob": "c2b5911b55ff92a531ea58c3e72983299b997c17",
+          "path": "icelines-web/src/lib.rs",
+          "source_bytes": 29558
+        },
+        {
+          "git_blob": "6ae5b7a91c931b604db2944fa38fdb0c98147383",
+          "path": "icelines-web/src/state.rs",
+          "source_bytes": 10108
+        },
+        {
+          "git_blob": "fd3ed196d4fd1534c37fe4f2b2fa0345841fa7c2",
+          "path": "icelines-web/src/static_assets.rs",
+          "source_bytes": 11052
+        },
+        {
+          "git_blob": "c2748c64b456bef56d4cf15e8c5ca16280c5d8f8",
+          "path": "icelines-web/src/templates.rs",
+          "source_bytes": 57100
+        },
+        {
+          "git_blob": "b6ff9068a12814d7f7baacd8d5c4d180d4750ff9",
+          "path": "icelines-web/src/workbench.rs",
+          "source_bytes": 5364
+        },
+        {
+          "git_blob": "a8de725a75a342fc742ddf882650c27ac48576d5",
+          "path": "icelines-web/tests/behavior_rankings_routes.rs",
+          "source_bytes": 1657
+        },
+        {
+          "git_blob": "d89f27607fb3618b4a34629316ab65bde4440e21",
+          "path": "icelines-web/tests/fantasy_template.rs",
+          "source_bytes": 2285
+        },
+        {
+          "git_blob": "dc17f790f416dcc52c1201645b4ce2f6aa8d8fca",
+          "path": "icelines-web/tests/l1_router.rs",
+          "source_bytes": 292521
+        },
+        {
+          "git_blob": "e1b1c174736d0be4b16700893f712806708deb5c",
+          "path": "icelines-web/tests/l1_static.rs",
+          "source_bytes": 9033
+        },
+        {
+          "git_blob": "67df4c914ad98501efbd3e12988d30bc410f533c",
+          "path": "icelines-web/tests/l2_analytics_cache_report.rs",
+          "source_bytes": 50929
+        },
+        {
+          "git_blob": "498b71587bfb999bef66228d2eaa500a0ac28ccf",
+          "path": "icelines-web/tests/organization_window_routes.rs",
+          "source_bytes": 6883
+        },
+        {
+          "git_blob": "ac231db8d304b0c0fba61eb711ff851c2bbec248",
+          "path": "icelines-web/tests/persona_wave17.rs",
+          "source_bytes": 13271
+        },
+        {
+          "git_blob": "8bc1be1b6be6434433df6bbdba180d16c07a798e",
+          "path": "icelines-web/tests/persona_wave19.rs",
+          "source_bytes": 7175
+        },
+        {
+          "git_blob": "cced4f84468687121fb49565487a0122cff2fc1b",
+          "path": "icelines-web/tests/persona_wave21_parity.rs",
+          "source_bytes": 9690
+        },
+        {
+          "git_blob": "31210750f8a056312cb25a0b030d399cdfc0c172",
+          "path": "icelines-web/tests/persona_wave22b_envelope.rs",
+          "source_bytes": 9456
+        },
+        {
+          "git_blob": "8fce3430188050f1b2b24d0a7fa1612ef9fe5e41",
+          "path": "icelines-web/tests/persona_wave8.rs",
+          "source_bytes": 28273
+        },
+        {
+          "git_blob": "a9cfbb98b89580bd22013cf1631d95cebe2ddd87",
+          "path": "icelines-web/tests/team_card_routes.rs",
+          "source_bytes": 46536
+        },
+        {
+          "git_blob": "f60c794a4de403c5e64fae8a2270a9351f39367b",
+          "path": "icelines-web/tests/ted_lindsay_route_inventory.rs",
+          "source_bytes": 6100
+        }
+      ],
+      "rust_file_count": 59,
+      "rust_source_bytes": 1502723,
+      "trimmed_manifest_sha256": "3e16a41bb35fe22fb5cc70729439af08c60ab285edf090de1492b04f6df49301"
+    },
+    {
+      "crate": "icelines-cli",
+      "direct_icelines_dependencies": [
+        "icelines-core",
+        "icelines-fetch",
+        "icelines-query",
+        "icelines-web"
+      ],
+      "files": [
+        {
+          "git_blob": "b4b9f0ca2d1eec9fbfa53132ea77d8481d3ff021",
+          "path": "icelines-cli/build.rs",
+          "source_bytes": 931
+        },
+        {
+          "git_blob": "eb41bb63deef009f4a4c2894de7e78b7343d3c97",
+          "path": "icelines-cli/src/ai.rs",
+          "source_bytes": 28085
+        },
+        {
+          "git_blob": "0df42c397e5958da60d5d0ea009891e01350da42",
+          "path": "icelines-cli/src/cli.rs",
+          "source_bytes": 454507
+        },
+        {
+          "git_blob": "9ba4fbb8fec609ed4f043be7d01b3075974efe4f",
+          "path": "icelines-cli/src/commands/analysis.rs",
+          "source_bytes": 28610
+        },
+        {
+          "git_blob": "16a9c534044b42037bdff57f08035290ebdb160b",
+          "path": "icelines-cli/src/commands/awards.rs",
+          "source_bytes": 3257
+        },
+        {
+          "git_blob": "477f4abbc57eb4476781ec33bf285067b9b2d695",
+          "path": "icelines-cli/src/commands/card_renderer.rs",
+          "source_bytes": 8430
+        },
+        {
+          "git_blob": "472d665ef6ca85113cef4a53e115bc2d390516a1",
+          "path": "icelines-cli/src/commands/config.rs",
+          "source_bytes": 3517
+        },
+        {
+          "git_blob": "b02a3e3a4b84d795f09070c84c3cafa157b43895",
+          "path": "icelines-cli/src/commands/data.rs",
+          "source_bytes": 20377
+        },
+        {
+          "git_blob": "fac417a48a92b1368c20751c4ab5eac819d24bb8",
+          "path": "icelines-cli/src/commands/data_status.rs",
+          "source_bytes": 8321
+        },
+        {
+          "git_blob": "3b21e7371bc07f7f980b0da6cee99656cb6462a0",
+          "path": "icelines-cli/src/commands/export.rs",
+          "source_bytes": 154018
+        },
+        {
+          "git_blob": "5eb9450d6d7e94f45dd4fcbbd295195a98a9cf88",
+          "path": "icelines-cli/src/commands/fantasy.rs",
+          "source_bytes": 420437
+        },
+        {
+          "git_blob": "03903514ffe2d49163c6093722a4cf911d7cd286",
+          "path": "icelines-cli/src/commands/favorites.rs",
+          "source_bytes": 11170
+        },
+        {
+          "git_blob": "b7c7f079288667cfd2d1dba0bec494ac22e7b7f8",
+          "path": "icelines-cli/src/commands/fetch.rs",
+          "source_bytes": 109417
+        },
+        {
+          "git_blob": "fe775bad661d4bf0c5213e5b2b1ba3a7b384e84c",
+          "path": "icelines-cli/src/commands/icecast.rs",
+          "source_bytes": 620555
+        },
+        {
+          "git_blob": "b5ea58dcbf3dad7ed800b5966d3f5fa2d99c3857",
+          "path": "icelines-cli/src/commands/layout.rs",
+          "source_bytes": 4432
+        },
+        {
+          "git_blob": "a6e9d1e7e64a01b76315ffa68a78a61630d696c1",
+          "path": "icelines-cli/src/commands/mates.rs",
+          "source_bytes": 5528
+        },
+        {
+          "git_blob": "978c0804d878351507c2c9d20affef1e3f6dde18",
+          "path": "icelines-cli/src/commands/menu.rs",
+          "source_bytes": 17571
+        },
+        {
+          "git_blob": "37767da6aaccc2a882c50706a8e07136420c6f53",
+          "path": "icelines-cli/src/commands/mod.rs",
+          "source_bytes": 638
+        },
+        {
+          "git_blob": "1d4ef90b7ec2b65bb39e99e01e5e816472f28147",
+          "path": "icelines-cli/src/commands/output.rs",
+          "source_bytes": 8895
+        },
+        {
+          "git_blob": "991b3c424da083f56c4efe45697e35514a4e4f61",
+          "path": "icelines-cli/src/commands/players.rs",
+          "source_bytes": 7279
+        },
+        {
+          "git_blob": "16d847e53a9b515f62ea9370caa0f73a9c5c0a9b",
+          "path": "icelines-cli/src/commands/playoffs.rs",
+          "source_bytes": 15731
+        },
+        {
+          "git_blob": "f6a848bbde90367e4690ad7a4a896e5f33654bbe",
+          "path": "icelines-cli/src/commands/poach.rs",
+          "source_bytes": 42162
+        },
+        {
+          "git_blob": "352898ef0b3de34e4330ede38b6a009b67a1f5bf",
+          "path": "icelines-cli/src/commands/project.rs",
+          "source_bytes": 9142
+        },
+        {
+          "git_blob": "a8511f166c0611b30ece931dd2fd338ec6ca993b",
+          "path": "icelines-cli/src/commands/query.rs",
+          "source_bytes": 147841
+        },
+        {
+          "git_blob": "6b98a9eb022e9ea79a1ace70d771057f649973be",
+          "path": "icelines-cli/src/commands/query_career.rs",
+          "source_bytes": 28270
+        },
+        {
+          "git_blob": "ccb3e10477b2e683ba8c01403e66eb19582c8324",
+          "path": "icelines-cli/src/commands/query_window.rs",
+          "source_bytes": 12197
+        },
+        {
+          "git_blob": "99415ab6d4f761185a539a393861a097a6ca18ab",
+          "path": "icelines-cli/src/commands/rank.rs",
+          "source_bytes": 2398
+        },
+        {
+          "git_blob": "9a3b0f572478a96a3e2b851ae746be3a0a9ba83c",
+          "path": "icelines-cli/src/commands/records.rs",
+          "source_bytes": 7900
+        },
+        {
+          "git_blob": "1136ba3dd5f057b8cee3a4d9d5b8ffd6ed70c231",
+          "path": "icelines-cli/src/commands/report.rs",
+          "source_bytes": 45390
+        },
+        {
+          "git_blob": "9c79b4f9b68c5634f71db8c2dcb08be999846a57",
+          "path": "icelines-cli/src/commands/scheme.rs",
+          "source_bytes": 11889
+        },
+        {
+          "git_blob": "bea5d8e17b789335541fa305b5f52798fb0f306e",
+          "path": "icelines-cli/src/commands/scheme_dialects.rs",
+          "source_bytes": 13829
+        },
+        {
+          "git_blob": "a88e82b804a57f8a6d8ea1dd31ed541af522b13d",
+          "path": "icelines-cli/src/commands/scouting.rs",
+          "source_bytes": 31388
+        },
+        {
+          "git_blob": "7f2d11920a0066a169a8acc396ccf2ab23c92dbd",
+          "path": "icelines-cli/src/commands/serve.rs",
+          "source_bytes": 11507
+        },
+        {
+          "git_blob": "b87c9aee6624595d5420bce60bc5cc48f0b82ad3",
+          "path": "icelines-cli/src/commands/setup.rs",
+          "source_bytes": 12528
+        },
+        {
+          "git_blob": "0ef09e9a8552069215426efebe6f51f95b0519a9",
+          "path": "icelines-cli/src/commands/signals.rs",
+          "source_bytes": 20897
+        },
+        {
+          "git_blob": "80582a47aa89e8313b4bd868f8542f491290b838",
+          "path": "icelines-cli/src/commands/snapshot.rs",
+          "source_bytes": 10306
+        },
+        {
+          "git_blob": "b33ef19439a1a4a247ced405ce97a68a1a6d7355",
+          "path": "icelines-cli/src/commands/stathead.rs",
+          "source_bytes": 21029
+        },
+        {
+          "git_blob": "340e84bf7f20e67ed14bcc54f2f38c974e284526",
+          "path": "icelines-cli/src/commands/streaks.rs",
+          "source_bytes": 3087
+        },
+        {
+          "git_blob": "9dd5cab8cd53b38f763e5317d4b4d41933e1941b",
+          "path": "icelines-cli/src/commands/team.rs",
+          "source_bytes": 10506
+        },
+        {
+          "git_blob": "118939f3ba3c11bd5083008d1f9da25d900b16f9",
+          "path": "icelines-cli/src/commands/tonight.rs",
+          "source_bytes": 23884
+        },
+        {
+          "git_blob": "2b7435891355ea9beeb6816921e15fc85958c90c",
+          "path": "icelines-cli/src/commands/transactions.rs",
+          "source_bytes": 10906
+        },
+        {
+          "git_blob": "54cb218fef18525f7839422eaa60721879b048d0",
+          "path": "icelines-cli/src/config.rs",
+          "source_bytes": 44540
+        },
+        {
+          "git_blob": "395af4e0d3eeea5571a72417e0bec401694bf30c",
+          "path": "icelines-cli/src/db.rs",
+          "source_bytes": 64577
+        },
+        {
+          "git_blob": "08da67a7887bf7a113efad2d451169dd4a97ebfd",
+          "path": "icelines-cli/src/error.rs",
+          "source_bytes": 462
+        },
+        {
+          "git_blob": "80b5a59c588a3b325dfa683a3a022e8243ca38b6",
+          "path": "icelines-cli/src/event_stream.rs",
+          "source_bytes": 13868
+        },
+        {
+          "git_blob": "f2e782838746bb3b16f2be467a897e2a85f6d3dd",
+          "path": "icelines-cli/src/fantasy_db.rs",
+          "source_bytes": 39
+        },
+        {
+          "git_blob": "8842ce878e05dca854a306863da01ec87c74a378",
+          "path": "icelines-cli/src/favorites_view.rs",
+          "source_bytes": 11680
+        },
+        {
+          "git_blob": "d73b2125c2a78534924326e36455536a53111a5b",
+          "path": "icelines-cli/src/lib.rs",
+          "source_bytes": 439
+        },
+        {
+          "git_blob": "ff75bb43f3ae50dea782d227ea1de1e393bb2f43",
+          "path": "icelines-cli/src/main.rs",
+          "source_bytes": 129091
+        },
+        {
+          "git_blob": "a566381c595c19fb6c94eb4534e9ee2d5877cc81",
+          "path": "icelines-cli/src/render/mod.rs",
+          "source_bytes": 18
+        },
+        {
+          "git_blob": "6aabeb0f7b778247effb3f3401a95c6e0aaac97f",
+          "path": "icelines-cli/src/render/terminal.rs",
+          "source_bytes": 11347
+        },
+        {
+          "git_blob": "3540c318a2fb38ed15a4ab051202326c79168f4d",
+          "path": "icelines-cli/src/start_slug.rs",
+          "source_bytes": 35123
+        },
+        {
+          "git_blob": "a97b9e1804842213395ba0c9684142d5c6ed0d33",
+          "path": "icelines-cli/src/test_utils.rs",
+          "source_bytes": 1147
+        },
+        {
+          "git_blob": "6e3c3df86fab2043c778518985688f8cf792e668",
+          "path": "icelines-cli/src/tui/app.rs",
+          "source_bytes": 311249
+        },
+        {
+          "git_blob": "aeb001a01bc9a301c9ebab03e9b931f38cf66c57",
+          "path": "icelines-cli/src/tui/chrome.rs",
+          "source_bytes": 6423
+        },
+        {
+          "git_blob": "f4ea5af8b68aa2adc86c6a4ff4ba9e5e045a3cc0",
+          "path": "icelines-cli/src/tui/command.rs",
+          "source_bytes": 156178
+        },
+        {
+          "git_blob": "4b2673facf7e2711453010652766ebb3f6a0fd54",
+          "path": "icelines-cli/src/tui/dashboard_panel.rs",
+          "source_bytes": 46098
+        },
+        {
+          "git_blob": "161592aca93c2a689e8985cba49a394b071a58d6",
+          "path": "icelines-cli/src/tui/event.rs",
+          "source_bytes": 4984
+        },
+        {
+          "git_blob": "e76049f0986e0bc9b4850039a3eaef43848016d1",
+          "path": "icelines-cli/src/tui/filter_state.rs",
+          "source_bytes": 15797
+        },
+        {
+          "git_blob": "05c7e74d40ce35bf44506dbdec2b03bfb7b82209",
+          "path": "icelines-cli/src/tui/headshot.rs",
+          "source_bytes": 16075
+        },
+        {
+          "git_blob": "81fb270f714c72b38484dbdf7153e5e52fc02a87",
+          "path": "icelines-cli/src/tui/loader.rs",
+          "source_bytes": 5695
+        },
+        {
+          "git_blob": "f846928edd8ec5ea0a02a942c1708b432e14727a",
+          "path": "icelines-cli/src/tui/mdi.rs",
+          "source_bytes": 28351
+        },
+        {
+          "git_blob": "d301ac96f904445df5c178501651d5bf40326b56",
+          "path": "icelines-cli/src/tui/mod.rs",
+          "source_bytes": 12783
+        },
+        {
+          "git_blob": "74698c8b0260a8c91ac50c6ef51e5351463f46ac",
+          "path": "icelines-cli/src/tui/persona_jack_adams.rs",
+          "source_bytes": 40758
+        },
+        {
+          "git_blob": "177abff1b46abe0fb3af1385d9203746d2864695",
+          "path": "icelines-cli/src/tui/pickers.rs",
+          "source_bytes": 5686
+        },
+        {
+          "git_blob": "26ae3220d8bfde165df724ecde57ae5dd04687ec",
+          "path": "icelines-cli/src/tui/playoffs.rs",
+          "source_bytes": 7316
+        },
+        {
+          "git_blob": "591054da03620d8d9ffd7a22eed6719b7eb83e16",
+          "path": "icelines-cli/src/tui/schedule.rs",
+          "source_bytes": 15524
+        },
+        {
+          "git_blob": "0921f3ad30174dc76468e6ee2810e3485432a09f",
+          "path": "icelines-cli/src/tui/screen.rs",
+          "source_bytes": 11283
+        },
+        {
+          "git_blob": "7116bd4c28e960065e20b3d128a51cba4900a792",
+          "path": "icelines-cli/src/tui/screens/comps.rs",
+          "source_bytes": 14698
+        },
+        {
+          "git_blob": "7672771f64b38a71b0e4a36a9cfe1ec7979e4a95",
+          "path": "icelines-cli/src/tui/screens/depth.rs",
+          "source_bytes": 11315
+        },
+        {
+          "git_blob": "447e63de565946814cb67d0cb6cbe364b3f5b7ec",
+          "path": "icelines-cli/src/tui/screens/fantasy.rs",
+          "source_bytes": 36216
+        },
+        {
+          "git_blob": "ae96ada53a098b56e0e5b40adc87b498b9936318",
+          "path": "icelines-cli/src/tui/screens/favorites.rs",
+          "source_bytes": 20458
+        },
+        {
+          "git_blob": "ac942d6180f8f98404140d510a4ed7e45a9b6b37",
+          "path": "icelines-cli/src/tui/screens/game_detail.rs",
+          "source_bytes": 28788
+        },
+        {
+          "git_blob": "a0ba7bf6161095a9006777437ae1fc36dec984f1",
+          "path": "icelines-cli/src/tui/screens/goalies.rs",
+          "source_bytes": 33291
+        },
+        {
+          "git_blob": "dd568976d6f0942e01d484172c21a47594e600ac",
+          "path": "icelines-cli/src/tui/screens/home.rs",
+          "source_bytes": 6189
+        },
+        {
+          "git_blob": "772937a2d4a48846475d61baded9113a0006413c",
+          "path": "icelines-cli/src/tui/screens/misc.rs",
+          "source_bytes": 79176
+        },
+        {
+          "git_blob": "cfb60964f96e1aade21c95daf26b6010b12cfe68",
+          "path": "icelines-cli/src/tui/screens/mod.rs",
+          "source_bytes": 213947
+        },
+        {
+          "git_blob": "8169dcff79c475c929b829fead4108dd46b25a99",
+          "path": "icelines-cli/src/tui/screens/player.rs",
+          "source_bytes": 59365
+        },
+        {
+          "git_blob": "134fd3332107d6197e85444b333aa92e36a4fa4f",
+          "path": "icelines-cli/src/tui/screens/player_awards.rs",
+          "source_bytes": 4698
+        },
+        {
+          "git_blob": "c265da403d26dfcd9e9db5f87eb9260df9777a10",
+          "path": "icelines-cli/src/tui/screens/player_records.rs",
+          "source_bytes": 10678
+        },
+        {
+          "git_blob": "3e5c762127a92a16aded870f0778d4a1e6574110",
+          "path": "icelines-cli/src/tui/screens/player_streaks.rs",
+          "source_bytes": 6222
+        },
+        {
+          "git_blob": "76bccada4942c206b00ebe21f02c527503ae5396",
+          "path": "icelines-cli/src/tui/screens/playoffs.rs",
+          "source_bytes": 35224
+        },
+        {
+          "git_blob": "db14865a59b32176f58ec7416b6658ccdc60c389",
+          "path": "icelines-cli/src/tui/screens/poach.rs",
+          "source_bytes": 11877
+        },
+        {
+          "git_blob": "055efe571e0e35faf8a7c52aa4fe1ee12e4d76f5",
+          "path": "icelines-cli/src/tui/screens/queries.rs",
+          "source_bytes": 108721
+        },
+        {
+          "git_blob": "182c882ffa16c7138647ba9acd52396ca389df64",
+          "path": "icelines-cli/src/tui/screens/schedule.rs",
+          "source_bytes": 54336
+        },
+        {
+          "git_blob": "47fbbe17b1c76b85e658f386ef93fa7635d153d6",
+          "path": "icelines-cli/src/tui/screens/search.rs",
+          "source_bytes": 8484
+        },
+        {
+          "git_blob": "9fa30f920c5194c3b62c8fcd9b909a14777c109f",
+          "path": "icelines-cli/src/tui/screens/team.rs",
+          "source_bytes": 18240
+        },
+        {
+          "git_blob": "435355450580122ab4facc4391060a3b38ab30b1",
+          "path": "icelines-cli/src/tui/screens/team_card.rs",
+          "source_bytes": 89725
+        },
+        {
+          "git_blob": "ce81f50b532c67ad14feda01bc393113f2bde453",
+          "path": "icelines-cli/src/tui/screens/transactions.rs",
+          "source_bytes": 42207
+        },
+        {
+          "git_blob": "590875c539446859d944960b88b11b539825bc23",
+          "path": "icelines-cli/src/tui/sparkline.rs",
+          "source_bytes": 8322
+        },
+        {
+          "git_blob": "c245cb01a8555565d255100841f0034a0001c627",
+          "path": "icelines-cli/src/tui/sync_banner.rs",
+          "source_bytes": 7734
+        },
+        {
+          "git_blob": "1217056c6ef1823034dd841c6de90923c2611d83",
+          "path": "icelines-cli/src/tui/tonight.rs",
+          "source_bytes": 5716
+        },
+        {
+          "git_blob": "03268f4084220ad567f4ca49bee0093d0b8a03a5",
+          "path": "icelines-cli/src/tui/widgets/mod.rs",
+          "source_bytes": 5932
+        },
+        {
+          "git_blob": "82be1f68327ff4245fe8b702a36aa9e7e3b0f8fb",
+          "path": "icelines-cli/src/tui/workbench.rs",
+          "source_bytes": 8641
+        },
+        {
+          "git_blob": "2b45602c305f57346a2a2682d9aa3c2b0179da4c",
+          "path": "icelines-cli/src/visual.rs",
+          "source_bytes": 3517
+        },
+        {
+          "git_blob": "f5cf9a419315f0a171122ad6c78588feae2512e3",
+          "path": "icelines-cli/tests/art_ross_a0_parity.rs",
+          "source_bytes": 11404
+        },
+        {
+          "git_blob": "370e3d5f9e74b388b77c9c9862f36f44abe28fdc",
+          "path": "icelines-cli/tests/art_ross_a2_executor.rs",
+          "source_bytes": 13755
+        },
+        {
+          "git_blob": "e65a34d52ef2b4066cf40bb16f099493c8b52500",
+          "path": "icelines-cli/tests/art_ross_a5_explain.rs",
+          "source_bytes": 6532
+        },
+        {
+          "git_blob": "516a1f6e986e2a96f105f0e736ce82a0a078e6ef",
+          "path": "icelines-cli/tests/art_ross_w14_semantic.rs",
+          "source_bytes": 39708
+        },
+        {
+          "git_blob": "f16811637d2eafb9d52514a193bc12732b2835a8",
+          "path": "icelines-cli/tests/art_ross_w14b_goalies.rs",
+          "source_bytes": 12425
+        },
+        {
+          "git_blob": "4a29b39a4215a95f130af38ad00b39b9343c1a66",
+          "path": "icelines-cli/tests/art_ross_w15_trades.rs",
+          "source_bytes": 16762
+        },
+        {
+          "git_blob": "ae7ec39e1986635a7bb348e26c29ba4b1abe426f",
+          "path": "icelines-cli/tests/art_ross_w23_tui_filter.rs",
+          "source_bytes": 12439
+        },
+        {
+          "git_blob": "ae0ceaa6bf78f9e726dbc072a76accdfdff73b7c",
+          "path": "icelines-cli/tests/art_ross_w25_career_filter.rs",
+          "source_bytes": 8391
+        },
+        {
+          "git_blob": "e52d0d02f6e95b4aa7efb0ec871ee02f236b0232",
+          "path": "icelines-cli/tests/fantasy_week_plan_help.rs",
+          "source_bytes": 1343
+        },
+        {
+          "git_blob": "519a54b4e6eca62b36e4f92df607deea863c6f69",
+          "path": "icelines-cli/tests/foster_capability_matrix.rs",
+          "source_bytes": 9980
+        },
+        {
+          "git_blob": "f11c9ac80e7ef4b77d300b47a5ed458363141cc1",
+          "path": "icelines-cli/tests/goalies_web_cli_parity.rs",
+          "source_bytes": 39631
+        },
+        {
+          "git_blob": "ceb59ff53a18719ed83cad30e08afa815249f7a5",
+          "path": "icelines-cli/tests/lindsay_l3_golden.rs",
+          "source_bytes": 6312
+        },
+        {
+          "git_blob": "45a649689a68dd435fdb7182dcd1d06663a53c1b",
+          "path": "icelines-cli/tests/lindsay_l5_subprocess.rs",
+          "source_bytes": 6008
+        },
+        {
+          "git_blob": "e3372518854cec86abe771097ee639f8bedf7463",
+          "path": "icelines-cli/tests/persona_foster.rs",
+          "source_bytes": 16177
+        },
+        {
+          "git_blob": "8205be0f077d4434531c6cbc56011815e9da20f4",
+          "path": "icelines-cli/tests/persona_masterton_standalone.rs",
+          "source_bytes": 7069
+        },
+        {
+          "git_blob": "4bd40c70e1e0e0dc905a3ad6281d321935bddb3b",
+          "path": "icelines-cli/tests/persona_scenarios.rs",
+          "source_bytes": 29113
+        },
+        {
+          "git_blob": "27d0928fa09d918bebc5ee17c1068cdc0ed20b8e",
+          "path": "icelines-cli/tests/persona_wave10.rs",
+          "source_bytes": 40243
+        },
+        {
+          "git_blob": "0ba3386d0d6aaf626d1e3b0413bed2cbc7544897",
+          "path": "icelines-cli/tests/persona_wave11.rs",
+          "source_bytes": 52148
+        },
+        {
+          "git_blob": "9d152db484d4c52b3db82b633e437a586a271994",
+          "path": "icelines-cli/tests/persona_wave16.rs",
+          "source_bytes": 33394
+        },
+        {
+          "git_blob": "47e2594345868012ff09f0e402892600aa5fa306",
+          "path": "icelines-cli/tests/persona_wave18.rs",
+          "source_bytes": 15760
+        },
+        {
+          "git_blob": "81a741bb4c1fe39a0b137f3745a4cf91003c3427",
+          "path": "icelines-cli/tests/persona_wave2.rs",
+          "source_bytes": 25027
+        },
+        {
+          "git_blob": "37ceeb3aa1d318e926ca27e35faef11d326adf3d",
+          "path": "icelines-cli/tests/persona_wave20.rs",
+          "source_bytes": 8451
+        },
+        {
+          "git_blob": "68eee496ba050571cfea73ee718961f2d732d842",
+          "path": "icelines-cli/tests/persona_wave23.rs",
+          "source_bytes": 6533
+        },
+        {
+          "git_blob": "9c6bff25424d3b8f9be874574c4abae3f88ab68b",
+          "path": "icelines-cli/tests/persona_wave25.rs",
+          "source_bytes": 5760
+        },
+        {
+          "git_blob": "9d482bfd2aac1a2bba35ca50a1a20cc78fcab0d9",
+          "path": "icelines-cli/tests/persona_wave3.rs",
+          "source_bytes": 25328
+        },
+        {
+          "git_blob": "11bd057a06e77004f531c4a85ace2cbf6d8bf46e",
+          "path": "icelines-cli/tests/persona_wave4.rs",
+          "source_bytes": 31507
+        },
+        {
+          "git_blob": "e0fb860207a034a13814bd243173a86ba5246e15",
+          "path": "icelines-cli/tests/persona_wave5.rs",
+          "source_bytes": 30866
+        },
+        {
+          "git_blob": "d3c4190e3b51c9075614768fc00d0995ae4ac3b9",
+          "path": "icelines-cli/tests/persona_wave6.rs",
+          "source_bytes": 23404
+        },
+        {
+          "git_blob": "becac1564871064cc04ed16d5cb785fb9873d96d",
+          "path": "icelines-cli/tests/persona_wave7.rs",
+          "source_bytes": 35166
+        },
+        {
+          "git_blob": "47f0d91e87a1a33aec4a8c2f75c3e84f6412e900",
+          "path": "icelines-cli/tests/persona_wave9.rs",
+          "source_bytes": 33419
+        },
+        {
+          "git_blob": "7d7478689bbb69c71be57748b77e91e20801b238",
+          "path": "icelines-cli/tests/prince_cli_visual.rs",
+          "source_bytes": 2128
+        },
+        {
+          "git_blob": "bf4046acebbbe977358043b4d1788fe5b0dcd74e",
+          "path": "icelines-cli/tests/signals_system.rs",
+          "source_bytes": 10506
+        },
+        {
+          "git_blob": "a38b701b5184051e4235d48ba8922223f0758f00",
+          "path": "icelines-cli/tests/system_tests.rs",
+          "source_bytes": 210140
+        },
+        {
+          "git_blob": "7e70c1b275c75bb1faab8ef89447b578903a44c5",
+          "path": "icelines-cli/tests/system_tui_experiences.rs",
+          "source_bytes": 5807
+        }
+      ],
+      "rust_file_count": 129,
+      "rust_source_bytes": 5171646,
+      "trimmed_manifest_sha256": "39ee3bb1e1aac06d89e5908c0d5c6cacdcfe4ace13bdd585e7af03e37de83df6"
+    }
+  ],
+  "experiment": "MISER-EXP-002",
+  "icelines_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "limits": [
+    "source includes tests/examples/cfg-disabled files, not live allocations",
+    "dependency list includes direct normal dependencies only, not dev/build/target-specific or transitive edges"
+  ],
+  "schema_version": 1,
+  "scope": "immutable-git-source-inventory"
+}

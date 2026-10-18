@@ -59,3 +59,5 @@ experiments; local measurements determine conclusions.
 MIT licensed. Initial repository visibility is private. No credentials or consumer datasets belong here.
 
 Publication status: [local verification and hosted CI billing blocker](evidence/PUBLICATION.md).
+
+Real IceLines baseline: [EXP-002 results](evidence/EXP-002.md), [next storage designs](docs/research/2026-10-17-optimized-storage-design.md), and [six-role review](signals/roles/check/icelines-real-inventory-roles-check-2026-10-17.md).

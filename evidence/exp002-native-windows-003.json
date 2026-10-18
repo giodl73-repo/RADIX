@@ -1,0 +1,4923 @@
+{
+  "adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "allocator": "std::alloc::System with requested-byte counters",
+  "catalog_sha256": "8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
+  "cross_package_identities": {
+    "observations": 48674,
+    "players_with_multiple_versions": 1800,
+    "unique_player_ids": 5859,
+    "unique_semantic_versions": 7659
+  },
+  "engine_all_75": {
+    "allocation": {
+      "allocation_calls": 1857224,
+      "cumulative_requested_bytes": 285175584,
+      "elapsed_ns": 418850400,
+      "peak_requested_bytes": 23255110,
+      "retained_requested_bytes": 12660316
+    },
+    "packages_loaded": 75,
+    "resident": [
+      "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+      "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+      "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+      "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+      "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+      "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+      "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+      "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73"
+    ]
+  },
+  "engine_first_eight": {
+    "allocation": {
+      "allocation_calls": 247274,
+      "cumulative_requested_bytes": 37975009,
+      "elapsed_ns": 58377100,
+      "peak_requested_bytes": 21278653,
+      "retained_requested_bytes": 20479341
+    },
+    "packages_loaded": 8,
+    "resident": [
+      "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+      "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+      "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+      "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+      "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+      "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+      "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+      "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd"
+    ]
+  },
+  "experiment": "MISER-EXP-002",
+  "icelines_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "input_buffers_bytes_excluded": 41006884,
+  "layouts": [
+    {
+      "alignment": 8,
+      "inline_bytes": 816,
+      "type": "SeasonStats"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 112,
+      "type": "StatTotals"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 112,
+      "type": "TeamStint"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 24,
+      "type": "TeamAbbr"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 280,
+      "type": "PlayerIdentity"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 200,
+      "type": "PlayerBio"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 24,
+      "type": "PlayerView<'static>"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 384,
+      "type": "StatsRepository"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 160,
+      "type": "SeasonPackage"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 608,
+      "type": "BrowserEngine"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 344,
+      "type": "SkaterBio"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 112,
+      "type": "SkaterStats"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 192,
+      "type": "GoalieStats"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 24,
+      "type": "Option<RealtimeStats>"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 112,
+      "type": "Option<AdvancedStats>"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 64,
+      "type": "Option<GoalieSeasonStats>"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 52,
+      "type": "Option<TimeOnIceStats>"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 56,
+      "type": "Option<GoalsForAgainstStats>"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 44,
+      "type": "Option<GoalieAdvancedStats>"
+    },
+    {
+      "alignment": 4,
+      "inline_bytes": 60,
+      "type": "Option<GoalieSavesByStrengthStats>"
+    },
+    {
+      "alignment": 8,
+      "inline_bytes": 248,
+      "type": "Option<GoalieBios>"
+    }
+  ],
+  "limits": [
+    "native target, not WASM layout or browser memory",
+    "input buffers and file I/O outside scopes",
+    "normalization decomposition checked against engine IDs and basic totals only, not every engine field",
+    "private repository HashMap capacities are not exposed",
+    "single inventory sample; repeat fresh processes for stability",
+    "catalog season packages do not contain all native Tier-1 reports",
+    "not a production acceptance workload or performance claim"
+  ],
+  "miser_dirty": false,
+  "miser_revision": "4a73716bbbf76a1380d674e8e66f395ef29ef7c0",
+  "package_count": 75,
+  "packages": [
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13775,
+        "full_names": {
+          "content_bytes": 13775,
+          "distinct": 1030,
+          "distinct_content_bytes": 13759,
+          "occurrences": 1031
+        },
+        "headshot_capacity_bytes": 92790,
+        "identities": 1031,
+        "multi_stint_rows": 2,
+        "normalized_name_capacity_bytes": 13762,
+        "normalized_stints": 1033,
+        "normalized_team_stint_capacity_bytes": 429184,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 98,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 447456,
+        "stats_rows": 1031,
+        "team_string_capacity_bytes": 3431,
+        "team_strings": {
+          "content_bytes": 3431,
+          "distinct": 105,
+          "distinct_content_bytes": 615,
+          "occurrences": 1033
+        }
+      },
+      "manifest": {
+        "bytes": 926515,
+        "goalies": 98,
+        "id": "20252026-regular",
+        "season": 20252026,
+        "season_type": "regular",
+        "sha256": "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+        "skaters": 933,
+        "source": "repository:20252026",
+        "url": "data/93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44.json"
+      },
+      "normalization": {
+        "allocation_calls": 30250,
+        "cumulative_requested_bytes": 5390596,
+        "elapsed_ns": 3827600,
+        "peak_requested_bytes": 3760529,
+        "retained_requested_bytes": 2909752
+      },
+      "parsing": {
+        "allocation_calls": 10481,
+        "cumulative_requested_bytes": 1032392,
+        "elapsed_ns": 2859600,
+        "peak_requested_bytes": 543464,
+        "retained_requested_bytes": 543464
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13428,
+        "full_names": {
+          "content_bytes": 13428,
+          "distinct": 1007,
+          "distinct_content_bytes": 13412,
+          "occurrences": 1008
+        },
+        "headshot_capacity_bytes": 90720,
+        "identities": 1008,
+        "multi_stint_rows": 9,
+        "normalized_name_capacity_bytes": 13412,
+        "normalized_stints": 1017,
+        "normalized_team_stint_capacity_bytes": 417984,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 103,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 439296,
+        "stats_rows": 1008,
+        "team_string_capacity_bytes": 3471,
+        "team_strings": {
+          "content_bytes": 3471,
+          "distinct": 117,
+          "distinct_content_bytes": 707,
+          "occurrences": 1017
+        }
+      },
+      "manifest": {
+        "bytes": 908625,
+        "goalies": 103,
+        "id": "20242025-regular",
+        "season": 20242025,
+        "season_type": "regular",
+        "sha256": "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+        "skaters": 905,
+        "source": "repository:20242025",
+        "url": "data/ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479.json"
+      },
+      "normalization": {
+        "allocation_calls": 29574,
+        "cumulative_requested_bytes": 5400614,
+        "elapsed_ns": 4087600,
+        "peak_requested_bytes": 3775701,
+        "retained_requested_bytes": 2908809
+      },
+      "parsing": {
+        "allocation_calls": 10244,
+        "cumulative_requested_bytes": 1031388,
+        "elapsed_ns": 2839200,
+        "peak_requested_bytes": 542460,
+        "retained_requested_bytes": 542460
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4809,
+        "full_names": {
+          "content_bytes": 4809,
+          "distinct": 359,
+          "distinct_content_bytes": 4809,
+          "occurrences": 359
+        },
+        "headshot_capacity_bytes": 32310,
+        "identities": 359,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4806,
+        "normalized_stints": 359,
+        "normalized_team_stint_capacity_bytes": 151760,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 156576,
+        "stats_rows": 359,
+        "team_string_capacity_bytes": 1077,
+        "team_strings": {
+          "content_bytes": 1077,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 359
+        }
+      },
+      "manifest": {
+        "bytes": 259978,
+        "goalies": 27,
+        "id": "20242025-playoff",
+        "season": 20242025,
+        "season_type": "playoff",
+        "sha256": "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+        "skaters": 332,
+        "source": "repository:20242025",
+        "url": "data/fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024.json"
+      },
+      "normalization": {
+        "allocation_calls": 10598,
+        "cumulative_requested_bytes": 1423931,
+        "elapsed_ns": 943200,
+        "peak_requested_bytes": 944194,
+        "retained_requested_bytes": 792041
+      },
+      "parsing": {
+        "allocation_calls": 3339,
+        "cumulative_requested_bytes": 493691,
+        "elapsed_ns": 841500,
+        "peak_requested_bytes": 256667,
+        "retained_requested_bytes": 256667
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13483,
+        "full_names": {
+          "content_bytes": 13483,
+          "distinct": 1008,
+          "distinct_content_bytes": 13470,
+          "occurrences": 1009
+        },
+        "headshot_capacity_bytes": 90810,
+        "identities": 1009,
+        "multi_stint_rows": 3,
+        "normalized_name_capacity_bytes": 13472,
+        "normalized_stints": 1012,
+        "normalized_team_stint_capacity_bytes": 419440,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 98,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 440160,
+        "stats_rows": 1009,
+        "team_string_capacity_bytes": 3324,
+        "team_strings": {
+          "content_bytes": 3324,
+          "distinct": 98,
+          "distinct_content_bytes": 566,
+          "occurrences": 1012
+        }
+      },
+      "manifest": {
+        "bytes": 909591,
+        "goalies": 98,
+        "id": "20232024-regular",
+        "season": 20232024,
+        "season_type": "regular",
+        "sha256": "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+        "skaters": 911,
+        "source": "repository:20232024",
+        "url": "data/84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc.json"
+      },
+      "normalization": {
+        "allocation_calls": 29610,
+        "cumulative_requested_bytes": 5374530,
+        "elapsed_ns": 3173500,
+        "peak_requested_bytes": 3760290,
+        "retained_requested_bytes": 2896111
+      },
+      "parsing": {
+        "allocation_calls": 10181,
+        "cumulative_requested_bytes": 1031153,
+        "elapsed_ns": 3333200,
+        "peak_requested_bytes": 542225,
+        "retained_requested_bytes": 542225
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4926,
+        "full_names": {
+          "content_bytes": 4926,
+          "distinct": 366,
+          "distinct_content_bytes": 4926,
+          "occurrences": 366
+        },
+        "headshot_capacity_bytes": 32940,
+        "identities": 366,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4925,
+        "normalized_stints": 366,
+        "normalized_team_stint_capacity_bytes": 154896,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 159768,
+        "stats_rows": 366,
+        "team_string_capacity_bytes": 1098,
+        "team_strings": {
+          "content_bytes": 1098,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 366
+        }
+      },
+      "manifest": {
+        "bytes": 264960,
+        "goalies": 27,
+        "id": "20232024-playoff",
+        "season": 20232024,
+        "season_type": "playoff",
+        "sha256": "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+        "skaters": 339,
+        "source": "repository:20232024",
+        "url": "data/cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed.json"
+      },
+      "normalization": {
+        "allocation_calls": 10847,
+        "cumulative_requested_bytes": 1428660,
+        "elapsed_ns": 1166500,
+        "peak_requested_bytes": 944163,
+        "retained_requested_bytes": 796101
+      },
+      "parsing": {
+        "allocation_calls": 3394,
+        "cumulative_requested_bytes": 494022,
+        "elapsed_ns": 1535900,
+        "peak_requested_bytes": 256998,
+        "retained_requested_bytes": 256998
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13931,
+        "full_names": {
+          "content_bytes": 13931,
+          "distinct": 1044,
+          "distinct_content_bytes": 13907,
+          "occurrences": 1046
+        },
+        "headshot_capacity_bytes": 94140,
+        "identities": 1046,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 13917,
+        "normalized_stints": 1050,
+        "normalized_team_stint_capacity_bytes": 433104,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 107,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 454200,
+        "stats_rows": 1046,
+        "team_string_capacity_bytes": 3534,
+        "team_strings": {
+          "content_bytes": 3534,
+          "distinct": 116,
+          "distinct_content_bytes": 688,
+          "occurrences": 1050
+        }
+      },
+      "manifest": {
+        "bytes": 936534,
+        "goalies": 107,
+        "id": "20222023-regular",
+        "season": 20222023,
+        "season_type": "regular",
+        "sha256": "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+        "skaters": 939,
+        "source": "repository:20222023",
+        "url": "data/158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a.json"
+      },
+      "normalization": {
+        "allocation_calls": 30643,
+        "cumulative_requested_bytes": 5426869,
+        "elapsed_ns": 3141400,
+        "peak_requested_bytes": 3775820,
+        "retained_requested_bytes": 2930272
+      },
+      "parsing": {
+        "allocation_calls": 10401,
+        "cumulative_requested_bytes": 1032392,
+        "elapsed_ns": 2642600,
+        "peak_requested_bytes": 543464,
+        "retained_requested_bytes": 543464
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4798,
+        "full_names": {
+          "content_bytes": 4798,
+          "distinct": 361,
+          "distinct_content_bytes": 4785,
+          "occurrences": 362
+        },
+        "headshot_capacity_bytes": 32580,
+        "identities": 362,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4795,
+        "normalized_stints": 362,
+        "normalized_team_stint_capacity_bytes": 152768,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 28,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 157680,
+        "stats_rows": 362,
+        "team_string_capacity_bytes": 1086,
+        "team_strings": {
+          "content_bytes": 1086,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 362
+        }
+      },
+      "manifest": {
+        "bytes": 262089,
+        "goalies": 28,
+        "id": "20222023-playoff",
+        "season": 20222023,
+        "season_type": "playoff",
+        "sha256": "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+        "skaters": 334,
+        "source": "repository:20222023",
+        "url": "data/c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056.json"
+      },
+      "normalization": {
+        "allocation_calls": 10638,
+        "cumulative_requested_bytes": 1424260,
+        "elapsed_ns": 1042200,
+        "peak_requested_bytes": 943898,
+        "retained_requested_bytes": 792895
+      },
+      "parsing": {
+        "allocation_calls": 3329,
+        "cumulative_requested_bytes": 493629,
+        "elapsed_ns": 951100,
+        "peak_requested_bytes": 256605,
+        "retained_requested_bytes": 256605
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 14886,
+        "full_names": {
+          "content_bytes": 14886,
+          "distinct": 1122,
+          "distinct_content_bytes": 14873,
+          "occurrences": 1123
+        },
+        "headshot_capacity_bytes": 101070,
+        "identities": 1123,
+        "multi_stint_rows": 6,
+        "normalized_name_capacity_bytes": 14876,
+        "normalized_stints": 1130,
+        "normalized_team_stint_capacity_bytes": 463904,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 119,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 480672,
+        "stats_rows": 1123,
+        "team_string_capacity_bytes": 3702,
+        "team_strings": {
+          "content_bytes": 3702,
+          "distinct": 103,
+          "distinct_content_bytes": 597,
+          "occurrences": 1130
+        }
+      },
+      "manifest": {
+        "bytes": 988849,
+        "goalies": 119,
+        "id": "20212022-regular",
+        "season": 20212022,
+        "season_type": "regular",
+        "sha256": "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd",
+        "skaters": 1004,
+        "source": "repository:20212022",
+        "url": "data/32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd.json"
+      },
+      "normalization": {
+        "allocation_calls": 32799,
+        "cumulative_requested_bytes": 5453612,
+        "elapsed_ns": 3280500,
+        "peak_requested_bytes": 3759623,
+        "retained_requested_bytes": 2960311
+      },
+      "parsing": {
+        "allocation_calls": 10920,
+        "cumulative_requested_bytes": 1034974,
+        "elapsed_ns": 2666300,
+        "peak_requested_bytes": 546046,
+        "retained_requested_bytes": 546046
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4837,
+        "full_names": {
+          "content_bytes": 4837,
+          "distinct": 365,
+          "distinct_content_bytes": 4837,
+          "occurrences": 365
+        },
+        "headshot_capacity_bytes": 32850,
+        "identities": 365,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4833,
+        "normalized_stints": 365,
+        "normalized_team_stint_capacity_bytes": 153440,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 30,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 158520,
+        "stats_rows": 365,
+        "team_string_capacity_bytes": 1095,
+        "team_strings": {
+          "content_bytes": 1095,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 365
+        }
+      },
+      "manifest": {
+        "bytes": 263293,
+        "goalies": 30,
+        "id": "20212022-playoff",
+        "season": 20212022,
+        "season_type": "playoff",
+        "sha256": "d4f278799b3a92f617e3702c726725009348dea538b75bc1eeb75b79ddd7aedf",
+        "skaters": 335,
+        "source": "repository:20212022",
+        "url": "data/d4f278799b3a92f617e3702c726725009348dea538b75bc1eeb75b79ddd7aedf.json"
+      },
+      "normalization": {
+        "allocation_calls": 10705,
+        "cumulative_requested_bytes": 1426020,
+        "elapsed_ns": 1012900,
+        "peak_requested_bytes": 943772,
+        "retained_requested_bytes": 794163
+      },
+      "parsing": {
+        "allocation_calls": 3314,
+        "cumulative_requested_bytes": 493582,
+        "elapsed_ns": 813500,
+        "peak_requested_bytes": 256558,
+        "retained_requested_bytes": 256558
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13275,
+        "full_names": {
+          "content_bytes": 13275,
+          "distinct": 1001,
+          "distinct_content_bytes": 13262,
+          "occurrences": 1002
+        },
+        "headshot_capacity_bytes": 90180,
+        "identities": 1002,
+        "multi_stint_rows": 3,
+        "normalized_name_capacity_bytes": 13265,
+        "normalized_stints": 1005,
+        "normalized_team_stint_capacity_bytes": 416304,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 98,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 435144,
+        "stats_rows": 1002,
+        "team_string_capacity_bytes": 3239,
+        "team_strings": {
+          "content_bytes": 3239,
+          "distinct": 83,
+          "distinct_content_bytes": 453,
+          "occurrences": 1005
+        }
+      },
+      "manifest": {
+        "bytes": 892768,
+        "goalies": 98,
+        "id": "20202021-regular",
+        "season": 20202021,
+        "season_type": "regular",
+        "sha256": "c47f0fc7d685ff43bb63e1496c690b1eece42f9e87695c9d86b84e5aa019aab3",
+        "skaters": 904,
+        "source": "repository:20202021",
+        "url": "data/c47f0fc7d685ff43bb63e1496c690b1eece42f9e87695c9d86b84e5aa019aab3.json"
+      },
+      "normalization": {
+        "allocation_calls": 29259,
+        "cumulative_requested_bytes": 5368486,
+        "elapsed_ns": 3335500,
+        "peak_requested_bytes": 3759844,
+        "retained_requested_bytes": 2891138
+      },
+      "parsing": {
+        "allocation_calls": 9843,
+        "cumulative_requested_bytes": 1029546,
+        "elapsed_ns": 2333900,
+        "peak_requested_bytes": 540618,
+        "retained_requested_bytes": 540618
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4733,
+        "full_names": {
+          "content_bytes": 4733,
+          "distinct": 361,
+          "distinct_content_bytes": 4733,
+          "occurrences": 361
+        },
+        "headshot_capacity_bytes": 32490,
+        "identities": 361,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4731,
+        "normalized_stints": 361,
+        "normalized_team_stint_capacity_bytes": 153664,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 24,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 158280,
+        "stats_rows": 361,
+        "team_string_capacity_bytes": 1083,
+        "team_strings": {
+          "content_bytes": 1083,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 361
+        }
+      },
+      "manifest": {
+        "bytes": 262152,
+        "goalies": 24,
+        "id": "20202021-playoff",
+        "season": 20202021,
+        "season_type": "playoff",
+        "sha256": "749b8bdc92ef93e04fcd15d5024c6e0fe8203ed211aeca9b1fe69139ad90e794",
+        "skaters": 337,
+        "source": "repository:20202021",
+        "url": "data/749b8bdc92ef93e04fcd15d5024c6e0fe8203ed211aeca9b1fe69139ad90e794.json"
+      },
+      "normalization": {
+        "allocation_calls": 10570,
+        "cumulative_requested_bytes": 1424193,
+        "elapsed_ns": 966000,
+        "peak_requested_bytes": 943773,
+        "retained_requested_bytes": 793614
+      },
+      "parsing": {
+        "allocation_calls": 3306,
+        "cumulative_requested_bytes": 493452,
+        "elapsed_ns": 936500,
+        "peak_requested_bytes": 256428,
+        "retained_requested_bytes": 256428
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12517,
+        "full_names": {
+          "content_bytes": 12517,
+          "distinct": 948,
+          "distinct_content_bytes": 12517,
+          "occurrences": 948
+        },
+        "headshot_capacity_bytes": 85320,
+        "identities": 948,
+        "multi_stint_rows": 5,
+        "normalized_name_capacity_bytes": 12513,
+        "normalized_stints": 953,
+        "normalized_team_stint_capacity_bytes": 396032,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 87,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 419352,
+        "stats_rows": 948,
+        "team_string_capacity_bytes": 3119,
+        "team_strings": {
+          "content_bytes": 3119,
+          "distinct": 88,
+          "distinct_content_bytes": 500,
+          "occurrences": 953
+        }
+      },
+      "manifest": {
+        "bytes": 860817,
+        "goalies": 87,
+        "id": "20192020-regular",
+        "season": 20192020,
+        "season_type": "regular",
+        "sha256": "d652338f55ad15689b120370191009f1756d5b4069069e69e056d0025c07479a",
+        "skaters": 861,
+        "source": "repository:20192020",
+        "url": "data/d652338f55ad15689b120370191009f1756d5b4069069e69e056d0025c07479a.json"
+      },
+      "normalization": {
+        "allocation_calls": 27659,
+        "cumulative_requested_bytes": 5303746,
+        "elapsed_ns": 2952900,
+        "peak_requested_bytes": 3723804,
+        "retained_requested_bytes": 2861850
+      },
+      "parsing": {
+        "allocation_calls": 9405,
+        "cumulative_requested_bytes": 1027457,
+        "elapsed_ns": 2244000,
+        "peak_requested_bytes": 538529,
+        "retained_requested_bytes": 538529
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 7375,
+        "full_names": {
+          "content_bytes": 7375,
+          "distinct": 558,
+          "distinct_content_bytes": 7375,
+          "occurrences": 558
+        },
+        "headshot_capacity_bytes": 50220,
+        "identities": 558,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 7375,
+        "normalized_stints": 558,
+        "normalized_team_stint_capacity_bytes": 235872,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 42,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 479232,
+        "source_vector_len_bytes": 243360,
+        "stats_rows": 558,
+        "team_string_capacity_bytes": 1674,
+        "team_strings": {
+          "content_bytes": 1674,
+          "distinct": 34,
+          "distinct_content_bytes": 102,
+          "occurrences": 558
+        }
+      },
+      "manifest": {
+        "bytes": 402760,
+        "goalies": 42,
+        "id": "20192020-playoff",
+        "season": 20192020,
+        "season_type": "playoff",
+        "sha256": "f68244dee682728408d976b91e95f77b2782c2c9c09bf6020374a7df49042a67",
+        "skaters": 516,
+        "source": "repository:20192020",
+        "url": "data/f68244dee682728408d976b91e95f77b2782c2c9c09bf6020374a7df49042a67.json"
+      },
+      "normalization": {
+        "allocation_calls": 16326,
+        "cumulative_requested_bytes": 2724180,
+        "elapsed_ns": 1544400,
+        "peak_requested_bytes": 1879751,
+        "retained_requested_bytes": 1482037
+      },
+      "parsing": {
+        "allocation_calls": 5019,
+        "cumulative_requested_bytes": 981621,
+        "elapsed_ns": 1213400,
+        "peak_requested_bytes": 504981,
+        "retained_requested_bytes": 504981
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 13161,
+        "full_names": {
+          "content_bytes": 13161,
+          "distinct": 999,
+          "distinct_content_bytes": 13161,
+          "occurrences": 999
+        },
+        "headshot_capacity_bytes": 89910,
+        "identities": 999,
+        "multi_stint_rows": 7,
+        "normalized_name_capacity_bytes": 13158,
+        "normalized_stints": 1006,
+        "normalized_team_stint_capacity_bytes": 417088,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 93,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 430992,
+        "stats_rows": 999,
+        "team_string_capacity_bytes": 3362,
+        "team_strings": {
+          "content_bytes": 3362,
+          "distinct": 105,
+          "distinct_content_bytes": 635,
+          "occurrences": 1006
+        }
+      },
+      "manifest": {
+        "bytes": 884461,
+        "goalies": 93,
+        "id": "20182019-regular",
+        "season": 20182019,
+        "season_type": "regular",
+        "sha256": "85026f809851048ba79b6a304f3fa74e3beb09f74acbdb8a488ec9725d82924e",
+        "skaters": 906,
+        "source": "repository:20182019",
+        "url": "data/85026f809851048ba79b6a304f3fa74e3beb09f74acbdb8a488ec9725d82924e.json"
+      },
+      "normalization": {
+        "allocation_calls": 29160,
+        "cumulative_requested_bytes": 5367305,
+        "elapsed_ns": 3938700,
+        "peak_requested_bytes": 3760636,
+        "retained_requested_bytes": 2892002
+      },
+      "parsing": {
+        "allocation_calls": 9631,
+        "cumulative_requested_bytes": 1028709,
+        "elapsed_ns": 2406500,
+        "peak_requested_bytes": 539781,
+        "retained_requested_bytes": 539781
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4704,
+        "full_names": {
+          "content_bytes": 4704,
+          "distinct": 355,
+          "distinct_content_bytes": 4704,
+          "occurrences": 355
+        },
+        "headshot_capacity_bytes": 31950,
+        "identities": 355,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4702,
+        "normalized_stints": 355,
+        "normalized_team_stint_capacity_bytes": 151648,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 22,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 156072,
+        "stats_rows": 355,
+        "team_string_capacity_bytes": 1065,
+        "team_strings": {
+          "content_bytes": 1065,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 355
+        }
+      },
+      "manifest": {
+        "bytes": 258349,
+        "goalies": 22,
+        "id": "20182019-playoff",
+        "season": 20182019,
+        "season_type": "playoff",
+        "sha256": "85c09738b02430146ddc75e3c301c88800532499bb743abe345445236fe4e6e0",
+        "skaters": 333,
+        "source": "repository:20182019",
+        "url": "data/85c09738b02430146ddc75e3c301c88800532499bb743abe345445236fe4e6e0.json"
+      },
+      "normalization": {
+        "allocation_calls": 10435,
+        "cumulative_requested_bytes": 1422471,
+        "elapsed_ns": 967600,
+        "peak_requested_bytes": 944079,
+        "retained_requested_bytes": 791449
+      },
+      "parsing": {
+        "allocation_calls": 3205,
+        "cumulative_requested_bytes": 493086,
+        "elapsed_ns": 821800,
+        "peak_requested_bytes": 256062,
+        "retained_requested_bytes": 256062
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12632,
+        "full_names": {
+          "content_bytes": 12632,
+          "distinct": 965,
+          "distinct_content_bytes": 12619,
+          "occurrences": 966
+        },
+        "headshot_capacity_bytes": 86940,
+        "identities": 966,
+        "multi_stint_rows": 6,
+        "normalized_name_capacity_bytes": 12632,
+        "normalized_stints": 973,
+        "normalized_team_stint_capacity_bytes": 401632,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 95,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 424080,
+        "stats_rows": 966,
+        "team_string_capacity_bytes": 3211,
+        "team_strings": {
+          "content_bytes": 3211,
+          "distinct": 95,
+          "distinct_content_bytes": 557,
+          "occurrences": 973
+        }
+      },
+      "manifest": {
+        "bytes": 869271,
+        "goalies": 95,
+        "id": "20172018-regular",
+        "season": 20172018,
+        "season_type": "regular",
+        "sha256": "e373d8a934d5964d35119929e284d261bf6c0c141537156e6c4d3351a3f79d9a",
+        "skaters": 871,
+        "source": "repository:20172018",
+        "url": "data/e373d8a934d5964d35119929e284d261bf6c0c141537156e6c4d3351a3f79d9a.json"
+      },
+      "normalization": {
+        "allocation_calls": 28083,
+        "cumulative_requested_bytes": 5313843,
+        "elapsed_ns": 2896800,
+        "peak_requested_bytes": 3727829,
+        "retained_requested_bytes": 2870360
+      },
+      "parsing": {
+        "allocation_calls": 9418,
+        "cumulative_requested_bytes": 1027595,
+        "elapsed_ns": 2298000,
+        "peak_requested_bytes": 538667,
+        "retained_requested_bytes": 538667
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4688,
+        "full_names": {
+          "content_bytes": 4688,
+          "distinct": 362,
+          "distinct_content_bytes": 4688,
+          "occurrences": 362
+        },
+        "headshot_capacity_bytes": 32580,
+        "identities": 362,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4688,
+        "normalized_stints": 362,
+        "normalized_team_stint_capacity_bytes": 152432,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 29,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 157416,
+        "stats_rows": 362,
+        "team_string_capacity_bytes": 1086,
+        "team_strings": {
+          "content_bytes": 1086,
+          "distinct": 33,
+          "distinct_content_bytes": 99,
+          "occurrences": 362
+        }
+      },
+      "manifest": {
+        "bytes": 260915,
+        "goalies": 29,
+        "id": "20172018-playoff",
+        "season": 20172018,
+        "season_type": "playoff",
+        "sha256": "f3a5940179542d62e64ed04b7835c3f6fd972f0b0764c3a83e0d92119309e13c",
+        "skaters": 333,
+        "source": "repository:20172018",
+        "url": "data/f3a5940179542d62e64ed04b7835c3f6fd972f0b0764c3a83e0d92119309e13c.json"
+      },
+      "normalization": {
+        "allocation_calls": 10482,
+        "cumulative_requested_bytes": 1423459,
+        "elapsed_ns": 1172100,
+        "peak_requested_bytes": 943469,
+        "retained_requested_bytes": 792561
+      },
+      "parsing": {
+        "allocation_calls": 3192,
+        "cumulative_requested_bytes": 492982,
+        "elapsed_ns": 1051300,
+        "peak_requested_bytes": 255958,
+        "retained_requested_bytes": 255958
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12847,
+        "full_names": {
+          "content_bytes": 12847,
+          "distinct": 980,
+          "distinct_content_bytes": 12847,
+          "occurrences": 980
+        },
+        "headshot_capacity_bytes": 88200,
+        "identities": 980,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 12847,
+        "normalized_stints": 984,
+        "normalized_team_stint_capacity_bytes": 407568,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 95,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 423168,
+        "stats_rows": 980,
+        "team_string_capacity_bytes": 3200,
+        "team_strings": {
+          "content_bytes": 3200,
+          "distinct": 89,
+          "distinct_content_bytes": 503,
+          "occurrences": 984
+        }
+      },
+      "manifest": {
+        "bytes": 865646,
+        "goalies": 95,
+        "id": "20162017-regular",
+        "season": 20162017,
+        "season_type": "regular",
+        "sha256": "804dc96eb2671e1f09f4c93ec5dd906e664f4eb0c9c1eb0141a4c00015fb034d",
+        "skaters": 885,
+        "source": "repository:20162017",
+        "url": "data/804dc96eb2671e1f09f4c93ec5dd906e664f4eb0c9c1eb0141a4c00015fb034d.json"
+      },
+      "normalization": {
+        "allocation_calls": 28511,
+        "cumulative_requested_bytes": 5324313,
+        "elapsed_ns": 3038900,
+        "peak_requested_bytes": 3732589,
+        "retained_requested_bytes": 2878652
+      },
+      "parsing": {
+        "allocation_calls": 9350,
+        "cumulative_requested_bytes": 1027380,
+        "elapsed_ns": 2337900,
+        "peak_requested_bytes": 538452,
+        "retained_requested_bytes": 538452
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4769,
+        "full_names": {
+          "content_bytes": 4769,
+          "distinct": 366,
+          "distinct_content_bytes": 4769,
+          "occurrences": 366
+        },
+        "headshot_capacity_bytes": 32940,
+        "identities": 366,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4769,
+        "normalized_stints": 366,
+        "normalized_team_stint_capacity_bytes": 156240,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 23,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 160824,
+        "stats_rows": 366,
+        "team_string_capacity_bytes": 1098,
+        "team_strings": {
+          "content_bytes": 1098,
+          "distinct": 29,
+          "distinct_content_bytes": 87,
+          "occurrences": 366
+        }
+      },
+      "manifest": {
+        "bytes": 266101,
+        "goalies": 23,
+        "id": "20162017-playoff",
+        "season": 20162017,
+        "season_type": "playoff",
+        "sha256": "6a310b643850fb8f37e7896f1db5e475036ad309b7243f19662c9de65f281eef",
+        "skaters": 343,
+        "source": "repository:20162017",
+        "url": "data/6a310b643850fb8f37e7896f1db5e475036ad309b7243f19662c9de65f281eef.json"
+      },
+      "normalization": {
+        "allocation_calls": 10621,
+        "cumulative_requested_bytes": 1427328,
+        "elapsed_ns": 992900,
+        "peak_requested_bytes": 940748,
+        "retained_requested_bytes": 796681
+      },
+      "parsing": {
+        "allocation_calls": 3223,
+        "cumulative_requested_bytes": 493266,
+        "elapsed_ns": 764200,
+        "peak_requested_bytes": 256242,
+        "retained_requested_bytes": 256242
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12844,
+        "full_names": {
+          "content_bytes": 12844,
+          "distinct": 982,
+          "distinct_content_bytes": 12844,
+          "occurrences": 982
+        },
+        "headshot_capacity_bytes": 88380,
+        "identities": 982,
+        "multi_stint_rows": 2,
+        "normalized_name_capacity_bytes": 12844,
+        "normalized_stints": 984,
+        "normalized_team_stint_capacity_bytes": 409248,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 92,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 427152,
+        "stats_rows": 982,
+        "team_string_capacity_bytes": 3240,
+        "team_strings": {
+          "content_bytes": 3240,
+          "distinct": 93,
+          "distinct_content_bytes": 539,
+          "occurrences": 984
+        }
+      },
+      "manifest": {
+        "bytes": 872850,
+        "goalies": 92,
+        "id": "20152016-regular",
+        "season": 20152016,
+        "season_type": "regular",
+        "sha256": "766e8d9e6c9decbe52a1127c163b48984a144f3124d0527aff9d2d953c2f0836",
+        "skaters": 890,
+        "source": "repository:20152016",
+        "url": "data/766e8d9e6c9decbe52a1127c163b48984a144f3124d0527aff9d2d953c2f0836.json"
+      },
+      "normalization": {
+        "allocation_calls": 28557,
+        "cumulative_requested_bytes": 5343584,
+        "elapsed_ns": 2954600,
+        "peak_requested_bytes": 3751542,
+        "retained_requested_bytes": 2880820
+      },
+      "parsing": {
+        "allocation_calls": 9393,
+        "cumulative_requested_bytes": 1027703,
+        "elapsed_ns": 2271600,
+        "peak_requested_bytes": 538775,
+        "retained_requested_bytes": 538775
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4795,
+        "full_names": {
+          "content_bytes": 4795,
+          "distinct": 368,
+          "distinct_content_bytes": 4795,
+          "occurrences": 368
+        },
+        "headshot_capacity_bytes": 33120,
+        "identities": 368,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4795,
+        "normalized_stints": 368,
+        "normalized_team_stint_capacity_bytes": 155456,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 28,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 160416,
+        "stats_rows": 368,
+        "team_string_capacity_bytes": 1104,
+        "team_strings": {
+          "content_bytes": 1104,
+          "distinct": 32,
+          "distinct_content_bytes": 96,
+          "occurrences": 368
+        }
+      },
+      "manifest": {
+        "bytes": 265706,
+        "goalies": 28,
+        "id": "20152016-playoff",
+        "season": 20152016,
+        "season_type": "playoff",
+        "sha256": "edc48e4fbbd917ec00154abc2cca9829999d481cf6779fba0a9dd3f209943e7b",
+        "skaters": 340,
+        "source": "repository:20152016",
+        "url": "data/edc48e4fbbd917ec00154abc2cca9829999d481cf6779fba0a9dd3f209943e7b.json"
+      },
+      "normalization": {
+        "allocation_calls": 10676,
+        "cumulative_requested_bytes": 1427224,
+        "elapsed_ns": 932000,
+        "peak_requested_bytes": 940718,
+        "retained_requested_bytes": 796037
+      },
+      "parsing": {
+        "allocation_calls": 3210,
+        "cumulative_requested_bytes": 493183,
+        "elapsed_ns": 1098200,
+        "peak_requested_bytes": 256159,
+        "retained_requested_bytes": 256159
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12332,
+        "full_names": {
+          "content_bytes": 12332,
+          "distinct": 951,
+          "distinct_content_bytes": 12332,
+          "occurrences": 951
+        },
+        "headshot_capacity_bytes": 85590,
+        "identities": 951,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 12329,
+        "normalized_stints": 955,
+        "normalized_team_stint_capacity_bytes": 395584,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 92,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 419856,
+        "stats_rows": 951,
+        "team_string_capacity_bytes": 3181,
+        "team_strings": {
+          "content_bytes": 3181,
+          "distinct": 94,
+          "distinct_content_bytes": 570,
+          "occurrences": 955
+        }
+      },
+      "manifest": {
+        "bytes": 857046,
+        "goalies": 92,
+        "id": "20142015-regular",
+        "season": 20142015,
+        "season_type": "regular",
+        "sha256": "d4ed3a3a15778385bf998f866a055b667267f41191cabaf7aed4d823bf8dc571",
+        "skaters": 859,
+        "source": "repository:20142015",
+        "url": "data/d4ed3a3a15778385bf998f866a055b667267f41191cabaf7aed4d823bf8dc571.json"
+      },
+      "normalization": {
+        "allocation_calls": 27564,
+        "cumulative_requested_bytes": 5302568,
+        "elapsed_ns": 3346500,
+        "peak_requested_bytes": 3723723,
+        "retained_requested_bytes": 2861633
+      },
+      "parsing": {
+        "allocation_calls": 9187,
+        "cumulative_requested_bytes": 1026561,
+        "elapsed_ns": 2214600,
+        "peak_requested_bytes": 537633,
+        "retained_requested_bytes": 537633
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4738,
+        "full_names": {
+          "content_bytes": 4738,
+          "distinct": 365,
+          "distinct_content_bytes": 4738,
+          "occurrences": 365
+        },
+        "headshot_capacity_bytes": 32850,
+        "identities": 365,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4738,
+        "normalized_stints": 365,
+        "normalized_team_stint_capacity_bytes": 154784,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 26,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 159576,
+        "stats_rows": 365,
+        "team_string_capacity_bytes": 1095,
+        "team_strings": {
+          "content_bytes": 1095,
+          "distinct": 31,
+          "distinct_content_bytes": 93,
+          "occurrences": 365
+        }
+      },
+      "manifest": {
+        "bytes": 264283,
+        "goalies": 26,
+        "id": "20142015-playoff",
+        "season": 20142015,
+        "season_type": "playoff",
+        "sha256": "a4e3bfc162e64d1ddaf9876468a1c7a265a47646709e9cb8e06510c46c7d4a29",
+        "skaters": 339,
+        "source": "repository:20142015",
+        "url": "data/a4e3bfc162e64d1ddaf9876468a1c7a265a47646709e9cb8e06510c46c7d4a29.json"
+      },
+      "normalization": {
+        "allocation_calls": 10565,
+        "cumulative_requested_bytes": 1429314,
+        "elapsed_ns": 872200,
+        "peak_requested_bytes": 940614,
+        "retained_requested_bytes": 796768
+      },
+      "parsing": {
+        "allocation_calls": 3162,
+        "cumulative_requested_bytes": 493021,
+        "elapsed_ns": 823800,
+        "peak_requested_bytes": 255997,
+        "retained_requested_bytes": 255997
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12601,
+        "full_names": {
+          "content_bytes": 12601,
+          "distinct": 975,
+          "distinct_content_bytes": 12601,
+          "occurrences": 975
+        },
+        "headshot_capacity_bytes": 87750,
+        "identities": 975,
+        "multi_stint_rows": 12,
+        "normalized_name_capacity_bytes": 12600,
+        "normalized_stints": 987,
+        "normalized_team_stint_capacity_bytes": 405552,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 97,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 422640,
+        "stats_rows": 975,
+        "team_string_capacity_bytes": 3205,
+        "team_strings": {
+          "content_bytes": 3205,
+          "distinct": 87,
+          "distinct_content_bytes": 497,
+          "occurrences": 987
+        }
+      },
+      "manifest": {
+        "bytes": 862203,
+        "goalies": 97,
+        "id": "20132014-regular",
+        "season": 20132014,
+        "season_type": "regular",
+        "sha256": "8ae56553db63447a7dd7e54c8706fc24ee68c9be27eabdc0a109e7ac1deb6782",
+        "skaters": 878,
+        "source": "repository:20132014",
+        "url": "data/8ae56553db63447a7dd7e54c8706fc24ee68c9be27eabdc0a109e7ac1deb6782.json"
+      },
+      "normalization": {
+        "allocation_calls": 28238,
+        "cumulative_requested_bytes": 5320854,
+        "elapsed_ns": 3112600,
+        "peak_requested_bytes": 3730322,
+        "retained_requested_bytes": 2876018
+      },
+      "parsing": {
+        "allocation_calls": 9214,
+        "cumulative_requested_bytes": 1026708,
+        "elapsed_ns": 2404500,
+        "peak_requested_bytes": 537780,
+        "retained_requested_bytes": 537780
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4777,
+        "full_names": {
+          "content_bytes": 4777,
+          "distinct": 372,
+          "distinct_content_bytes": 4777,
+          "occurrences": 372
+        },
+        "headshot_capacity_bytes": 33480,
+        "identities": 372,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4776,
+        "normalized_stints": 372,
+        "normalized_team_stint_capacity_bytes": 157248,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 28,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 162240,
+        "stats_rows": 372,
+        "team_string_capacity_bytes": 1116,
+        "team_strings": {
+          "content_bytes": 1116,
+          "distinct": 28,
+          "distinct_content_bytes": 84,
+          "occurrences": 372
+        }
+      },
+      "manifest": {
+        "bytes": 269000,
+        "goalies": 28,
+        "id": "20132014-playoff",
+        "season": 20132014,
+        "season_type": "playoff",
+        "sha256": "b51a9dad95a1dec4bef34c4d12ac6a1883db6575f91bca9c8b45e10ceb2ad5c1",
+        "skaters": 344,
+        "source": "repository:20132014",
+        "url": "data/b51a9dad95a1dec4bef34c4d12ac6a1883db6575f91bca9c8b45e10ceb2ad5c1.json"
+      },
+      "normalization": {
+        "allocation_calls": 10701,
+        "cumulative_requested_bytes": 1425500,
+        "elapsed_ns": 1012800,
+        "peak_requested_bytes": 940384,
+        "retained_requested_bytes": 796276
+      },
+      "parsing": {
+        "allocation_calls": 3207,
+        "cumulative_requested_bytes": 493202,
+        "elapsed_ns": 851300,
+        "peak_requested_bytes": 256178,
+        "retained_requested_bytes": 256178
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 11694,
+        "full_names": {
+          "content_bytes": 11694,
+          "distinct": 908,
+          "distinct_content_bytes": 11694,
+          "occurrences": 908
+        },
+        "headshot_capacity_bytes": 81720,
+        "identities": 908,
+        "multi_stint_rows": 2,
+        "normalized_name_capacity_bytes": 11693,
+        "normalized_stints": 910,
+        "normalized_team_stint_capacity_bytes": 379456,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 82,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 398328,
+        "stats_rows": 908,
+        "team_string_capacity_bytes": 2946,
+        "team_strings": {
+          "content_bytes": 2946,
+          "distinct": 82,
+          "distinct_content_bytes": 458,
+          "occurrences": 910
+        }
+      },
+      "manifest": {
+        "bytes": 809752,
+        "goalies": 82,
+        "id": "20122013-regular",
+        "season": 20122013,
+        "season_type": "regular",
+        "sha256": "62cf411e302a89923d219ec788c9b2bd914d4effc6e7b223800503dd077b70c0",
+        "skaters": 826,
+        "source": "repository:20122013",
+        "url": "data/62cf411e302a89923d219ec788c9b2bd914d4effc6e7b223800503dd077b70c0.json"
+      },
+      "normalization": {
+        "allocation_calls": 26250,
+        "cumulative_requested_bytes": 5274335,
+        "elapsed_ns": 2657800,
+        "peak_requested_bytes": 3711031,
+        "retained_requested_bytes": 2838500
+      },
+      "parsing": {
+        "allocation_calls": 8656,
+        "cumulative_requested_bytes": 1023797,
+        "elapsed_ns": 2148500,
+        "peak_requested_bytes": 534869,
+        "retained_requested_bytes": 534869
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4816,
+        "full_names": {
+          "content_bytes": 4816,
+          "distinct": 372,
+          "distinct_content_bytes": 4816,
+          "occurrences": 372
+        },
+        "headshot_capacity_bytes": 33480,
+        "identities": 372,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4816,
+        "normalized_stints": 372,
+        "normalized_team_stint_capacity_bytes": 158928,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 23,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 163560,
+        "stats_rows": 372,
+        "team_string_capacity_bytes": 1116,
+        "team_strings": {
+          "content_bytes": 1116,
+          "distinct": 27,
+          "distinct_content_bytes": 81,
+          "occurrences": 372
+        }
+      },
+      "manifest": {
+        "bytes": 270604,
+        "goalies": 23,
+        "id": "20122013-playoff",
+        "season": 20122013,
+        "season_type": "playoff",
+        "sha256": "3aaa88a09ac23380c3f254b49f3df61000db7d6a263a4f7393d142916f6e79b0",
+        "skaters": 349,
+        "source": "repository:20122013",
+        "url": "data/3aaa88a09ac23380c3f254b49f3df61000db7d6a263a4f7393d142916f6e79b0.json"
+      },
+      "normalization": {
+        "allocation_calls": 10767,
+        "cumulative_requested_bytes": 1427339,
+        "elapsed_ns": 1121500,
+        "peak_requested_bytes": 940451,
+        "retained_requested_bytes": 798105
+      },
+      "parsing": {
+        "allocation_calls": 3228,
+        "cumulative_requested_bytes": 493381,
+        "elapsed_ns": 829500,
+        "peak_requested_bytes": 256357,
+        "retained_requested_bytes": 256357
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12448,
+        "full_names": {
+          "content_bytes": 12448,
+          "distinct": 966,
+          "distinct_content_bytes": 12448,
+          "occurrences": 966
+        },
+        "headshot_capacity_bytes": 86940,
+        "identities": 966,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 12445,
+        "normalized_stints": 966,
+        "normalized_team_stint_capacity_bytes": 402864,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 89,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 424752,
+        "stats_rows": 966,
+        "team_string_capacity_bytes": 3174,
+        "team_strings": {
+          "content_bytes": 3174,
+          "distinct": 91,
+          "distinct_content_bytes": 525,
+          "occurrences": 966
+        }
+      },
+      "manifest": {
+        "bytes": 865276,
+        "goalies": 89,
+        "id": "20112012-regular",
+        "season": 20112012,
+        "season_type": "regular",
+        "sha256": "1a940d9dd373ffa3ce1330ec97e7073a43e81c16de72e85607888685e41fc279",
+        "skaters": 877,
+        "source": "repository:20112012",
+        "url": "data/1a940d9dd373ffa3ce1330ec97e7073a43e81c16de72e85607888685e41fc279.json"
+      },
+      "normalization": {
+        "allocation_calls": 27914,
+        "cumulative_requested_bytes": 5313829,
+        "elapsed_ns": 3788700,
+        "peak_requested_bytes": 3729562,
+        "retained_requested_bytes": 2871578
+      },
+      "parsing": {
+        "allocation_calls": 9201,
+        "cumulative_requested_bytes": 1026710,
+        "elapsed_ns": 2164200,
+        "peak_requested_bytes": 537782,
+        "retained_requested_bytes": 537782
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4809,
+        "full_names": {
+          "content_bytes": 4809,
+          "distinct": 370,
+          "distinct_content_bytes": 4809,
+          "occurrences": 370
+        },
+        "headshot_capacity_bytes": 33300,
+        "identities": 370,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4808,
+        "normalized_stints": 370,
+        "normalized_team_stint_capacity_bytes": 158032,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 23,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 162648,
+        "stats_rows": 370,
+        "team_string_capacity_bytes": 1110,
+        "team_strings": {
+          "content_bytes": 1110,
+          "distinct": 31,
+          "distinct_content_bytes": 93,
+          "occurrences": 370
+        }
+      },
+      "manifest": {
+        "bytes": 268863,
+        "goalies": 23,
+        "id": "20112012-playoff",
+        "season": 20112012,
+        "season_type": "playoff",
+        "sha256": "b08e06a18c9bfc4b0904d112ef0ce94f557f846886c96934c0be25ec34d0d8c1",
+        "skaters": 347,
+        "source": "repository:20112012",
+        "url": "data/b08e06a18c9bfc4b0904d112ef0ce94f557f846886c96934c0be25ec34d0d8c1.json"
+      },
+      "normalization": {
+        "allocation_calls": 10703,
+        "cumulative_requested_bytes": 1433034,
+        "elapsed_ns": 1067100,
+        "peak_requested_bytes": 940363,
+        "retained_requested_bytes": 800560
+      },
+      "parsing": {
+        "allocation_calls": 3181,
+        "cumulative_requested_bytes": 493244,
+        "elapsed_ns": 1333700,
+        "peak_requested_bytes": 256220,
+        "retained_requested_bytes": 256220
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12496,
+        "full_names": {
+          "content_bytes": 12496,
+          "distinct": 973,
+          "distinct_content_bytes": 12496,
+          "occurrences": 973
+        },
+        "headshot_capacity_bytes": 87570,
+        "identities": 973,
+        "multi_stint_rows": 5,
+        "normalized_name_capacity_bytes": 12495,
+        "normalized_stints": 978,
+        "normalized_team_stint_capacity_bytes": 407232,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 87,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 423000,
+        "stats_rows": 973,
+        "team_string_capacity_bytes": 3222,
+        "team_strings": {
+          "content_bytes": 3222,
+          "distinct": 91,
+          "distinct_content_bytes": 525,
+          "occurrences": 978
+        }
+      },
+      "manifest": {
+        "bytes": 861262,
+        "goalies": 87,
+        "id": "20102011-regular",
+        "season": 20102011,
+        "season_type": "regular",
+        "sha256": "33d76e0ffd13ce763ecf81716b809bb5ab170be535fe391e284700880dc36b83",
+        "skaters": 886,
+        "source": "repository:20102011",
+        "url": "data/33d76e0ffd13ce763ecf81716b809bb5ab170be535fe391e284700880dc36b83.json"
+      },
+      "normalization": {
+        "allocation_calls": 28099,
+        "cumulative_requested_bytes": 5320572,
+        "elapsed_ns": 3139100,
+        "peak_requested_bytes": 3732998,
+        "retained_requested_bytes": 2877494
+      },
+      "parsing": {
+        "allocation_calls": 9139,
+        "cumulative_requested_bytes": 1026353,
+        "elapsed_ns": 2266700,
+        "peak_requested_bytes": 537425,
+        "retained_requested_bytes": 537425
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4668,
+        "full_names": {
+          "content_bytes": 4668,
+          "distinct": 364,
+          "distinct_content_bytes": 4668,
+          "occurrences": 364
+        },
+        "headshot_capacity_bytes": 32760,
+        "identities": 364,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4667,
+        "normalized_stints": 364,
+        "normalized_team_stint_capacity_bytes": 154672,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 159384,
+        "stats_rows": 364,
+        "team_string_capacity_bytes": 1092,
+        "team_strings": {
+          "content_bytes": 1092,
+          "distinct": 26,
+          "distinct_content_bytes": 78,
+          "occurrences": 364
+        }
+      },
+      "manifest": {
+        "bytes": 263962,
+        "goalies": 25,
+        "id": "20102011-playoff",
+        "season": 20102011,
+        "season_type": "playoff",
+        "sha256": "762eb9b30cc797f7b6202a5f47eff0c00fe4e19c6ac5f31a328910764f3f124b",
+        "skaters": 339,
+        "source": "repository:20102011",
+        "url": "data/762eb9b30cc797f7b6202a5f47eff0c00fe4e19c6ac5f31a328910764f3f124b.json"
+      },
+      "normalization": {
+        "allocation_calls": 10459,
+        "cumulative_requested_bytes": 1420223,
+        "elapsed_ns": 974200,
+        "peak_requested_bytes": 940048,
+        "retained_requested_bytes": 792236
+      },
+      "parsing": {
+        "allocation_calls": 3115,
+        "cumulative_requested_bytes": 492722,
+        "elapsed_ns": 819800,
+        "peak_requested_bytes": 255698,
+        "retained_requested_bytes": 255698
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12054,
+        "full_names": {
+          "content_bytes": 12054,
+          "distinct": 937,
+          "distinct_content_bytes": 12038,
+          "occurrences": 938
+        },
+        "headshot_capacity_bytes": 84420,
+        "identities": 938,
+        "multi_stint_rows": 5,
+        "normalized_name_capacity_bytes": 12053,
+        "normalized_stints": 943,
+        "normalized_team_stint_capacity_bytes": 392896,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 83,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 416760,
+        "stats_rows": 938,
+        "team_string_capacity_bytes": 3141,
+        "team_strings": {
+          "content_bytes": 3141,
+          "distinct": 98,
+          "distinct_content_bytes": 566,
+          "occurrences": 943
+        }
+      },
+      "manifest": {
+        "bytes": 848598,
+        "goalies": 83,
+        "id": "20092010-regular",
+        "season": 20092010,
+        "season_type": "regular",
+        "sha256": "cf58953c546697199cbdf4717d225ed8417a540c7f6e5f9091e66e20b16d5982",
+        "skaters": 855,
+        "source": "repository:20092010",
+        "url": "data/cf58953c546697199cbdf4717d225ed8417a540c7f6e5f9091e66e20b16d5982.json"
+      },
+      "normalization": {
+        "allocation_calls": 27108,
+        "cumulative_requested_bytes": 5294828,
+        "elapsed_ns": 3076600,
+        "peak_requested_bytes": 3721982,
+        "retained_requested_bytes": 2856788
+      },
+      "parsing": {
+        "allocation_calls": 8978,
+        "cumulative_requested_bytes": 1025717,
+        "elapsed_ns": 2336400,
+        "peak_requested_bytes": 536789,
+        "retained_requested_bytes": 536789
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4727,
+        "full_names": {
+          "content_bytes": 4727,
+          "distinct": 369,
+          "distinct_content_bytes": 4727,
+          "occurrences": 369
+        },
+        "headshot_capacity_bytes": 33210,
+        "identities": 369,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4726,
+        "normalized_stints": 369,
+        "normalized_team_stint_capacity_bytes": 156240,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 161136,
+        "stats_rows": 369,
+        "team_string_capacity_bytes": 1107,
+        "team_strings": {
+          "content_bytes": 1107,
+          "distinct": 22,
+          "distinct_content_bytes": 66,
+          "occurrences": 369
+        }
+      },
+      "manifest": {
+        "bytes": 267154,
+        "goalies": 27,
+        "id": "20092010-playoff",
+        "season": 20092010,
+        "season_type": "playoff",
+        "sha256": "35912d5c7e6ea016625b9e27f4cf1d8588a5cd0809e2d4ecbb9e08f4d037ec9f",
+        "skaters": 342,
+        "source": "repository:20092010",
+        "url": "data/35912d5c7e6ea016625b9e27f4cf1d8588a5cd0809e2d4ecbb9e08f4d037ec9f.json"
+      },
+      "normalization": {
+        "allocation_calls": 10580,
+        "cumulative_requested_bytes": 1422909,
+        "elapsed_ns": 1123800,
+        "peak_requested_bytes": 938052,
+        "retained_requested_bytes": 794341
+      },
+      "parsing": {
+        "allocation_calls": 3141,
+        "cumulative_requested_bytes": 492861,
+        "elapsed_ns": 768400,
+        "peak_requested_bytes": 255837,
+        "retained_requested_bytes": 255837
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12338,
+        "full_names": {
+          "content_bytes": 12338,
+          "distinct": 958,
+          "distinct_content_bytes": 12322,
+          "occurrences": 959
+        },
+        "headshot_capacity_bytes": 86310,
+        "identities": 959,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 12337,
+        "normalized_stints": 963,
+        "normalized_team_stint_capacity_bytes": 400176,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 89,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 420648,
+        "stats_rows": 959,
+        "team_string_capacity_bytes": 3181,
+        "team_strings": {
+          "content_bytes": 3181,
+          "distinct": 94,
+          "distinct_content_bytes": 542,
+          "occurrences": 963
+        }
+      },
+      "manifest": {
+        "bytes": 856255,
+        "goalies": 89,
+        "id": "20082009-regular",
+        "season": 20082009,
+        "season_type": "regular",
+        "sha256": "48bb5c0cdc2901aa0dae4f226148d7f2fa622e01eaf32610904deacde1171151",
+        "skaters": 870,
+        "source": "repository:20082009",
+        "url": "data/48bb5c0cdc2901aa0dae4f226148d7f2fa622e01eaf32610904deacde1171151.json"
+      },
+      "normalization": {
+        "allocation_calls": 27694,
+        "cumulative_requested_bytes": 5310071,
+        "elapsed_ns": 3422800,
+        "peak_requested_bytes": 3727608,
+        "retained_requested_bytes": 2868248
+      },
+      "parsing": {
+        "allocation_calls": 9034,
+        "cumulative_requested_bytes": 1025974,
+        "elapsed_ns": 2030300,
+        "peak_requested_bytes": 537046,
+        "retained_requested_bytes": 537046
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4613,
+        "full_names": {
+          "content_bytes": 4613,
+          "distinct": 358,
+          "distinct_content_bytes": 4613,
+          "occurrences": 358
+        },
+        "headshot_capacity_bytes": 32220,
+        "identities": 358,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4612,
+        "normalized_stints": 358,
+        "normalized_team_stint_capacity_bytes": 151984,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 156648,
+        "stats_rows": 358,
+        "team_string_capacity_bytes": 1074,
+        "team_strings": {
+          "content_bytes": 1074,
+          "distinct": 20,
+          "distinct_content_bytes": 60,
+          "occurrences": 358
+        }
+      },
+      "manifest": {
+        "bytes": 259274,
+        "goalies": 25,
+        "id": "20082009-playoff",
+        "season": 20082009,
+        "season_type": "playoff",
+        "sha256": "68706d5bd97ec46a025a16c8c333536fa90686044c5d95df3e603fe01845b545",
+        "skaters": 333,
+        "source": "repository:20082009",
+        "url": "data/68706d5bd97ec46a025a16c8c333536fa90686044c5d95df3e603fe01845b545.json"
+      },
+      "normalization": {
+        "allocation_calls": 10294,
+        "cumulative_requested_bytes": 1416193,
+        "elapsed_ns": 835800,
+        "peak_requested_bytes": 936924,
+        "retained_requested_bytes": 788497
+      },
+      "parsing": {
+        "allocation_calls": 3041,
+        "cumulative_requested_bytes": 492468,
+        "elapsed_ns": 762500,
+        "peak_requested_bytes": 255444,
+        "retained_requested_bytes": 255444
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12071,
+        "full_names": {
+          "content_bytes": 12071,
+          "distinct": 939,
+          "distinct_content_bytes": 12055,
+          "occurrences": 940
+        },
+        "headshot_capacity_bytes": 84600,
+        "identities": 940,
+        "multi_stint_rows": 5,
+        "normalized_name_capacity_bytes": 12070,
+        "normalized_stints": 945,
+        "normalized_team_stint_capacity_bytes": 391776,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 89,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 405600,
+        "stats_rows": 940,
+        "team_string_capacity_bytes": 3079,
+        "team_strings": {
+          "content_bytes": 3079,
+          "distinct": 79,
+          "distinct_content_bytes": 441,
+          "occurrences": 945
+        }
+      },
+      "manifest": {
+        "bytes": 825438,
+        "goalies": 89,
+        "id": "20072008-regular",
+        "season": 20072008,
+        "season_type": "regular",
+        "sha256": "40856beb4fd668b0036ed55ed7a80b5b79d28262b6af88807ae8c57d3b32cfc2",
+        "skaters": 851,
+        "source": "repository:20072008",
+        "url": "data/40856beb4fd668b0036ed55ed7a80b5b79d28262b6af88807ae8c57d3b32cfc2.json"
+      },
+      "normalization": {
+        "allocation_calls": 27085,
+        "cumulative_requested_bytes": 5294228,
+        "elapsed_ns": 2605200,
+        "peak_requested_bytes": 3719899,
+        "retained_requested_bytes": 2855241
+      },
+      "parsing": {
+        "allocation_calls": 8700,
+        "cumulative_requested_bytes": 1024257,
+        "elapsed_ns": 1927400,
+        "peak_requested_bytes": 535329,
+        "retained_requested_bytes": 535329
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4672,
+        "full_names": {
+          "content_bytes": 4672,
+          "distinct": 362,
+          "distinct_content_bytes": 4672,
+          "occurrences": 362
+        },
+        "headshot_capacity_bytes": 32580,
+        "identities": 362,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4671,
+        "normalized_stints": 362,
+        "normalized_team_stint_capacity_bytes": 154784,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 22,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 159264,
+        "stats_rows": 362,
+        "team_string_capacity_bytes": 1086,
+        "team_strings": {
+          "content_bytes": 1086,
+          "distinct": 20,
+          "distinct_content_bytes": 60,
+          "occurrences": 362
+        }
+      },
+      "manifest": {
+        "bytes": 263177,
+        "goalies": 22,
+        "id": "20072008-playoff",
+        "season": 20072008,
+        "season_type": "playoff",
+        "sha256": "d05a58a7a73218eccb830db735bd6b3d54fe76c3708267ad3c8c6d438a3bd130",
+        "skaters": 340,
+        "source": "repository:20072008",
+        "url": "data/d05a58a7a73218eccb830db735bd6b3d54fe76c3708267ad3c8c6d438a3bd130.json"
+      },
+      "normalization": {
+        "allocation_calls": 10413,
+        "cumulative_requested_bytes": 1419847,
+        "elapsed_ns": 1006000,
+        "peak_requested_bytes": 936994,
+        "retained_requested_bytes": 791928
+      },
+      "parsing": {
+        "allocation_calls": 3080,
+        "cumulative_requested_bytes": 492696,
+        "elapsed_ns": 777400,
+        "peak_requested_bytes": 255672,
+        "retained_requested_bytes": 255672
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 11971,
+        "full_names": {
+          "content_bytes": 11971,
+          "distinct": 930,
+          "distinct_content_bytes": 11955,
+          "occurrences": 931
+        },
+        "headshot_capacity_bytes": 83790,
+        "identities": 931,
+        "multi_stint_rows": 7,
+        "normalized_name_capacity_bytes": 11970,
+        "normalized_stints": 938,
+        "normalized_team_stint_capacity_bytes": 389648,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 84,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 407376,
+        "stats_rows": 931,
+        "team_string_capacity_bytes": 3166,
+        "team_strings": {
+          "content_bytes": 3166,
+          "distinct": 105,
+          "distinct_content_bytes": 635,
+          "occurrences": 938
+        }
+      },
+      "manifest": {
+        "bytes": 829179,
+        "goalies": 84,
+        "id": "20062007-regular",
+        "season": 20062007,
+        "season_type": "regular",
+        "sha256": "8a867c16c7216879816885df81849dae56b3591260b218d8f1a9e9a3ff7f3b82",
+        "skaters": 847,
+        "source": "repository:20062007",
+        "url": "data/8a867c16c7216879816885df81849dae56b3591260b218d8f1a9e9a3ff7f3b82.json"
+      },
+      "normalization": {
+        "allocation_calls": 26898,
+        "cumulative_requested_bytes": 5291501,
+        "elapsed_ns": 2690600,
+        "peak_requested_bytes": 3720015,
+        "retained_requested_bytes": 2853402
+      },
+      "parsing": {
+        "allocation_calls": 8709,
+        "cumulative_requested_bytes": 1024476,
+        "elapsed_ns": 2102400,
+        "peak_requested_bytes": 535548,
+        "retained_requested_bytes": 535548
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4499,
+        "full_names": {
+          "content_bytes": 4499,
+          "distinct": 353,
+          "distinct_content_bytes": 4499,
+          "occurrences": 353
+        },
+        "headshot_capacity_bytes": 31770,
+        "identities": 353,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4498,
+        "normalized_stints": 353,
+        "normalized_team_stint_capacity_bytes": 150752,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 22,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 155160,
+        "stats_rows": 353,
+        "team_string_capacity_bytes": 1059,
+        "team_strings": {
+          "content_bytes": 1059,
+          "distinct": 20,
+          "distinct_content_bytes": 60,
+          "occurrences": 353
+        }
+      },
+      "manifest": {
+        "bytes": 256138,
+        "goalies": 22,
+        "id": "20062007-playoff",
+        "season": 20062007,
+        "season_type": "playoff",
+        "sha256": "88be7d706fb0539d509e31f8c1a5fe7c3698fb88b25e61c0c06ebcbac7534ade",
+        "skaters": 331,
+        "source": "repository:20062007",
+        "url": "data/88be7d706fb0539d509e31f8c1a5fe7c3698fb88b25e61c0c06ebcbac7534ade.json"
+      },
+      "normalization": {
+        "allocation_calls": 10086,
+        "cumulative_requested_bytes": 1413013,
+        "elapsed_ns": 1039300,
+        "peak_requested_bytes": 936789,
+        "retained_requested_bytes": 786389
+      },
+      "parsing": {
+        "allocation_calls": 2991,
+        "cumulative_requested_bytes": 492148,
+        "elapsed_ns": 767200,
+        "peak_requested_bytes": 255124,
+        "retained_requested_bytes": 255124
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12183,
+        "full_names": {
+          "content_bytes": 12183,
+          "distinct": 942,
+          "distinct_content_bytes": 12156,
+          "occurrences": 944
+        },
+        "headshot_capacity_bytes": 84960,
+        "identities": 944,
+        "multi_stint_rows": 8,
+        "normalized_name_capacity_bytes": 12182,
+        "normalized_stints": 952,
+        "normalized_team_stint_capacity_bytes": 393232,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 91,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 414192,
+        "stats_rows": 944,
+        "team_string_capacity_bytes": 3244,
+        "team_strings": {
+          "content_bytes": 3244,
+          "distinct": 112,
+          "distinct_content_bytes": 672,
+          "occurrences": 952
+        }
+      },
+      "manifest": {
+        "bytes": 843241,
+        "goalies": 91,
+        "id": "20052006-regular",
+        "season": 20052006,
+        "season_type": "regular",
+        "sha256": "44bd5a05ed4b7f0bc4d6f52b6c1ec6ba24c27958d019e3fc1ad94ab756852dd3",
+        "skaters": 853,
+        "source": "repository:20052006",
+        "url": "data/44bd5a05ed4b7f0bc4d6f52b6c1ec6ba24c27958d019e3fc1ad94ab756852dd3.json"
+      },
+      "normalization": {
+        "allocation_calls": 27313,
+        "cumulative_requested_bytes": 5299317,
+        "elapsed_ns": 2838500,
+        "peak_requested_bytes": 3721983,
+        "retained_requested_bytes": 2859271
+      },
+      "parsing": {
+        "allocation_calls": 8850,
+        "cumulative_requested_bytes": 1025452,
+        "elapsed_ns": 2272100,
+        "peak_requested_bytes": 536524,
+        "retained_requested_bytes": 536524
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4624,
+        "full_names": {
+          "content_bytes": 4624,
+          "distinct": 358,
+          "distinct_content_bytes": 4624,
+          "occurrences": 358
+        },
+        "headshot_capacity_bytes": 32220,
+        "identities": 358,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4623,
+        "normalized_stints": 358,
+        "normalized_team_stint_capacity_bytes": 151984,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 156648,
+        "stats_rows": 358,
+        "team_string_capacity_bytes": 1074,
+        "team_strings": {
+          "content_bytes": 1074,
+          "distinct": 18,
+          "distinct_content_bytes": 54,
+          "occurrences": 358
+        }
+      },
+      "manifest": {
+        "bytes": 259019,
+        "goalies": 25,
+        "id": "20052006-playoff",
+        "season": 20052006,
+        "season_type": "playoff",
+        "sha256": "59ec1db374ca849a09e1a06b68bfdfa14f5556732836c097f808a1da31671edf",
+        "skaters": 333,
+        "source": "repository:20052006",
+        "url": "data/59ec1db374ca849a09e1a06b68bfdfa14f5556732836c097f808a1da31671edf.json"
+      },
+      "normalization": {
+        "allocation_calls": 10278,
+        "cumulative_requested_bytes": 1416031,
+        "elapsed_ns": 1517900,
+        "peak_requested_bytes": 936402,
+        "retained_requested_bytes": 788364
+      },
+      "parsing": {
+        "allocation_calls": 3015,
+        "cumulative_requested_bytes": 492452,
+        "elapsed_ns": 799600,
+        "peak_requested_bytes": 255428,
+        "retained_requested_bytes": 255428
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12942,
+        "full_names": {
+          "content_bytes": 12942,
+          "distinct": 1003,
+          "distinct_content_bytes": 12942,
+          "occurrences": 1003
+        },
+        "headshot_capacity_bytes": 90270,
+        "identities": 1003,
+        "multi_stint_rows": 6,
+        "normalized_name_capacity_bytes": 12941,
+        "normalized_stints": 1009,
+        "normalized_team_stint_capacity_bytes": 418432,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 94,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 435744,
+        "stats_rows": 1003,
+        "team_string_capacity_bytes": 3431,
+        "team_strings": {
+          "content_bytes": 3431,
+          "distinct": 123,
+          "distinct_content_bytes": 745,
+          "occurrences": 1009
+        }
+      },
+      "manifest": {
+        "bytes": 886180,
+        "goalies": 94,
+        "id": "20032004-regular",
+        "season": 20032004,
+        "season_type": "regular",
+        "sha256": "d07780df01a9e449189555c05bdd70151a374ea000641bb54110c9efb18fddb7",
+        "skaters": 909,
+        "source": "repository:20032004",
+        "url": "data/d07780df01a9e449189555c05bdd70151a374ea000641bb54110c9efb18fddb7.json"
+      },
+      "normalization": {
+        "allocation_calls": 29006,
+        "cumulative_requested_bytes": 5397459,
+        "elapsed_ns": 2777200,
+        "peak_requested_bytes": 3775036,
+        "retained_requested_bytes": 2908816
+      },
+      "parsing": {
+        "allocation_calls": 9288,
+        "cumulative_requested_bytes": 1027722,
+        "elapsed_ns": 2173300,
+        "peak_requested_bytes": 538794,
+        "retained_requested_bytes": 538794
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4739,
+        "full_names": {
+          "content_bytes": 4739,
+          "distinct": 370,
+          "distinct_content_bytes": 4739,
+          "occurrences": 370
+        },
+        "headshot_capacity_bytes": 33300,
+        "identities": 370,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4739,
+        "normalized_stints": 370,
+        "normalized_team_stint_capacity_bytes": 156688,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 161592,
+        "stats_rows": 370,
+        "team_string_capacity_bytes": 1110,
+        "team_strings": {
+          "content_bytes": 1110,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 370
+        }
+      },
+      "manifest": {
+        "bytes": 267212,
+        "goalies": 27,
+        "id": "20032004-playoff",
+        "season": 20032004,
+        "season_type": "playoff",
+        "sha256": "8f9a8adbad37810902a9c1d618f244c255f6f00acc96d87274c56d2901a33a70",
+        "skaters": 343,
+        "source": "repository:20032004",
+        "url": "data/8f9a8adbad37810902a9c1d618f244c255f6f00acc96d87274c56d2901a33a70.json"
+      },
+      "normalization": {
+        "allocation_calls": 10573,
+        "cumulative_requested_bytes": 1423529,
+        "elapsed_ns": 1022000,
+        "peak_requested_bytes": 936356,
+        "retained_requested_bytes": 794776
+      },
+      "parsing": {
+        "allocation_calls": 3106,
+        "cumulative_requested_bytes": 492954,
+        "elapsed_ns": 834200,
+        "peak_requested_bytes": 255930,
+        "retained_requested_bytes": 255930
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12551,
+        "full_names": {
+          "content_bytes": 12551,
+          "distinct": 976,
+          "distinct_content_bytes": 12551,
+          "occurrences": 976
+        },
+        "headshot_capacity_bytes": 87840,
+        "identities": 976,
+        "multi_stint_rows": 7,
+        "normalized_name_capacity_bytes": 12550,
+        "normalized_stints": 983,
+        "normalized_team_stint_capacity_bytes": 407456,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 91,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 422400,
+        "stats_rows": 976,
+        "team_string_capacity_bytes": 3385,
+        "team_strings": {
+          "content_bytes": 3385,
+          "distinct": 113,
+          "distinct_content_bytes": 699,
+          "occurrences": 983
+        }
+      },
+      "manifest": {
+        "bytes": 859084,
+        "goalies": 91,
+        "id": "20022003-regular",
+        "season": 20022003,
+        "season_type": "regular",
+        "sha256": "39dde521fce86179f4cf20c1fc582514c0deca5496994a96824365a9e1ac80ce",
+        "skaters": 885,
+        "source": "repository:20022003",
+        "url": "data/39dde521fce86179f4cf20c1fc582514c0deca5496994a96824365a9e1ac80ce.json"
+      },
+      "normalization": {
+        "allocation_calls": 28164,
+        "cumulative_requested_bytes": 5350913,
+        "elapsed_ns": 3040000,
+        "peak_requested_bytes": 3748168,
+        "retained_requested_bytes": 2893100
+      },
+      "parsing": {
+        "allocation_calls": 8996,
+        "cumulative_requested_bytes": 1026135,
+        "elapsed_ns": 2222500,
+        "peak_requested_bytes": 537207,
+        "retained_requested_bytes": 537207
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4631,
+        "full_names": {
+          "content_bytes": 4631,
+          "distinct": 362,
+          "distinct_content_bytes": 4631,
+          "occurrences": 362
+        },
+        "headshot_capacity_bytes": 32580,
+        "identities": 362,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4631,
+        "normalized_stints": 362,
+        "normalized_team_stint_capacity_bytes": 153776,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 158472,
+        "stats_rows": 362,
+        "team_string_capacity_bytes": 1086,
+        "team_strings": {
+          "content_bytes": 1086,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 362
+        }
+      },
+      "manifest": {
+        "bytes": 262138,
+        "goalies": 25,
+        "id": "20022003-playoff",
+        "season": 20022003,
+        "season_type": "playoff",
+        "sha256": "69442b6c75935b0d31e1430c1e3e325d2d5e8b1930e77154e404acd9c0cf3fff",
+        "skaters": 337,
+        "source": "repository:20022003",
+        "url": "data/69442b6c75935b0d31e1430c1e3e325d2d5e8b1930e77154e404acd9c0cf3fff.json"
+      },
+      "normalization": {
+        "allocation_calls": 10337,
+        "cumulative_requested_bytes": 1418200,
+        "elapsed_ns": 939300,
+        "peak_requested_bytes": 936280,
+        "retained_requested_bytes": 790563
+      },
+      "parsing": {
+        "allocation_calls": 3045,
+        "cumulative_requested_bytes": 492503,
+        "elapsed_ns": 765400,
+        "peak_requested_bytes": 255479,
+        "retained_requested_bytes": 255479
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12364,
+        "full_names": {
+          "content_bytes": 12364,
+          "distinct": 960,
+          "distinct_content_bytes": 12364,
+          "occurrences": 960
+        },
+        "headshot_capacity_bytes": 86400,
+        "identities": 960,
+        "multi_stint_rows": 2,
+        "normalized_name_capacity_bytes": 12363,
+        "normalized_stints": 962,
+        "normalized_team_stint_capacity_bytes": 400400,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 89,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 415632,
+        "stats_rows": 960,
+        "team_string_capacity_bytes": 3306,
+        "team_strings": {
+          "content_bytes": 3306,
+          "distinct": 119,
+          "distinct_content_bytes": 729,
+          "occurrences": 962
+        }
+      },
+      "manifest": {
+        "bytes": 845117,
+        "goalies": 89,
+        "id": "20012002-regular",
+        "season": 20012002,
+        "season_type": "regular",
+        "sha256": "6482119660150a6f3e306cc72748897e4d2dc49900c4f7f95b27f359517b9701",
+        "skaters": 871,
+        "source": "repository:20012002",
+        "url": "data/6482119660150a6f3e306cc72748897e4d2dc49900c4f7f95b27f359517b9701.json"
+      },
+      "normalization": {
+        "allocation_calls": 27710,
+        "cumulative_requested_bytes": 5338292,
+        "elapsed_ns": 2827800,
+        "peak_requested_bytes": 3743164,
+        "retained_requested_bytes": 2883121
+      },
+      "parsing": {
+        "allocation_calls": 8848,
+        "cumulative_requested_bytes": 1025423,
+        "elapsed_ns": 2084900,
+        "peak_requested_bytes": 536495,
+        "retained_requested_bytes": 536495
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4759,
+        "full_names": {
+          "content_bytes": 4759,
+          "distinct": 372,
+          "distinct_content_bytes": 4759,
+          "occurrences": 372
+        },
+        "headshot_capacity_bytes": 33480,
+        "identities": 372,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4758,
+        "normalized_stints": 372,
+        "normalized_team_stint_capacity_bytes": 157248,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 28,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 162240,
+        "stats_rows": 372,
+        "team_string_capacity_bytes": 1116,
+        "team_strings": {
+          "content_bytes": 1116,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 372
+        }
+      },
+      "manifest": {
+        "bytes": 268188,
+        "goalies": 28,
+        "id": "20012002-playoff",
+        "season": 20012002,
+        "season_type": "playoff",
+        "sha256": "d8e4565c698a2cddb2e8fcfb41e414ad2ffa40ab1dfdef207bcd064f509fad1e",
+        "skaters": 344,
+        "source": "repository:20012002",
+        "url": "data/d8e4565c698a2cddb2e8fcfb41e414ad2ffa40ab1dfdef207bcd064f509fad1e.json"
+      },
+      "normalization": {
+        "allocation_calls": 10617,
+        "cumulative_requested_bytes": 1424233,
+        "elapsed_ns": 1073300,
+        "peak_requested_bytes": 936284,
+        "retained_requested_bytes": 795497
+      },
+      "parsing": {
+        "allocation_calls": 3122,
+        "cumulative_requested_bytes": 492930,
+        "elapsed_ns": 928100,
+        "peak_requested_bytes": 255906,
+        "retained_requested_bytes": 255906
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 12322,
+        "full_names": {
+          "content_bytes": 12322,
+          "distinct": 964,
+          "distinct_content_bytes": 12310,
+          "occurrences": 965
+        },
+        "headshot_capacity_bytes": 86850,
+        "identities": 965,
+        "multi_stint_rows": 9,
+        "normalized_name_capacity_bytes": 12320,
+        "normalized_stints": 974,
+        "normalized_team_stint_capacity_bytes": 403424,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 89,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 420192,
+        "stats_rows": 965,
+        "team_string_capacity_bytes": 3266,
+        "team_strings": {
+          "content_bytes": 3266,
+          "distinct": 109,
+          "distinct_content_bytes": 647,
+          "occurrences": 974
+        }
+      },
+      "manifest": {
+        "bytes": 854477,
+        "goalies": 89,
+        "id": "20002001-regular",
+        "season": 20002001,
+        "season_type": "regular",
+        "sha256": "1f166f32133c18dbeb8e05089cf14d613514d55fb5cc9b3eda70cb414ced8378",
+        "skaters": 876,
+        "source": "repository:20002001",
+        "url": "data/1f166f32133c18dbeb8e05089cf14d613514d55fb5cc9b3eda70cb414ced8378.json"
+      },
+      "normalization": {
+        "allocation_calls": 27752,
+        "cumulative_requested_bytes": 5313407,
+        "elapsed_ns": 2841300,
+        "peak_requested_bytes": 3729581,
+        "retained_requested_bytes": 2872344
+      },
+      "parsing": {
+        "allocation_calls": 8951,
+        "cumulative_requested_bytes": 1025652,
+        "elapsed_ns": 2104500,
+        "peak_requested_bytes": 536724,
+        "retained_requested_bytes": 536724
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4597,
+        "full_names": {
+          "content_bytes": 4597,
+          "distinct": 361,
+          "distinct_content_bytes": 4597,
+          "occurrences": 361
+        },
+        "headshot_capacity_bytes": 32490,
+        "identities": 361,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4597,
+        "normalized_stints": 361,
+        "normalized_team_stint_capacity_bytes": 154000,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 23,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 158544,
+        "stats_rows": 361,
+        "team_string_capacity_bytes": 1083,
+        "team_strings": {
+          "content_bytes": 1083,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 361
+        }
+      },
+      "manifest": {
+        "bytes": 261769,
+        "goalies": 23,
+        "id": "20002001-playoff",
+        "season": 20002001,
+        "season_type": "playoff",
+        "sha256": "973e69e925cf34b98fa85f3aed2de1726f45be8cc91542c79da534390b029489",
+        "skaters": 338,
+        "source": "repository:20002001",
+        "url": "data/973e69e925cf34b98fa85f3aed2de1726f45be8cc91542c79da534390b029489.json"
+      },
+      "normalization": {
+        "allocation_calls": 10302,
+        "cumulative_requested_bytes": 1417892,
+        "elapsed_ns": 962800,
+        "peak_requested_bytes": 936186,
+        "retained_requested_bytes": 790647
+      },
+      "parsing": {
+        "allocation_calls": 3056,
+        "cumulative_requested_bytes": 492493,
+        "elapsed_ns": 756700,
+        "peak_requested_bytes": 255469,
+        "retained_requested_bytes": 255469
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 11601,
+        "full_names": {
+          "content_bytes": 11601,
+          "distinct": 911,
+          "distinct_content_bytes": 11601,
+          "occurrences": 911
+        },
+        "headshot_capacity_bytes": 81990,
+        "identities": 911,
+        "multi_stint_rows": 8,
+        "normalized_name_capacity_bytes": 11601,
+        "normalized_stints": 919,
+        "normalized_team_stint_capacity_bytes": 381136,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 83,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 398064,
+        "stats_rows": 911,
+        "team_string_capacity_bytes": 3161,
+        "team_strings": {
+          "content_bytes": 3161,
+          "distinct": 110,
+          "distinct_content_bytes": 670,
+          "occurrences": 919
+        }
+      },
+      "manifest": {
+        "bytes": 809404,
+        "goalies": 83,
+        "id": "19992000-regular",
+        "season": 19992000,
+        "season_type": "regular",
+        "sha256": "f40c947d4caa9af2dcf9b1e83646465c98f5fd0ab551f40799961bcf7ca10b21",
+        "skaters": 828,
+        "source": "repository:19992000",
+        "url": "data/f40c947d4caa9af2dcf9b1e83646465c98f5fd0ab551f40799961bcf7ca10b21.json"
+      },
+      "normalization": {
+        "allocation_calls": 26205,
+        "cumulative_requested_bytes": 5276657,
+        "elapsed_ns": 3064100,
+        "peak_requested_bytes": 3713688,
+        "retained_requested_bytes": 2841690
+      },
+      "parsing": {
+        "allocation_calls": 8500,
+        "cumulative_requested_bytes": 1023370,
+        "elapsed_ns": 2330100,
+        "peak_requested_bytes": 534442,
+        "retained_requested_bytes": 534442
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4456,
+        "full_names": {
+          "content_bytes": 4456,
+          "distinct": 355,
+          "distinct_content_bytes": 4456,
+          "occurrences": 355
+        },
+        "headshot_capacity_bytes": 31950,
+        "identities": 355,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4455,
+        "normalized_stints": 355,
+        "normalized_team_stint_capacity_bytes": 151984,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 21,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 156336,
+        "stats_rows": 355,
+        "team_string_capacity_bytes": 1065,
+        "team_strings": {
+          "content_bytes": 1065,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 355
+        }
+      },
+      "manifest": {
+        "bytes": 257832,
+        "goalies": 21,
+        "id": "19992000-playoff",
+        "season": 19992000,
+        "season_type": "playoff",
+        "sha256": "20151119eafc85c55121aa27ce0e1dd9893ac52e0ae01c6ee8ab7293bef2f52d",
+        "skaters": 334,
+        "source": "repository:19992000",
+        "url": "data/20151119eafc85c55121aa27ce0e1dd9893ac52e0ae01c6ee8ab7293bef2f52d.json"
+      },
+      "normalization": {
+        "allocation_calls": 10065,
+        "cumulative_requested_bytes": 1413844,
+        "elapsed_ns": 1372900,
+        "peak_requested_bytes": 936137,
+        "retained_requested_bytes": 787661
+      },
+      "parsing": {
+        "allocation_calls": 3009,
+        "cumulative_requested_bytes": 492172,
+        "elapsed_ns": 775600,
+        "peak_requested_bytes": 255148,
+        "retained_requested_bytes": 255148
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 11279,
+        "full_names": {
+          "content_bytes": 11279,
+          "distinct": 888,
+          "distinct_content_bytes": 11268,
+          "occurrences": 889
+        },
+        "headshot_capacity_bytes": 80010,
+        "identities": 889,
+        "multi_stint_rows": 8,
+        "normalized_name_capacity_bytes": 11278,
+        "normalized_stints": 897,
+        "normalized_team_stint_capacity_bytes": 370608,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 85,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 387504,
+        "stats_rows": 889,
+        "team_string_capacity_bytes": 3163,
+        "team_strings": {
+          "content_bytes": 3163,
+          "distinct": 115,
+          "distinct_content_bytes": 733,
+          "occurrences": 897
+        }
+      },
+      "manifest": {
+        "bytes": 787336,
+        "goalies": 85,
+        "id": "19981999-regular",
+        "season": 19981999,
+        "season_type": "regular",
+        "sha256": "d9cf63456d56c93e59ec4e7b8e9cd9dc1ca502bbd9eff540515d7c12b1bc2f53",
+        "skaters": 804,
+        "source": "repository:19981999",
+        "url": "data/d9cf63456d56c93e59ec4e7b8e9cd9dc1ca502bbd9eff540515d7c12b1bc2f53.json"
+      },
+      "normalization": {
+        "allocation_calls": 25565,
+        "cumulative_requested_bytes": 2991892,
+        "elapsed_ns": 2226300,
+        "peak_requested_bytes": 1888476,
+        "retained_requested_bytes": 1693666
+      },
+      "parsing": {
+        "allocation_calls": 8310,
+        "cumulative_requested_bytes": 1022366,
+        "elapsed_ns": 2032200,
+        "peak_requested_bytes": 533438,
+        "retained_requested_bytes": 533438
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4841,
+        "full_names": {
+          "content_bytes": 4841,
+          "distinct": 383,
+          "distinct_content_bytes": 4841,
+          "occurrences": 383
+        },
+        "headshot_capacity_bytes": 34470,
+        "identities": 383,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4841,
+        "normalized_stints": 383,
+        "normalized_team_stint_capacity_bytes": 163184,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 168048,
+        "stats_rows": 383,
+        "team_string_capacity_bytes": 1149,
+        "team_strings": {
+          "content_bytes": 1149,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 383
+        }
+      },
+      "manifest": {
+        "bytes": 277483,
+        "goalies": 25,
+        "id": "19981999-playoff",
+        "season": 19981999,
+        "season_type": "playoff",
+        "sha256": "c2ac8cb6f8fb13296ab7489e1ae51929ddaad3c6b3f7727f0b78452b35c9672b",
+        "skaters": 358,
+        "source": "repository:19981999",
+        "url": "data/c2ac8cb6f8fb13296ab7489e1ae51929ddaad3c6b3f7727f0b78452b35c9672b.json"
+      },
+      "normalization": {
+        "allocation_calls": 10896,
+        "cumulative_requested_bytes": 1432343,
+        "elapsed_ns": 1088800,
+        "peak_requested_bytes": 936229,
+        "retained_requested_bytes": 803042
+      },
+      "parsing": {
+        "allocation_calls": 3247,
+        "cumulative_requested_bytes": 493410,
+        "elapsed_ns": 921300,
+        "peak_requested_bytes": 256386,
+        "retained_requested_bytes": 256386
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 10412,
+        "full_names": {
+          "content_bytes": 10412,
+          "distinct": 823,
+          "distinct_content_bytes": 10412,
+          "occurrences": 823
+        },
+        "headshot_capacity_bytes": 74070,
+        "identities": 823,
+        "multi_stint_rows": 5,
+        "normalized_name_capacity_bytes": 10411,
+        "normalized_stints": 830,
+        "normalized_team_stint_capacity_bytes": 344960,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 73,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 361488,
+        "stats_rows": 823,
+        "team_string_capacity_bytes": 2886,
+        "team_strings": {
+          "content_bytes": 2886,
+          "distinct": 101,
+          "distinct_content_bytes": 623,
+          "occurrences": 830
+        }
+      },
+      "manifest": {
+        "bytes": 734809,
+        "goalies": 73,
+        "id": "19971998-regular",
+        "season": 19971998,
+        "season_type": "regular",
+        "sha256": "ee4b9a6d1c2ec32d5360a73e00ef70d3497e4c8956686c384956a3d2fefbd899",
+        "skaters": 750,
+        "source": "repository:19971998",
+        "url": "data/ee4b9a6d1c2ec32d5360a73e00ef70d3497e4c8956686c384956a3d2fefbd899.json"
+      },
+      "normalization": {
+        "allocation_calls": 23648,
+        "cumulative_requested_bytes": 2916768,
+        "elapsed_ns": 1770100,
+        "peak_requested_bytes": 1888476,
+        "retained_requested_bytes": 1641624
+      },
+      "parsing": {
+        "allocation_calls": 7764,
+        "cumulative_requested_bytes": 1019400,
+        "elapsed_ns": 1910200,
+        "peak_requested_bytes": 530472,
+        "retained_requested_bytes": 530472
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4664,
+        "full_names": {
+          "content_bytes": 4664,
+          "distinct": 368,
+          "distinct_content_bytes": 4664,
+          "occurrences": 368
+        },
+        "headshot_capacity_bytes": 33120,
+        "identities": 368,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4664,
+        "normalized_stints": 368,
+        "normalized_team_stint_capacity_bytes": 155456,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 28,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 160416,
+        "stats_rows": 368,
+        "team_string_capacity_bytes": 1104,
+        "team_strings": {
+          "content_bytes": 1104,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 368
+        }
+      },
+      "manifest": {
+        "bytes": 265265,
+        "goalies": 28,
+        "id": "19971998-playoff",
+        "season": 19971998,
+        "season_type": "playoff",
+        "sha256": "1e86299c411f5b74445bf0d98f3a1304af3cec55ef0ea6033842a0d928086f7b",
+        "skaters": 340,
+        "source": "repository:19971998",
+        "url": "data/1e86299c411f5b74445bf0d98f3a1304af3cec55ef0ea6033842a0d928086f7b.json"
+      },
+      "normalization": {
+        "allocation_calls": 10479,
+        "cumulative_requested_bytes": 1421100,
+        "elapsed_ns": 1007000,
+        "peak_requested_bytes": 936252,
+        "retained_requested_bytes": 793006
+      },
+      "parsing": {
+        "allocation_calls": 3107,
+        "cumulative_requested_bytes": 492693,
+        "elapsed_ns": 817100,
+        "peak_requested_bytes": 255669,
+        "retained_requested_bytes": 255669
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 10544,
+        "full_names": {
+          "content_bytes": 10544,
+          "distinct": 829,
+          "distinct_content_bytes": 10544,
+          "occurrences": 829
+        },
+        "headshot_capacity_bytes": 74610,
+        "identities": 829,
+        "multi_stint_rows": 6,
+        "normalized_name_capacity_bytes": 10544,
+        "normalized_stints": 835,
+        "normalized_team_stint_capacity_bytes": 346192,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 77,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 365448,
+        "stats_rows": 829,
+        "team_string_capacity_bytes": 2853,
+        "team_strings": {
+          "content_bytes": 2853,
+          "distinct": 90,
+          "distinct_content_bytes": 542,
+          "occurrences": 835
+        }
+      },
+      "manifest": {
+        "bytes": 739627,
+        "goalies": 77,
+        "id": "19961997-regular",
+        "season": 19961997,
+        "season_type": "regular",
+        "sha256": "dd963d0e2beb516dbc8eebfb0788fc7aa287466bddfcdbf4f7bd8a8c00e1dd61",
+        "skaters": 752,
+        "source": "repository:19961997",
+        "url": "data/dd963d0e2beb516dbc8eebfb0788fc7aa287466bddfcdbf4f7bd8a8c00e1dd61.json"
+      },
+      "normalization": {
+        "allocation_calls": 23859,
+        "cumulative_requested_bytes": 2920546,
+        "elapsed_ns": 1879400,
+        "peak_requested_bytes": 1888287,
+        "retained_requested_bytes": 1643586
+      },
+      "parsing": {
+        "allocation_calls": 7854,
+        "cumulative_requested_bytes": 1019949,
+        "elapsed_ns": 1828200,
+        "peak_requested_bytes": 531021,
+        "retained_requested_bytes": 531021
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4659,
+        "full_names": {
+          "content_bytes": 4659,
+          "distinct": 368,
+          "distinct_content_bytes": 4659,
+          "occurrences": 368
+        },
+        "headshot_capacity_bytes": 33120,
+        "identities": 368,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4659,
+        "normalized_stints": 368,
+        "normalized_team_stint_capacity_bytes": 156464,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 25,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 161208,
+        "stats_rows": 368,
+        "team_string_capacity_bytes": 1104,
+        "team_strings": {
+          "content_bytes": 1104,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 368
+        }
+      },
+      "manifest": {
+        "bytes": 264916,
+        "goalies": 25,
+        "id": "19961997-playoff",
+        "season": 19961997,
+        "season_type": "playoff",
+        "sha256": "df0b8890bede92f67ca5d6f9045fe63e52406ed8e0206b6f01b1aaff84f0c637",
+        "skaters": 343,
+        "source": "repository:19961997",
+        "url": "data/df0b8890bede92f67ca5d6f9045fe63e52406ed8e0206b6f01b1aaff84f0c637.json"
+      },
+      "normalization": {
+        "allocation_calls": 10495,
+        "cumulative_requested_bytes": 1421986,
+        "elapsed_ns": 998500,
+        "peak_requested_bytes": 936198,
+        "retained_requested_bytes": 794093
+      },
+      "parsing": {
+        "allocation_calls": 3133,
+        "cumulative_requested_bytes": 492775,
+        "elapsed_ns": 775000,
+        "peak_requested_bytes": 255751,
+        "retained_requested_bytes": 255751
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 10654,
+        "full_names": {
+          "content_bytes": 10654,
+          "distinct": 845,
+          "distinct_content_bytes": 10654,
+          "occurrences": 845
+        },
+        "headshot_capacity_bytes": 76050,
+        "identities": 845,
+        "multi_stint_rows": 9,
+        "normalized_name_capacity_bytes": 10654,
+        "normalized_stints": 854,
+        "normalized_team_stint_capacity_bytes": 353360,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 78,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 369288,
+        "stats_rows": 845,
+        "team_string_capacity_bytes": 3066,
+        "team_strings": {
+          "content_bytes": 3066,
+          "distinct": 122,
+          "distinct_content_bytes": 782,
+          "occurrences": 854
+        }
+      },
+      "manifest": {
+        "bytes": 747478,
+        "goalies": 78,
+        "id": "19951996-regular",
+        "season": 19951996,
+        "season_type": "regular",
+        "sha256": "a5d64282ad3e0ff88f9d2e055ad87e1adf688f214c898b356d949bffa8eb72b3",
+        "skaters": 767,
+        "source": "repository:19951996",
+        "url": "data/a5d64282ad3e0ff88f9d2e055ad87e1adf688f214c898b356d949bffa8eb72b3.json"
+      },
+      "normalization": {
+        "allocation_calls": 24293,
+        "cumulative_requested_bytes": 2961741,
+        "elapsed_ns": 2206100,
+        "peak_requested_bytes": 1888864,
+        "retained_requested_bytes": 1669382
+      },
+      "parsing": {
+        "allocation_calls": 7949,
+        "cumulative_requested_bytes": 1020372,
+        "elapsed_ns": 1892200,
+        "peak_requested_bytes": 531444,
+        "retained_requested_bytes": 531444
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4704,
+        "full_names": {
+          "content_bytes": 4704,
+          "distinct": 378,
+          "distinct_content_bytes": 4704,
+          "occurrences": 378
+        },
+        "headshot_capacity_bytes": 34020,
+        "identities": 378,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4704,
+        "normalized_stints": 378,
+        "normalized_team_stint_capacity_bytes": 158928,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 31,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 164184,
+        "stats_rows": 378,
+        "team_string_capacity_bytes": 1134,
+        "team_strings": {
+          "content_bytes": 1134,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 378
+        }
+      },
+      "manifest": {
+        "bytes": 270316,
+        "goalies": 31,
+        "id": "19951996-playoff",
+        "season": 19951996,
+        "season_type": "playoff",
+        "sha256": "a0d3ee4830222caafa7e090369d78c56048fa70883c62e7a55827953810874a0",
+        "skaters": 347,
+        "source": "repository:19951996",
+        "url": "data/a0d3ee4830222caafa7e090369d78c56048fa70883c62e7a55827953810874a0.json"
+      },
+      "normalization": {
+        "allocation_calls": 10685,
+        "cumulative_requested_bytes": 1426508,
+        "elapsed_ns": 970900,
+        "peak_requested_bytes": 936207,
+        "retained_requested_bytes": 797770
+      },
+      "parsing": {
+        "allocation_calls": 3198,
+        "cumulative_requested_bytes": 492999,
+        "elapsed_ns": 813600,
+        "peak_requested_bytes": 255975,
+        "retained_requested_bytes": 255975
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 9858,
+        "full_names": {
+          "content_bytes": 9858,
+          "distinct": 784,
+          "distinct_content_bytes": 9843,
+          "occurrences": 785
+        },
+        "headshot_capacity_bytes": 70650,
+        "identities": 785,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 9858,
+        "normalized_stints": 789,
+        "normalized_team_stint_capacity_bytes": 329280,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 68,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 349584,
+        "stats_rows": 785,
+        "team_string_capacity_bytes": 2691,
+        "team_strings": {
+          "content_bytes": 2691,
+          "distinct": 89,
+          "distinct_content_bytes": 519,
+          "occurrences": 789
+        }
+      },
+      "manifest": {
+        "bytes": 705563,
+        "goalies": 68,
+        "id": "19941995-regular",
+        "season": 19941995,
+        "season_type": "regular",
+        "sha256": "e438ec547d9efe69b84e2e37dfc047f70465b22bcb23e600707f10783559f14c",
+        "skaters": 717,
+        "source": "repository:19941995",
+        "url": "data/e438ec547d9efe69b84e2e37dfc047f70465b22bcb23e600707f10783559f14c.json"
+      },
+      "normalization": {
+        "allocation_calls": 22486,
+        "cumulative_requested_bytes": 2890199,
+        "elapsed_ns": 1770900,
+        "peak_requested_bytes": 1887837,
+        "retained_requested_bytes": 1619549
+      },
+      "parsing": {
+        "allocation_calls": 7530,
+        "cumulative_requested_bytes": 1018068,
+        "elapsed_ns": 2637700,
+        "peak_requested_bytes": 529140,
+        "retained_requested_bytes": 529140
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4656,
+        "full_names": {
+          "content_bytes": 4656,
+          "distinct": 376,
+          "distinct_content_bytes": 4656,
+          "occurrences": 376
+        },
+        "headshot_capacity_bytes": 33840,
+        "identities": 376,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4656,
+        "normalized_stints": 376,
+        "normalized_team_stint_capacity_bytes": 157696,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 32,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 163008,
+        "stats_rows": 376,
+        "team_string_capacity_bytes": 1128,
+        "team_strings": {
+          "content_bytes": 1128,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 376
+        }
+      },
+      "manifest": {
+        "bytes": 268354,
+        "goalies": 32,
+        "id": "19941995-playoff",
+        "season": 19941995,
+        "season_type": "playoff",
+        "sha256": "5f0fadb4255ef73d932e1eed170aa720345d43fda729197e1f861a8fe56ba36f",
+        "skaters": 344,
+        "source": "repository:19941995",
+        "url": "data/5f0fadb4255ef73d932e1eed170aa720345d43fda729197e1f861a8fe56ba36f.json"
+      },
+      "normalization": {
+        "allocation_calls": 10598,
+        "cumulative_requested_bytes": 1424504,
+        "elapsed_ns": 966900,
+        "peak_requested_bytes": 936129,
+        "retained_requested_bytes": 796130
+      },
+      "parsing": {
+        "allocation_calls": 3177,
+        "cumulative_requested_bytes": 492799,
+        "elapsed_ns": 906400,
+        "peak_requested_bytes": 255775,
+        "retained_requested_bytes": 255775
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 10736,
+        "full_names": {
+          "content_bytes": 10736,
+          "distinct": 854,
+          "distinct_content_bytes": 10721,
+          "occurrences": 855
+        },
+        "headshot_capacity_bytes": 76950,
+        "identities": 855,
+        "multi_stint_rows": 6,
+        "normalized_name_capacity_bytes": 10736,
+        "normalized_stints": 861,
+        "normalized_team_stint_capacity_bytes": 356832,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 80,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 376056,
+        "stats_rows": 855,
+        "team_string_capacity_bytes": 3003,
+        "team_strings": {
+          "content_bytes": 3003,
+          "distinct": 111,
+          "distinct_content_bytes": 685,
+          "occurrences": 861
+        }
+      },
+      "manifest": {
+        "bytes": 760939,
+        "goalies": 80,
+        "id": "19931994-regular",
+        "season": 19931994,
+        "season_type": "regular",
+        "sha256": "94b42a6f46857f6aa474bb070382dac08a727897c5992502a3eea0c94be0e645",
+        "skaters": 775,
+        "source": "repository:19931994",
+        "url": "data/94b42a6f46857f6aa474bb070382dac08a727897c5992502a3eea0c94be0e645.json"
+      },
+      "normalization": {
+        "allocation_calls": 24510,
+        "cumulative_requested_bytes": 2937602,
+        "elapsed_ns": 2022100,
+        "peak_requested_bytes": 1888880,
+        "retained_requested_bytes": 1659060
+      },
+      "parsing": {
+        "allocation_calls": 8108,
+        "cumulative_requested_bytes": 1020940,
+        "elapsed_ns": 2122100,
+        "peak_requested_bytes": 532012,
+        "retained_requested_bytes": 532012
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4615,
+        "full_names": {
+          "content_bytes": 4615,
+          "distinct": 369,
+          "distinct_content_bytes": 4615,
+          "occurrences": 369
+        },
+        "headshot_capacity_bytes": 33210,
+        "identities": 369,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4615,
+        "normalized_stints": 369,
+        "normalized_team_stint_capacity_bytes": 156240,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 161136,
+        "stats_rows": 369,
+        "team_string_capacity_bytes": 1107,
+        "team_strings": {
+          "content_bytes": 1107,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 369
+        }
+      },
+      "manifest": {
+        "bytes": 265306,
+        "goalies": 27,
+        "id": "19931994-playoff",
+        "season": 19931994,
+        "season_type": "playoff",
+        "sha256": "e370c9477771d7fbbceae36bd77c3f4166398fa8711dd1187f596f4dfdea425b",
+        "skaters": 342,
+        "source": "repository:19931994",
+        "url": "data/e370c9477771d7fbbceae36bd77c3f4166398fa8711dd1187f596f4dfdea425b.json"
+      },
+      "normalization": {
+        "allocation_calls": 10476,
+        "cumulative_requested_bytes": 1421781,
+        "elapsed_ns": 1229400,
+        "peak_requested_bytes": 936267,
+        "retained_requested_bytes": 793934
+      },
+      "parsing": {
+        "allocation_calls": 3148,
+        "cumulative_requested_bytes": 492764,
+        "elapsed_ns": 795600,
+        "peak_requested_bytes": 255740,
+        "retained_requested_bytes": 255740
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 9603,
+        "full_names": {
+          "content_bytes": 9603,
+          "distinct": 767,
+          "distinct_content_bytes": 9588,
+          "occurrences": 768
+        },
+        "headshot_capacity_bytes": 69120,
+        "identities": 768,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 9603,
+        "normalized_stints": 772,
+        "normalized_team_stint_capacity_bytes": 320320,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 72,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 339864,
+        "stats_rows": 768,
+        "team_string_capacity_bytes": 2560,
+        "team_strings": {
+          "content_bytes": 2560,
+          "distinct": 77,
+          "distinct_content_bytes": 447,
+          "occurrences": 772
+        }
+      },
+      "manifest": {
+        "bytes": 687976,
+        "goalies": 72,
+        "id": "19921993-regular",
+        "season": 19921993,
+        "season_type": "regular",
+        "sha256": "965e26ed0ef3437e42143881c68b0a57cb4d475ec594c5db2b5c1087d13e9a55",
+        "skaters": 696,
+        "source": "repository:19921993",
+        "url": "data/965e26ed0ef3437e42143881c68b0a57cb4d475ec594c5db2b5c1087d13e9a55.json"
+      },
+      "normalization": {
+        "allocation_calls": 21947,
+        "cumulative_requested_bytes": 2877060,
+        "elapsed_ns": 1818500,
+        "peak_requested_bytes": 1887698,
+        "retained_requested_bytes": 1607539
+      },
+      "parsing": {
+        "allocation_calls": 7343,
+        "cumulative_requested_bytes": 1016822,
+        "elapsed_ns": 1705400,
+        "peak_requested_bytes": 527894,
+        "retained_requested_bytes": 527894
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4533,
+        "full_names": {
+          "content_bytes": 4533,
+          "distinct": 363,
+          "distinct_content_bytes": 4518,
+          "occurrences": 364
+        },
+        "headshot_capacity_bytes": 32760,
+        "identities": 364,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4533,
+        "normalized_stints": 364,
+        "normalized_team_stint_capacity_bytes": 154000,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 27,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 158856,
+        "stats_rows": 364,
+        "team_string_capacity_bytes": 1092,
+        "team_strings": {
+          "content_bytes": 1092,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 364
+        }
+      },
+      "manifest": {
+        "bytes": 261498,
+        "goalies": 27,
+        "id": "19921993-playoff",
+        "season": 19921993,
+        "season_type": "playoff",
+        "sha256": "c9bc2a67c283ac6ec82ace05ac8ceab6a180157a1da60a05b290fdd210d46ac8",
+        "skaters": 337,
+        "source": "repository:19921993",
+        "url": "data/c9bc2a67c283ac6ec82ace05ac8ceab6a180157a1da60a05b290fdd210d46ac8.json"
+      },
+      "normalization": {
+        "allocation_calls": 10309,
+        "cumulative_requested_bytes": 1418018,
+        "elapsed_ns": 956400,
+        "peak_requested_bytes": 936178,
+        "retained_requested_bytes": 790859
+      },
+      "parsing": {
+        "allocation_calls": 3101,
+        "cumulative_requested_bytes": 492451,
+        "elapsed_ns": 876600,
+        "peak_requested_bytes": 255427,
+        "retained_requested_bytes": 255427
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 9463,
+        "full_names": {
+          "content_bytes": 9463,
+          "distinct": 768,
+          "distinct_content_bytes": 9463,
+          "occurrences": 768
+        },
+        "headshot_capacity_bytes": 69120,
+        "identities": 768,
+        "multi_stint_rows": 8,
+        "normalized_name_capacity_bytes": 9463,
+        "normalized_stints": 776,
+        "normalized_team_stint_capacity_bytes": 320432,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 73,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 337320,
+        "stats_rows": 768,
+        "team_string_capacity_bytes": 2680,
+        "team_strings": {
+          "content_bytes": 2680,
+          "distinct": 92,
+          "distinct_content_bytes": 568,
+          "occurrences": 776
+        }
+      },
+      "manifest": {
+        "bytes": 681944,
+        "goalies": 73,
+        "id": "19911992-regular",
+        "season": 19911992,
+        "season_type": "regular",
+        "sha256": "909d05eae322830402835a23475493f5caf2d83430566ea9cf1d858b5812bb93",
+        "skaters": 695,
+        "source": "repository:19911992",
+        "url": "data/909d05eae322830402835a23475493f5caf2d83430566ea9cf1d858b5812bb93.json"
+      },
+      "normalization": {
+        "allocation_calls": 21862,
+        "cumulative_requested_bytes": 2877384,
+        "elapsed_ns": 1751700,
+        "peak_requested_bytes": 1888291,
+        "retained_requested_bytes": 1608625
+      },
+      "parsing": {
+        "allocation_calls": 7322,
+        "cumulative_requested_bytes": 1016703,
+        "elapsed_ns": 1748700,
+        "peak_requested_bytes": 527775,
+        "retained_requested_bytes": 527775
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4706,
+        "full_names": {
+          "content_bytes": 4706,
+          "distinct": 384,
+          "distinct_content_bytes": 4706,
+          "occurrences": 384
+        },
+        "headshot_capacity_bytes": 34560,
+        "identities": 384,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4706,
+        "normalized_stints": 384,
+        "normalized_team_stint_capacity_bytes": 163296,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 26,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 168240,
+        "stats_rows": 384,
+        "team_string_capacity_bytes": 1152,
+        "team_strings": {
+          "content_bytes": 1152,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 384
+        }
+      },
+      "manifest": {
+        "bytes": 276696,
+        "goalies": 26,
+        "id": "19911992-playoff",
+        "season": 19911992,
+        "season_type": "playoff",
+        "sha256": "3c5bf4b98b45db476c415f5bba29a2afb6986db42e6723235173a8de12d4c8d2",
+        "skaters": 358,
+        "source": "repository:19911992",
+        "url": "data/3c5bf4b98b45db476c415f5bba29a2afb6986db42e6723235173a8de12d4c8d2.json"
+      },
+      "normalization": {
+        "allocation_calls": 10802,
+        "cumulative_requested_bytes": 1431358,
+        "elapsed_ns": 994300,
+        "peak_requested_bytes": 936050,
+        "retained_requested_bytes": 803022
+      },
+      "parsing": {
+        "allocation_calls": 3291,
+        "cumulative_requested_bytes": 493276,
+        "elapsed_ns": 839800,
+        "peak_requested_bytes": 256252,
+        "retained_requested_bytes": 256252
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 8902,
+        "full_names": {
+          "content_bytes": 8902,
+          "distinct": 725,
+          "distinct_content_bytes": 8902,
+          "occurrences": 725
+        },
+        "headshot_capacity_bytes": 65250,
+        "identities": 725,
+        "multi_stint_rows": 3,
+        "normalized_name_capacity_bytes": 8902,
+        "normalized_stints": 728,
+        "normalized_team_stint_capacity_bytes": 299264,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 77,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 315288,
+        "stats_rows": 725,
+        "team_string_capacity_bytes": 2476,
+        "team_strings": {
+          "content_bytes": 2476,
+          "distinct": 74,
+          "distinct_content_bytes": 438,
+          "occurrences": 728
+        }
+      },
+      "manifest": {
+        "bytes": 637269,
+        "goalies": 77,
+        "id": "19901991-regular",
+        "season": 19901991,
+        "season_type": "regular",
+        "sha256": "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+        "skaters": 648,
+        "source": "repository:19901991",
+        "url": "data/6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3.json"
+      },
+      "normalization": {
+        "allocation_calls": 20556,
+        "cumulative_requested_bytes": 2844726,
+        "elapsed_ns": 1704300,
+        "peak_requested_bytes": 1887886,
+        "retained_requested_bytes": 1579809
+      },
+      "parsing": {
+        "allocation_calls": 6850,
+        "cumulative_requested_bytes": 1014198,
+        "elapsed_ns": 1570800,
+        "peak_requested_bytes": 525270,
+        "retained_requested_bytes": 525270
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4676,
+        "full_names": {
+          "content_bytes": 4676,
+          "distinct": 384,
+          "distinct_content_bytes": 4676,
+          "occurrences": 384
+        },
+        "headshot_capacity_bytes": 34560,
+        "identities": 384,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4676,
+        "normalized_stints": 384,
+        "normalized_team_stint_capacity_bytes": 161952,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 30,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 167184,
+        "stats_rows": 384,
+        "team_string_capacity_bytes": 1152,
+        "team_strings": {
+          "content_bytes": 1152,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 384
+        }
+      },
+      "manifest": {
+        "bytes": 275451,
+        "goalies": 30,
+        "id": "19901991-playoff",
+        "season": 19901991,
+        "season_type": "playoff",
+        "sha256": "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+        "skaters": 354,
+        "source": "repository:19901991",
+        "url": "data/b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236.json"
+      },
+      "normalization": {
+        "allocation_calls": 10775,
+        "cumulative_requested_bytes": 1430077,
+        "elapsed_ns": 1740300,
+        "peak_requested_bytes": 936005,
+        "retained_requested_bytes": 801603
+      },
+      "parsing": {
+        "allocation_calls": 3285,
+        "cumulative_requested_bytes": 493259,
+        "elapsed_ns": 941400,
+        "peak_requested_bytes": 256235,
+        "retained_requested_bytes": 256235
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 8853,
+        "full_names": {
+          "content_bytes": 8853,
+          "distinct": 721,
+          "distinct_content_bytes": 8843,
+          "occurrences": 722
+        },
+        "headshot_capacity_bytes": 64980,
+        "identities": 722,
+        "multi_stint_rows": 4,
+        "normalized_name_capacity_bytes": 8853,
+        "normalized_stints": 727,
+        "normalized_team_stint_capacity_bytes": 300496,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 70,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 312120,
+        "stats_rows": 722,
+        "team_string_capacity_bytes": 2421,
+        "team_strings": {
+          "content_bytes": 2421,
+          "distinct": 65,
+          "distinct_content_bytes": 375,
+          "occurrences": 727
+        }
+      },
+      "manifest": {
+        "bytes": 631007,
+        "goalies": 70,
+        "id": "19891990-regular",
+        "season": 19891990,
+        "season_type": "regular",
+        "sha256": "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+        "skaters": 652,
+        "source": "repository:19891990",
+        "url": "data/762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c.json"
+      },
+      "normalization": {
+        "allocation_calls": 20474,
+        "cumulative_requested_bytes": 2845157,
+        "elapsed_ns": 1956500,
+        "peak_requested_bytes": 1880335,
+        "retained_requested_bytes": 1580627
+      },
+      "parsing": {
+        "allocation_calls": 6787,
+        "cumulative_requested_bytes": 1013894,
+        "elapsed_ns": 1603400,
+        "peak_requested_bytes": 524966,
+        "retained_requested_bytes": 524966
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4716,
+        "full_names": {
+          "content_bytes": 4716,
+          "distinct": 384,
+          "distinct_content_bytes": 4716,
+          "occurrences": 384
+        },
+        "headshot_capacity_bytes": 34560,
+        "identities": 384,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4716,
+        "normalized_stints": 384,
+        "normalized_team_stint_capacity_bytes": 161280,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 32,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 166656,
+        "stats_rows": 384,
+        "team_string_capacity_bytes": 1152,
+        "team_strings": {
+          "content_bytes": 1152,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 384
+        }
+      },
+      "manifest": {
+        "bytes": 274505,
+        "goalies": 32,
+        "id": "19891990-playoff",
+        "season": 19891990,
+        "season_type": "playoff",
+        "sha256": "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+        "skaters": 352,
+        "source": "repository:19891990",
+        "url": "data/13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483.json"
+      },
+      "normalization": {
+        "allocation_calls": 10820,
+        "cumulative_requested_bytes": 1429942,
+        "elapsed_ns": 1024000,
+        "peak_requested_bytes": 936030,
+        "retained_requested_bytes": 800916
+      },
+      "parsing": {
+        "allocation_calls": 3277,
+        "cumulative_requested_bytes": 493247,
+        "elapsed_ns": 821700,
+        "peak_requested_bytes": 256223,
+        "retained_requested_bytes": 256223
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 8740,
+        "full_names": {
+          "content_bytes": 8740,
+          "distinct": 714,
+          "distinct_content_bytes": 8720,
+          "occurrences": 716
+        },
+        "headshot_capacity_bytes": 64440,
+        "identities": 716,
+        "multi_stint_rows": 7,
+        "normalized_name_capacity_bytes": 8740,
+        "normalized_stints": 723,
+        "normalized_team_stint_capacity_bytes": 298704,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 68,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 491520,
+        "source_vector_len_bytes": 315384,
+        "stats_rows": 716,
+        "team_string_capacity_bytes": 2441,
+        "team_strings": {
+          "content_bytes": 2441,
+          "distinct": 74,
+          "distinct_content_bytes": 442,
+          "occurrences": 723
+        }
+      },
+      "manifest": {
+        "bytes": 637726,
+        "goalies": 68,
+        "id": "19881989-regular",
+        "season": 19881989,
+        "season_type": "regular",
+        "sha256": "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+        "skaters": 648,
+        "source": "repository:19881989",
+        "url": "data/a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3.json"
+      },
+      "normalization": {
+        "allocation_calls": 20295,
+        "cumulative_requested_bytes": 2841567,
+        "elapsed_ns": 1613400,
+        "peak_requested_bytes": 1887844,
+        "retained_requested_bytes": 1578262
+      },
+      "parsing": {
+        "allocation_calls": 6864,
+        "cumulative_requested_bytes": 1014256,
+        "elapsed_ns": 1530800,
+        "peak_requested_bytes": 525328,
+        "retained_requested_bytes": 525328
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4635,
+        "full_names": {
+          "content_bytes": 4635,
+          "distinct": 381,
+          "distinct_content_bytes": 4625,
+          "occurrences": 382
+        },
+        "headshot_capacity_bytes": 34380,
+        "identities": 382,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4635,
+        "normalized_stints": 382,
+        "normalized_team_stint_capacity_bytes": 161056,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 30,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 166272,
+        "stats_rows": 382,
+        "team_string_capacity_bytes": 1146,
+        "team_strings": {
+          "content_bytes": 1146,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 382
+        }
+      },
+      "manifest": {
+        "bytes": 273661,
+        "goalies": 30,
+        "id": "19881989-playoff",
+        "season": 19881989,
+        "season_type": "playoff",
+        "sha256": "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+        "skaters": 352,
+        "source": "repository:19881989",
+        "url": "data/bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1.json"
+      },
+      "normalization": {
+        "allocation_calls": 10711,
+        "cumulative_requested_bytes": 1428575,
+        "elapsed_ns": 953000,
+        "peak_requested_bytes": 936026,
+        "retained_requested_bytes": 800398
+      },
+      "parsing": {
+        "allocation_calls": 3275,
+        "cumulative_requested_bytes": 493190,
+        "elapsed_ns": 781700,
+        "peak_requested_bytes": 256166,
+        "retained_requested_bytes": 256166
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 8977,
+        "full_names": {
+          "content_bytes": 8977,
+          "distinct": 731,
+          "distinct_content_bytes": 8947,
+          "occurrences": 734
+        },
+        "headshot_capacity_bytes": 66060,
+        "identities": 734,
+        "multi_stint_rows": 3,
+        "normalized_name_capacity_bytes": 8977,
+        "normalized_stints": 737,
+        "normalized_team_stint_capacity_bytes": 308000,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 63,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 479232,
+        "source_vector_len_bytes": 318528,
+        "stats_rows": 734,
+        "team_string_capacity_bytes": 2447,
+        "team_strings": {
+          "content_bytes": 2447,
+          "distinct": 69,
+          "distinct_content_bytes": 419,
+          "occurrences": 737
+        }
+      },
+      "manifest": {
+        "bytes": 644102,
+        "goalies": 63,
+        "id": "19871988-regular",
+        "season": 19871988,
+        "season_type": "regular",
+        "sha256": "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+        "skaters": 671,
+        "source": "repository:19871988",
+        "url": "data/b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f.json"
+      },
+      "normalization": {
+        "allocation_calls": 20816,
+        "cumulative_requested_bytes": 2854958,
+        "elapsed_ns": 1633900,
+        "peak_requested_bytes": 1887853,
+        "retained_requested_bytes": 1590206
+      },
+      "parsing": {
+        "allocation_calls": 6935,
+        "cumulative_requested_bytes": 990041,
+        "elapsed_ns": 1549700,
+        "peak_requested_bytes": 513401,
+        "retained_requested_bytes": 513401
+      }
+    },
+    {
+      "inventory": {
+        "full_name_capacity_bytes": 4800,
+        "full_names": {
+          "content_bytes": 4800,
+          "distinct": 396,
+          "distinct_content_bytes": 4800,
+          "occurrences": 396
+        },
+        "headshot_capacity_bytes": 35640,
+        "identities": 396,
+        "multi_stint_rows": 0,
+        "normalized_name_capacity_bytes": 4800,
+        "normalized_stints": 396,
+        "normalized_team_stint_capacity_bytes": 167664,
+        "optional_present": {
+          "advanced": 0,
+          "goalie": 29,
+          "goalie_advanced": 0,
+          "goalie_bios": 0,
+          "goalie_saves_by_strength": 0,
+          "goals_for_against": 0,
+          "realtime": 0,
+          "time_on_ice": 0
+        },
+        "source_vector_capacity_bytes": 239616,
+        "source_vector_len_bytes": 172920,
+        "stats_rows": 396,
+        "team_string_capacity_bytes": 1188,
+        "team_strings": {
+          "content_bytes": 1188,
+          "distinct": 17,
+          "distinct_content_bytes": 51,
+          "occurrences": 396
+        }
+      },
+      "manifest": {
+        "bytes": 284302,
+        "goalies": 29,
+        "id": "19871988-playoff",
+        "season": 19871988,
+        "season_type": "playoff",
+        "sha256": "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73",
+        "skaters": 367,
+        "source": "repository:19871988",
+        "url": "data/7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73.json"
+      },
+      "normalization": {
+        "allocation_calls": 11094,
+        "cumulative_requested_bytes": 1438355,
+        "elapsed_ns": 1017100,
+        "peak_requested_bytes": 935978,
+        "retained_requested_bytes": 809045
+      },
+      "parsing": {
+        "allocation_calls": 3400,
+        "cumulative_requested_bytes": 493765,
+        "elapsed_ns": 860700,
+        "peak_requested_bytes": 256741,
+        "retained_requested_bytes": 256741
+      }
+    }
+  ],
+  "platform": "windows-x86_64",
+  "pointer_bits": 64,
+  "profile": "release",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "schema_version": 1,
+  "scope": "native-real-corpus-inventory",
+  "season_stats_fields": [
+    {
+      "field": "player_id",
+      "inline_bytes": 4,
+      "offset": 804,
+      "type": "PlayerId"
+    },
+    {
+      "field": "season",
+      "inline_bytes": 4,
+      "offset": 808,
+      "type": "Season"
+    },
+    {
+      "field": "season_type",
+      "inline_bytes": 1,
+      "offset": 812,
+      "type": "SeasonType"
+    },
+    {
+      "field": "position",
+      "inline_bytes": 1,
+      "offset": 813,
+      "type": "Position"
+    },
+    {
+      "field": "sweater_number",
+      "inline_bytes": 8,
+      "offset": 496,
+      "type": "Option<u32>"
+    },
+    {
+      "field": "team_stints",
+      "inline_bytes": 24,
+      "offset": 224,
+      "type": "Vec<TeamStint>"
+    },
+    {
+      "field": "totals",
+      "inline_bytes": 112,
+      "offset": 0,
+      "type": "StatTotals"
+    },
+    {
+      "field": "realtime",
+      "inline_bytes": 24,
+      "offset": 504,
+      "type": "Option<RealtimeStats>"
+    },
+    {
+      "field": "advanced",
+      "inline_bytes": 112,
+      "offset": 112,
+      "type": "Option<AdvancedStats>"
+    },
+    {
+      "field": "goalie",
+      "inline_bytes": 64,
+      "offset": 528,
+      "type": "Option<GoalieSeasonStats>"
+    },
+    {
+      "field": "time_on_ice",
+      "inline_bytes": 52,
+      "offset": 648,
+      "type": "Option<TimeOnIceStats>"
+    },
+    {
+      "field": "goals_for_against",
+      "inline_bytes": 56,
+      "offset": 592,
+      "type": "Option<GoalsForAgainstStats>"
+    },
+    {
+      "field": "goalie_advanced",
+      "inline_bytes": 44,
+      "offset": 700,
+      "type": "Option<GoalieAdvancedStats>"
+    },
+    {
+      "field": "goalie_saves_by_strength",
+      "inline_bytes": 60,
+      "offset": 744,
+      "type": "Option<GoalieSavesByStrengthStats>"
+    },
+    {
+      "field": "goalie_bios",
+      "inline_bytes": 248,
+      "offset": 248,
+      "type": "Option<GoalieBios>"
+    }
+  ]
+}
