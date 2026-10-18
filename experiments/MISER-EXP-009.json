@@ -20,7 +20,12 @@
     "adapters/icelines-query-read/README.md",
     "adapters/icelines-query-read/Cargo.toml",
     "adapters/icelines/src/sparse_query_read.rs",
-    "adapters/icelines/src/sparse_core_trait.rs"
+    "adapters/icelines/src/sparse_core_trait.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-14.md",
+    "evidence/EXP-009.md",
+    "evidence/exp009-mutable-query-windows-001.json",
+    "evidence/exp009-custody.json",
+    "signals/roles/check/icelines-mutable-query-roles-check-2026-10-18.md"
   ],
   "owner_role": ".roles/stakeholders/consumer.md"
 }

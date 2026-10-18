@@ -30,3 +30,5 @@ Pulse 11 adds the actual IceLines read facade (PR #111), preserving current owne
 Pulse 12 binds the existing mutable sparse reader to the real core trait/catalog/filter/sort API (EXP-008). All 81 corpus/churn checkpoints and 48 local tests pass; PR111 hosted CI is green. Full executor/repository/WASM/resource adoption and merge remain separate.
 
 Pulse 13 adds actual borrowed identity-aware Constraint evaluation (PR112). Independent original results and 677 selected tests/docs pass, with native/WASM compilation. MISER mutable full-query replay and production repository/resource adoption remain next.
+
+Pulse 14 connects actual Constraint evaluation to the existing mutable sparse store (EXP009). All 81 real-input mutation/window checkpoints, 273 constraints, 70 test executions and validator/negative checks pass. Next actual repository/BrowserEngine compatibility, ownership and native/WASM/browser gates.

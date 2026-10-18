@@ -45,3 +45,8 @@ identities; preserve EXP008's dependency/report provenance. Then address the pub
 &SeasonStats transition, actual repository rosters/fetched-report eviction and
 complete native/WASM source-export/revision/browser acceptance. No new memory or
 speed saving is established, and the 250 MiB whole-browser target is unchanged.
+
+Update 2026-10-18: [EXP009](EXP-009.md) now binds the actual mutable backend to
+PR112 and passes all 81 identity-aware corpus/churn states. PR112's hosted build
+passes, deployment is skipped, and the PR remains open. Production repository/
+BrowserEngine/native-WASM/browser adoption is still separate.

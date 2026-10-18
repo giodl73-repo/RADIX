@@ -78,6 +78,8 @@ Connected mutable reads: [EXP-007](evidence/EXP-007.md) reuses the lazy API over
 
 Actual consumer read API: [IceLines PR #111 and independent catalog parity](evidence/ICELINES-READ-FACADE.md); sparse backend adoption is still in progress.
 
-Actual mutable catalog binding: [EXP-008](evidence/EXP-008.md) passes the real core catalog, sorting and boolean filters across the existing sparse store; full query-executor/repository/WASM adoption remains in progress.
+Actual mutable catalog binding: [EXP-008](evidence/EXP-008.md) passes the real core catalog, sorting and boolean filters across the existing sparse store; production repository/WASM adoption remains in progress.
 
-Actual borrowed query evaluator: [PR #112](evidence/ICELINES-QUERY-READ.md) supports identity-aware Constraint evaluation with independent original-outcome parity; connecting MISER's mutable store to this new evaluator remains next.
+Actual borrowed query evaluator: [PR #112](evidence/ICELINES-QUERY-READ.md) supports identity-aware Constraint evaluation with independent original-outcome parity; EXP009 now connects MISER's mutable store to it.
+
+Actual mutable query binding: [EXP-009](evidence/EXP-009.md) passes 273 constraints at all 81 corpus/churn checkpoints. Production repository/BrowserEngine ownership and full native/WASM/browser resource acceptance remain next.

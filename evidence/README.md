@@ -69,3 +69,5 @@ EXP-007: [connected mutable borrowed API](EXP-007.md), [raw samples](exp007-muta
 EXP-007 [six-role review](../signals/roles/check/icelines-mutable-read-roles-check-2026-10-18.md) approves scoped private integration and retains actual consumer migration gates.
 
 EXP-008: [actual core catalog binding](EXP-008.md), [81 semantic checkpoints](exp008-core-catalog-windows-001.json), [custody and validation logs](exp008-custody.json), and [six-role review](../signals/roles/check/icelines-core-catalog-binding-roles-check-2026-10-18.md). This is native semantic parity, not a new resource benchmark.
+
+EXP-009: [actual mutable Constraint binding](EXP-009.md), [81 identity-aware checkpoints](exp009-mutable-query-windows-001.json), [custody](exp009-custody.json), and [six-role review](../signals/roles/check/icelines-mutable-query-roles-check-2026-10-18.md). Native query/storage parity passes; production ownership and resource gates remain.
