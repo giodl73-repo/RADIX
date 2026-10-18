@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "MISER-EXP-002",
   "title": "IceLines ownership and representation inventory",
-  "status": "planned",
-  "scope": "real native and WASM consumer; not measured",
-  "baseline": "Current pinned IceLines implementation and unchanged corpus",
+  "status": "implemented",
+  "scope": "all-nine-crate source ownership and native real 75-package base-data inventory; rich native reports and WASM allocation baselines remain unmeasured",
+  "baseline": "IceLines 663c4f2909905c9e1d3258e26478d36355d30f4a; catalog sha256 8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
   "candidate": "Select after full ownership/type-size inventory",
   "parity": [
     "All values, missingness, and ordering preserved",
@@ -17,7 +17,11 @@
     "construction and representative query time"
   ],
   "artifacts": [
-    "docs/ICELINES-STUDY.md"
+    "docs/ICELINES-STUDY.md",
+    "adapters/icelines/README.md",
+    "adapters/icelines/src/main.rs",
+    "adapters/icelines/Cargo.lock",
+    "docs/research/2026-10-17-icelines-ownership.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

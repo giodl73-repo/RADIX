@@ -21,7 +21,7 @@ Acceptance: Field-level parity, requested-byte instrumentation, isolated repeate
 
 ## MISER-003: IceLines full-crate inventory and corpus adapter
 
-Status: **planned**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
 Artifact: [docs/ICELINES-STUDY.md](docs/ICELINES-STUDY.md).
 

@@ -20,7 +20,7 @@
     {
       "id": "MISER-003",
       "title": "IceLines full-crate inventory and corpus adapter",
-      "status": "planned",
+      "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
       "artifact": "docs/ICELINES-STUDY.md",
       "acceptance": "Pinned sources/corpus; layout, ownership, capacity, cardinality and native allocation baseline across the crate."

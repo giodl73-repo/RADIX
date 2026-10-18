@@ -1,3 +1,4 @@
 /target/
+/adapters/icelines/target/
 *.tmp
 .DS_Store

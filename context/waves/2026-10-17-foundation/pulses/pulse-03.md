@@ -1,6 +1,7 @@
 # Pulse 03: IceLines inventory
 
-Status: planned.
+Status: in progress. Pinned source/corpus adapter and all-nine-crate ownership map implemented.
+Rich native Tier-1 report and private map-capacity baselines remain pending.
 
 Pin corpus and sources. Inventory all Rust crate owners, lifetimes, layout, capacity, and string cardinality before selecting a candidate.
 

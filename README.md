@@ -35,6 +35,7 @@ memory, or whole-browser memory. See [measurement boundaries](docs/MEASUREMENT.m
 - [Review panel](.roles/ROLE.md): layout, measurement, safety, consumer, learning, maintenance.
 - [Doctrine](.pitfall/PITFALL.md): principles, invariants, and reusable mistakes.
 - [IceLines study](docs/ICELINES-STUDY.md): whole-crate inventory and adoption gates.
+- [Pinned IceLines adapter](adapters/icelines/README.md): real-corpus layout and native allocation inventory, separate from the default lab build.
 - [Experiment specs](experiments/): planned and executable hypotheses.
 - [Evidence](evidence/README.md): raw reports and bounded interpretations.
 - [Product plan](PRODUCT_PLAN.md), [operating context](CONTEXT.md), and [review](signals/roles/check/miser-foundation-roles-check-2026-10-17.md).
