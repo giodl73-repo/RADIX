@@ -1,0 +1,17 @@
+[
+  {
+    "case": "existing-output",
+    "exit_code": 1,
+    "stderr": "miser-icelines: report already exists"
+  },
+  {
+    "case": "historical-command",
+    "exit_code": 1,
+    "stderr": "miser-icelines: usage: miser-icelines-read core-read CORPUS REALTIME TOI NEW_REPORT.json (historical report commands intentionally unavailable)"
+  },
+  {
+    "case": "wrong-realtime-hash",
+    "exit_code": 1,
+    "stderr": "miser-icelines: actual report bytes differ from pinned inputs"
+  }
+]

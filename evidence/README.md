@@ -67,3 +67,5 @@ EXP-006 [six-role review](../signals/roles/check/icelines-lifecycle-roles-check-
 EXP-007: [connected mutable borrowed API](EXP-007.md), [raw samples](exp007-mutable-read-windows-001.json), [custody](exp007-custody.json).
 
 EXP-007 [six-role review](../signals/roles/check/icelines-mutable-read-roles-check-2026-10-18.md) approves scoped private integration and retains actual consumer migration gates.
+
+EXP-008: [actual core catalog binding](EXP-008.md), [81 semantic checkpoints](exp008-core-catalog-windows-001.json), [custody and validation logs](exp008-custody.json), and [six-role review](../signals/roles/check/icelines-core-catalog-binding-roles-check-2026-10-18.md). This is native semantic parity, not a new resource benchmark.

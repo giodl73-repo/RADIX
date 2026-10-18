@@ -9,7 +9,9 @@ orders, boolean filter parity, typed row/JSON parity, owner/slot/index validatio
 75 base packages with eight resident windows and six actual cached-report mutation
 states. Dense synthetic payload refresh/removal tests remain separately labeled.
 
-Validation and final evidence are recorded in evidence/EXP-008.md when complete.
+Validation passes 48 local tests, root/both adapter Clippy/fmt and schema checks.
+Clean-revision replay passes 81 checkpoints, all 108 catalog stats, 756 complete
+sort orders and eight filters. Evidence is recorded in evidence/EXP-008.md.
 MISER-010 remains in progress: full identity/contract executor, production
 repository ownership/rosters/report eviction, native/WASM/export/revision and
 browser/device resource gates remain. No changed browser budget or merge/deploy.

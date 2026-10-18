@@ -20,7 +20,11 @@
     "adapters/icelines-read/README.md",
     "adapters/icelines-read/Cargo.toml",
     "adapters/icelines/src/sparse_core_read.rs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-12.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-12.md",
+    "evidence/EXP-008.md",
+    "evidence/exp008-core-catalog-windows-001.json",
+    "evidence/exp008-custody.json",
+    "signals/roles/check/icelines-core-catalog-binding-roles-check-2026-10-18.md"
   ],
   "owner_role": ".roles/stakeholders/consumer.md"
 }

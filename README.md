@@ -77,3 +77,5 @@ Mutable lifecycle: [EXP-006](evidence/EXP-006.md) measures refresh/removal/windo
 Connected mutable reads: [EXP-007](evidence/EXP-007.md) reuses the lazy API over owner tables, checks actual-cache mutation states, and records zero-allocation reference traversal plus three-backend handle growth.
 
 Actual consumer read API: [IceLines PR #111 and independent catalog parity](evidence/ICELINES-READ-FACADE.md); sparse backend adoption is still in progress.
+
+Actual mutable catalog binding: [EXP-008](evidence/EXP-008.md) passes the real core catalog, sorting and boolean filters across the existing sparse store; full query-executor/repository/WASM adoption remains in progress.

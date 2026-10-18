@@ -26,3 +26,5 @@ Pulse 09 tests dense mutable sparse ownership through repeated refresh/removal/w
 Pulse 10 connects common borrowed access to mutable owner tables and checks actual cached-report mutation states (EXP-007); actual IceLines read API migration remains separate.
 
 Pulse 11 adds the actual IceLines read facade (PR #111), preserving current ownership and public references; local core/catalog/downstream/WASM checks pass, hosted CI/merge remain separate.
+
+Pulse 12 binds the existing mutable sparse reader to the real core trait/catalog/filter/sort API (EXP-008). All 81 corpus/churn checkpoints and 48 local tests pass; PR111 hosted CI is green. Full executor/repository/WASM/resource adoption and merge remain separate.
