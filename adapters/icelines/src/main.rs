@@ -2,6 +2,7 @@
 #[path = "../../../src/allocator.rs"]
 mod allocator;
 mod consumer;
+mod engine_storage;
 mod sparse;
 mod stints;
 
@@ -663,6 +664,8 @@ fn main() {
     let args: Vec<_> = env::args().skip(1).collect();
     let result = if let Some(result) = sparse::core_read_command(&args) {
         result
+    } else if args.len() == 3 && args[0] == "browser-storage" {
+        engine_storage::run(Path::new(&args[1]), Path::new(&args[2]))
     } else if args.len() == 3 && args[0] == "build-consumer" {
         consumer::build(Path::new(&args[1]), Path::new(&args[2]))
     } else if args.len() == 3 && args[0] == "compare-engines" {

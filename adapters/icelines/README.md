@@ -1,5 +1,18 @@
 # Pinned IceLines inventory adapter
 
+EXP010 adds `browser-storage CORPUS NEW_REPORT.json` for the actual BrowserEngine.
+It measures first-eight/full-75 owner construction and separate 20-query scratch,
+then checks all 75 windows, complete query results/player details, metadata,
+canonical exports, two local imports, failed refresh and resident reselection.
+The Rust harness prepares authenticated input buffers outside measured scopes and
+refuses dirty-source runs or output overwrite. This command on this manifest uses
+the historical pin below. Comparing newer consumers requires explicit clean local
+dependency bindings, identical non-consumer lock records, recorded source/manifest/
+lock/executable hashes, and sparse-storage enabled only for the candidate. Preserve
+the original pin and lockfile. Repeat fresh processes in alternating order; debug
+and release observations are separate and native requested bytes are not WASM/RSS
+or browser resource acceptance. See [the experiment spec](../../experiments/EXP-010-browser-storage.md).
+
 This standalone native binary depends on IceLines revision
 `663c4f2909905c9e1d3258e26478d36355d30f4a`. It is outside the main lab's dependency
 graph and default CI. Its committed lockfile pins its own dependency resolution;
