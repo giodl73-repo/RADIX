@@ -15,3 +15,5 @@ Portfolio registration follow-up: [TRACKER #197](https://github.com/giodl73-repo
 - [MISER-009: Measure right-sized finalized stint vectors](https://github.com/giodl73-repo/MISER/issues/7)
 
 - [MISER-010: Prototype typed hot rows and sparse report stores](https://github.com/giodl73-repo/MISER/issues/8)
+
+- [MISER-011: Attribute remaining browser memory outside Rust storage](https://github.com/giodl73-repo/MISER/issues/9)

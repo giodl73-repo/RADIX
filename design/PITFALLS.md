@@ -11,6 +11,8 @@
 - **F05 Interning unique values adds a table.** Countermeasure: measure cardinality and lifetimes first.
 - **F06 A tiny Rust heap does not imply a tiny browser.** Countermeasure: record browser,
   renderer, JS, and WASM metrics independently without subtracting a baseline from acceptance.
+  [EXP011](../evidence/EXP-011.md) preserves a concrete counterexample: reproducible
+  native/WASM component savings coexist with mixed whole-browser peak directions.
 - **F07 A digest is not a proof of equality.** Countermeasure: compare rows and missing bits;
   digest is a reproducibility aid, not cryptographic attestation.
 - **F08 A median can hide noise and regressions.** Countermeasure: commit raw runs, alternate

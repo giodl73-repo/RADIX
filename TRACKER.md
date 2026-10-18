@@ -31,7 +31,7 @@ Acceptance: Pinned sources/corpus; layout, ownership, capacity, cardinality and 
 
 Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
 
-Artifact: [evidence/EXP-010.md](evidence/EXP-010.md).
+Artifact: [evidence/EXP-011.md](evidence/EXP-011.md).
 
 Acceptance: Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration.
 
@@ -82,4 +82,12 @@ Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliame
 Artifact: [evidence/EXP-010.md](evidence/EXP-010.md).
 
 Acceptance: Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption.
+
+## MISER-011: Attribute and reduce remaining browser memory outside Rust storage
+
+Status: **planned**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+
+Artifact: [evidence/EXP-011.md](evidence/EXP-011.md).
+
+Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption.
 

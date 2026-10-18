@@ -30,7 +30,7 @@
       "title": "IceLines native and WASM adoption",
       "status": "in-progress",
       "owner_role": ".roles/stakeholders/consumer.md",
-      "artifact": "evidence/EXP-010.md",
+      "artifact": "evidence/EXP-011.md",
       "acceptance": "Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration."
     },
     {
@@ -80,6 +80,14 @@
       "owner_role": ".roles/parliament/layout.md",
       "artifact": "evidence/EXP-010.md",
       "acceptance": "Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption."
+    },
+    {
+      "id": "MISER-011",
+      "title": "Attribute and reduce remaining browser memory outside Rust storage",
+      "status": "planned",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "evidence/EXP-011.md",
+      "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption."
     }
   ]
 }
