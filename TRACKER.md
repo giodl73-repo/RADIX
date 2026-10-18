@@ -69,9 +69,9 @@ Acceptance: Account permits GitHub Actions jobs; run current-main CI and retain 
 
 ## MISER-009: Measure right-sized finalized stint vectors
 
-Status: **planned**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+Status: **done**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
-Artifact: [experiments/MISER-EXP-003.json](experiments/MISER-EXP-003.json).
+Artifact: [evidence/EXP-003.md](evidence/EXP-003.md).
 
 Acceptance: Direct baseline/candidate construction on pinned real corpus; full row/serialization parity; allocation, load/query and conversion-peak tradeoffs; no cloned-baseline capacity loss.
 

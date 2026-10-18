@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "MISER-EXP-003",
   "title": "Right-size finalized real TeamStint vectors",
-  "status": "planned",
-  "scope": "real IceLines native/WASM candidate; no saving measured",
+  "status": "measured",
+  "scope": "measured real native normalized-repository harness; actual native/WASM engine adoption and browser impact unmeasured",
   "baseline": "Pinned EXP-002 corpus and actual direct-construction representations",
   "candidate": "Direct normalization with finalized Vec capacity tightened; exact same public data types",
   "parity": [
@@ -19,7 +19,10 @@
   ],
   "artifacts": [
     "docs/research/2026-10-17-optimized-storage-design.md",
-    "evidence/EXP-002.md"
+    "evidence/EXP-002.md",
+    "adapters/icelines/src/stints.rs",
+    "evidence/EXP-003.md",
+    "evidence/exp003-stints-windows-001.json"
   ],
   "owner_role": ".roles/parliament/layout.md"
 }

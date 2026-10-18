@@ -61,3 +61,7 @@ MIT licensed. Initial repository visibility is private. No credentials or consum
 Publication status: [local verification and hosted CI billing blocker](evidence/PUBLICATION.md).
 
 Real IceLines baseline: [EXP-002 results](evidence/EXP-002.md), [next storage designs](docs/research/2026-10-17-optimized-storage-design.md), and [six-role review](signals/roles/check/icelines-real-inventory-roles-check-2026-10-17.md).
+
+First real-data candidate: [EXP-003 stint-vector results](evidence/EXP-003.md) measure native normalized-repository savings with full normalized parity; production/WASM adoption is still pending.
+
+[EXP-003 six-role review](signals/roles/check/icelines-stint-capacity-roles-check-2026-10-17.md) approves the native experiment evidence; adoption remains a separate gate.

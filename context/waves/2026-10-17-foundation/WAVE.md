@@ -9,6 +9,7 @@ measurement boundaries, and a clear IceLines onboarding plan.
 | 02 | Clean-revision native synthetic sparse/dense evidence | measured; see evidence/README.md |
 | 03 | Real IceLines corpus adapter and ownership inventory | base-data measured; richer-native/private-capacity coverage remains in MISER-003 |
 | 04 | First real consumer representation adoption | planned, MISER-004 |
+| 05 | Right-sized stint capacity experiment | measured in native harness, MISER-009 / EXP-003 |
 
 Success requires passing local checks, raw evidence with tradeoffs, all six role
 lenses, and a published private source repository. Do not infer consumer gains.
