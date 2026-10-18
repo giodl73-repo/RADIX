@@ -89,5 +89,22 @@
       "sha256": "81a82761b4830b97ffa36f218492d5765b961dabfbd270e42d7a14c5b5bc5e93",
       "uncompressed_sha256": "66fa6bb6775abd5069e5638b81040981782cf1ddcf0cb16cdb89d74cd72ce802"
     }
-  ]
+  ],
+  "compiled_manifest_and_lock": [
+    {
+      "source": "adapters/icelines-read/Cargo.toml",
+      "retained_build_bytes": "evidence/exp008-validation/Cargo.toml.build-input.gz",
+      "build_bytes_sha256": "3569266d0d316ab490115ee59c9557a097ed3d8e360cc21c2219a21090733a80",
+      "normalized_commit_blob_sha256": "87163a57bf8144c78f27c94594479e7c013e0de277fb4987c107bde058178df0",
+      "compressed_sha256": "845eb8dc0f980d5777016d46c7c5c5c31d04485c6bc3f4311cb03bc9c856d8cf"
+    },
+    {
+      "source": "adapters/icelines-read/Cargo.lock",
+      "retained_build_bytes": "evidence/exp008-validation/Cargo.lock.build-input.gz",
+      "build_bytes_sha256": "9620ce3c489b3d76f27d3b9dd4cb618a07da18a98d4297f42fabd941a4635b31",
+      "normalized_commit_blob_sha256": "d1912e680373ca99f33ca64d6efb5a7fd58406224878019272a9128e79668fab",
+      "compressed_sha256": "26c68bc2d23bab618c735c99e88a3daf56d488634e29040889e380dd33761eed"
+    }
+  ],
+  "newline_custody": "Measured Windows manifest/lock have CRLF; eol=lf normalizes committed blobs. Compressed exact build inputs retain the measured bytes. This is a newline-only difference, verified against the producer commit."
 }
