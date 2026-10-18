@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-001",
+  "title": "Inline optional payloads versus sparse typed storage",
+  "status": "implemented",
+  "scope": "synthetic native direct construction",
+  "baseline": "Vec of LogicalRow with inline optional arrays",
+  "candidate": "Compact rows with nonzero slots and separate payload Vecs",
+  "parity": [
+    "All values, missingness, and ordering preserved",
+    "Native/WASM serialization and borrowed view parity required for consumer adoption"
+  ],
+  "metrics": [
+    "retained requested bytes",
+    "peak requested bytes during declared interval",
+    "allocation calls",
+    "construction and representative query time"
+  ],
+  "artifacts": [
+    "src/lib.rs",
+    "src/main.rs",
+    "src/allocator.rs",
+    "docs/MEASUREMENT.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

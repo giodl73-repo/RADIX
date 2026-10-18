@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-002",
+  "title": "IceLines ownership and representation inventory",
+  "status": "planned",
+  "scope": "real native and WASM consumer; not measured",
+  "baseline": "Current pinned IceLines implementation and unchanged corpus",
+  "candidate": "Select after full ownership/type-size inventory",
+  "parity": [
+    "All values, missingness, and ordering preserved",
+    "Native/WASM serialization and borrowed view parity required for consumer adoption"
+  ],
+  "metrics": [
+    "retained requested bytes",
+    "peak requested bytes during declared interval",
+    "allocation calls",
+    "construction and representative query time"
+  ],
+  "artifacts": [
+    "docs/ICELINES-STUDY.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

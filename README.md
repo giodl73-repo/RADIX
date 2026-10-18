@@ -1,0 +1,57 @@
+# MISER
+
+**Be MISER-ly on space.** A Rust lab for learning and proving efficient data
+representations, with IceLines as the first planned real consumer.
+
+The unit of progress is a reproducible experiment with preserved semantics and
+measured tradeoffs. Guidance follows evidence. A smaller struct is a hypothesis;
+a smaller complete workload is the consumer result we ultimately want.
+
+## Run the lab
+
+Requires Rust 1.95.0 and git. Run from this repository root:
+
+```powershell
+cargo test --locked
+cargo run --locked -- check .
+cargo run --release --locked -- bench 20000 42 20 10 5 target/sparse-run.json
+cargo run --release --locked -- validate-report target/sparse-run.json
+```
+
+Benchmark arguments: rows, seed, goalie-every-N (0 disables), report-every-N,
+repetitions, new output path. Try `0 0`, `20 10`, and `1 1` for the occupancy
+arguments. Each sample is a fresh child process; variants alternate order.
+The output includes raw allocations, byte peaks, construction/query timing,
+source/toolchain/platform, and a semantic digest. Output paths are never overwritten.
+Commit code before recording representative evidence to capture a clean source revision.
+
+EXP-001 compares inline optional payloads with compact rows and sparse payload vectors.
+It is synthetic native allocation evidence. It does not measure IceLines, WASM linear
+memory, or whole-browser memory. See [measurement boundaries](docs/MEASUREMENT.md).
+
+## Work and review
+
+- [Tracker](TRACKER.md), generated from [typed task data](tracker.json).
+- [Review panel](.roles/ROLE.md): layout, measurement, safety, consumer, learning, maintenance.
+- [Doctrine](.pitfall/PITFALL.md): principles, invariants, and reusable mistakes.
+- [IceLines study](docs/ICELINES-STUDY.md): whole-crate inventory and adoption gates.
+- [Experiment specs](experiments/): planned and executable hypotheses.
+- [Evidence](evidence/README.md): raw reports and bounded interpretations.
+
+`cargo run -- tracker --write .` regenerates the tracker. `miser check .` validates
+strict JSON schemas, IDs, artifact references, and tracker drift. It does not certify
+scientific validity, review quality, or that a task marked done truly meets its acceptance.
+Reviewers must inspect that evidence. Reports are checked by `validate-report` separately.
+
+## Relationship to the portfolio
+
+MISER owns space-efficiency experiments and executable checks. ROLES supplies the review
+convention; PITFALL supplies the doctrine pattern; STACK-AND-TRACK informs predicted versus
+measured impact. MAXIM may receive proven educational guidance. FERRIS integration and
+real consumer adoption remain tracked future work. MISER is not a replacement build system.
+
+Primary technical reading: the [Rust Performance Book on heap allocations](https://nnethercote.github.io/perf-book/heap-allocations.html)
+and [type sizes](https://nnethercote.github.io/perf-book/type-sizes.html). These motivate
+experiments; local measurements determine conclusions.
+
+MIT licensed. Initial repository visibility is private. No credentials or consumer datasets belong here.

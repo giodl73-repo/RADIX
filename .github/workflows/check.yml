@@ -1,0 +1,25 @@
+name: Rust lab checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: miser-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned toolchain
+        run: rustup show active-toolchain
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - run: cargo test --locked
+      - run: cargo run --locked -- check .
+      - name: Small release evidence smoke test
+        run: |
+          cargo run --release --locked -- bench 2000 42 20 10 2 target/ci-smoke.json
+          cargo run --release --locked -- validate-report target/ci-smoke.json

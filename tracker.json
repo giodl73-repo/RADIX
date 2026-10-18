@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "MISER-001",
+      "title": "Foundation and review guidance",
+      "status": "in-progress",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "README.md",
+      "acceptance": "Rust checks, six review lenses, doctrine, reviewed tracker, and clean published private repository."
+    },
+    {
+      "id": "MISER-002",
+      "title": "Synthetic sparse-payload experiment",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "experiments/MISER-EXP-001.json",
+      "acceptance": "Field-level parity, requested-byte instrumentation, isolated repeated sparse/dense/empty runs, and honest evidence interpretation."
+    },
+    {
+      "id": "MISER-003",
+      "title": "IceLines full-crate inventory and corpus adapter",
+      "status": "planned",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "docs/ICELINES-STUDY.md",
+      "acceptance": "Pinned sources/corpus; layout, ownership, capacity, cardinality and native allocation baseline across the crate."
+    },
+    {
+      "id": "MISER-004",
+      "title": "IceLines native and WASM adoption",
+      "status": "planned",
+      "owner_role": ".roles/stakeholders/consumer.md",
+      "artifact": "docs/ICELINES-STUDY.md",
+      "acceptance": "Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration."
+    },
+    {
+      "id": "MISER-005",
+      "title": "Second consumer and reusable guidance",
+      "status": "planned",
+      "owner_role": ".roles/editorial/teach.md",
+      "artifact": "design/PRINCIPLES.md",
+      "acceptance": "Reproduce or refute an experiment in another Rust consumer; publish bounded guidance including density and regressions."
+    },
+    {
+      "id": "MISER-006",
+      "title": "FERRIS and portfolio integration",
+      "status": "planned",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "README.md",
+      "acceptance": "Explicit adapter and portfolio registration using existing conventions, without coupling the lab to a build platform."
+    }
+  ]
+}
