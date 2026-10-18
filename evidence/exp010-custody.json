@@ -202,7 +202,33 @@
         "1"
       ],
       "instrumented_javascript_sha256": "2c5b52de61ca25ca64ca53dbd3d3a3dc23ab388af123b67a4309ef871b71b01a",
-      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged"
+      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged",
+      "recorded_build_inputs": [
+        {
+          "source_path": "Cargo.lock",
+          "raw_archive": "exp010-builds/wasm-control/Cargo.lock.raw.gz",
+          "raw_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+          "raw_archive_sha256": "b137552c268a7232ef7d288bfe65382648515d1b80d869c5140dd0b4272d5b4f",
+          "normalized_git_copy": "exp010-builds/wasm-control/Cargo.lock",
+          "normalized_git_sha256": "912c4181e1f804516c6bbcc3ade229e9836a32446fbeac0b76d5e1fb06dc29cd"
+        },
+        {
+          "source_path": "Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-control/Cargo.toml.raw.gz",
+          "raw_sha256": "09fbd1f943bc537aeb39d01df83fd06077e25e47e7579ca72a3ddf331ee30fa0",
+          "raw_archive_sha256": "d136c235072e027940eeaf7af6ab9e8e8234f31f3937e0263e2614eef0824ada",
+          "normalized_git_copy": "exp010-builds/wasm-control/Cargo.toml",
+          "normalized_git_sha256": "34e038b9e8eac16bc78978bc97631a2f3ddc48390a077e48ff1263699a1b3671"
+        },
+        {
+          "source_path": "icelines-wasm/Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-control/icelines-wasm-Cargo.toml.raw.gz",
+          "raw_sha256": "52f13bfde8dfc3eccb1369cabe4e8544ae53b083433709208f08de5ad0b03277",
+          "raw_archive_sha256": "b982f99e2602917b780e6a00f9fafdfc213a1b5f4e69218048a115dd90adf944",
+          "normalized_git_copy": "exp010-builds/wasm-control/icelines-wasm-Cargo.toml",
+          "normalized_git_sha256": "e854a8ec8e2f1a5b1a8c2ae37ceedc95a00101792152b71609775e9bac8bd1c1"
+        }
+      ]
     },
     "sparse-recovery": {
       "variant": "sparse-recovery",
@@ -236,7 +262,33 @@
         "sparse-storage"
       ],
       "instrumented_javascript_sha256": "2c5b52de61ca25ca64ca53dbd3d3a3dc23ab388af123b67a4309ef871b71b01a",
-      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged"
+      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged",
+      "recorded_build_inputs": [
+        {
+          "source_path": "Cargo.lock",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/Cargo.lock.raw.gz",
+          "raw_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+          "raw_archive_sha256": "b137552c268a7232ef7d288bfe65382648515d1b80d869c5140dd0b4272d5b4f",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/Cargo.lock",
+          "normalized_git_sha256": "912c4181e1f804516c6bbcc3ade229e9836a32446fbeac0b76d5e1fb06dc29cd"
+        },
+        {
+          "source_path": "Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/Cargo.toml.raw.gz",
+          "raw_sha256": "09fbd1f943bc537aeb39d01df83fd06077e25e47e7579ca72a3ddf331ee30fa0",
+          "raw_archive_sha256": "d136c235072e027940eeaf7af6ab9e8e8234f31f3937e0263e2614eef0824ada",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/Cargo.toml",
+          "normalized_git_sha256": "34e038b9e8eac16bc78978bc97631a2f3ddc48390a077e48ff1263699a1b3671"
+        },
+        {
+          "source_path": "icelines-wasm/Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/icelines-wasm-Cargo.toml.raw.gz",
+          "raw_sha256": "af02371129cd49675daf68d9f7fb77c7ef3a5f400fc4f1bab8c4155ff64c6b4e",
+          "raw_archive_sha256": "3130be94a9c1a6aaaccaca0fb7f0f33c66ea337cb3e38e0edc12b832c782a1eb",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/icelines-wasm-Cargo.toml",
+          "normalized_git_sha256": "af02371129cd49675daf68d9f7fb77c7ef3a5f400fc4f1bab8c4155ff64c6b4e"
+        }
+      ]
     }
   },
   "wasm_reports": [
@@ -533,5 +585,6 @@
     }
   ],
   "build_recovery": "The original shared-cache sparse attempt reused parent core APIs and failed. All candidate workspace library roots/manifests were touched without content changes; recovery log explicitly compiles all five candidate crates. Separate source-specific target directories are recommended (F11). Both source/build outputs and failure/recovery retained.",
-  "disk_scope": "Only completed native intermediate libicelines_*.rlib and icelines_core-*.exe files inside verified C:/src/MISER/target/read-facade/debug/deps were cleared for disk space. Native measurement binaries, original checkout and all evidence preserved."
+  "disk_scope": "Only completed native intermediate libicelines_*.rlib and icelines_core-*.exe files inside verified C:/src/MISER/target/read-facade/debug/deps were cleared for disk space. Native measurement binaries, original checkout and all evidence preserved.",
+  "newline_boundary": "Product Windows build inputs use CRLF where checked out; Git normalizes display copies to LF. Exact compiled manifest/lock bytes are in raw.gz archives with both actual-input and normalized-Git hashes. Generated native build inputs are LF and match Git bytes directly."
 }
