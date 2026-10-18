@@ -175,3 +175,50 @@ view seam; results do not establish the cost versus current PlayerView consumers
 Production source/export/revision parity, real rich reports, actual engine queries,
 WASM and browser effects, migration/API design, and physical Android remain gates.
 No speed or memory-improvement threshold is imposed by the report checker.
+
+
+## EXP-005 lazy borrowed access with actual cached payloads
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe access C:/path/to/catalog C:/path/to/realtime.json C:/path/to/timeonice.json 5 target/access-001.json
+target/icelines-probe/release/miser-icelines.exe validate-access target/access-001.json
+```
+
+Inputs are explicitly hash-pinned historical cache files: realtime array
+048d8b6c9c7e30f01f0e1f137210c49321b78c27789f705656a884396dc12b65 and
+TOI envelope 117487479617cd07c8c3f0bbfa5ec4af3d1be6c85861abf79f9626cd13e5c689.
+Both have 940 input rows, with duplicate player IDs collected last-row-wins using
+the pinned normalizer's map convention. On the 20252026 regular package, 910 of
+933 skaters match realtime, 895 match TOI and 873 match both. Missing inputs stay
+absent. TOI seasonId is validated on every input row. Realtime has no seasonId:
+its 20252026 regular context comes from the supplied historical cache path and
+cannot independently prove the season or a common observation date. Data is not
+copied into this repository and no network refresh occurs.
+
+Both first-eight cases retain 6,304 normalized rows: `base` is unchanged;
+`cached-reports` reconstructs only the corresponding regular-season skater rows
+through actual pinned build_skater_stats with typed realtime/TOI inputs. Other
+report families remain absent, and all other windows/goalies retain baseline
+normalization. This is partial actual typed-report coverage, not full native
+snapshot-loader or NHL acquisition validation.
+
+Fresh children alternate forward/reverse triplets: inline direct &SeasonStats,
+sparse eager View, sparse lazy RowRef. Before timing, all cases require full
+field/index/JSON parity and exact complete sorted query projections. Measured
+queries perform the same key lookup, GP >= 10 filtering, points/key sorting and
+projection traversal, 20 times. Hot projections read key, GP, points and last-stint
+team. Report projections additionally read hits, blocks, TOI, nullable OT TOI and
+fractional shifts; absence and zero have distinct checksum tags. Query results
+are a private harness projection, not full IceLines executor/catalog results.
+
+Input reports, normalized source rows and query keys are outside allocation/timing
+scopes equally. Constructed stores include indices and owned cloned contents.
+Query scopes include scratch vectors and stable-sort temporary storage, return no
+owned rows, and must retain zero requested bytes. Full normalization/JSON/projection
+hashing is checked outside query timing. Profile order is fixed hot then report;
+triplets alternate, not a randomized full three-way Latin square. Retain raw runs,
+including negatives; results are requested allocations, not process/WASM/browser
+memory. The proposed PlayerRef size includes identity/contract pointers but those
+owners and their lookup/render work are not part of these queries.
+
+See the [borrowed API migration design](../../docs/research/2026-10-17-borrowed-storage-seam.md).

@@ -18,3 +18,5 @@ Portfolio intake and interactive WASM delivery remain separate tracked work.
 Pulse 06 retains actual native/WASM/browser integration evidence and the consumer PR; the full resource criterion remains unmet.
 
 Pulse 07 prototypes native typed sparse indexed row stores (EXP-004); synthetic enrichment stays separate from real base data.
+
+Pulse 08 compares direct/eager/lazy borrowed access with partial actual cached reports (EXP-005); consumer API migration remains unimplemented.

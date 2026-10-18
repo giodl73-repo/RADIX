@@ -1,6 +1,12 @@
 //! EXP-004: private indexed row stores, not a StatsRepository replacement.
 use super::*;
 use std::num::NonZeroU32;
+#[path = "sparse_access.rs"]
+mod access;
+
+pub(super) fn run_access(args: &[String]) -> Result<(), String> {
+    access::run(args)
+}
 
 type Key = (PlayerId, Season, SeasonType);
 fn key(row: &SeasonStats) -> Key {
