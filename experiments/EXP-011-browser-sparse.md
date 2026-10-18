@@ -16,8 +16,8 @@ Record hashes of every artifact and verify them before replay. Fixture staging
 uses the pinned75 catalog rather than generating a different corpus from local LFS.
 
 Keep the existing Windows memory runner and sampler unchanged: Chromium launch,
-1280x800 viewport, all75 packages in order, eight resident windows, both20242025
-regular/playoff archive imports,20 warm queries and engine restart. Corpus catalog
+1280x800 viewport, all 75 packages in order, eight resident windows, both 20242025
+regular/playoff archive imports, 20 warm queries and engine restart. Corpus catalog
 SHA256 is8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6;
 archive SHA256 is23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca.
 All required phases and full result counts must complete. Preserve raw reports and
