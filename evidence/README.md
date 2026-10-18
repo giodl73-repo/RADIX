@@ -1,8 +1,55 @@
-# Evidence
+# EXP-001: sparse typed payloads
 
-Keep raw JSON and interpretation together. Name each run by experiment, workload,
-platform, and sequence; preserve negative results. Native requested allocations must
-never be relabeled process RSS, WASM linear memory, or browser memory.
+Measured on Windows x86_64, Rust 1.95.0, release profile, System allocator wrapper.
+Source: `fa5ed21aa14c11ceecd33bd0b81c4d0f232a7855`, clean for every run.
+Seed 42; five fresh-process samples per variant for each 20,000-row workload,
+alternating AB/BA. Empty workload has two samples per variant. JSON contains all
+samples, compiler details, allocation counts, times, and semantic digests.
 
-Representative EXP-001 runs will be recorded from a committed clean source revision.
-Full IceLines savings remain unmeasured. See docs/MEASUREMENT.md for exclusions.
+| Payload occupancy | Inline requested bytes | Sparse requested bytes | Reduction | Allocation calls inline / sparse |
+|---|---:|---:|---:|---:|
+| Goalie every 20; report every 10 | 6,240,000 | 800,000 | 87.18% | 1 / 3 |
+| Both present on every row | 6,240,000 | 6,080,000 | 2.56% | 1 / 3 |
+| Both absent | 6,240,000 | 320,000 | 94.87% | 1 / 1 |
+| Zero rows | 0 | 0 | undefined | 0 / 0 |
+
+All samples agree on retained bytes. Peak requested bytes equal retained bytes
+for these direct-to-final-capacity constructions; this does not bound migration
+peaks with two representations resident. MB here is decimal; JSON units are bytes.
+
+| Workload | Median construction inline / sparse (ns) | Median full-decode query inline / sparse (ns) |
+|---|---:|---:|
+| Sparse | 1,183,700 / 309,600 | 248,800 / 145,500 |
+| Dense | 1,205,500 / 1,179,100 | 1,025,100 / 1,024,600 |
+| Absent | 1,151,600 / 201,500 | 236,500 / 80,400 |
+
+Timings are exploratory short single-pass measurements on this machine with
+instrumentation overhead, no CPU isolation, and no statistical speedup claim.
+Dense query timings are effectively similar at this resolution and noise level.
+The candidate adds two allocations in sparse/dense cases. Near-total occupancy
+mostly erases its byte advantage. Slot indirection can cost more on other queries;
+this workload does not establish a universal container recommendation.
+
+- [Sparse raw report](exp001-sparse-windows-001.json)
+- [Dense raw report](exp001-dense-windows-001.json)
+- [Absent raw report](exp001-absent-windows-001.json)
+- [Empty raw report](exp001-empty-windows-001.json)
+
+Reproduce from the recorded revision using:
+
+```powershell
+cargo run --release --locked -- bench 20000 42 20 10 5 target/new-sparse.json
+cargo run --release --locked -- validate-report target/new-sparse.json
+```
+
+Change the occupancy arguments to `1 1` or `0 0` for dense/absent. For empty use
+`bench 0 42 0 0 2 target/new-empty.json`. Never overwrite a previous report.
+
+Every raw report passed schema/order/semantic validation. Field-level tests cover
+240 configuration combinations (5 row counts x 3 seeds x 4 x 4 occupancies), including
+zero, dense, missing, and wrapping generator seeds. The fresh-process calibration
+checks requested bytes and allocation calls across 18 variant/workload combinations.
+
+This is a measured synthetic native result. No IceLines, WASM, Chrome, Android,
+RSS, allocator metadata, or serialization saving has been established. Complete
+measurement boundaries and attestation limits are in [MEASUREMENT](../docs/MEASUREMENT.md).

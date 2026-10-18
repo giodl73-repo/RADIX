@@ -1,7 +1,9 @@
 # Working in MISER
 
-MISER studies measured Rust space efficiency. Read README.md, .roles/ROLE.md,
-tracker.json, and .pitfall/PITFALL.md before changing the lab.
+MISER studies measured Rust space efficiency. Read CONTEXT.md first, then
+README.md, PRODUCT_PLAN.md, context/waves/PHASES.md, the active wave/pulse,
+.roles/ROLE.md, tracker.json, and .pitfall/PITFALL.md before changing the lab.
+Use the local miser-wave, miser-pulse, and miser-research skills under .claude/skills/.
 
 - Keep source safe Rust; the binary-only System allocator forwarding module is
   the documented unsafe boundary. Explain and test any change to that boundary.

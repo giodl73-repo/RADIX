@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-001",
   "title": "Inline optional payloads versus sparse typed storage",
-  "status": "implemented",
+  "status": "measured",
   "scope": "synthetic native direct construction",
   "baseline": "Vec of LogicalRow with inline optional arrays",
   "candidate": "Compact rows with nonzero slots and separate payload Vecs",
@@ -20,7 +20,8 @@
     "src/lib.rs",
     "src/main.rs",
     "src/allocator.rs",
-    "docs/MEASUREMENT.md"
+    "docs/MEASUREMENT.md",
+    "evidence/README.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

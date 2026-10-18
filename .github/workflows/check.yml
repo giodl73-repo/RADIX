@@ -19,6 +19,11 @@ jobs:
       - run: cargo clippy --all-targets --locked -- -D warnings
       - run: cargo test --locked
       - run: cargo run --locked -- check .
+      - name: Validate retained experiment evidence
+        run: |
+          for report in evidence/exp001-*.json; do
+            cargo run --locked -- validate-report "$report"
+          done
       - name: Small release evidence smoke test
         run: |
           cargo run --release --locked -- bench 2000 42 20 10 2 target/ci-smoke.json

@@ -203,4 +203,69 @@ mod tests {
             serde_json::from_str::<Tracker>(r#"{"schema_version":1,"tasks":[],"typo":1}"#).is_err()
         );
     }
+
+    #[test]
+    fn repository_check_rejects_drift_bad_status_duplicates_and_escaped_artifacts() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("target")
+            .join(format!("checker-fixture-{}", std::process::id()));
+        fs::create_dir_all(&root).unwrap();
+        for file in [
+            "AGENTS.md",
+            ".roles/ROLE.md",
+            ".roles/safety.md",
+            ".pitfall/PITFALL.md",
+            "README.md",
+            "design/INVARIANTS.md",
+        ] {
+            fs::create_dir_all(root.join(file).parent().unwrap()).unwrap();
+            fs::write(root.join(file), "fixture\n").unwrap();
+        }
+        fs::create_dir_all(root.join("experiments")).unwrap();
+        let experiment = serde_json::json!({
+            "schema_version":1,"id":"MISER-EXP-001","title":"fixture","status":"planned",
+            "scope":"fixture","baseline":"a","candidate":"b","parity":["all fields"],
+            "metrics":["bytes"],"artifacts":["README.md"],"owner_role":".roles/safety.md"
+        });
+        fs::write(
+            root.join("experiments/fixture.json"),
+            experiment.to_string(),
+        )
+        .unwrap();
+        let tracker = serde_json::json!({"schema_version":1,"tasks":[{
+            "id":"MISER-001","title":"fixture","status":"planned","owner_role":".roles/safety.md",
+            "artifact":"README.md","acceptance":"field parity"
+        }]});
+        let save = |value: &serde_json::Value| {
+            fs::write(root.join("tracker.json"), value.to_string()).unwrap()
+        };
+        save(&tracker);
+        write_tracker(&root).unwrap();
+        assert!(check(&root).is_ok());
+        fs::write(root.join("TRACKER.md"), "drift").unwrap();
+        assert!(check(&root).is_err());
+        write_tracker(&root).unwrap();
+        let mut invalid = tracker.clone();
+        invalid["tasks"][0]["status"] = "probably-done".into();
+        save(&invalid);
+        assert!(check(&root).is_err());
+        let mut invalid = tracker.clone();
+        let duplicate = invalid["tasks"][0].clone();
+        invalid["tasks"].as_array_mut().unwrap().push(duplicate);
+        save(&invalid);
+        assert!(check(&root).is_err());
+        let mut invalid = tracker.clone();
+        invalid["tasks"][0]["artifact"] = "../Cargo.toml".into();
+        save(&invalid);
+        assert!(check(&root).is_err());
+        save(&tracker);
+        #[cfg(unix)]
+        {
+            std::os::unix::fs::symlink("/etc/passwd", root.join("escaped")).unwrap();
+            let canonical = root.canonicalize().unwrap();
+            assert!(reference(&canonical, "escaped").is_err());
+        }
+        // This fixed task-owned fixture is always below this crate's target directory.
+        fs::remove_dir_all(&root).unwrap();
+    }
 }

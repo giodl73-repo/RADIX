@@ -1,0 +1,15 @@
+# Wave: measured space-efficiency foundation
+
+Goal: create a useful Rust experiment lab with review, durable guidance, honest
+measurement boundaries, and a clear IceLines onboarding plan.
+
+| Pulse | Deliverable | Status |
+|---|---|---|
+| 01 | Safe structures, CLI, checks, roles, doctrine | implemented, validation recorded in review |
+| 02 | Clean-revision native synthetic sparse/dense evidence | measured; see evidence/README.md |
+| 03 | Real IceLines corpus adapter and ownership inventory | planned, MISER-003 |
+| 04 | First real consumer representation adoption | planned, MISER-004 |
+
+Success requires passing local checks, raw evidence with tradeoffs, all six role
+lenses, and a published private source repository. Do not infer consumer gains.
+Portfolio intake and interactive WASM delivery remain separate tracked work.

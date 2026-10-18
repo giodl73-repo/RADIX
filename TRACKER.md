@@ -5,7 +5,7 @@ Statuses describe deliverables; they do not certify experimental claims.
 
 ## MISER-001: Foundation and review guidance
 
-Status: **in-progress**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholders/keeper.md).
+Status: **done**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholders/keeper.md).
 
 Artifact: [README.md](README.md).
 
@@ -13,9 +13,9 @@ Acceptance: Rust checks, six review lenses, doctrine, reviewed tracker, and clea
 
 ## MISER-002: Synthetic sparse-payload experiment
 
-Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+Status: **done**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
 
-Artifact: [experiments/MISER-EXP-001.json](experiments/MISER-EXP-001.json).
+Artifact: [evidence/README.md](evidence/README.md).
 
 Acceptance: Field-level parity, requested-byte instrumentation, isolated repeated sparse/dense/empty runs, and honest evidence interpretation.
 
@@ -50,4 +50,12 @@ Status: **planned**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholde
 Artifact: [README.md](README.md).
 
 Acceptance: Explicit adapter and portfolio registration using existing conventions, without coupling the lab to a build platform.
+
+## MISER-007: Portable WASM learning explorer
+
+Status: **planned**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
+
+Artifact: [CONTEXT.md](CONTEXT.md).
+
+Acceptance: Owner-approved access boundary; same Rust core in a useful browser explorer, separate modeled/native measurements, reproducible WASM build and browser evidence.
 

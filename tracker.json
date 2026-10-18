@@ -4,7 +4,7 @@
     {
       "id": "MISER-001",
       "title": "Foundation and review guidance",
-      "status": "in-progress",
+      "status": "done",
       "owner_role": ".roles/stakeholders/keeper.md",
       "artifact": "README.md",
       "acceptance": "Rust checks, six review lenses, doctrine, reviewed tracker, and clean published private repository."
@@ -12,9 +12,9 @@
     {
       "id": "MISER-002",
       "title": "Synthetic sparse-payload experiment",
-      "status": "in-progress",
+      "status": "done",
       "owner_role": ".roles/parliament/measure.md",
-      "artifact": "experiments/MISER-EXP-001.json",
+      "artifact": "evidence/README.md",
       "acceptance": "Field-level parity, requested-byte instrumentation, isolated repeated sparse/dense/empty runs, and honest evidence interpretation."
     },
     {
@@ -48,6 +48,14 @@
       "owner_role": ".roles/stakeholders/keeper.md",
       "artifact": "README.md",
       "acceptance": "Explicit adapter and portfolio registration using existing conventions, without coupling the lab to a build platform."
+    },
+    {
+      "id": "MISER-007",
+      "title": "Portable WASM learning explorer",
+      "status": "planned",
+      "owner_role": ".roles/stakeholders/consumer.md",
+      "artifact": "CONTEXT.md",
+      "acceptance": "Owner-approved access boundary; same Rust core in a useful browser explorer, separate modeled/native measurements, reproducible WASM build and browser evidence."
     }
   ]
 }

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-001",
+  "scope": "synthetic-native-requested-allocation",
+  "config": {
+    "rows": 20000,
+    "seed": 42,
+    "goalie_every": 0,
+    "report_every": 0
+  },
+  "repetitions": 5,
+  "source_revision": "fa5ed21aa14c11ceecd33bd0b81c4d0f232a7855",
+  "source_dirty": false,
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "platform": "windows-x86_64",
+  "pointer_bits": 64,
+  "profile": "release",
+  "allocator": "std::alloc::System with requested-byte counters",
+  "samples": [
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 6240000,
+      "peak_requested_bytes": 6240000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 6240000,
+      "construction_ns": 1235300,
+      "query_ns": 284200,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 320000,
+      "peak_requested_bytes": 320000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 320000,
+      "construction_ns": 187500,
+      "query_ns": 76500,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 320000,
+      "peak_requested_bytes": 320000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 320000,
+      "construction_ns": 193200,
+      "query_ns": 76600,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 6240000,
+      "peak_requested_bytes": 6240000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 6240000,
+      "construction_ns": 1151600,
+      "query_ns": 279400,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 6240000,
+      "peak_requested_bytes": 6240000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 6240000,
+      "construction_ns": 1125000,
+      "query_ns": 201300,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 320000,
+      "peak_requested_bytes": 320000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 320000,
+      "construction_ns": 201500,
+      "query_ns": 80400,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 320000,
+      "peak_requested_bytes": 320000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 320000,
+      "construction_ns": 214800,
+      "query_ns": 84600,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 6240000,
+      "peak_requested_bytes": 6240000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 6240000,
+      "construction_ns": 1235000,
+      "query_ns": 236500,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 6240000,
+      "peak_requested_bytes": 6240000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 6240000,
+      "construction_ns": 1098900,
+      "query_ns": 189600,
+      "digest": 14687853639250898719
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 320000,
+      "peak_requested_bytes": 320000,
+      "allocation_calls": 1,
+      "cumulative_requested_bytes": 320000,
+      "construction_ns": 207900,
+      "query_ns": 80400,
+      "digest": 14687853639250898719
+    }
+  ]
+}

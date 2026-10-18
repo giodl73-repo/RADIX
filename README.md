@@ -31,12 +31,13 @@ memory, or whole-browser memory. See [measurement boundaries](docs/MEASUREMENT.m
 
 ## Work and review
 
-- [Tracker](TRACKER.md), generated from [typed task data](tracker.json).
+- [Tracker](TRACKER.md), generated from [typed task data](tracker.json), and [GitHub issues](docs/GITHUB-ISSUES.md).
 - [Review panel](.roles/ROLE.md): layout, measurement, safety, consumer, learning, maintenance.
 - [Doctrine](.pitfall/PITFALL.md): principles, invariants, and reusable mistakes.
 - [IceLines study](docs/ICELINES-STUDY.md): whole-crate inventory and adoption gates.
 - [Experiment specs](experiments/): planned and executable hypotheses.
 - [Evidence](evidence/README.md): raw reports and bounded interpretations.
+- [Product plan](PRODUCT_PLAN.md), [operating context](CONTEXT.md), and [review](signals/roles/check/miser-foundation-roles-check-2026-10-17.md).
 
 `cargo run -- tracker --write .` regenerates the tracker. `miser check .` validates
 strict JSON schemas, IDs, artifact references, and tracker drift. It does not certify
