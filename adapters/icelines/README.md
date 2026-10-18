@@ -276,3 +276,51 @@ its reporting String is allocated afterward. Retained spare capacity while a sto
 is alive is distinguished from leaked live payloads; requested allocations exclude
 allocator metadata, process RSS and WASM/browser infrastructure. Repeated snapshots
 bound this workload, not arbitrary future inputs or all forms of leaks.
+
+
+## EXP-007 common borrowed reads after mutable-store churn
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe mutable-read C:/path/to/catalog C:/path/to/realtime.json C:/path/to/timeonice.json 5 target/mutable-read-001.json
+target/icelines-probe/release/miser-icelines.exe validate-mutable-read target/mutable-read-001.json
+```
+
+The existing private RowRef enum now has inline, immutable sparse, and mutable
+owner-table variants. All eight typed payload accessors, hot metadata and read
+projection functions share the same facade; mutable reads resolve dense owner-entry
+values directly, with no assembled-row clone cache. Visibility is confined to the
+adapter's modules. This is not a public IceLines facade or production backend.
+Adding a variant can change native handle layout; every new report records that
+size instead of reusing EXP-005's older two-way handle measurement.
+
+Preflight rechecks all 75 packages through EXP-006 transitions/evictions using
+mutable borrowed reads. It also compares six actual cached-report first-eight
+states: base, report refresh, every-seventh-row removal, restore, eviction of the
+first sorted row's season/type window, and restore. Exact typed rows, keyed borrows,
+complete JSON and ordered hot/report projections are compared for direct inline,
+inline common facade, mutable eager and mutable lazy paths. Removed/evicted keys
+must not be borrowable. Underlying owner-slot/index validation remains enabled.
+
+Each fresh child performs the same construction/churn sequence, then compares
+inline direct, mutable eager, or mutable lazy query access. Forward/reverse triplets
+alternate for 2..10 rounds (eager is always middle). The 6,304 source rows and pinned
+actual realtime/TOI inputs are the same as EXP-005, including partial matches and
+historical realtime season context. Input normalization and report buffers remain
+outside all measurement scopes equally. Construct/churn allocation includes owned
+rows, index/tables, cloned buffers, replacements, removals and restoration. Query
+measurement uses the exact shared GP >= 10/sorted projection implementation from
+EXP-005, without domain logic copied into a new implementation.
+
+A separate traversal resolves every field to references on the stack and folds key/
+payload-presence checksums, returning a scalar. The validator requires zero retained,
+peak, cumulative allocation bytes and calls for this walk in every variant. Complete
+field-value parity is checked separately by exact JSON and typed equality, not just
+this checksum. Query scope includes vector/sort scratch and must retain zero bytes.
+This does not assert queries have zero temporary allocations.
+
+Raw measurements are native requested allocations and noisy times; no automatic
+speed or savings threshold. Queries still are private projections, not the real
+IceLines catalog/executor. EXP-006 covers repeated refresh/drop separately; this
+pulse verifies connected reads without claiming new actual-engine/native-WASM/
+export/revision/whole-browser acceptance. Replaying actual report inputs requires
+the matching cache files; no dataset contents are redistributed.

@@ -3,22 +3,24 @@ use super::*;
 use icelines_sources::schema::{SkaterRealtime, SkaterTimeOnIce};
 use std::io::Write;
 
-const RT_SHA: &str = "048d8b6c9c7e30f01f0e1f137210c49321b78c27789f705656a884396dc12b65";
-const TOI_SHA: &str = "117487479617cd07c8c3f0bbfa5ec4af3d1be6c85861abf79f9626cd13e5c689";
+pub(super) const RT_SHA: &str = "048d8b6c9c7e30f01f0e1f137210c49321b78c27789f705656a884396dc12b65";
+pub(super) const TOI_SHA: &str = "117487479617cd07c8c3f0bbfa5ec4af3d1be6c85861abf79f9626cd13e5c689";
 
 // Private proof of the proposed compatibility seam. The payload references are
 // resolved only when requested. It cannot masquerade as &SeasonStats.
 #[derive(Clone, Copy)]
-enum RowRef<'a> {
+pub(super) enum RowRef<'a> {
     Inline(&'a SeasonStats),
     Sparse(&'a Hot, &'a Tables),
+    Mutable(&'a Hot, &'a lifecycle::OwnedTables),
 }
 macro_rules! payload_access {
     ($($field:ident: $ty:ty),+ $(,)?) => {
         impl<'a> RowRef<'a> {
-            $(fn $field(self) -> Option<&'a $ty> {
+            $(pub(super) fn $field(self) -> Option<&'a $ty> {
                 match self { Self::Inline(row) => row.$field.as_ref(),
-                    Self::Sparse(row,tables) => get(&tables.$field,row.slots.$field) }
+                    Self::Sparse(row,tables) => get(&tables.$field,row.slots.$field),
+                    Self::Mutable(row,tables) => tables.$field(row) }
             })+
         }
     }
@@ -30,12 +32,27 @@ payload_access! {
     goalie_bios: GoalieBios,
 }
 impl<'a> RowRef<'a> {
-    fn full(self) -> View<'a> {
+    pub(super) fn position(self) -> Position {
+        match self {
+            Self::Inline(row) => row.position,
+            Self::Sparse(row, _) | Self::Mutable(row, _) => row.position,
+        }
+    }
+    pub(super) fn sweater_number(self) -> Option<u32> {
+        match self {
+            Self::Inline(row) => row.sweater_number,
+            Self::Sparse(row, _) | Self::Mutable(row, _) => row.sweater_number,
+        }
+    }
+    pub(super) fn full(self) -> View<'a> {
         // Resolve every field only at a full-row serialization/materialization boundary.
         let mut view = match self {
             Self::Inline(row) => View::inline(row),
             Self::Sparse(row, tables) => tables.view(row),
+            Self::Mutable(row, tables) => tables.view(row),
         };
+        view.position = self.position();
+        view.sweater_number = self.sweater_number();
         view.realtime = self.realtime();
         view.advanced = self.advanced();
         view.goalie = self.goalie();
@@ -54,7 +71,7 @@ struct PlayerRef<'a> {
     stats: RowRef<'a>,
     contract: Option<&'a icelines_core::contract::PlayerContract>,
 }
-trait Read {
+pub(super) trait Read {
     fn key(&self) -> Key;
     fn totals(&self) -> &StatTotals;
     fn stints(&self) -> &[TeamStint];
@@ -99,19 +116,21 @@ impl Read for RowRef<'_> {
     fn key(&self) -> Key {
         match self {
             Self::Inline(row) => key(row),
-            Self::Sparse(row, _) => (row.player_id, row.season, row.season_type),
+            Self::Sparse(row, _) | Self::Mutable(row, _) => {
+                (row.player_id, row.season, row.season_type)
+            }
         }
     }
     fn totals(&self) -> &StatTotals {
         match self {
             Self::Inline(row) => &row.totals,
-            Self::Sparse(row, _) => &row.totals,
+            Self::Sparse(row, _) | Self::Mutable(row, _) => &row.totals,
         }
     }
     fn stints(&self) -> &[TeamStint] {
         match self {
             Self::Inline(row) => &row.team_stints,
-            Self::Sparse(row, _) => &row.team_stints,
+            Self::Sparse(row, _) | Self::Mutable(row, _) => &row.team_stints,
         }
     }
     fn realtime(&self) -> Option<&RealtimeStats> {
@@ -183,7 +202,11 @@ fn ordered<R: Read>(keys: &[Key], lookup: impl Fn(&Key) -> R) -> Vec<R> {
     rows.sort_by_key(|r| (std::cmp::Reverse(r.totals().points), r.key()));
     rows
 }
-fn query<R: Read>(keys: &[Key], lookup: impl Fn(&Key) -> R, reports: bool) -> (u64, usize) {
+pub(super) fn query<R: Read>(
+    keys: &[Key],
+    lookup: impl Fn(&Key) -> R,
+    reports: bool,
+) -> (u64, usize) {
     let mut checksum = 0;
     let mut count = 0;
     for _ in 0..20 {
@@ -195,7 +218,7 @@ fn query<R: Read>(keys: &[Key], lookup: impl Fn(&Key) -> R, reports: bool) -> (u
     }
     (black_box(checksum), count)
 }
-fn projections<R: Read>(
+pub(super) fn projections<R: Read>(
     keys: &[Key],
     lookup: impl Fn(&Key) -> R,
     reports: bool,
@@ -235,7 +258,12 @@ fn report_maps(rt: &Path, toi: &Path) -> Result<ReportMaps, String> {
         toi.data.into_iter().map(|r| (r.player_id, r)).collect(),
     ))
 }
-fn rows(root: &Path, rt: &Path, toi: &Path, case: &str) -> Result<Vec<SeasonStats>, String> {
+pub(super) fn rows(
+    root: &Path,
+    rt: &Path,
+    toi: &Path,
+    case: &str,
+) -> Result<Vec<SeasonStats>, String> {
     let packages = stints::corpus(root)?;
     let (rt, toi) = report_maps(rt, toi)?;
     if !["base", "cached-reports"].contains(&case) {
@@ -318,12 +346,12 @@ fn parity(rows: &[SeasonStats]) -> Result<(), String> {
 }
 #[derive(Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-struct QuerySample {
-    profile: String,
-    allocation: Allocation,
-    checksum: u64,
-    result_rows: usize,
-    projection_sha256: String,
+pub(super) struct QuerySample {
+    pub(super) profile: String,
+    pub(super) allocation: Allocation,
+    pub(super) checksum: u64,
+    pub(super) result_rows: usize,
+    pub(super) projection_sha256: String,
 }
 #[derive(Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -337,7 +365,7 @@ struct Sample {
     normalized_sha256: String,
     queries: Vec<QuerySample>,
 }
-fn measure_queries<R: Read>(
+pub(super) fn measure_queries<R: Read>(
     keys: &[Key],
     lookup: impl Fn(&Key) -> R,
 ) -> Result<Vec<QuerySample>, String> {

@@ -31,7 +31,7 @@ fn checked_after_remove(len: usize, remove: bool, present: bool) -> Result<(), S
 macro_rules! mutable_tables {
     ($($field:ident:$ty:ty),+ $(,)?) => {
         #[derive(Default)]
-        struct OwnedTables { $($field:Vec<Owned<$ty>>,)+ }
+        pub(super) struct OwnedTables { $($field:Vec<Owned<$ty>>,)+ }
         impl OwnedTables {
             fn precheck(&self,row:&SeasonStats,old:Option<&Slots>)->Result<(),String> {
                 $(checked_after_remove(self.$field.len(),old.is_some_and(|s|s.$field.is_some()),row.$field.is_some())?;)+
@@ -56,11 +56,14 @@ macro_rules! mutable_tables {
                     self.$field[slot.get() as usize-1].owner=new_owner;
                 })+
             }
-            fn view<'a>(&'a self,row:&'a Hot)->View<'a> {
+            pub(super) fn view<'a>(&'a self,row:&'a Hot)->View<'a> {
                 View {player_id:row.player_id,season:row.season,season_type:row.season_type,
                     position:row.position,sweater_number:row.sweater_number,team_stints:&row.team_stints,totals:&row.totals,
                     $($field:owned_get(&self.$field,row.slots.$field),)+}
             }
+            $(pub(super) fn $field<'a>(&'a self,row:&Hot)->Option<&'a $ty> {
+                owned_get(&self.$field,row.slots.$field)
+            })+
             fn counts(&self)->[usize;8] {[$(self.$field.len(),)+]}
             fn capacities(&self)->[usize;8] {[$(self.$field.capacity(),)+]}
             fn capacity_bytes(&self)->usize {0 $(+self.$field.capacity()*size_of::<Owned<$ty>>())+}
@@ -87,23 +90,24 @@ mutable_tables! {
     goalie_advanced:GoalieAdvancedStats,goalie_saves_by_strength:GoalieSavesByStrengthStats,goalie_bios:GoalieBios,
 }
 #[derive(Default)]
-struct MutableSparse {
+pub(super) struct MutableSparse {
     rows: Vec<Hot>,
     index: HashMap<Key, usize>,
     tables: OwnedTables,
 }
 #[derive(Default)]
-struct MutableInline {
-    rows: Vec<SeasonStats>,
-    index: HashMap<Key, usize>,
+pub(super) struct MutableInline {
+    pub(super) rows: Vec<SeasonStats>,
+    pub(super) index: HashMap<Key, usize>,
 }
-trait Mutable {
+pub(super) trait Mutable {
     fn upsert(&mut self, row: SeasonStats) -> Result<(), String>;
     fn remove(&mut self, key: &Key) -> bool;
     fn len(&self) -> usize;
     fn row_key(&self, index: usize) -> Key;
     fn view(&self, index: usize) -> View<'_>;
     fn lookup(&self, key: &Key) -> Option<View<'_>>;
+    fn borrow(&self, key: &Key) -> Option<access::RowRef<'_>>;
     fn validate(&self) -> Result<(), String>;
     fn payload_counts(&self) -> [usize; 8];
     fn capacities(&self) -> [usize; 8];
@@ -162,6 +166,11 @@ impl Mutable for MutableSparse {
     fn lookup(&self, key: &Key) -> Option<View<'_>> {
         self.index.get(key).map(|&i| self.view(i))
     }
+    fn borrow(&self, key: &Key) -> Option<access::RowRef<'_>> {
+        self.index
+            .get(key)
+            .map(|&i| access::RowRef::Mutable(&self.rows[i], &self.tables))
+    }
     fn validate(&self) -> Result<(), String> {
         if self.index.len() != self.rows.len() {
             return Err("sparse row/index length mismatch".into());
@@ -218,6 +227,11 @@ impl Mutable for MutableInline {
     fn lookup(&self, key: &Key) -> Option<View<'_>> {
         self.index.get(key).map(|&i| self.view(i))
     }
+    fn borrow(&self, key: &Key) -> Option<access::RowRef<'_>> {
+        self.index
+            .get(key)
+            .map(|&i| access::RowRef::Inline(&self.rows[i]))
+    }
     fn validate(&self) -> Result<(), String> {
         if self.index.len() != self.rows.len() {
             return Err("inline row/index length mismatch".into());
@@ -257,17 +271,17 @@ impl Mutable for MutableInline {
         0
     }
 }
-fn snapshot(store: &impl Mutable) -> Result<Vec<u8>, String> {
+pub(super) fn snapshot(store: &impl Mutable) -> Result<Vec<u8>, String> {
     let mut rows: Vec<_> = (0..store.len()).map(|i| store.view(i)).collect();
     rows.sort_by_key(|r| (r.player_id, r.season, r.season_type));
     serde_json::to_vec(&rows).map_err(|e| e.to_string())
 }
-struct Input {
+pub(super) struct Input {
     window: Window,
     base: Vec<SeasonStats>,
     rich: Vec<SeasonStats>,
 }
-fn inputs(root: &Path) -> Result<Vec<Input>, String> {
+pub(super) fn inputs(root: &Path) -> Result<Vec<Input>, String> {
     stints::corpus(root)?
         .iter()
         .map(|package| {
@@ -290,7 +304,7 @@ fn refresh(store: &mut impl Mutable, input: &Input) -> Result<(), String> {
     }
     Ok(())
 }
-fn parity(input: &[Input]) -> Result<String, String> {
+pub(super) fn parity(input: &[Input]) -> Result<String, String> {
     let mut a = MutableInline::default();
     let mut b = MutableSparse::default();
     let mut windows = VecDeque::new();
@@ -307,8 +321,9 @@ fn parity(input: &[Input]) -> Result<String, String> {
                 return Err("full transition parity failed".into());
             }
             for row in rows {
-                if b.lookup(&key(row))
+                if b.borrow(&key(row))
                     .ok_or("missing refreshed key")?
+                    .full()
                     .materialize()
                     != *row
                 {
@@ -328,7 +343,7 @@ fn parity(input: &[Input]) -> Result<String, String> {
                 .base
                 .iter()
             {
-                if a.lookup(&key(row)).is_some() || b.lookup(&key(row)).is_some() {
+                if a.borrow(&key(row)).is_some() || b.borrow(&key(row)).is_some() {
                     return Err("evicted key remains readable".into());
                 }
             }
@@ -676,7 +691,7 @@ mod tests {
         assert_eq!(snapshot(a).unwrap(), snapshot(b).unwrap());
         assert_eq!(a.payload_counts(), b.payload_counts());
         for row in &a.rows {
-            assert_eq!(b.lookup(&key(row)).unwrap().materialize(), *row);
+            assert_eq!(b.borrow(&key(row)).unwrap().full().materialize(), *row);
         }
     }
     #[test]

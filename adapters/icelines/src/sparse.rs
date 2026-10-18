@@ -3,8 +3,14 @@ use super::*;
 use std::num::NonZeroU32;
 #[path = "sparse_access.rs"]
 mod access;
+#[path = "sparse_bridge.rs"]
+mod bridge;
 #[path = "sparse_lifecycle.rs"]
 mod lifecycle;
+
+pub(super) fn run_bridge(args: &[String]) -> Result<(), String> {
+    bridge::run(args)
+}
 
 pub(super) fn run_lifecycle(args: &[String]) -> Result<(), String> {
     lifecycle::run(args)
