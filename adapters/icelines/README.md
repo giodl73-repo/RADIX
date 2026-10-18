@@ -111,3 +111,28 @@ No savings or timing threshold is enforced; a regression remains valid evidence.
 Native rich reports, WASM allocator/linear memory, real engine end-to-end loading,
 and browser acceptance remain adoption gates.
 
+## Actual consumer engine comparison
+
+```powershell
+target/icelines-probe/release/miser-icelines.exe build-consumer C:/path/to/clean-consumer target/consumer-probe
+target/consumer-probe/target/release/miser-icelines-consumer.exe C:/path/to/catalog target/candidate-engine.json
+target/icelines-probe/release/miser-icelines.exe C:/path/to/catalog target/control-engine.json
+target/icelines-probe/release/miser-icelines.exe compare-engines target/control-engine.json target/candidate-engine.json
+```
+
+The builder refuses a dirty consumer and rechecks its source revision/cleanliness
+after compilation. A generated manifest binds all IceLines crates to that explicit
+checkout while preserving non-consumer versions/checksums from the adapter lock.
+It builds into a separate directory, offline and locked, and embeds consumer source,
+manifest, and resolved-lock hashes in the report. This is the actual engine library
+code with MISER instrumentation, not a production executable dependency-graph claim.
+
+New engine reports hash canonical source-package exports and complete skater/goalie
+query results (including order and metadata) for all 75 packages, and verify each
+engine revision against input SHA-256. `compare-engines` requires matching manifests
+and all these semantic observations. Earlier inventory reports without semantic
+fingerprints cannot satisfy this comparison. Allocation scopes still exclude file
+I/O/source buffers and measure actual native BrowserEngine construction/retention.
+Browser/WASM evidence is recorded separately; no forced garbage collection or changed
+resource criterion is implied by this native comparison.
+

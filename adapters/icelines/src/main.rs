@@ -1,6 +1,7 @@
 //! Pinned native consumer adapter. No consumer source is modified.
 #[path = "../../../src/allocator.rs"]
 mod allocator;
+mod consumer;
 mod stints;
 
 use icelines_core::{
@@ -271,9 +272,13 @@ fn inventory(package: &SeasonPackage, repo: &StatsRepository) -> Value {
     })
 }
 
-fn check_engine(bytes: &[u8], repo: &StatsRepository) -> Result<(), String> {
+fn check_engine(bytes: &[u8], repo: &StatsRepository) -> Result<Value, String> {
     let mut engine = BrowserEngine::new();
-    engine.load_bytes(bytes).map_err(|e| e.to_string())?;
+    let revision = engine.load_bytes(bytes).map_err(|e| e.to_string())?;
+    if revision != hash(bytes) {
+        return Err("engine revision differs from source bytes".into());
+    }
+    let mut results = Vec::new();
     for goalies in [false, true] {
         let result = engine
             .execute(&QueryRequest {
@@ -307,8 +312,15 @@ fn check_engine(bytes: &[u8], repo: &StatsRepository) -> Result<(), String> {
         if actual != expected {
             return Err("decomposition adapter disagrees with engine query rows".into());
         }
+        results.push(result);
     }
-    Ok(())
+    let exported = engine
+        .export_package()
+        .map_err(|_| "engine export failed")?;
+    Ok(
+        json!({"revision":revision,"canonical_export_sha256":hash(&exported),
+        "query_results_sha256":hash(&serde_json::to_vec(&results).map_err(|e|e.to_string())?),"query_cases":2}),
+    )
 }
 
 fn engine_sweep(buffers: &[Vec<u8>]) -> Result<Value, String> {
@@ -456,7 +468,7 @@ fn run(root: &Path, output: &Path) -> Result<(), String> {
             return Err(format!("catalog/header/row count mismatch: {}", entry.id));
         }
         let (repo, normalization) = measured(|| normalize(&package))?;
-        check_engine(bytes, &repo)?;
+        let engine_semantics = check_engine(bytes, &repo)?;
         for identity in repo.iter_identities() {
             identity_observations += 1;
             let serialized = serde_json::to_vec(identity).map_err(|e| e.to_string())?;
@@ -467,16 +479,18 @@ fn run(root: &Path, output: &Path) -> Result<(), String> {
         }
         packages.push(
             json!({"manifest":entry,"parsing":parsing,"normalization":normalization,
-            "inventory":inventory(&package,&repo)}),
+            "inventory":inventory(&package,&repo),"engine_semantics":engine_semantics}),
         );
     }
     let first_eight = engine_sweep(&buffers[..8])?;
     let all_packages = engine_sweep(&buffers)?;
     let report = json!({
         "schema_version":1,"experiment":"MISER-EXP-002","scope":"native-real-corpus-inventory",
-        "icelines_revision":SOURCE,"miser_revision":text_command(&["git","rev-parse","HEAD"])?,
+        "icelines_revision":option_env!("MISER_CONSUMER_REVISION").unwrap_or(SOURCE),
+        "consumer_build_manifest_sha256":option_env!("MISER_CONSUMER_MANIFEST_SHA256"),
+        "miser_revision":text_command(&["git","rev-parse","HEAD"])?,
         "miser_dirty":!text_command(&["git","status","--porcelain"])?.is_empty(),
-        "adapter_lock_sha256":hash(include_bytes!("../Cargo.lock")),
+        "adapter_lock_sha256":option_env!("MISER_CONSUMER_LOCK_SHA256").map(str::to_owned).unwrap_or_else(||hash(include_bytes!("../Cargo.lock"))),
         "rustc":text_command(&["rustc","--version","--verbose"])?,
         "platform":format!("{}-{}",env::consts::OS,env::consts::ARCH),"pointer_bits":usize::BITS,
         "profile":if cfg!(debug_assertions) {"debug"} else {"release"},
@@ -514,7 +528,7 @@ fn validate_report(report: &Value) -> Result<(), String> {
     if report["schema_version"] != 1
         || report["experiment"] != "MISER-EXP-002"
         || report["scope"] != "native-real-corpus-inventory"
-        || report["icelines_revision"] != SOURCE
+        || !hex(&report["icelines_revision"], 40)
         || !hex(&report["miser_revision"], 40)
         || report["catalog_sha256"] != CATALOG_SHA256
         || !hex(&report["adapter_lock_sha256"], 64)
@@ -638,7 +652,37 @@ fn validate_report(report: &Value) -> Result<(), String> {
 
 fn main() {
     let args: Vec<_> = env::args().skip(1).collect();
-    let result = if args
+    let result = if args.len() == 3 && args[0] == "build-consumer" {
+        consumer::build(Path::new(&args[1]), Path::new(&args[2]))
+    } else if args.len() == 3 && args[0] == "compare-engines" {
+        (|| {
+            let control: Value =
+                serde_json::from_slice(&fs::read(&args[1]).map_err(|e| e.to_string())?)
+                    .map_err(|e| e.to_string())?;
+            let candidate: Value =
+                serde_json::from_slice(&fs::read(&args[2]).map_err(|e| e.to_string())?)
+                    .map_err(|e| e.to_string())?;
+            validate_report(&control)?;
+            validate_report(&candidate)?;
+            for (b, c) in control["packages"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .zip(candidate["packages"].as_array().unwrap())
+            {
+                if b["manifest"] != c["manifest"]
+                    || b["engine_semantics"].is_null()
+                    || b["engine_semantics"] != c["engine_semantics"]
+                {
+                    return Err("actual engine source/export/query parity mismatch".into());
+                }
+            }
+            println!(
+                "All 75 actual engine revisions, canonical exports and full query results match."
+            );
+            Ok(())
+        })()
+    } else if args
         .first()
         .is_some_and(|s| s == "stints" || s == "__stints" || s == "validate-stints")
     {
