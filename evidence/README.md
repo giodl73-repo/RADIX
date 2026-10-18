@@ -63,3 +63,7 @@ EXP-005 [six-role review](../signals/roles/check/icelines-lazy-access-roles-chec
 EXP-006: [mutable lifecycle evidence](EXP-006.md), [all raw samples/checkpoints](exp006-lifecycle-windows-001.json), [custody](exp006-custody.json).
 
 EXP-006 [six-role review](../signals/roles/check/icelines-lifecycle-roles-check-2026-10-18.md) approves scoped lab evidence; actual repository/API/native/WASM gates stay open.
+
+EXP-007: [connected mutable borrowed API](EXP-007.md), [raw samples](exp007-mutable-read-windows-001.json), [custody](exp007-custody.json).
+
+EXP-007 [six-role review](../signals/roles/check/icelines-mutable-read-roles-check-2026-10-18.md) approves scoped private integration and retains actual consumer migration gates.

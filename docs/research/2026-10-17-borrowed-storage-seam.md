@@ -71,3 +71,5 @@ EXP-004's dense memory regression remains relevant; a smaller handle does not fi
 sparse-table growth capacity or settle the storage choice.
 
 Update 2026-10-18: [EXP-006](../../evidence/EXP-006.md) now exercises private dense mutable replacement/removal/window eviction with owner/slot repair, full reference parity and bounded repeated-sweep/drop measurements. This advances the lifecycle prototype in stage 3; actual repository rosters/fetched-report LRU and consumer integration remain pending.
+
+Update 2026-10-18: [EXP-007](../../evidence/EXP-007.md) now connects the common private lazy API to mutable owner tables. Full cached-report mutation/read parity and zero-allocation reference traversal pass; the three-backend enum grows from the earlier measured 16 to 24 native bytes. Next work moves to an additive consumer read facade and real catalog/query parity, retaining current public &SeasonStats APIs during the migration. No production storage transition is implied.

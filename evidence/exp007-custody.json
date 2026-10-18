@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-007",
+  "recorded_at_utc": "2026-10-18T14:24:16.634636+00:00",
+  "measurement_revision": "c817f49930c86054d6326868960492313480e53d",
+  "measurement_dirty": false,
+  "binary_sha256": "ec4dccd8b3400bd8dec0b1f01847d579174d77659b9b777cbb6b7d0247cb40e8",
+  "command": "target/icelines-probe/release/miser-icelines.exe mutable-read CORPUS REALTIME_FILE TOI_FILE 5 target/exp007-mutable-read-windows-001.json",
+  "artifacts": [
+    {
+      "path": "adapters/icelines/src/sparse_bridge.rs",
+      "bytes": 20035,
+      "sha256": "adccc75c476eb4ceeefb62f5b1fa8b2656ef23f6ebead1bc01743f1f756e2698"
+    },
+    {
+      "path": "adapters/icelines/src/sparse_access.rs",
+      "bytes": 28250,
+      "sha256": "9ce103d3f8077ae0822e38ea5bb34480b1fd45cd8e3a107886a8528fec4a9a61"
+    },
+    {
+      "path": "adapters/icelines/src/sparse_lifecycle.rs",
+      "bytes": 31628,
+      "sha256": "adc72ff4a9581b9656acce35504b5d3a185101c17dd816653c4d603cabed95dc"
+    },
+    {
+      "path": "adapters/icelines/src/sparse.rs",
+      "bytes": 29523,
+      "sha256": "0fffac04a4f9b145d1269110e9af5559f6694f1ba88b8807fb10d2625b04e1a3"
+    },
+    {
+      "path": "adapters/icelines/src/main.rs",
+      "bytes": 34714,
+      "sha256": "c35c7a3b2704d27edcd1380582c1f55787128062fbfaf89a9e85f91f9d208738"
+    },
+    {
+      "path": "adapters/icelines/Cargo.lock",
+      "bytes": 25452,
+      "sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace"
+    },
+    {
+      "path": "evidence/exp007-mutable-read-windows-001.json",
+      "bytes": 26064,
+      "sha256": "7503412e889ab178733cc86ec0a9abf839cf9f3f9637a3a211579a70841d246c"
+    }
+  ],
+  "note": "Raw report unchanged; input reports remain hash-pinned historical cache files and are not redistributed. Source byte hashes identify local files; commit is authoritative. Actual consumer API/backend unchanged."
+}

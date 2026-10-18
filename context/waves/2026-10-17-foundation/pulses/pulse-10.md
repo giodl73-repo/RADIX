@@ -13,3 +13,5 @@ mutable eager and mutable lazy query paths with fresh forward/reverse triplets.
 Record any enum-size growth, construction/churn allocations and query scratch.
 All private prototype visibility remains confined to adapter modules. Actual
 IceLines catalog/query/public APIs and production storage remain unchanged.
+
+Measured: evidence/EXP-007.md. Fifteen samples preserve full mutation/read parity; all reference walks allocate zero bytes/calls. Shared native handle grows to 24 bytes; scratch 308,376 versus eager 1,439,088 and direct 102,792. MISER-010 remains in progress for actual IceLines additive read API/catalog/query/native/WASM integration.

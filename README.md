@@ -73,3 +73,5 @@ Typed sparse rows: [EXP-004 native prototype](evidence/EXP-004.md) measures real
 Borrowed access: [EXP-005](evidence/EXP-005.md) measures lazy query scratch, direct-reference overhead and partial actual cached reports; [API migration design](docs/research/2026-10-17-borrowed-storage-seam.md) keeps adoption gates explicit.
 
 Mutable lifecycle: [EXP-006](evidence/EXP-006.md) measures refresh/removal/window eviction, owner back-references, bounded repeated sweeps and exact post-drop requested-byte release; consumer integration remains pending.
+
+Connected mutable reads: [EXP-007](evidence/EXP-007.md) reuses the lazy API over owner tables, checks actual-cache mutation states, and records zero-allocation reference traversal plus three-backend handle growth.

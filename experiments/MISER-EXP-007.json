@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-007",
   "title": "Common lazy borrowed API over mutable typed payloads",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Native private common facade, actual cached-report churn, unchanged source projections; no consumer migration",
   "baseline": "Direct inline rows and mutable eager references after equivalent refresh/removal/eviction/restoration",
   "candidate": "Common RowRef with lazy mutable owner-table resolution, without whole-row clone cache",
@@ -21,7 +21,9 @@
     "adapters/icelines/src/sparse_bridge.rs",
     "adapters/icelines/src/sparse_access.rs",
     "adapters/icelines/src/sparse_lifecycle.rs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-10.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-10.md",
+    "evidence/EXP-007.md",
+    "evidence/exp007-mutable-read-windows-001.json"
   ],
   "owner_role": ".roles/stakeholders/consumer.md"
 }
