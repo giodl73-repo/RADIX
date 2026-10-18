@@ -13,6 +13,14 @@ pub(super) fn build(root: &Path, output: &Path) -> Result<(), String> {
     }
     fs::create_dir_all(output).map_err(|e| e.to_string())?;
     let output = output.canonicalize().map_err(|e| e.to_string())?;
+    let manifest = manifest_for(&root)?;
+    let manifest_text = toml::to_string_pretty(&manifest).map_err(|e| e.to_string())?;
+    let manifest_path = output.join("Cargo.toml");
+    fs::write(&manifest_path, &manifest_text).map_err(|e| e.to_string())?;
+    build_from_manifest(&root, &output, &revision, &manifest_text, &manifest_path)
+}
+
+fn manifest_for(root: &Path) -> Result<toml::Value, String> {
     let mut manifest: toml::Value =
         toml::from_str(include_str!("../Cargo.toml")).map_err(|e| e.to_string())?;
     manifest["package"]["name"] = "miser-icelines-consumer".into();
@@ -42,10 +50,24 @@ pub(super) fn build(root: &Path, output: &Path) -> Result<(), String> {
             .ok_or("non-UTF8 adapter path")?
             .into(),
     );
-    manifest["bin"] = toml::Value::Array(vec![toml::Value::Table(binary)]);
-    let manifest_text = toml::to_string_pretty(&manifest).map_err(|e| e.to_string())?;
-    let manifest_path = output.join("Cargo.toml");
-    fs::write(&manifest_path, &manifest_text).map_err(|e| e.to_string())?;
+    manifest
+        .as_table_mut()
+        .ok_or("invalid manifest root")?
+        .insert(
+            "bin".into(),
+            toml::Value::Array(vec![toml::Value::Table(binary)]),
+        );
+    Ok(manifest)
+}
+
+fn build_from_manifest(
+    root: &Path,
+    output: &Path,
+    revision: &str,
+    manifest_text: &str,
+    manifest_path: &Path,
+) -> Result<(), String> {
+    let root_text = root.to_str().ok_or("non-UTF8 consumer path")?;
     // Preserve every non-consumer version/checksum. Only bind the existing
     // consumer packages to local paths and rename the measurement root package.
     let mut lock: toml::Value =
@@ -80,11 +102,11 @@ pub(super) fn build(root: &Path, output: &Path) -> Result<(), String> {
             "--offline",
             "--manifest-path",
         ])
-        .arg(&manifest_path)
+        .arg(manifest_path)
         .arg("--target-dir")
         .arg(output.join("target"))
         .env("CARGO_INCREMENTAL", "0")
-        .env("MISER_CONSUMER_REVISION", &revision)
+        .env("MISER_CONSUMER_REVISION", revision)
         .env(
             "MISER_CONSUMER_MANIFEST_SHA256",
             hash(manifest_text.as_bytes()),
@@ -106,4 +128,29 @@ pub(super) fn build(root: &Path, output: &Path) -> Result<(), String> {
         "output":output,"scope":"same adapter with explicit local-path consumer; separate resolved lock, not the production binary"})
     );
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn generated_manifest_adds_binary_and_binds_only_consumer_dependencies() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"));
+        let value = manifest_for(root).unwrap();
+        assert_eq!(
+            value["bin"][0]["name"].as_str(),
+            Some("miser-icelines-consumer")
+        );
+        assert!(
+            value["bin"][0]["path"]
+                .as_str()
+                .unwrap()
+                .ends_with("src/main.rs")
+        );
+        let dependency = value["dependencies"]["icelines-core"].as_table().unwrap();
+        assert!(dependency.contains_key("path"));
+        assert!(!dependency.contains_key("git"));
+        let roundtrip: toml::Value = toml::from_str(&toml::to_string(&value).unwrap()).unwrap();
+        assert_eq!(value, roundtrip);
+    }
 }

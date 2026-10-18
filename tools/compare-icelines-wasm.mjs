@@ -36,6 +36,7 @@ if(args[0]==='--sample') {
     }
     const resident=JSON.parse(engine.resident_revisions());assert.equal(resident.length,8);
     console.log(JSON.stringify({wasm_sha256:sha(wasmBytes),bindings_sha256:sha(jsBytes),node:process.version,
+      build_info:JSON.parse(await readFile(resolve(artifact,'build-info.json'),'utf8')),
       start_linear_bytes:startMemory,final_linear_bytes:wasm.memory.buffer.byteLength,resident,observations}));
   } finally {engine.free();}
 } else {
