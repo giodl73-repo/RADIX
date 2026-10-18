@@ -75,3 +75,5 @@ Borrowed access: [EXP-005](evidence/EXP-005.md) measures lazy query scratch, dir
 Mutable lifecycle: [EXP-006](evidence/EXP-006.md) measures refresh/removal/window eviction, owner back-references, bounded repeated sweeps and exact post-drop requested-byte release; consumer integration remains pending.
 
 Connected mutable reads: [EXP-007](evidence/EXP-007.md) reuses the lazy API over owner tables, checks actual-cache mutation states, and records zero-allocation reference traversal plus three-backend handle growth.
+
+Actual consumer read API: [IceLines PR #111 and independent catalog parity](evidence/ICELINES-READ-FACADE.md); sparse backend adoption is still in progress.

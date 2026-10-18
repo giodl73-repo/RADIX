@@ -24,3 +24,5 @@ Pulse 08 compares direct/eager/lazy borrowed access with partial actual cached r
 Pulse 09 tests dense mutable sparse ownership through repeated refresh/removal/window eviction (EXP-006); actual repository migration remains separate.
 
 Pulse 10 connects common borrowed access to mutable owner tables and checks actual cached-report mutation states (EXP-007); actual IceLines read API migration remains separate.
+
+Pulse 11 adds the actual IceLines read facade (PR #111), preserving current ownership and public references; local core/catalog/downstream/WASM checks pass, hosted CI/merge remain separate.
