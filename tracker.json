@@ -56,6 +56,14 @@
       "owner_role": ".roles/stakeholders/consumer.md",
       "artifact": "CONTEXT.md",
       "acceptance": "Owner-approved access boundary; same Rust core in a useful browser explorer, separate modeled/native measurements, reproducible WASM build and browser evidence."
+    },
+    {
+      "id": "MISER-008",
+      "title": "Clear account billing blocker and verify hosted Linux CI",
+      "status": "blocked",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "evidence/PUBLICATION.md",
+      "acceptance": "Account permits GitHub Actions jobs; run current-main CI and retain actual Linux test, parity, checker, and release-smoke results."
     }
   ]
 }

@@ -9,3 +9,5 @@ Acceptance and canonical task status remain in tracker.json. These issues provid
 - [MISER-007: Portable WASM learning explorer](https://github.com/giodl73-repo/MISER/issues/5)
 
 Portfolio registration follow-up: [TRACKER #197](https://github.com/giodl73-repo/TRACKER/issues/197).
+
+- [MISER-008: Hosted CI billing blocker](https://github.com/giodl73-repo/MISER/issues/6)

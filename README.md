@@ -56,3 +56,5 @@ and [type sizes](https://nnethercote.github.io/perf-book/type-sizes.html). These
 experiments; local measurements determine conclusions.
 
 MIT licensed. Initial repository visibility is private. No credentials or consumer datasets belong here.
+
+Publication status: [local verification and hosted CI billing blocker](evidence/PUBLICATION.md).

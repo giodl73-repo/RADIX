@@ -59,3 +59,11 @@ Artifact: [CONTEXT.md](CONTEXT.md).
 
 Acceptance: Owner-approved access boundary; same Rust core in a useful browser explorer, separate modeled/native measurements, reproducible WASM build and browser evidence.
 
+## MISER-008: Clear account billing blocker and verify hosted Linux CI
+
+Status: **blocked**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholders/keeper.md).
+
+Artifact: [evidence/PUBLICATION.md](evidence/PUBLICATION.md).
+
+Acceptance: Account permits GitHub Actions jobs; run current-main CI and retain actual Linux test, parity, checker, and release-smoke results.
+
