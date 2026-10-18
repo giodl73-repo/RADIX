@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-009",
+  "title": "Actual Constraint evaluation over mutable sparse rows",
+  "status": "implemented",
+  "scope": "Native actual query/storage semantic parity; no resource benchmark or production backend switch",
+  "baseline": "PlayerView over mutable inline SeasonStats with window-keyed normalized identities",
+  "candidate": "PlayerRead over the existing mutable sparse RowRef, using actual PR112 query evaluator",
+  "parity": [
+    "Complete ordered matching full-key lists for legacy, generic sparse and dynamic sparse reads",
+    "Full row JSON, owner-slot-index relationships and absent removed/evicted keys",
+    "Coherent historical identity borrows, optional contracts and explicit positive/missing provider cases"
+  ],
+  "metrics": [
+    "Semantic query cell and result counts and checkpoint digests",
+    "Exact source, dependency, corpus/report provenance; no measured allocation or latency claim"
+  ],
+  "artifacts": [
+    "experiments/EXP-009-mutable-query.md",
+    "adapters/icelines-query-read/README.md",
+    "adapters/icelines-query-read/Cargo.toml",
+    "adapters/icelines/src/sparse_query_read.rs",
+    "adapters/icelines/src/sparse_core_trait.rs"
+  ],
+  "owner_role": ".roles/stakeholders/consumer.md"
+}

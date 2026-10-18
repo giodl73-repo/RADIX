@@ -1,7 +1,6 @@
 //! Actual consumer catalog over the existing mutable owner-table implementation.
 //! Compiled only by the separately pinned icelines-read manifest/build script.
 use super::*;
-use access::{Read, RowRef};
 use icelines_core::{
     SeasonStatsRead,
     stats_catalog::{StatId, parse_filter_expr},
@@ -20,41 +19,6 @@ const FILTERS: [&str; 8] = [
     "save-pct>=0.9",
     "points>=0",
 ];
-
-macro_rules! payload_reads {
-    ($($field:ident: $ty:ty),+ $(,)?) => {
-        $(fn $field(&self) -> Option<&$ty> { (*self).$field() })+
-    };
-}
-impl SeasonStatsRead for RowRef<'_> {
-    fn player_id(&self) -> PlayerId {
-        Read::key(self).0
-    }
-    fn season(&self) -> Season {
-        Read::key(self).1
-    }
-    fn season_type(&self) -> SeasonType {
-        Read::key(self).2
-    }
-    fn position(&self) -> Position {
-        (*self).position()
-    }
-    fn sweater_number(&self) -> Option<u32> {
-        (*self).sweater_number()
-    }
-    fn totals(&self) -> &StatTotals {
-        Read::totals(self)
-    }
-    fn team_stints(&self) -> &[TeamStint] {
-        Read::stints(self)
-    }
-    payload_reads! {
-        realtime:RealtimeStats, advanced:AdvancedStats, goalie:GoalieSeasonStats,
-        time_on_ice:TimeOnIceStats, goals_for_against:GoalsForAgainstStats,
-        goalie_advanced:GoalieAdvancedStats, goalie_saves_by_strength:GoalieSavesByStrengthStats,
-        goalie_bios:GoalieBios,
-    }
-}
 
 fn typed_view(read: &impl SeasonStatsRead) -> View<'_> {
     View {

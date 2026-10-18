@@ -9,11 +9,23 @@ mod bridge;
 mod lifecycle;
 
 #[cfg(miser_core_read)]
+#[path = "sparse_core_trait.rs"]
+mod core_trait;
+
+#[cfg(all(miser_core_read, not(miser_query_read)))]
 #[path = "sparse_core_read.rs"]
 mod core_read;
 
+#[cfg(miser_query_read)]
+#[path = "sparse_query_read.rs"]
+mod query_read;
+
 pub(super) fn core_read_command(args: &[String]) -> Option<Result<(), String>> {
-    #[cfg(miser_core_read)]
+    #[cfg(miser_query_read)]
+    {
+        Some(query_read::run(args))
+    }
+    #[cfg(all(miser_core_read, not(miser_query_read)))]
     {
         Some(core_read::run(args))
     }
