@@ -62,3 +62,16 @@ intrinsic resizable getter so overridden properties cannot alter the decision.
 RevisionC keeps the no-extra-copy path only for fixed ordinary buffers, and adds
 a real-browser/Node resize-after-invocation fixed-fallback case. Fresh four-run
 ABBA uses final-candidate only after all semantic/functional gates pass.
+
+
+## Measured decision
+
+Final C normal ABBA private peaks391.12109375/393.0/420.58203125/383.19140625MiB.
+Both pairs miss the repeated10MiB improvement criterion (observed changes+1.87890625
+and+37.390625MiB candidate minus control). Candidate rejected/reverted at9bae39fd.
+Restored172 units/typecheck, ten actual-browser semantic cases and all four focused
+browser suites pass. Exact original acquisition.js and all other application/data/
+WASM assets match the control; only three build/offline metadata files differ.
+Keep raw six normal runs, initial semantic mismatches, failed RAB browser report,
+all candidate/restored checks and source. Do not infer a general regression cause
+or adopt based on removal of cumulative JS allocation alone.250MiB still fails.

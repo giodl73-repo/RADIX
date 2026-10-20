@@ -44,3 +44,14 @@ semantics/functional checks and four normal controls remain pending.
 RevisionB actual-browser failure: valid resizable inputs need fixed copy too.
 RevisionC adds intrinsic resizable getter/fallback and resize-after-call checks;
 all initial mismatches and failed browser report remain retained. No B normal run.
+
+
+Final evidence review: C passes173 Node tests/typecheck, ten actual Chromium cases
+and offline/catalog/persisted/resident suites. All four final normal82-phase runs
+complete, but private peaks391.12/393.00/420.58/383.19MiB fail the repeated10MiB
+criterion. Reject application adoption. Reverted9bae39fd restores exact control
+application bytes;172 retained semantic units, ten restored browser cases and four
+focused suites pass. Failed initial subclass/RAB outcomes and two initial normal
+runs stay separate from final ABBA. No causal GC/general regression inference.
+Approve negative evidence/test/guidance scope only; original250MiB, Android and
+private hosted Linux requirements remain unmet. No merge or publication.

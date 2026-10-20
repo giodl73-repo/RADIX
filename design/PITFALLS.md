@@ -33,3 +33,18 @@
   otherwise explicitly rebuild workspace crates and retain the compiler's actual
   source paths, clean revision, lock, features and output hashes. A clean Git status
   alone does not prove the compiler rebuilt the intended dependency graph.
+
+
+- **F12 Copy-elimination can change input semantics.** EXP018 exposed differences
+  from custom typed-array iterators/getters and actual Chromium rejection of valid
+  resizable WebCrypto input views, despite Node checks passing. Countermeasure:
+  compare exact bytes/offsets, detached/out-of-bounds/shared/resizable cases, mutation
+  and transfer timing, and native errors in the actual browser; preserve constructor
+  copy behavior wherever a view is not semantically equivalent.
+
+- **F13 Less cumulative allocation does not prove a lower process peak.** EXP017
+  identified11.07MiB temporary digest inputs by8; EXP018 removed the extra ordinary
+  JS copy but failed both normal private-peak comparisons. Countermeasure: declare
+  component versus whole-workload success criteria before measuring, retain every
+  raw pair and semantic failure, and reverse trials that miss the adoption gate.
+  Collection scheduling is a possible confounder here, not an established cause.
