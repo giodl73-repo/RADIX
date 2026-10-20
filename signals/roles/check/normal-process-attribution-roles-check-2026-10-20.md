@@ -38,6 +38,9 @@ Top finding: late attribution must never contaminate or narrow normal whole tota
 Cross-role consensus: measure/safety/keeper require boundaries and unknown-byte conservation.
 Amendments: (1) terminal sampler/count/monotonic boundary;
 (2) nonce/target/type/creation guards; (3) all-byte role sums at concurrent group peak.
-All32 local all-target tests, strictClippy, formatting and checker pass. Isolated
+All33 local all-target tests, strictClippy, formatting and checker pass. Isolated
 smoke verifies marker capability only. Two full normal captures, raw custody and
 qualified interpretation remain pending. No adoption/resource/mobile/hosted claim.
+
+Final parser adds checked byte arithmetic and cross-run source/input/order checks;
+a replay preserves every existing numeric role output. Raw captures remain unchanged.

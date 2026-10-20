@@ -102,15 +102,17 @@ fn boundary(r: &Value, count: usize) -> Result<()> {
     }
     let begin = &r["host_clock_start"];
     let end = &r["host_clock_end"];
-    let wall = end["utc_ms"].as_i64().ok_or_else(|| fail("missing UTC"))?
-        - begin["utc_ms"]
-            .as_i64()
-            .ok_or_else(|| fail("missing UTC"))?;
+    let wall = i128::from(end["utc_ms"].as_i64().ok_or_else(|| fail("missing UTC"))?)
+        - i128::from(
+            begin["utc_ms"]
+                .as_i64()
+                .ok_or_else(|| fail("missing UTC"))?,
+        );
     let mono = ns(&end["monotonic_ns"])?
         .checked_sub(ns(&begin["monotonic_ns"])?)
         .ok_or_else(|| fail("backwards host clock"))?
         / 1_000_000;
-    if (i128::from(wall) - i128::try_from(mono)?).abs() > 100 {
+    if (wall - i128::try_from(mono)?).abs() > 100 {
         return Err(fail("endpoint wall/monotonic drift exceeds100ms"));
     }
     Ok(())
@@ -152,7 +154,10 @@ fn breakdown(
             return Err(fail("duplicate/zero sampled PID"));
         }
         let label = role(p.id, previous, root_birth, births, roles);
-        *bytes.entry(label.into()).or_default() += p.private_bytes;
+        let role_bytes = bytes.entry(label.into()).or_default();
+        *role_bytes = role_bytes
+            .checked_add(p.private_bytes)
+            .ok_or_else(|| fail("role byte overflow"))?;
         total = total
             .checked_add(p.private_bytes)
             .ok_or_else(|| fail("byte overflow"))?;
@@ -190,7 +195,9 @@ fn analyze(dir: &Path) -> Result<Value> {
             .any(|p| !matches!(p["resident_windows"].as_u64(), Some(1..=8)))
         || r["imports"].as_array().is_none_or(|a| a.len() != 2)
         || r["imports"][0]["rows"] != 905
+        || r["imports"][0]["season_type"] != "regular"
         || r["imports"][1]["rows"] != 332
+        || r["imports"][1]["season_type"] != "playoff"
         || r["warm_query_ms"].as_array().is_none_or(|a| a.len() != 20)
         || r["missing_sampled_phases"] != json!([])
     {
@@ -402,11 +409,14 @@ fn analyze(dir: &Path) -> Result<Value> {
     if peak["private_bytes"] != r["sampled_peak_private_bytes"] {
         return Err(fail("group maximum mismatch"));
     }
-    let working = samples
-        .iter()
-        .map(|s| s.processes.iter().map(|p| p.working_set_bytes).sum::<u64>())
-        .max()
-        .ok_or_else(|| fail("missing working set"))?;
+    let working = samples.iter().try_fold(0u64, |maximum, s| -> Result<u64> {
+        let sum = s.processes.iter().try_fold(0u64, |total, p| {
+            total
+                .checked_add(p.working_set_bytes)
+                .ok_or_else(|| fail("working-set byte overflow"))
+        })?;
+        Ok(maximum.max(sum))
+    })?;
     if Some(working) != r["sampled_peak_working_set_bytes"].as_u64() {
         return Err(fail("working set maximum mismatch"));
     }
@@ -430,7 +440,7 @@ fn analyze(dir: &Path) -> Result<Value> {
     })
     .collect::<Vec<_>>();
     Ok(
-        json!({"artifact":r["artifact"],"browser":r["browser"],"normal_peak":peak,"selected_phase_maxima":selected,"markers":markers,"post_measurement_role_candidates":roles,"process_births":births,"root_birth_unix_ms":root_birth,"post_trace_events_streamed":trace.marks.count,"normal_sample_count":samples.len(),"normal_phase_count":82,"private_250_mib_passed":r["provisional_250_mib_target"]["sampled_private_bytes_below_target"],"working_set_250_mib_passed":r["provisional_250_mib_target"]["sampled_sum_working_set_below_target"],"birth_qualification":"Live creation <= root creation + previous sample elapsed -1000ms; first sample unknown. Endpoint clock drift <=100ms; unobserved clock changes not attested.","scope":"Process labels are not thread allocations or causal/independent app costs. All PIDs/bytes remain in each total; post-only tracing processes absent from prefix add no bytes."}),
+        json!({"artifact":r["artifact"],"browser":r["browser"],"archive":r["archive"],"package_ids":packages.iter().map(|p|p["id"].clone()).collect::<Vec<_>>(),"source_workload_sha256":r["source_workload_sha256"],"normal_peak":peak,"selected_phase_maxima":selected,"markers":markers,"post_measurement_role_candidates":roles,"process_births":births,"root_birth_unix_ms":root_birth,"post_trace_events_streamed":trace.marks.count,"normal_sample_count":samples.len(),"normal_phase_count":82,"private_250_mib_passed":r["provisional_250_mib_target"]["sampled_private_bytes_below_target"],"working_set_250_mib_passed":r["provisional_250_mib_target"]["sampled_sum_working_set_below_target"],"birth_qualification":"Live creation <= root creation + previous sample elapsed -1000ms; first sample unknown. Endpoint clock drift <=100ms; unobserved clock changes not attested.","scope":"Process labels are not thread allocations or causal/independent app costs. All PIDs/bytes remain in each total; post-only tracing processes absent from prefix add no bytes."}),
     )
 }
 fn main() -> Result<()> {
@@ -442,6 +452,17 @@ fn main() -> Result<()> {
         .iter()
         .map(|p| analyze(Path::new(p)))
         .collect::<Result<Vec<_>>>()?;
+    for field in [
+        "artifact",
+        "browser",
+        "archive",
+        "package_ids",
+        "source_workload_sha256",
+    ] {
+        if runs[0][field] != runs[1][field] {
+            return Err(fail("mismatched repeated workload/source identity"));
+        }
+    }
     println!(
         "{}",
         serde_json::to_string_pretty(&json!({"experiment":"MISER-EXP-020","runs":runs}))?
@@ -531,5 +552,25 @@ mod tests {
         r["host_clock_end"]["utc_ms"] = json!(1200);
         assert!(boundary(&r, 2).is_err());
         assert!(boundary(&r, 3).is_err());
+    }
+    #[test]
+    fn overflowing_private_counters_are_rejected() {
+        let s = Sample {
+            phase: "test".into(),
+            elapsed_ms: 1,
+            processes: vec![
+                Process {
+                    id: 1,
+                    private_bytes: u64::MAX,
+                    working_set_bytes: 1,
+                },
+                Process {
+                    id: 2,
+                    private_bytes: 1,
+                    working_set_bytes: 1,
+                },
+            ],
+        };
+        assert!(breakdown(&s, None, 0, &BTreeMap::new(), &BTreeMap::new()).is_err());
     }
 }
