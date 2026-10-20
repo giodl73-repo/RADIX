@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-022",
   "title": "Renderer module owner and isolate inventory",
-  "status": "planned",
+  "status": "measured",
   "scope": "Debugger/module and CDP heap instrumentation across full workload",
   "baseline": "Restored sparse artifact and original owner/export/recovery contracts",
   "candidate": "Bounded main module owner identities and separate isolate heap/capacity metrics",
@@ -21,7 +21,12 @@
     "adapters/browser/module-owners.mjs",
     "adapters/browser/renderer-owners.mjs",
     "examples/renderer_owners.rs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-27.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-27.md",
+    "evidence/EXP-022.md",
+    "evidence/exp022-summary.json",
+    "evidence/exp022-custody.json",
+    "docs/research/2026-10-20-renderer-owner-inventory.md",
+    "signals/roles/check/renderer-owner-inventory-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

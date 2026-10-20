@@ -40,4 +40,6 @@ whole-browser cost. Consensus layout/measure/teach requires alias-aware accounti
 and distinct metrics. Amendments: (1) unique backing identity/length checks;
 (2) explicit diagnostic timing/retry scope and unchanged application;
 (3) validated module frame/unique isolate/cached-init guards with guaranteed resume.
-46 local Rust tests, formatting, strictClippy and checker pass. Capture still pending.
+46 local Rust tests, formatting, strictClippy and checker pass. Two full captures/7 checkpoints agree exactly on explicit owners and WASM capacity; all metrics available. Eight actual-capture mutations, full source/input/marker and raw-maximum checks pass. Named buffers do not meet10MiB lead; no rewrite selected. Separate V8/embedder/backing/capacity/OS metrics do not imply additive costs. Approve evidence only; native source/repository split is next and original gates stay open.
+
+28 exact gzip archives retain both compressed/expanded custody hashes. Original source remains unchanged; no optimization/adoption or budget pass is claimed.

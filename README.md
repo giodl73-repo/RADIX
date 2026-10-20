@@ -117,3 +117,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP020 normal process attribution](evidence/EXP-020.md) adds markers only after sampling; all bytes remain counted and an unidentified73.72MiB transient contribution remains open. No memory-budget pass.
 
 [EXP021 transient process metadata](evidence/EXP-021.md) retains two full enriched OS diagnostics: no observed ancestry mismatch, short UtilWin processes around9.7MiB, and original73.72MiB still unidentified. No normal accounting change or250MiB acceptance.
+
+[EXP022 renderer owner inventory](evidence/EXP-022.md) finds identical5.20MiB first8 /3.73MiB after-import buffers and intact aliases in two diagnostics. No named10MiB JS owner lead or rewrite; next native source/repository ownership split.
