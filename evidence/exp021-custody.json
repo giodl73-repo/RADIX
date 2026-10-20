@@ -1,0 +1,186 @@
+{
+  "experiment": "MISER-EXP-021",
+  "probe_source": "d2ce92f5763bcaca688d8aad1d1db27c1a3956d0",
+  "files": [
+    {
+      "path": "evidence/exp021-raw/run-1-report.json.gz",
+      "bytes": 7745,
+      "sha256": "a8675a621b705f9f5986a7951d80eaffc897437caab0f8fa0474f7904da4bdbd",
+      "expanded_bytes": 52473,
+      "expanded_sha256": "276bd650a98e478fdb4a9f1fe30ba82b7633448e2b9bb0b1af7a1338057850a4"
+    },
+    {
+      "path": "evidence/exp021-raw/run-1-samples.json.gz",
+      "bytes": 22624,
+      "sha256": "271c7fafe7c63f32ad86b04c1a8f6ae6f905593bb62583537aa4412257817a7f",
+      "expanded_bytes": 771911,
+      "expanded_sha256": "9e8548679fd8330ecbe3c00177ac38b3de5ca6ca679cac7c9e3f0cac84912d67"
+    },
+    {
+      "path": "evidence/exp021-raw/run-1-post-binding.json.gz",
+      "bytes": 1442,
+      "sha256": "880dccc6d8f247da9f122902f0b34eae9fe7a15817a6fee3843ad3c80157d21c",
+      "expanded_bytes": 7521,
+      "expanded_sha256": "c5ce36ffe310321362817d02aa3f31936633522ca4d6190e70f46bb9dfc10d10"
+    },
+    {
+      "path": "evidence/exp021-raw/run-1-post-binding-trace.json.gz",
+      "bytes": 899,
+      "sha256": "18afb897325fc8f75face484385c97cda65694eabbd088fd84cdc9a6725d54ca",
+      "expanded_bytes": 3308,
+      "expanded_sha256": "60a2183b6627d20f7d4838b2124562f07614c61a7443c0eb6a05d3fdf594ca85"
+    },
+    {
+      "path": "evidence/exp021-raw/run-2-report.json.gz",
+      "bytes": 7742,
+      "sha256": "f3621761ee0691fe0a833147322c27766871983c13260628b05ffb8dcb918013",
+      "expanded_bytes": 52479,
+      "expanded_sha256": "e78144dc78ffe81a8df2a10700d8aa9cd86ca96ab839406f013dc7b3886b7034"
+    },
+    {
+      "path": "evidence/exp021-raw/run-2-samples.json.gz",
+      "bytes": 20213,
+      "sha256": "94aee2d0441f9b196b6707f53b0eec081b3029429a122c27cb78fdd351632763",
+      "expanded_bytes": 665211,
+      "expanded_sha256": "af2b51f0feae7d39d58a7d03e5ba78978687fd703f0dcfb96736f9a896f42f30"
+    },
+    {
+      "path": "evidence/exp021-raw/run-2-post-binding.json.gz",
+      "bytes": 1427,
+      "sha256": "fce276af328b315e53b03c1b970958aae4bd0a71e70e321134544160d5e8356d",
+      "expanded_bytes": 7524,
+      "expanded_sha256": "bcb3eafd0f41972870b8f21edb88b8ff1fcff8f2d187df124f11d78f3e1446a8"
+    },
+    {
+      "path": "evidence/exp021-raw/run-2-post-binding-trace.json.gz",
+      "bytes": 898,
+      "sha256": "c6aa668fb9948b4abc13441b84fbae3d9f5412af27330eace79f64a26aab8638",
+      "expanded_bytes": 3319,
+      "expanded_sha256": "924f4a93788e971fa014a572d293e77e6354e1a09f0b1258b80760ea911ae6b8"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-source-audit.json.gz",
+      "bytes": 576,
+      "sha256": "d39dc7b05f9b2d09674bccbca500a52a3d8087cf3f3abebcc2fdb0f3d9e39688",
+      "expanded_bytes": 1016,
+      "expanded_sha256": "c42a55a34beed20538e0067574eb3426729cdfeecb248db1e6718c15c808c6d3"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-capture-provenance.json.gz",
+      "bytes": 316,
+      "sha256": "d8b4e53d633bf63b28da50295e345a8d0a0f7c4a49d4d6a6a5d25bffade09217",
+      "expanded_bytes": 431,
+      "expanded_sha256": "f7af5f658d2617c8c39d0c2cf60a625591988b4f12b1d91e38598defbcc3158c"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-process-summary.json.gz",
+      "bytes": 1766,
+      "sha256": "a4baae9ae52d9d529880647d05ed4d30727fd90f7a1ac1ac58c1dd13879ccad3",
+      "expanded_bytes": 18711,
+      "expanded_sha256": "276258296c837e06fae6992354d5c4e0e3b69d1baaf86260e3a345692f3e5920"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-process-summary.stderr.gz",
+      "bytes": 145,
+      "sha256": "1d24d988417eef214bd5446164c0b13b6b7b055c6dd7342b24c61fc0985208f2",
+      "expanded_bytes": 175,
+      "expanded_sha256": "d7b5c5ee38311643cde0e423a98643f625d1fc9dddc72128d514e3103e5bcd12"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-post-validation.json.gz",
+      "bytes": 4142,
+      "sha256": "822179038b30bee6a38cef1e1ff38c855ce013801e5ddb5f2bba0127cb23ed3b",
+      "expanded_bytes": 42143,
+      "expanded_sha256": "9df8ca064340341babbfec7480a0204daa0fb005fa79a3d47d155ef6bf78140d"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-post-validation.stderr.gz",
+      "bytes": 144,
+      "sha256": "998f499cb92eb12cbf250c59c4c7bb0bc99d6fb83852972111dc91b2b217b3e6",
+      "expanded_bytes": 172,
+      "expanded_sha256": "5ac5b42c50467399538bd4e4797898fdf45132bf294860213e1ffc7e885cb3b6"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-mutation-audit.json.gz",
+      "bytes": 362,
+      "sha256": "8b9e00768c2fe3be2e409890c6d887ecdb23ba53b942bc61654625780352bf97",
+      "expanded_bytes": 1381,
+      "expanded_sha256": "361106a322c95ca03352c9e5491a66bc791cc3c544407ca1f53f927c1dbff39f"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-local-checks.log.gz",
+      "bytes": 1499,
+      "sha256": "a71f8622507c1830eb28e934cf97a08398b60f0155c03a2bcdd4c396c01570a1",
+      "expanded_bytes": 4932,
+      "expanded_sha256": "94f651b85d5b0cf41b59d6979b585cdb359340b8f0d16263f8ddd6efe0e19c1a"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-run1-normal_processes.json.gz",
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "expanded_bytes": 0,
+      "expanded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/exp021-raw/exp021-run1-normal_processes.stderr.gz",
+      "bytes": 232,
+      "sha256": "1561fead3d1aa7299653cdf936d4f7920d945244a8c65bd51ebf8d786e805b16",
+      "expanded_bytes": 362,
+      "expanded_sha256": "135892e6156b85f49a26e772e06807031714bbe9a2a1e4331dc8ab26a7580fff"
+    },
+    {
+      "path": "evidence/exp021-raw/source-diagnostic-process-metadata.mjs.gz",
+      "bytes": 5634,
+      "sha256": "34465187f938ebbbd3f824ae9f6169251a09a7b21890a13be26b2d107769bb06",
+      "expanded_bytes": 17122,
+      "expanded_sha256": "68f7224a7aaeb0180e8ab69a8d3f428c822249ce22f3fc32f01b495427214438"
+    },
+    {
+      "path": "evidence/exp021-raw/source-diagnostic-process-metadata.ps1.gz",
+      "bytes": 1310,
+      "sha256": "b9068ec4420cfa48d8a23d63d06c40a4026becac0e4bd6e7c01654530c895d4f",
+      "expanded_bytes": 3892,
+      "expanded_sha256": "34d8e5757d072580debb33c822f46e14a4d129553e0f123df7f246f8fd0e9e59"
+    },
+    {
+      "path": "evidence/exp021-raw/source-post-binding.mjs.gz",
+      "bytes": 2409,
+      "sha256": "f2822cb370ca43cffe44a55c8dca467b013c0c930adae4d26f41a2e912ec497b",
+      "expanded_bytes": 6181,
+      "expanded_sha256": "b589a257660d3975a71a088d48c95906ed4fd86c135e2748ee267e9a3b606744"
+    },
+    {
+      "path": "evidence/exp021-raw/source-transient_processes.rs.gz",
+      "bytes": 3567,
+      "sha256": "043c024114eaaa8ed3ad08602e158fb8b9583119ea428028ff12726c62290694",
+      "expanded_bytes": 12432,
+      "expanded_sha256": "703d8ff7d35fa00338176a2c2eba635464b85253559b12d6da472f4d18776e80"
+    },
+    {
+      "path": "evidence/exp021-raw/source-normal_processes.rs.gz",
+      "bytes": 5482,
+      "sha256": "f0915a26bd6b2c05c3623139d9d2a0fcb3b3bab8015fa7bf1e3b60ff11021b16",
+      "expanded_bytes": 20387,
+      "expanded_sha256": "5b28a333093d46dd853afc3adff3ed31918acfd430ecee030d01c7f59968cbaf"
+    },
+    {
+      "path": "evidence/exp021-raw/source-EXP-021-transient-process-metadata.md.gz",
+      "bytes": 1227,
+      "sha256": "07e5e9d3cb271f3887671801686b0fdc4cc31446b3718ae013d7b29e6ee7d8ae",
+      "expanded_bytes": 2386,
+      "expanded_sha256": "cff17082835d127bea699a339089f1afe4985e6b1ac51e5a7d23ab142e0f2fe4"
+    },
+    {
+      "path": "evidence/exp021-raw/original-sample-browser-memory.ps1.gz",
+      "bytes": 851,
+      "sha256": "78a5bf734e9f6d391d063ff8e89aff777856346b1e0f6596c740f6ace18e1719",
+      "expanded_bytes": 2166,
+      "expanded_sha256": "17195785c7b1a75aa296ec5cefac1ea11d1a1ae9401c018f94004ccf59ec998f"
+    }
+  ],
+  "notes": [
+    "Two complete diagnostic workloads, not normal acceptance",
+    "Early single-directory invocation of legacy two-directory reader fails arity; retained, then correct two-directory invocation passes without recapturing",
+    "Raw source bytes retain actual working-file line endings; clean source audited before captures"
+  ]
+}

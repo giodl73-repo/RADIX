@@ -1,0 +1,713 @@
+{
+  "experiment": "MISER-EXP-021",
+  "diagnostic": true,
+  "probe_source": "d2ce92f5763bcaca688d8aad1d1db27c1a3956d0",
+  "artifact_source": "9bae39fd6f7682d0d3468fe0417daf20ad120894",
+  "runs": [
+    {
+      "diagnostic": true,
+      "experiment": "MISER-EXP-021",
+      "identity_issue_counter_rows": {},
+      "limitations": "Observed sampled spans are not exact process lifetimes. All selected bytes remain counted; diagnostics cannot retroactively identify EXP020's transient or replace normal acceptance.",
+      "one_sample_processes": [],
+      "peak": {
+        "elapsed_ms": 29514,
+        "phase": "package_20162017-regular",
+        "private_bytes": 413028352,
+        "private_bytes_by_role": {
+          "browser": 51568640,
+          "crashpad-handler": 6017024,
+          "gpu-process": 112459776,
+          "renderer": 204570624,
+          "utility:chrome.mojom.UtilWin": 10178560,
+          "utility:network.mojom.NetworkService": 17833984,
+          "utility:storage.mojom.StorageService": 10399744
+        },
+        "processes": [
+          {
+            "birth_utc_ms": 1792538617463,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 58716,
+            "private_bytes": 17268736,
+            "role": "renderer",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538617182,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 30544,
+            "private_bytes": 17833984,
+            "role": "utility:network.mojom.NetworkService",
+            "utility_type": "network.mojom.NetworkService"
+          },
+          {
+            "birth_utc_ms": 1792538616558,
+            "chrome_type": "crashpad-handler",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 72328,
+            "pid": 16604,
+            "private_bytes": 2830336,
+            "role": "crashpad-handler",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538616324,
+            "chrome_type": "crashpad-handler",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 72328,
+            "private_bytes": 3186688,
+            "role": "crashpad-handler",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538647218,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 57844,
+            "private_bytes": 10178560,
+            "role": "utility:chrome.mojom.UtilWin",
+            "utility_type": "chrome.mojom.UtilWin"
+          },
+          {
+            "birth_utc_ms": 1792538617213,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 73820,
+            "private_bytes": 10399744,
+            "role": "utility:storage.mojom.StorageService",
+            "utility_type": "storage.mojom.StorageService"
+          },
+          {
+            "birth_utc_ms": 1792538617479,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 71792,
+            "private_bytes": 140787712,
+            "role": "renderer",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538615677,
+            "chrome_type": null,
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 63192,
+            "pid": 4388,
+            "private_bytes": 51568640,
+            "role": "browser",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538617169,
+            "chrome_type": "gpu-process",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 73764,
+            "private_bytes": 112459776,
+            "role": "gpu-process",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538617417,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 4388,
+            "pid": 19176,
+            "private_bytes": 46514176,
+            "role": "renderer",
+            "utility_type": null
+          }
+        ]
+      },
+      "peak_working_set_bytes": 720429056,
+      "profiles": [
+        {
+          "birth_utc_ms": 1792538615677,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 52002816,
+          "name": "chrome",
+          "pid": 4388,
+          "roles": [
+            "browser"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538616558,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 2830336,
+          "name": "chrome",
+          "pid": 16604,
+          "roles": [
+            "crashpad-handler"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538617417,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 47874048,
+          "name": "chrome",
+          "pid": 19176,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538617182,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 17989632,
+          "name": "chrome",
+          "pid": 30544,
+          "roles": [
+            "utility:network.mojom.NetworkService"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538647218,
+          "first_phase": "package_20162017-regular",
+          "first_sample_elapsed_ms": 29514,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "package_20162017-regular",
+          "last_sample_elapsed_ms": 29735,
+          "maximum_private_bytes": 10178560,
+          "name": "chrome",
+          "pid": 57844,
+          "roles": [
+            "utility:chrome.mojom.UtilWin"
+          ],
+          "sample_count": 2
+        },
+        {
+          "birth_utc_ms": 1792538617463,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 17580032,
+          "name": "chrome",
+          "pid": 58716,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538617479,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 148422656,
+          "name": "chrome",
+          "pid": 71792,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538616324,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 3186688,
+          "name": "chrome",
+          "pid": 72328,
+          "roles": [
+            "crashpad-handler"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538617169,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 116854784,
+          "name": "chrome",
+          "pid": 73764,
+          "roles": [
+            "gpu-process"
+          ],
+          "sample_count": 234
+        },
+        {
+          "birth_utc_ms": 1792538617213,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1617,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 113386,
+          "maximum_private_bytes": 10399744,
+          "name": "chrome",
+          "pid": 73820,
+          "roles": [
+            "utility:storage.mojom.StorageService"
+          ],
+          "sample_count": 234
+        }
+      ],
+      "root_birth_utc_ms": 1792538615677,
+      "root_pid": 4388,
+      "sample_count": 234,
+      "warm_maximum_ms": 96.96909999998752,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 224,
+        "actual_max_interval_ms": 1134
+      },
+      "post_markers": [
+        {
+          "name": "MISER_PROCESS_workbench_page_f2066d66-e8bf-45fa-97c9-c7fe55de5e7f",
+          "pid": 71792,
+          "role": "workbench_page",
+          "url": "http://127.0.0.1:57343/ICELINES/workbench/#/leaders?season=20242025&type=playoff&kind=skaters&sort=points&gp=&data=local"
+        },
+        {
+          "name": "MISER_PROCESS_current_engine_3a22ab24-39d5-4219-b035-d2779b6f4118",
+          "pid": 71792,
+          "role": "current_engine",
+          "url": "http://127.0.0.1:57343/ICELINES/workbench/src/worker.js"
+        },
+        {
+          "name": "MISER_PROCESS_service_worker_c2e90d3b-0a79-4d56-bdd9-035dde66ff56",
+          "pid": 71792,
+          "role": "service_worker",
+          "url": "http://127.0.0.1:57343/ICELINES/workbench/sw.js"
+        },
+        {
+          "name": "MISER_PROCESS_browser_ui_2180c0e6-8a48-4c47-beb9-461c375818f7",
+          "pid": 19176,
+          "role": "browser_ui",
+          "url": "chrome://omnibox-popup.top-chrome/"
+        },
+        {
+          "name": "MISER_PROCESS_browser_ui_4389e0b2-13b9-4c8d-ba06-28a5fd1e1c1d",
+          "pid": 19176,
+          "role": "browser_ui",
+          "url": "chrome://omnibox-popup.top-chrome/omnibox_popup_aim.html"
+        }
+      ],
+      "normal_phase_count": 82
+    },
+    {
+      "diagnostic": true,
+      "experiment": "MISER-EXP-021",
+      "identity_issue_counter_rows": {},
+      "limitations": "Observed sampled spans are not exact process lifetimes. All selected bytes remain counted; diagnostics cannot retroactively identify EXP020's transient or replace normal acceptance.",
+      "one_sample_processes": [
+        {
+          "birth_utc_ms": 1792538778525,
+          "first_phase": "package_20142015-regular",
+          "first_sample_elapsed_ms": 30360,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "package_20142015-regular",
+          "last_sample_elapsed_ms": 30360,
+          "maximum_private_bytes": 10207232,
+          "name": "chrome",
+          "pid": 36808,
+          "roles": [
+            "utility:chrome.mojom.UtilWin"
+          ],
+          "sample_count": 1
+        }
+      ],
+      "peak": {
+        "elapsed_ms": 30360,
+        "phase": "package_20142015-regular",
+        "private_bytes": 408584192,
+        "private_bytes_by_role": {
+          "browser": 51748864,
+          "crashpad-handler": 3051520,
+          "gpu-process": 109756416,
+          "renderer": 205242368,
+          "utility:chrome.mojom.UtilWin": 10207232,
+          "utility:network.mojom.NetworkService": 18223104,
+          "utility:storage.mojom.StorageService": 10354688
+        },
+        "processes": [
+          {
+            "birth_utc_ms": 1792538747914,
+            "chrome_type": null,
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 59288,
+            "pid": 73948,
+            "private_bytes": 51748864,
+            "role": "browser",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748728,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 14004,
+            "private_bytes": 145317888,
+            "role": "renderer",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748669,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 58988,
+            "private_bytes": 39800832,
+            "role": "renderer",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748712,
+            "chrome_type": "renderer",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 73416,
+            "private_bytes": 20123648,
+            "role": "renderer",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748481,
+            "chrome_type": "gpu-process",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 70780,
+            "private_bytes": 109756416,
+            "role": "gpu-process",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748119,
+            "chrome_type": "crashpad-handler",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 73064,
+            "private_bytes": 3051520,
+            "role": "crashpad-handler",
+            "utility_type": null
+          },
+          {
+            "birth_utc_ms": 1792538748515,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 70844,
+            "private_bytes": 10354688,
+            "role": "utility:storage.mojom.StorageService",
+            "utility_type": "storage.mojom.StorageService"
+          },
+          {
+            "birth_utc_ms": 1792538778525,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 36808,
+            "private_bytes": 10207232,
+            "role": "utility:chrome.mojom.UtilWin",
+            "utility_type": "chrome.mojom.UtilWin"
+          },
+          {
+            "birth_utc_ms": 1792538748494,
+            "chrome_type": "utility",
+            "identity": "qualified",
+            "name": "chrome",
+            "parent_id": 73948,
+            "pid": 72796,
+            "private_bytes": 18223104,
+            "role": "utility:network.mojom.NetworkService",
+            "utility_type": "network.mojom.NetworkService"
+          }
+        ]
+      },
+      "peak_working_set_bytes": 710955008,
+      "profiles": [
+        {
+          "birth_utc_ms": 1792538748728,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 150114304,
+          "name": "chrome",
+          "pid": 14004,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538778525,
+          "first_phase": "package_20142015-regular",
+          "first_sample_elapsed_ms": 30360,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "package_20142015-regular",
+          "last_sample_elapsed_ms": 30360,
+          "maximum_private_bytes": 10207232,
+          "name": "chrome",
+          "pid": 36808,
+          "roles": [
+            "utility:chrome.mojom.UtilWin"
+          ],
+          "sample_count": 1
+        },
+        {
+          "birth_utc_ms": 1792538748669,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 46522368,
+          "name": "chrome",
+          "pid": 58988,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538748481,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 118202368,
+          "name": "chrome",
+          "pid": 70780,
+          "roles": [
+            "gpu-process"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538748515,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 10354688,
+          "name": "chrome",
+          "pid": 70844,
+          "roles": [
+            "utility:storage.mojom.StorageService"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538748494,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 18411520,
+          "name": "chrome",
+          "pid": 72796,
+          "roles": [
+            "utility:network.mojom.NetworkService"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538748119,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 3051520,
+          "name": "chrome",
+          "pid": 73064,
+          "roles": [
+            "crashpad-handler"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538748712,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 20471808,
+          "name": "chrome",
+          "pid": 73416,
+          "roles": [
+            "renderer"
+          ],
+          "sample_count": 225
+        },
+        {
+          "birth_utc_ms": 1792538747914,
+          "first_phase": "blank_browser",
+          "first_sample_elapsed_ms": 1183,
+          "identities": [
+            "qualified"
+          ],
+          "last_phase": "engine_restarted",
+          "last_sample_elapsed_ms": 108705,
+          "maximum_private_bytes": 52080640,
+          "name": "chrome",
+          "pid": 73948,
+          "roles": [
+            "browser"
+          ],
+          "sample_count": 225
+        }
+      ],
+      "root_birth_utc_ms": 1792538747914,
+      "root_pid": 73948,
+      "sample_count": 225,
+      "warm_maximum_ms": 94.19439999999304,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 224,
+        "actual_max_interval_ms": 1134
+      },
+      "post_markers": [
+        {
+          "name": "MISER_PROCESS_workbench_page_523cee47-449e-4f18-a7d4-a4da14da6bd0",
+          "pid": 14004,
+          "role": "workbench_page",
+          "url": "http://127.0.0.1:58256/ICELINES/workbench/#/leaders?season=20242025&type=playoff&kind=skaters&sort=points&gp=&data=local"
+        },
+        {
+          "name": "MISER_PROCESS_current_engine_a143f995-5624-4b45-a1c1-28bb2388afcb",
+          "pid": 14004,
+          "role": "current_engine",
+          "url": "http://127.0.0.1:58256/ICELINES/workbench/src/worker.js"
+        },
+        {
+          "name": "MISER_PROCESS_service_worker_45a00aee-fe16-4d32-82ce-37f85b0f6474",
+          "pid": 14004,
+          "role": "service_worker",
+          "url": "http://127.0.0.1:58256/ICELINES/workbench/sw.js"
+        },
+        {
+          "name": "MISER_PROCESS_browser_ui_15fcd169-0820-4196-96e2-5ec04594731f",
+          "pid": 58988,
+          "role": "browser_ui",
+          "url": "chrome://omnibox-popup.top-chrome/omnibox_popup_aim.html"
+        },
+        {
+          "name": "MISER_PROCESS_browser_ui_b33a2e13-e02f-47a4-aa26-2432dbf302d9",
+          "pid": 58988,
+          "role": "browser_ui",
+          "url": "chrome://omnibox-popup.top-chrome/"
+        }
+      ],
+      "normal_phase_count": 82
+    }
+  ],
+  "checks": {
+    "local_rust_tests": 40,
+    "real_capture_mutation_checks": 7,
+    "strict_clippy": true,
+    "full82_phase_inputs_post_markers_validated_by_legacy_EXP020_reader": true,
+    "all_selected_bytes_kept": true
+  },
+  "normal_acceptance": "These enriched OS runs change timing and do not replace original normal controls or waive250MiB. Existing normal428.082/387.609MiB remain.",
+  "original_transient": "EXP020 PID57256 /77,299,712B remains unidentified; new UtilWin observations do not identify it retroactively.",
+  "next": "Do not change sampler/tree accounting. Inspect dominant workbench renderer ownership and the remaining target-unbound renderer; first inventory JS/backing-store ownership without changing functionality.",
+  "limitations": [
+    "OS type is not JS-thread identity or causal resource ownership",
+    "Observed sample spans are not exact lifetimes; sampling can miss short processes",
+    "Discovery/counter metadata work and output alter diagnostic timing; process counters are sequential, not atomic RAM",
+    "Legacy EXP020 reader is reused unchanged for input/phase/marker checks; its normal_* field names and experiment tag do not reclassify these diagnostics",
+    "Physical Android deferred; private hosted Linux unverified after billing rejection; opt-in/default/publication unchanged"
+  ]
+}

@@ -115,3 +115,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP019 worker staging census](evidence/EXP-019.md) observes no catalog input cohort at75 in either instrumented run; handoff rewrite not selected. Normal process-cost attribution is next.
 
 [EXP020 normal process attribution](evidence/EXP-020.md) adds markers only after sampling; all bytes remain counted and an unidentified73.72MiB transient contribution remains open. No memory-budget pass.
+
+[EXP021 transient process metadata](evidence/EXP-021.md) retains two full enriched OS diagnostics: no observed ancestry mismatch, short UtilWin processes around9.7MiB, and original73.72MiB still unidentified. No normal accounting change or250MiB acceptance.

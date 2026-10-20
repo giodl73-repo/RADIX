@@ -40,4 +40,4 @@ Cross-role consensus: measure/safety/teach require creation guards and all-byte 
 Amendments: (1) explicit diagnostic flag and unchanged original sampler;
 (2) per-counter creation/name plus complete ancestry validation; (3) serialize only
 owned metadata/type flags and preserve every selected memory byte. Forty local tests
-and strict Clippy pass. Full diagnostic/evidence validation is still pending.
+and strict Clippy pass. Both full82-phase diagnostics, all40 tests, seven real-capture mutations, source equivalence of original selection/accounting, post-marker/input validation and25 archive custody checks pass. No identity violations observed; new9.7MiB UtilWin processes do not identify the earlier73.72MiB. Original250MiB, Android and private hosted Linux gates remain open. Approve evidence only.
