@@ -11,6 +11,8 @@ const option = key => { const i = args.indexOf(key); if (i < 0 || !args[i + 1]) 
 const consumer = resolve(option('--consumer')), root = resolve(option('--artifact')), output = resolve(option('--output'));
 const allocatorDumps = args.includes('--allocator-dumps');
 const fullWorkload = args.includes('--full-workload');
+const retainFailedDumps = args.includes('--retain-failed-dumps');
+if (retainFailedDumps && !fullWorkload) throw new Error('--retain-failed-dumps requires --full-workload');
 if (fullWorkload && !allocatorDumps) throw new Error('--full-workload requires --allocator-dumps');
 if (process.platform !== 'win32') throw new Error('Requires the existing Windows process sampler.');
 await mkdir(output);
@@ -24,6 +26,7 @@ let phase = 'diagnostic_blank', server, browserServer, browser, sampler, sampler
 let tracing = false, traceComplete, failure, samplerError = '', traceUsage = 0;
 const pause = ms => new Promise(accept => setTimeout(accept, ms));
 const report = { completed: false, started_at: new Date().toISOString(), artifact: JSON.parse(check.stdout), build: info,
+  retain_failed_dumps: retainFailedDumps,
   node: process.version, consumer_memory_source_sha256: createHash('sha256').update(await readFile(resolve(consumer, 'icelines-browser/e2e/memory.mjs'))).digest('hex'),
   allocator_dumps: allocatorDumps, workload_mode: fullWorkload ? 'full75' : 'startup',
   scope: (fullWorkload ? 'Instrumented full75 workload with additional allocator checkpoints; no startup idle/detail actions. Not normal memory acceptance or a causal allocation proof.' : 'Tracing-instrumented startup diagnostic with original browser launch and Windows sampler. Not a full75-package run, normal memory acceptance, causal allocation proof, or physical-phone evidence.'), snapshots: [] };
@@ -80,7 +83,10 @@ try {
       snapshot.dump_started_at = new Date().toISOString();
       snapshot.dump_response = await browserSession.send('Tracing.requestMemoryDump', snapshot.dump_request);
       snapshot.dump_finished_at = new Date().toISOString();
-      if (!snapshot.dump_response.success) throw new Error(`Memory dump failed: ${name}`);
+      if (!snapshot.dump_response.success) {
+        if (!retainFailedDumps) throw new Error(`Memory dump failed: ${name}`);
+        console.log(`Unavailable allocator dump: ${name}`);
+      }
     }
     console.log(`Captured ${name}`);
   };

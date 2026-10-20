@@ -438,14 +438,23 @@ fn analyze(dir: &Path) -> Result<Value> {
 }
 fn main() -> Result<()> {
     let mut dirs: Vec<_> = std::env::args_os().skip(1).collect();
+    let allow_incomplete = dirs
+        .last()
+        .is_some_and(|arg| arg == "--allow-incomplete-dumps");
+    if allow_incomplete {
+        dirs.pop();
+    }
     let with_allocators = dirs.last().is_some_and(|arg| arg == "--allocators");
     if with_allocators {
         dirs.pop();
     }
     if dirs.len() != 2 {
         return Err(fail(
-            "provide two fresh diagnostic output directories [--allocators]",
+            "provide two fresh diagnostic output directories [--allocators [--allow-incomplete-dumps]]",
         ));
+    }
+    if allow_incomplete && !with_allocators {
+        return Err(fail("incomplete mode requires allocators"));
     }
     let runs: Vec<_> = dirs
         .iter()
@@ -456,7 +465,8 @@ fn main() -> Result<()> {
                     .as_u64()
                     .ok_or_else(|| fail("missing app PID"))?
                     .try_into()?;
-                run["allocator_provider_dumps"] = allocators::analyze(Path::new(dir), pid)?;
+                run["allocator_provider_dumps"] =
+                    allocators::analyze(Path::new(dir), pid, allow_incomplete)?;
             }
             Ok(run)
         })

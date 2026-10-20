@@ -30,3 +30,20 @@ checkpoint order and workload-count validation. Keep legacy EXP014/015 results i
 Full75 traces may exceed old128MiB cap: retain a documented bounded cap only if actual
 captures require it. Tests must reject missing/swapped coverage and incomplete workload.
 Next optimization is chosen from repeated evidence, not a favorable lone checkpoint.
+
+## Revision B after two preserved failed captures
+
+Initial runs exp016-full-1 and-2 both stop at after8 with success:false; no trace
+loss. Each trace has an unfinished ProcessMemoryDump in a chrome.mojom.UtilWin
+process. This is observed correspondence, not proof of the underlying cause.
+The original nine-successful-dumps criterion is NOT met. Do not delete or relabel
+these captures, accept partial app records from those failed globals, or weaken
+strict validation.
+
+For fresh follow-up full-3/full-4 only, --retain-failed-dumps lets workload actions
+finish after an unavailable dump. Record every response, with no same-phase retry.
+Strict Rust validation still rejects any failed request. Explicit optional
+--allow-incomplete-dumps yields a descriptive report with data_sufficient:false,
+failed phases marked provider_values_unavailable:true and NO provider values there.
+Only successful requests get phase/GUID/PID-validated attributes. This cannot prove
+the original data-sufficiency hypothesis or resource acceptance; report its failure.

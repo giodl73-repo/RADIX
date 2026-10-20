@@ -213,7 +213,7 @@ fn select<'a>(
     }
     Ok((roots[0], totals[0]))
 }
-pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
+pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Value> {
     let report: Report = read(&dir.join("report.json"), 16 << 20)?;
     if !report.allocator_dumps {
         return Err(fail("allocator capture flag missing"));
@@ -222,7 +222,11 @@ pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
     if memory.memory.events != report.trace_events {
         return Err(fail("trace event count mismatch"));
     }
+    if allow_incomplete && report.workload_mode != "full75" {
+        return Err(fail("incomplete analysis only available for full workload"));
+    }
     let mut result = Vec::new();
+    let mut all_successful = true;
     for (index, snapshot) in report.snapshots.iter().enumerate() {
         let Some(request) = &snapshot.dump_request else {
             continue;
@@ -231,8 +235,16 @@ pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
             .dump_response
             .as_ref()
             .ok_or_else(|| fail("dump response missing"))?;
-        if request.deterministic || request.level != "detailed" || !response.success {
+        if request.deterministic || request.level != "detailed" {
             return Err(fail("unsupported/failed/forced-GC dump"));
+        }
+        if !response.success {
+            if !allow_incomplete {
+                return Err(fail("failed dump; strict validation rejected"));
+            }
+            all_successful = false;
+            result.push(json!({"phase":snapshot.phase,"request_guid":response.guid,"global_dump_success":false,"provider_values_unavailable":true}));
+            continue;
         }
         let guid = RequestGuid(response.guid.clone());
         let (start, end) = span(&memory.memory, &guid)?;
@@ -271,6 +283,10 @@ pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
                 .dump_response
                 .as_ref()
                 .ok_or_else(|| fail("missing response"))?;
+            if !response.success {
+                continue;
+            }
+            output["global_dump_success"] = json!(true);
             let (record, _) = select(&memory.memory, &RequestGuid(response.guid.clone()), pid)?;
             output["compositor_nodes"] = serde_json::to_value(&record.compositor_nodes)?;
         }
@@ -284,7 +300,7 @@ pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
         return Err(fail("wrong number of linked allocator snapshots"));
     }
     Ok(
-        json!({"scope":"Raw provider attributes and byte-decoded scalars. Roots/children/ownership-adjusted values are not summed or equated with OS private bytes.","data_sufficient":true,"snapshots":result}),
+        json!({"scope":"Raw provider attributes and byte-decoded scalars. Roots/children/ownership-adjusted values are not summed or equated with OS private bytes.","data_sufficient":all_successful,"snapshots":result}),
     )
 }
 
