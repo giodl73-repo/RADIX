@@ -86,7 +86,7 @@
       "title": "Attribute and reduce remaining browser memory outside Rust storage",
       "status": "in-progress",
       "owner_role": ".roles/parliament/measure.md",
-      "artifact": "experiments/EXP-013-resident-list.md",
+      "artifact": "evidence/EXP-013.md",
       "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption."
     }
   ]
