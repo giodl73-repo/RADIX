@@ -49,3 +49,16 @@ iterator/accessor changes while keeping exact ordinary view bounds. Two new Node
 and actual-browser semantic groups cover subclass and resizable bounds. Re-run
 all focused browser checks, then a FRESH four-run normal ABBA set with revised labels.
 Same predeclared repeated10MiB criterion and unchanged250MiB requirement.
+
+
+## Revision C: browser resizable-buffer rejection
+
+Revised candidate a603eb05 passes172 Node tests but actual Chromium rejects its
+valid empty resizable-buffer view: WebCrypto requires a non-resizable input view.
+The original helper accepted it via constructor copy. Original failed browser
+report retained as exp018-revised-digest-semantics.json; no revisionB normal runs
+were started. The fallback must cover resizable ArrayBuffers too, using the
+intrinsic resizable getter so overridden properties cannot alter the decision.
+RevisionC keeps the no-extra-copy path only for fixed ordinary buffers, and adds
+a real-browser/Node resize-after-invocation fixed-fallback case. Fresh four-run
+ABBA uses final-candidate only after all semantic/functional gates pass.

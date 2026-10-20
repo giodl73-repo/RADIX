@@ -15,7 +15,7 @@ Single-agent six-lens review of protocol, candidate helper/tests and semantic pr
 |---|---|---|---|
 | layout | Native WebCrypto snapshot still exists | P3 | Do not claim zero-copy hashing or native allocation removal |
 | layout | Regular inputs need exact bounds | P2 resolved | Explicit byteOffset/byteLength view; Node tests verify pointer and hash |
-| layout | Shared subclass iteration must not replace stored bytes | P2 resolved | Revised constructor-copy fallback plus explicit regression tests |
+| layout | Shared/resizable subclass iteration must not replace stored bytes | P2 resolved | Final constructor-copy fallback for shared/resizable buffers plus regression tests |
 | measure | Cumulative reduction is not a peak saving | P2 resolved | Full normal ABBA and repeated10MiB criterion |
 | measure | Artifacts must be comparable | P3 | Clean standard builds; same WASM/data/styles except build metadata/digest module |
 | measure | No diagnostic interventions in controls | P3 | Use original memory.mjs with fresh processes/all82 phases |
@@ -40,3 +40,7 @@ Amendments: (1) exact bounded view/shared fallback; (2) snapshot/transfer/error 
 (3) explicit repeated10MiB normal ABBA criterion with reversal on failure.
 Initial170 tests missed two demonstrated subclass regressions; revised172 tests/typecheck pass and fresh revised artifact is built. Revised actual-browser
 semantics/functional checks and four normal controls remain pending.
+
+RevisionB actual-browser failure: valid resizable inputs need fixed copy too.
+RevisionC adds intrinsic resizable getter/fallback and resize-after-call checks;
+all initial mismatches and failed browser report remain retained. No B normal run.
