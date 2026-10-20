@@ -19,3 +19,18 @@ then running CI on the current main. Linux-hosted acceptance remains unverified.
 The publication receipt is committed with CI skipped to avoid another known blocked
 run. Once account billing permits jobs, use the Actions rerun control (or push the
 next validated change), and retain the successful current-source result.
+
+
+## Current-source retry — 2026-10-20
+
+Source306ae788c1e9c0dec5889c1bb83c002bd9e28ea5 adds a manual trigger to the same
+single-job Linux workflow; no matrix or billing settings change. Local Windows
+fmt, all-target strict Clippy, nine Rust tests and repository check pass again.
+Push-triggered run39484014027 fails before any runner step executes. The fresh
+annotation again says recent account payments failed or the spending limit needs
+increasing. This is still an external account blocker, not a Linux test result.
+Raw API run/jobs/annotation receipts: `hosted-ci-20261020/`. MISER-008 remains
+blocked; no automatic retry loop is configured. After the account permits jobs,
+run `gh workflow run check.yml --repo giodl73-repo/MISER --ref main` once and inspect
+that current-source result. Public IceLines CI success does not prove private
+MISER billing eligibility. No full Linux-hosted validation claim is made.
