@@ -48,3 +48,5 @@ Pulse20 validates ten detailed allocator-provider dumps across two cold diagnost
 Pulse21 captures full75 allocator lifetimes (EXP016): two failed initial attempts and two complete strict-valid runs. Compositor growth is nonmonotonic; transient native loading/eviction costs remain next. No250MiB/mobile acceptance.
 
 Pulse22 observes digest input buffers (EXP017) in two full75 workloads:11.07MiB uncollected copy cohort by8,84.06MiB cumulative through imports. View-based digest is next; no implemented saving or normal acceptance.
+
+Pulse23 trials digest views (EXP018): final semantic gates pass, normal private-peak criterion fails and application is reverted. Six normal runs/semantic failures/restoration evidence remain. Acquisition/staging ownership is next; no250MiB/mobile acceptance.
