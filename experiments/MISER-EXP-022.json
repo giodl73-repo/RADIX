@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-022",
+  "title": "Renderer module owner and isolate inventory",
+  "status": "planned",
+  "scope": "Debugger/module and CDP heap instrumentation across full workload",
+  "baseline": "Restored sparse artifact and original owner/export/recovery contracts",
+  "candidate": "Bounded main module owner identities and separate isolate heap/capacity metrics",
+  "parity": [
+    "Full75/eight/905-and332/20/restart and82 phases",
+    "Unique backing buffers and aliases retained; cold/terminated unavailable not zero",
+    "No original sampler or application changes; all new timing diagnostic"
+  ],
+  "metrics": [
+    "Unique main-owned backing bytes and owner aliases",
+    "Separate V8 heap/allocated/embedder/backing metrics by isolate",
+    "Cached initialized WASM capacity; full original OS totals remain"
+  ],
+  "artifacts": [
+    "experiments/EXP-022-renderer-owner-inventory.md",
+    "adapters/browser/module-owners.mjs",
+    "adapters/browser/renderer-owners.mjs",
+    "examples/renderer_owners.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-27.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

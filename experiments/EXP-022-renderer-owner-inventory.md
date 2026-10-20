@@ -1,0 +1,11 @@
+# EXP022: main module owners and per-isolate heap accounting
+
+Hypothesis: main-owned datasets/recovery/results and worker WASM capacity explain a meaningful portion of workbench renderer costs, or expose an avoidable retained owner. Falsify a lead if owner bytes are bounded/aliased as designed and no candidate exceeds10MiB repeated removable ownership without changing functionality. Owner/heap/capacity/OS counters are distinct metrics; never sum overlapping categories or imply the residual is a particular allocator.
+
+Two fresh restored9bae sparse full75/eight/905-and332/20/restart diagnostics. Original launch/actions/counter/tree remain. At startup/8/75/regular import/playoff import/queries settled/restart, enable page debugger, break in existing updateState module frame via storage retry, read bounded owner metadata only, resume. No app source rewriting, heap snapshot or collectGarbage. Debugger/retry/heap/evaluation work changes timing and storage-read sequences: all runs are diagnostic. Existing original normal gate remains intact.
+
+Retain unique dataset backing-buffer identity/lengths (resident,active,recovery), active aliases, result/viewport reference alias, row counts, presentation pool/pending requests, per-isolate getHeapUsage before/after, unique isolate/target identities, cached already-initialized WASM memory capacity. Cached initializer source must return existing exports; only inspect after a unique engine worker exists. Cold startup has no worker and is unavailable, not zero. Record optional SW failures; required engine/owner mismatch falsifies sufficiency, never invent zero.
+
+Rust checks7 ordered checkpoints/full input/82 phases, owner counts and backing-byte conservation, declared aliases, complete current query rows, distinct isolate IDs and nonnegative heap metrics. Native OS private bytes, V8 used/allocated heap, embedder/backing storage and WASM capacity remain separate and may overlap. No garbage-free/leak-free/OS-release proof or mutable owner handoff rewrite.
+
+Every raw report/sample/post marker trace/source hash survives fresh paths and compressed/expanded custody. Original250MiB, deferred Android and private hosted Linux remain open; no default/merge/publication/hosted retry.

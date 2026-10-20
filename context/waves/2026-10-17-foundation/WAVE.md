@@ -56,3 +56,5 @@ Pulse24 measures worker staging inputs (EXP019): first8 cohort5.20MiB, no catalo
 Pulse25 attributes normal process costs after sampler exit (EXP020). Full82-phase peaks428.08/387.61MiB still fail; mapped workbench/GPU/UI roles and unclassified bytes retained. Transient process metadata is next, with no budget waiver.
 
 Pulse26 captures transient OS identities with a separate diagnostic sampler (EXP021); original totals and250MiB gate stay intact.
+
+Pulse27 inventories main module owner aliases and per-isolate heaps/WASM capacity (EXP022), with debugger/storage-retry timing explicitly diagnostic.
