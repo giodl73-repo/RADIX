@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-020",
   "title": "Normal-prefix process attribution after sampling",
-  "status": "planned",
+  "status": "measured",
   "scope": "Normal full75 prefix plus separate post-sampler process annotation",
   "baseline": "Unchanged restored sparse artifact and original full workload",
   "candidate": "Same prefix with unique process markers/types/births only after sampler exit",
@@ -21,7 +21,12 @@
     "adapters/browser/normal-post-binding.mjs",
     "adapters/browser/post-binding.mjs",
     "adapters/browser/post-binding-smoke.mjs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-25.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-25.md",
+    "examples/normal_processes.rs",
+    "evidence/EXP-020.md",
+    "evidence/exp020-summary.json",
+    "evidence/exp020-custody.json",
+    "signals/roles/check/normal-process-attribution-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

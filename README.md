@@ -113,3 +113,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP018 digest view trial](evidence/EXP-018.md) preserves corrected semantics and negative normal-memory results; the application trial was rejected/reverted. Acquisition/staging ownership remains next.
 
 [EXP019 worker staging census](evidence/EXP-019.md) observes no catalog input cohort at75 in either instrumented run; handoff rewrite not selected. Normal process-cost attribution is next.
+
+[EXP020 normal process attribution](evidence/EXP-020.md) adds markers only after sampling; all bytes remain counted and an unidentified73.72MiB transient contribution remains open. No memory-budget pass.
