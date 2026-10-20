@@ -6,9 +6,9 @@ not an application optimization: a hidden UI is not acceptable product behavior.
 
 Falsifiable expectation: hiding the root reduces the phase-end GPU or summed
 renderer private bytes by at least10MiB in both hide cycles of each of two fresh
-browsers; restoring visibility returns the direction. Refute that bounded claim
-if either process group fails the threshold or visible restoration does not
-reverse it. Time, allocator caching and process changes remain confounders; this
+browsers; restoring visibility returns the direction. A positive result requires one same group (GPU or summed renderers) to meet
+the threshold in all four hide cycles and reverse on visible restoration.
+Otherwise the bounded claim is not supported. Time, allocator caching and process changes remain confounders; this
 cannot identify live allocations, prove a leak or estimate a general causal effect.
 
 Use retained sparse c92d4e00 artifact from EXP011 and the same official archive,
