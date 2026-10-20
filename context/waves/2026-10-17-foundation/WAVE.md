@@ -58,3 +58,5 @@ Pulse25 attributes normal process costs after sampler exit (EXP020). Full82-phas
 Pulse26 captures transient OS identities with a separate diagnostic sampler (EXP021); original totals and250MiB gate stay intact.
 
 Pulse27 inventories main module owner aliases and per-isolate heaps/WASM capacity (EXP022), with debugger/storage-retry timing explicitly diagnostic.
+
+Pulse28 measures actual native source/repository components in isolated destructive diagnostics (EXP023); inactive-cache prototype remains conditional on measured ownership.
