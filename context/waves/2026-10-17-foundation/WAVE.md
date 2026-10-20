@@ -40,3 +40,5 @@ Pulse16 verifies the actual sparse product build and unchanged whole-browser wor
 Pulse17 measures two reversible rendering diagnostic processes after the full sparse workload (EXP012). No consistent release/reversal and insufficient short-stage sampling; raw failure/negative results survive. Renderer lifetimes remain next;250MiB and Android acceptance stay open.
 
 Pulse18 measures four fresh full-workload resident-list comparisons (EXP013). DOM churn falls but peak directions are mixed; the trial is rejected/reverted and evidence preserved. Startup allocation attribution remains next;250MiB and Android gates stay open.
+
+Pulse19 plans direct startup process/worker attribution (EXP014), with tracing overhead and normal-acceptance boundaries explicit.
