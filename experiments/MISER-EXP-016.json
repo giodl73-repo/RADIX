@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-016",
   "title": "Full-workload allocator lifetimes",
-  "status": "planned",
+  "status": "measured",
   "scope": "Instrumented full75 diagnostic, not normal memory acceptance",
   "baseline": "Blank owned browser with original launch and sampler",
   "candidate": "Unchanged full workload with nine nondeterministic detailed dumps",
@@ -20,7 +20,13 @@
     "experiments/EXP-016-full-allocator-lifetimes.md",
     "adapters/browser/startup.mjs",
     "adapters/browser/full-workload.mjs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-21.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-21.md",
+    "examples/startup_attribution.rs",
+    "examples/support/allocators.rs",
+    "evidence/EXP-016.md",
+    "evidence/exp016-summary.json",
+    "evidence/exp016-custody.json",
+    "signals/roles/check/full-allocator-lifetimes-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

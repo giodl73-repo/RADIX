@@ -105,3 +105,5 @@ This diagnostic does not satisfy the outstanding whole-browser budget.
 exported IDs and preserve provider units/ownership without summing overlapping
 roots. The Rust analyzer's optional `--allocators` mode and seven guards retain
 legacy replay compatibility; this is diagnostic evidence, not a memory-budget pass.
+
+[EXP016 full-workload allocator lifetimes](evidence/EXP-016.md) retain two failed and two completed captures; compositor accounting is nonmonotonic, with transient native loading/eviction costs still open. No normal resource acceptance.
