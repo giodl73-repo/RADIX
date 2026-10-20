@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-020",
+  "title": "Normal-prefix process attribution after sampling",
+  "status": "planned",
+  "scope": "Normal full75 prefix plus separate post-sampler process annotation",
+  "baseline": "Unchanged restored sparse artifact and original full workload",
+  "candidate": "Same prefix with unique process markers/types/births only after sampler exit",
+  "parity": [
+    "All82 normal phases/75 packages/eight residents/905-and332 imports/20 queries/restart",
+    "No new attribution CDP/trace/evaluation before sampler exit0; no later samples",
+    "All original PIDs/bytes counted, birth-qualified roles or unknown"
+  ],
+  "metrics": [
+    "Normal whole-process private/working-set peaks and original250MiB gate",
+    "Guarded role breakdown at concurrent group peak and selected phase samples",
+    "Post-measurement identity trace distinct from normal memory counters"
+  ],
+  "artifacts": [
+    "experiments/EXP-020-normal-process-attribution.md",
+    "adapters/browser/normal-post-binding.mjs",
+    "adapters/browser/post-binding.mjs",
+    "adapters/browser/post-binding-smoke.mjs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-25.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}
