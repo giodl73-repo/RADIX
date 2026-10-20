@@ -40,4 +40,11 @@ Amendments: (1) explicit priming phase included in every OS metric;
 (2) metadata/WeakRefs only, with unavailable termination state;
 (3) independent catalog/request/cohort/phase guards and negative tests.
 All26 local all-target tests, strictClippy, formatting and repository check pass.
-Two real captures, raw custody and measured interpretation remain pending.
+Two real captures validate77 input identities/sizes and all83 phases, no drops.
+Both show zero catalog input cohort at75, so the predeclared10MiB investigation
+condition fails; preserve handoff/recovery/borrowed semantics.18 exact custody
+archives, source hashes, OS recomputation/root/clock checks pass. Old-worker close
+remains unavailable, not zero. Only load payloads are covered; compressed archive/
+expansion/native/main backup storage is excluded. Approve evidence scope only;
+no leak-free, causal GC, normal250MiB, Android or private-hosted claim. Next process
+cost mapping must keep attribution instrumentation outside normal sample intervals.

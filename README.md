@@ -111,3 +111,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP017 digest buffer census](evidence/EXP-017.md) measures11.07MiB temporary clone inputs by8 packages and84.06MiB cumulatively through imports; a view-based digest candidate is next, with no implemented saving.
 
 [EXP018 digest view trial](evidence/EXP-018.md) preserves corrected semantics and negative normal-memory results; the application trial was rejected/reverted. Acquisition/staging ownership remains next.
+
+[EXP019 worker staging census](evidence/EXP-019.md) observes no catalog input cohort at75 in either instrumented run; handoff rewrite not selected. Normal process-cost attribution is next.

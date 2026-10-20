@@ -50,3 +50,5 @@ Pulse21 captures full75 allocator lifetimes (EXP016): two failed initial attempt
 Pulse22 observes digest input buffers (EXP017) in two full75 workloads:11.07MiB uncollected copy cohort by8,84.06MiB cumulative through imports. View-based digest is next; no implemented saving or normal acceptance.
 
 Pulse23 trials digest views (EXP018): final semantic gates pass, normal private-peak criterion fails and application is reverted. Six normal runs/semantic failures/restoration evidence remain. Acquisition/staging ownership is next; no250MiB/mobile acceptance.
+
+Pulse24 measures worker staging inputs (EXP019): first8 cohort5.20MiB, no catalog buffers observable by75 in both explicitly primed diagnostics. Keep handoff semantics; normal post-measurement process attribution is next. No250MiB/mobile acceptance.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-019",
   "title": "Worker staging-buffer census",
-  "status": "planned",
+  "status": "measured",
   "scope": "Worker priming/evaluation diagnostic, not normal memory acceptance",
   "baseline": "Restored original acquisition/staging behavior at9bae39fd",
   "candidate": "Same75 workload with WeakRef observation of worker load inputs",
@@ -19,7 +19,12 @@
   "artifacts": [
     "experiments/EXP-019-worker-staging-census.md",
     "adapters/browser/worker-buffers.mjs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-24.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-24.md",
+    "examples/worker_buffers.rs",
+    "evidence/EXP-019.md",
+    "evidence/exp019-summary.json",
+    "evidence/exp019-custody.json",
+    "signals/roles/check/worker-staging-census-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }
