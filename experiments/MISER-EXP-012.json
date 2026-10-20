@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-012",
+  "title": "Reversible rendering attribution after the full browser workload",
+  "status": "planned",
+  "scope": "Diagnostic Windows OS/CDP snapshots with retained sparse product artifact",
+  "baseline": "Visible unchanged full75-package workload at resident-settled checkpoint",
+  "candidate": "Two reversible root display:none interventions per fresh process; not a product candidate",
+  "parity": [
+    "All75 packages/eight residents/both archive imports/20warm queries before intervention",
+    "Exact root style/context/result count restoration and successful engine restart"
+  ],
+  "metrics": [
+    "Two fresh raw OS traces and phase-end GPU/renderer private bytes",
+    "CDP main heap/DOM/process mapping, visibility restoration and fixed250MiB gate"
+  ],
+  "artifacts": [
+    "experiments/EXP-012-rendering-attribution.md",
+    "context/waves/2026-10-17-foundation/pulses/pulse-17.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

@@ -85,9 +85,9 @@ Acceptance: Preserve payload widths/missingness and equivalent lookup/index func
 
 ## MISER-011: Attribute and reduce remaining browser memory outside Rust storage
 
-Status: **planned**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
 
-Artifact: [evidence/EXP-011.md](evidence/EXP-011.md).
+Artifact: [experiments/EXP-012-rendering-attribution.md](experiments/EXP-012-rendering-attribution.md).
 
 Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption.
 

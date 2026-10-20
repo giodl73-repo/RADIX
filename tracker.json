@@ -84,9 +84,9 @@
     {
       "id": "MISER-011",
       "title": "Attribute and reduce remaining browser memory outside Rust storage",
-      "status": "planned",
+      "status": "in-progress",
       "owner_role": ".roles/parliament/measure.md",
-      "artifact": "evidence/EXP-011.md",
+      "artifact": "experiments/EXP-012-rendering-attribution.md",
       "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption."
     }
   ]

@@ -36,3 +36,5 @@ Pulse 14 connects actual Constraint evaluation to the existing mutable sparse st
 Pulse15 ports actual sparse prepared ownership into production core/BrowserEngine behind an opt-in feature. EXP010 compares original/default/sparse native engines with full lifecycle/output parity, repeated owner/query measurements and separately recorded actual WASM results. Full repository/rich-density/browser/device acceptance and merge remain separate.
 
 Pulse16 verifies the actual sparse product build and unchanged whole-browser workload (EXP011). Both pairs complete but peak directions are mixed; all 250 MiB gates fail. Separate diagnostic/source/trace custody and six-role evidence review pass. MISER-011 tracks remaining renderer/GPU/JS attribution; full adoption remains open.
+
+Pulse17 starts reversible rendering attribution after the full retained sparse workload (EXP012). No measured result yet; memory acceptance remains open.
