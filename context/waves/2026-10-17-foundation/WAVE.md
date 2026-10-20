@@ -38,3 +38,5 @@ Pulse15 ports actual sparse prepared ownership into production core/BrowserEngin
 Pulse16 verifies the actual sparse product build and unchanged whole-browser workload (EXP011). Both pairs complete but peak directions are mixed; all 250 MiB gates fail. Separate diagnostic/source/trace custody and six-role evidence review pass. MISER-011 tracks remaining renderer/GPU/JS attribution; full adoption remains open.
 
 Pulse17 measures two reversible rendering diagnostic processes after the full sparse workload (EXP012). No consistent release/reversal and insufficient short-stage sampling; raw failure/negative results survive. Renderer lifetimes remain next;250MiB and Android acceptance stay open.
+
+Pulse18 plans keyed resident-list allocation with exact engine/input isolation and four fresh full-workload controls (EXP013). No measured gain yet.
