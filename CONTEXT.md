@@ -14,7 +14,7 @@ The proposed portfolio intake is docs/PORTFOLIO-INTAKE.md; do not call integrati
 done until the parent trackers and exact submodule pointer are actually committed.
 
 Validation: cargo fmt --check; cargo clippy --all-targets --locked -- -D warnings;
-cargo test --locked; cargo run --locked -- check .; git diff --check.
+cargo test --all-targets --locked; cargo run --locked -- check .; git diff --check.
 Evidence checking: cargo run --release --locked -- validate-report FILE.
 Full VTRACE tooling integration is deferred; experiment IDs, invariants, tests,
 tracker tasks and review artifacts provide the initial explicit trace chain.

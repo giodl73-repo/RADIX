@@ -12,7 +12,7 @@ a smaller complete workload is the consumer result we ultimately want.
 Requires Rust 1.95.0 and git. Run from this repository root:
 
 ```powershell
-cargo test --locked
+cargo test --all-targets --locked
 cargo run --locked -- check .
 cargo run --release --locked -- bench 20000 42 20 10 5 target/sparse-run.json
 cargo run --release --locked -- validate-report target/sparse-run.json
@@ -93,3 +93,9 @@ Whole-browser follow-through: [EXP011](evidence/EXP-011.md) retains four complet
 workloads with no consistent release and insufficient short-stage sampling.
 [Hosted sparse-browser follow-through](evidence/EXP-010.md) now passes in public
 IceLines; private lab Linux execution remains blocked by account billing.
+
+
+[EXP014 startup attribution](evidence/EXP-014.md) maps service/engine workers to the
+app renderer and retains Chrome-owned UI costs. The [Rust streaming analyzer](examples/startup_attribution.rs)
+discards unrelated trace events; all-target validation runs its identity guards.
+This diagnostic does not satisfy the outstanding whole-browser budget.

@@ -14,7 +14,7 @@ Use the local miser-wave, miser-pulse, and miser-research skills under .claude/s
 - Use experiment IDs and explicit acceptance evidence. Planned work stays planned.
 - Keep credentials and private consumer datasets out of source and reports.
 - Run cargo fmt --check, cargo clippy --all-targets --locked -- -D warnings,
-  cargo test --locked, and cargo run --locked -- check . for changes.
+  cargo test --all-targets --locked, and cargo run --locked -- check . for changes.
 - After tracker.json edits run cargo run --locked -- tracker --write .
 - Before committing use user.name=giodl73-repo and user.email=giodl73@gmail.com.
 
