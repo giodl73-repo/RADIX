@@ -39,4 +39,10 @@ Cross-role consensus: layout/measure/teach reject cumulative-to-RSS equivalence.
 Amendments: (1) weak observation naming/scope; (2) source-shape/hash guard;
 (3) independent catalog totals and drop/coverage negative checks.
 Local22 all-target tests, strictClippy, formatting and repository checker pass.
-Two measured captures and custody/interpretation remain pending.
+Both complete measured captures pass independent catalog calls/bytes/coverage checks;
+source hashes agree, zero records dropped. All12 exact raw/source archives retained.
+Predeclared10MiB lead condition met;22 tests/strictClippy/checker pass. Weak-cohort
+observations support temporary churn, not a leak or exact liveness claim. Candidate
+view-based digest still requires offset/shared/mutation/transfer and full normal
+ABBA comparison before any saving/adoption claim. Original250MiB/mobile/Linux
+requirements remain unmet. Evidence approval only.

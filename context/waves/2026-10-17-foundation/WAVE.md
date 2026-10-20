@@ -46,3 +46,5 @@ Pulse19 maps page/service-worker/engine targets to a shared renderer in two cold
 Pulse20 validates ten detailed allocator-provider dumps across two cold diagnostics (EXP015), with typed GUID/export-ID linkage and no root summation. Full-workload compositor/native lifetimes remain next; normal250MiB/mobile/private-hosted gates stay open.
 
 Pulse21 captures full75 allocator lifetimes (EXP016): two failed initial attempts and two complete strict-valid runs. Compositor growth is nonmonotonic; transient native loading/eviction costs remain next. No250MiB/mobile acceptance.
+
+Pulse22 observes digest input buffers (EXP017) in two full75 workloads:11.07MiB uncollected copy cohort by8,84.06MiB cumulative through imports. View-based digest is next; no implemented saving or normal acceptance.

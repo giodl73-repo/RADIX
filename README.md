@@ -107,3 +107,5 @@ roots. The Rust analyzer's optional `--allocators` mode and seven guards retain
 legacy replay compatibility; this is diagnostic evidence, not a memory-budget pass.
 
 [EXP016 full-workload allocator lifetimes](evidence/EXP-016.md) retain two failed and two completed captures; compositor accounting is nonmonotonic, with transient native loading/eviction costs still open. No normal resource acceptance.
+
+[EXP017 digest buffer census](evidence/EXP-017.md) measures11.07MiB temporary clone inputs by8 packages and84.06MiB cumulatively through imports; a view-based digest candidate is next, with no implemented saving.

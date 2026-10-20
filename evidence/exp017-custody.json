@@ -1,0 +1,86 @@
+{
+  "experiment": "MISER-EXP-017",
+  "probe_and_analysis_source": "e0fb1f48ae63819d0e7f4153d96989fd3f21de2d",
+  "consumer_artifact_source": "023138e8705d39a41472fcad8e935143506b97c9",
+  "consumer_source": "c4de7b92f6e227a0126a27147c4790480e32189b",
+  "files": [
+    {
+      "path": "evidence/exp017-raw/run-1-report.json.gz",
+      "bytes": 6459,
+      "sha256": "b1e258e4e833910cc8d95cffeb8f4b47739fe1be6b9cd10bf2215adea3b2b1d1",
+      "expanded_sha256": "c1e4c634be86a467cf9ade3f2dc8b9576240ac21b2fdfefcd06efc300f47a0db"
+    },
+    {
+      "path": "evidence/exp017-raw/run-1-samples.json.gz",
+      "bytes": 8132,
+      "sha256": "68c99ec21871c31e57f3e0bca09a20ec8e8ebe433227f6aa7b0f95d01d294981",
+      "expanded_sha256": "4fdea7b99d5a28dce871c3d52c9674e9d7787cbb97cded5bfc7c9463bea40da5"
+    },
+    {
+      "path": "evidence/exp017-raw/run-2-report.json.gz",
+      "bytes": 6430,
+      "sha256": "1d42b20718bcd52614ddf3999c04e0e92712a9a6863cf44003194db9ffc012ae",
+      "expanded_sha256": "8fe78daa690bda30ade828546828d3787ba1340854bb35ad6068f5b0df41d494"
+    },
+    {
+      "path": "evidence/exp017-raw/run-2-samples.json.gz",
+      "bytes": 7958,
+      "sha256": "30f403268df0db189d3f30ddc208cfb5ca1451698cf5304574b7f5a7c2527a5a",
+      "expanded_sha256": "4728802138890aac10717673bd7f880c4f76340048055626ccc4a552501bf4e3"
+    },
+    {
+      "path": "evidence/exp017-raw/buffers.mjs.gz",
+      "bytes": 6000,
+      "sha256": "960e257f4dc4a8611346f0eac73449e4ea5488a87bb1d2e27ac024f93792ef99",
+      "expanded_sha256": "305b73fce070e7a8df8732d71d2cdf7778e2761f77c5675b24bde67bc78e8f28"
+    },
+    {
+      "path": "evidence/exp017-raw/buffer_census.rs.gz",
+      "bytes": 2710,
+      "sha256": "5c3b98dd1fece362c31edace224e13f002442f6ce9872611e374646147f303a6",
+      "expanded_sha256": "f737d8ee6ff78c23b1e82fa47b2bf5bebcd30acb78ad5d04d79530c6c10e9eb8"
+    },
+    {
+      "path": "evidence/exp017-raw/consumer-acquisition.ts.gz",
+      "bytes": 2189,
+      "sha256": "b617a2db755a3184d738fef46fbf4cf4b84d876c05b5ce0a609bbb6f3a7ed149",
+      "expanded_sha256": "845c2b38a37a68c94495de5b21c3cd147ce364a6ff16d2d76be82fe36ad5b98f"
+    },
+    {
+      "path": "evidence/exp017-raw/artifact-acquisition.js.gz",
+      "bytes": 2027,
+      "sha256": "4a3f91b37314d6d6cc03eb3687acb04801a997ed2a1146399e22f7635dd1c98f",
+      "expanded_sha256": "0f00abb38bfe32175283bc7941c8a93a4351c57f3fbb8baeaa88710cd3e6cddf"
+    },
+    {
+      "path": "evidence/exp017-raw/consumer-memory.mjs.gz",
+      "bytes": 5273,
+      "sha256": "628e4699d374d80ba54edfad19b6d17bba030d1421bd4f9cad206082bcc94119",
+      "expanded_sha256": "65c70f10d721bb6d5a126a1c9af725e1e52d99a71b16f0670c07ea0a7407be7c"
+    },
+    {
+      "path": "evidence/exp017-raw/sample-browser-memory.ps1.gz",
+      "bytes": 851,
+      "sha256": "78a5bf734e9f6d391d063ff8e89aff777856346b1e0f6596c740f6ace18e1719",
+      "expanded_sha256": "17195785c7b1a75aa296ec5cefac1ea11d1a1ae9401c018f94004ccf59ec998f"
+    },
+    {
+      "path": "evidence/exp017-raw/verified-catalog.json.gz",
+      "bytes": 20139,
+      "sha256": "ba2625fa638c25188498b04895221832f973550579a41e93750e164b251326db",
+      "expanded_sha256": "77114344188704af8d1752feffdb0d8ae10ab01234869f1e12903f0a5cfbb206"
+    },
+    {
+      "path": "evidence/exp017-raw/analysis.stderr.gz",
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "expanded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "checks": {
+    "source_hashes_match_both_runs": true,
+    "local_all_target_tests": 22,
+    "rust_catalog_count_byte_validation_passed": true
+  },
+  "scope": "Exact-byte archives. WebCrypto observer/WeakRefs are main-context diagnostics, not native heap, exact liveness or normal memory acceptance."
+}

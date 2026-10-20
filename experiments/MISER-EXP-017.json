@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-017",
   "title": "Main-context digest buffer census",
-  "status": "planned",
+  "status": "measured",
   "scope": "Instrumented call/WeakRef observations, not normal resource acceptance",
   "baseline": "Unchanged verified restored sparse artifact",
   "candidate": "Same full75 actions with main-context digest observer",
@@ -19,7 +19,12 @@
   "artifacts": [
     "experiments/EXP-017-buffer-census.md",
     "adapters/browser/buffers.mjs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-22.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-22.md",
+    "examples/buffer_census.rs",
+    "evidence/EXP-017.md",
+    "evidence/exp017-summary.json",
+    "evidence/exp017-custody.json",
+    "signals/roles/check/buffer-census-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }
