@@ -1,5 +1,5 @@
 //! Keep request GUIDs and exported IDs distinct; never sum overlapping roots.
-use super::{Event, Report, Result, fail, read};
+use super::{DumpRequest, DumpResponse, Event, Report, Result, fail, read};
 use serde::{Deserialize, Deserializer, Serialize, de};
 use serde_json::{Value, json};
 use std::{
@@ -213,6 +213,19 @@ fn select<'a>(
     }
     Ok((roots[0], totals[0]))
 }
+fn available(
+    request: &DumpRequest,
+    response: &DumpResponse,
+    allow_incomplete: bool,
+) -> Result<bool> {
+    if request.deterministic || request.level != "detailed" {
+        return Err(fail("unsupported/forced-GC dump"));
+    }
+    if !response.success && !allow_incomplete {
+        return Err(fail("failed dump; strict validation rejected"));
+    }
+    Ok(response.success)
+}
 pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Value> {
     let report: Report = read(&dir.join("report.json"), 16 << 20)?;
     if !report.allocator_dumps {
@@ -235,13 +248,7 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
             .dump_response
             .as_ref()
             .ok_or_else(|| fail("dump response missing"))?;
-        if request.deterministic || request.level != "detailed" {
-            return Err(fail("unsupported/failed/forced-GC dump"));
-        }
-        if !response.success {
-            if !allow_incomplete {
-                return Err(fail("failed dump; strict validation rejected"));
-            }
+        if !available(request, response, allow_incomplete)? {
             all_successful = false;
             result.push(json!({"phase":snapshot.phase,"request_guid":response.guid,"global_dump_success":false,"provider_values_unavailable":true}));
             continue;
@@ -307,6 +314,24 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn failed_dumps_require_explicit_partial_mode_and_gc_stays_rejected() {
+        let mut request = DumpRequest {
+            deterministic: false,
+            level: "detailed".into(),
+        };
+        let mut response = DumpResponse {
+            success: false,
+            guid: "0x1".into(),
+        };
+        assert!(available(&request, &response, false).is_err());
+        assert!(!available(&request, &response, true).expect("unavailable"));
+        request.deterministic = true;
+        assert!(available(&request, &response, true).is_err());
+        request.deterministic = false;
+        response.success = true;
+        assert!(available(&request, &response, false).expect("available"));
+    }
     #[test]
     fn byte_scalars_are_hexadecimal_and_object_units_are_not_bytes() {
         assert_eq!(
