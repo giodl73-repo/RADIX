@@ -99,3 +99,9 @@ IceLines; private lab Linux execution remains blocked by account billing.
 app renderer and retains Chrome-owned UI costs. The [Rust streaming analyzer](examples/startup_attribution.rs)
 discards unrelated trace events; all-target validation runs its identity guards.
 This diagnostic does not satisfy the outstanding whole-browser budget.
+
+
+[EXP015 allocator diagnostics](evidence/EXP-015.md) link original dump GUIDs to
+exported IDs and preserve provider units/ownership without summing overlapping
+roots. The Rust analyzer's optional `--allocators` mode and seven guards retain
+legacy replay compatibility; this is diagnostic evidence, not a memory-budget pass.

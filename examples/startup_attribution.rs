@@ -9,6 +9,8 @@ use std::{
     path::Path,
 };
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
+#[path = "support/allocators.rs"]
+mod allocators;
 
 #[derive(Deserialize)]
 struct Event {
@@ -16,7 +18,15 @@ struct Event {
     #[serde(default)]
     pid: u32,
     #[serde(default)]
-    tid: u32,
+    tid: i64,
+    #[serde(default)]
+    ph: String,
+    #[serde(default)]
+    ts: u64,
+    #[serde(default)]
+    id: Value,
+    #[serde(default)]
+    id2: Value,
     #[serde(default)]
     args: Value,
 }
@@ -81,7 +91,10 @@ fn stream_events<'de, D: Deserializer<'de>>(
                     };
                     trace.workers.push(Worker {
                         pid: event.pid,
-                        tid: event.tid,
+                        tid: event
+                            .tid
+                            .try_into()
+                            .map_err(|_| de::Error::custom("invalid worker thread ID"))?,
                         id: field("workerId")?,
                         url: field("url")?,
                     });
@@ -123,6 +136,22 @@ struct Snapshot {
     frame_tree: Value,
     main_heap: Value,
     state: Value,
+    #[serde(default)]
+    dump_request: Option<DumpRequest>,
+    #[serde(default)]
+    dump_response: Option<DumpResponse>,
+}
+#[derive(Deserialize)]
+struct DumpRequest {
+    deterministic: bool,
+    #[serde(rename = "levelOfDetail")]
+    level: String,
+}
+#[derive(Deserialize)]
+struct DumpResponse {
+    success: bool,
+    #[serde(rename = "dumpGuid")]
+    guid: String,
 }
 #[derive(Deserialize)]
 struct Report {
@@ -132,6 +161,8 @@ struct Report {
     trace_events: usize,
     trace_complete: Value,
     snapshots: Vec<Snapshot>,
+    #[serde(default)]
+    allocator_dumps: bool,
 }
 #[derive(Deserialize)]
 struct Process {
@@ -314,21 +345,42 @@ fn analyze(dir: &Path) -> Result<Value> {
     )
 }
 fn main() -> Result<()> {
-    let dirs: Vec<_> = std::env::args_os().skip(1).collect();
+    let mut dirs: Vec<_> = std::env::args_os().skip(1).collect();
+    let with_allocators = dirs.last().is_some_and(|arg| arg == "--allocators");
+    if with_allocators {
+        dirs.pop();
+    }
     if dirs.len() != 2 {
-        return Err(fail("provide two fresh diagnostic output directories"));
+        return Err(fail(
+            "provide two fresh diagnostic output directories [--allocators]",
+        ));
     }
     let runs: Vec<_> = dirs
         .iter()
-        .map(|dir| analyze(Path::new(dir)))
+        .map(|dir| {
+            let mut run = analyze(Path::new(dir))?;
+            if with_allocators {
+                let pid = run["page_pid"]
+                    .as_u64()
+                    .ok_or_else(|| fail("missing app PID"))?
+                    .try_into()?;
+                run["allocator_provider_dumps"] = allocators::analyze(Path::new(dir), pid)?;
+            }
+            Ok(run)
+        })
         .collect::<Result<_>>()?;
     let refuted = runs
         .iter()
         .all(|run| run["all_app_workers_share_page_pid"] == true);
+    let experiment = if with_allocators {
+        "MISER-EXP-015"
+    } else {
+        "MISER-EXP-014"
+    };
     println!(
         "{}",
         serde_json::to_string_pretty(
-            &json!({"experiment":"MISER-EXP-014","scope":"Instrumented diagnostic, not normal resource acceptance. OS phase-end samples and CDP snapshots are not simultaneous; per-process bytes do not isolate thread allocations.","separate_service_worker_renderer_hypothesis_refuted":refuted,"runs":runs})
+            &json!({"experiment":experiment,"scope":"Instrumented diagnostic, not normal resource acceptance. OS phase-end samples and CDP snapshots are not simultaneous; per-process bytes do not isolate thread allocations.","separate_service_worker_renderer_hypothesis_refuted":refuted,"runs":runs})
         )?
     );
     Ok(())
@@ -337,6 +389,14 @@ fn main() -> Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn metadata_may_use_a_negative_thread_sentinel() {
+        let result: Envelope = serde_json::from_str(
+            r#"{"traceEvents":[{"name":"periodic_interval","pid":1,"tid":-1}]}"#,
+        )
+        .expect("metadata");
+        assert_eq!(result.trace.events, 1);
+    }
     #[test]
     fn streams_ignored_events_without_retaining_them() {
         let input = r#"{"traceEvents":[{"name":"Other","pid":1,"args":{"large":[1,2,3]}},{"name":"CommitLoad","pid":2,"args":{"data":{"frame":"f","url":"u"}}},{"name":"Other","pid":3}]}"#;

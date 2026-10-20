@@ -87,7 +87,7 @@ Acceptance: Preserve payload widths/missingness and equivalent lookup/index func
 
 Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
 
-Artifact: [experiments/EXP-015-allocator-attribution.md](experiments/EXP-015-allocator-attribution.md).
+Artifact: [evidence/EXP-015.md](evidence/EXP-015.md).
 
 Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption.
 

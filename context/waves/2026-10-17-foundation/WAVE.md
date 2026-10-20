@@ -43,4 +43,4 @@ Pulse18 measures four fresh full-workload resident-list comparisons (EXP013). DO
 
 Pulse19 maps page/service-worker/engine targets to a shared renderer in two cold diagnostics (EXP014). A separate-worker-process hypothesis is refuted; Chrome UI and unassigned renderers are retained. Streaming Rust analysis passes; allocator-level attribution remains next.
 
-Pulse20 plans detailed allocator-provider diagnostics (EXP015); forced GC and normal-budget interpretation are explicitly excluded.
+Pulse20 validates ten detailed allocator-provider dumps across two cold diagnostics (EXP015), with typed GUID/export-ID linkage and no root summation. Full-workload compositor/native lifetimes remain next; normal250MiB/mobile/private-hosted gates stay open.
