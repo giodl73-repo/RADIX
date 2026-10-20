@@ -15,12 +15,12 @@ Single-agent six-lens review of protocol, candidate helper/tests and semantic pr
 |---|---|---|---|
 | layout | Native WebCrypto snapshot still exists | P3 | Do not claim zero-copy hashing or native allocation removal |
 | layout | Regular inputs need exact bounds | P2 resolved | Explicit byteOffset/byteLength view; Node tests verify pointer and hash |
-| layout | Shared storage remains copied | P3 | Fallback creates ordinary bounded bytes |
+| layout | Shared subclass iteration must not replace stored bytes | P2 resolved | Revised constructor-copy fallback plus explicit regression tests |
 | measure | Cumulative reduction is not a peak saving | P2 resolved | Full normal ABBA and repeated10MiB criterion |
 | measure | Artifacts must be comparable | P3 | Clean standard builds; same WASM/data/styles except build metadata/digest module |
 | measure | No diagnostic interventions in controls | P3 | Use original memory.mjs with fresh processes/all82 phases |
 | safety | Snapshot can break if mutation/transfer races change meaning | P2 resolved | Node and actual-browser tests required before controls |
-| safety | Errors/detached buffers must remain refused | P3 | Tests cover native throw/reject and detached input |
+| safety | Overridden getters and resizable OOB views changed input semantics | P2 resolved | Intrinsic getters/at validation plus subclass/RAB regression tests |
 | safety | Input buffer must stay attached | P3 | No transfer/detachment in digest itself |
 | consumer | Recovery and acquisition checks remain | P3 | Focused offline/catalog/resident/export checks on candidate |
 | consumer | No default sparse-store adoption | P3 | Candidate remains unpublished; no merge |
@@ -32,11 +32,11 @@ Single-agent six-lens review of protocol, candidate helper/tests and semantic pr
 | keeper | Mobile/hosted gates remain separate | P3 | No waived250MiB or new CI retry |
 | keeper | Scoped review is not independent verification | P3 | Six single-agent lenses; actual tests remain required |
 
-Roles6; P1:0; P2:3 resolved by source/tests/protocol; P3:15.
+Roles6; P1:0; P2:5 resolved by revised source/tests/protocol; P3:13.
 APPROVED-WITH-CONDITIONS for trial, not adoption.
 Top finding: no normal peak saving inferred from fewer JS copies.
 Cross-role consensus: layout/measure/teach require distinct allocation/OS scopes.
 Amendments: (1) exact bounded view/shared fallback; (2) snapshot/transfer/error tests;
 (3) explicit repeated10MiB normal ABBA criterion with reversal on failure.
-Node170 tests/typecheck and both standard artifact builds pass. Actual-browser
+Initial170 tests missed two demonstrated subclass regressions; revised172 tests/typecheck pass and fresh revised artifact is built. Revised actual-browser
 semantics/functional checks and four normal controls remain pending.
