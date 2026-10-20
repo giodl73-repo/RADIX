@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-019",
+  "title": "Worker staging-buffer census",
+  "status": "planned",
+  "scope": "Worker priming/evaluation diagnostic, not normal memory acceptance",
+  "baseline": "Restored original acquisition/staging behavior at9bae39fd",
+  "candidate": "Same75 workload with WeakRef observation of worker load inputs",
+  "parity": [
+    "75 ordered packages/eight residents/905-and332 imports/20 queries/restart",
+    "77 input records and nine checkpoints with no dropped observations",
+    "Source hashes, raw samples and all failures retained"
+  ],
+  "metrics": [
+    "Worker input byte/cohort observations independent from JS digest copies",
+    "Observed not-collected cohort is not exact liveness or OSprivate",
+    "At least10MiB after75 in both runs selects further staging investigation only"
+  ],
+  "artifacts": [
+    "experiments/EXP-019-worker-staging-census.md",
+    "adapters/browser/worker-buffers.mjs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-24.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}
