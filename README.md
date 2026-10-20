@@ -87,3 +87,9 @@ Actual mutable query binding: [EXP-009](evidence/EXP-009.md) passes 273 constrai
 Actual prepared-engine adoption: [EXP010](evidence/EXP-010.md) compares immutable original/default/sparse BrowserEngine implementations. Nine native processes preserve complete outputs and measure 38.09%/30.61% retained savings for initial/final eight-window states. The opt-in backend, actual WASM evidence and full browser/device gates have separate review boundaries.
 
 Whole-browser follow-through: [EXP011](evidence/EXP-011.md) retains four complete fresh browser runs. Sparse saves 2.09 MiB private in one pair and regresses 14.36 MiB in the other; no repeatable whole-browser improvement is established and all 250 MiB checks fail. Separate attribution identifies substantial renderer/GPU costs. The backend stays opt-in; MISER-011 plans the next investigation.
+
+
+[EXP012 rendering diagnostics](evidence/EXP-012.md) retain two complete diagnostic
+workloads with no consistent release and insufficient short-stage sampling.
+[Hosted sparse-browser follow-through](evidence/EXP-010.md) now passes in public
+IceLines; private lab Linux execution remains blocked by account billing.
