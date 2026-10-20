@@ -42,3 +42,5 @@ Pulse17 measures two reversible rendering diagnostic processes after the full sp
 Pulse18 measures four fresh full-workload resident-list comparisons (EXP013). DOM churn falls but peak directions are mixed; the trial is rejected/reverted and evidence preserved. Startup allocation attribution remains next;250MiB and Android gates stay open.
 
 Pulse19 maps page/service-worker/engine targets to a shared renderer in two cold diagnostics (EXP014). A separate-worker-process hypothesis is refuted; Chrome UI and unassigned renderers are retained. Streaming Rust analysis passes; allocator-level attribution remains next.
+
+Pulse20 plans detailed allocator-provider diagnostics (EXP015); forced GC and normal-budget interpretation are explicitly excluded.

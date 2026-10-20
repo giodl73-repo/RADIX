@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-015",
+  "title": "Shared-renderer allocator-provider diagnostics",
+  "status": "planned",
+  "scope": "Instrumented Chromium memory-infra dumps, not normal memory acceptance",
+  "baseline": "Blank owned browser with original launch and sampler",
+  "candidate": "Unchanged application through offline/idle/load/restart with nondeterministic detailed dumps",
+  "parity": [
+    "Same verified artifact and seven diagnostic phases with eight samples each",
+    "Five explicit deterministic:false dump responses linked to phase/GUID/PID",
+    "Two fresh runs with complete raw data and negative outcomes"
+  ],
+  "metrics": [
+    "Raw allocator attributes/units/ownership graph with native process identities",
+    "Data-sufficiency checks; no parent-child/ownership double counting",
+    "Separate OS private and allocator-provider scopes; no250MiB waiver"
+  ],
+  "artifacts": [
+    "experiments/EXP-015-allocator-attribution.md",
+    "adapters/browser/startup.mjs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

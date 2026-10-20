@@ -8,6 +8,7 @@ import { resolve, extname, sep } from 'node:path';
 const args = process.argv.slice(2);
 const option = key => { const i = args.indexOf(key); if (i < 0 || !args[i + 1]) throw new Error(`Missing ${key}`); return args[i + 1]; };
 const consumer = resolve(option('--consumer')), root = resolve(option('--artifact')), output = resolve(option('--output'));
+const allocatorDumps = args.includes('--allocator-dumps');
 if (process.platform !== 'win32') throw new Error('Requires the existing Windows process sampler.');
 await mkdir(output);
 const { chromium, expect } = createRequire(resolve(consumer, 'icelines-browser/package.json'))('@playwright/test');
@@ -20,6 +21,7 @@ let phase = 'diagnostic_blank', server, browserServer, browser, sampler, sampler
 let tracing = false, traceComplete, failure, samplerError = '', traceUsage = 0;
 const pause = ms => new Promise(accept => setTimeout(accept, ms));
 const report = { completed: false, started_at: new Date().toISOString(), artifact: JSON.parse(check.stdout), build: info,
+  allocator_dumps: allocatorDumps,
   scope: 'Tracing-instrumented startup diagnostic with original browser launch and Windows sampler. Not a full75-package run, normal memory acceptance, causal allocation proof, or physical-phone evidence.', snapshots: [] };
 try {
   server = createServer(async (request, response) => {
@@ -45,7 +47,7 @@ try {
   traceComplete = new Promise(accept => browserSession.once('Tracing.tracingComplete', accept));
   for (const name of ['targetCreated', 'targetInfoChanged', 'targetDestroyed']) browserSession.on(`Target.${name}`, value => targets.push({ phase, at: new Date().toISOString(), event: name, ...value }));
   await browserSession.send('Target.setDiscoverTargets', { discover: true });
-  await browserSession.send('Tracing.start', { categories: '-*,__metadata,devtools.timeline,disabled-by-default-devtools.timeline', transferMode: 'ReportEvents', bufferUsageReportingInterval: 1000 });
+  await browserSession.send('Tracing.start', { categories: '-*,__metadata,devtools.timeline,disabled-by-default-devtools.timeline' + (allocatorDumps ? ',disabled-by-default-memory-infra' : ''), transferMode: 'ReportEvents', bufferUsageReportingInterval: 1000 });
   tracing = true;
   const context = await browser.newContext({ serviceWorkers: 'allow', viewport: { width: 1280, height: 800 } });
   const page = await context.newPage(); pageSession = await context.newCDPSession(page);
@@ -64,9 +66,18 @@ try {
     const target_infos = (await browserSession.send('Target.getTargets')).targetInfos;
     const state = await page.evaluate(() => ({ url: location.href, offline: document.getElementById('offline-state')?.textContent,
       context: document.getElementById('context')?.textContent, result_count: document.getElementById('rows')?.getAttribute('data-result-count'), controller: navigator.serviceWorker?.controller?.scriptURL ?? null }));
-    report.snapshots.push({ phase, started_at, ended_at: new Date().toISOString(), sample_before_index: before, sample_after_index: samples.length - 1,
+    const snapshot = { phase, started_at, sample_before_index: before,
       process_types, target_infos, engine_workers: target_infos.filter(target => target.type === 'worker' && target.url === engineUrl), state,
-      frame_tree: await pageSession.send('Page.getFrameTree'), main_heap: await pageSession.send('Runtime.getHeapUsage'), main_dom: await pageSession.send('Memory.getDOMCounters') });
+      frame_tree: await pageSession.send('Page.getFrameTree'), main_heap: await pageSession.send('Runtime.getHeapUsage'), main_dom: await pageSession.send('Memory.getDOMCounters') };
+    snapshot.ended_at = new Date().toISOString(); snapshot.sample_after_index = samples.length - 1;
+    report.snapshots.push(snapshot);
+    if (allocatorDumps && ['diagnostic_blank', 'diagnostic_offline_ready', 'diagnostic_idle_40s', 'diagnostic_loaded_one', 'diagnostic_engine_restarted'].includes(name)) {
+      snapshot.dump_request = { deterministic: false, levelOfDetail: 'detailed' };
+      snapshot.dump_started_at = new Date().toISOString();
+      snapshot.dump_response = await browserSession.send('Tracing.requestMemoryDump', snapshot.dump_request);
+      snapshot.dump_finished_at = new Date().toISOString();
+      if (!snapshot.dump_response.success) throw new Error(`Memory dump failed: ${name}`);
+    }
     console.log(`Captured ${name}`);
   };
   await snapshot('diagnostic_blank');
@@ -94,9 +105,12 @@ try {
   report.completed = true;
 } catch (error) { failure = error; report.error = String(error); }
 finally {
+  phase = 'cleanup';
   if (tracing) {
-    try { await browserSession.send('Tracing.end'); report.trace_complete = await Promise.race([traceComplete, pause(20000).then(() => { throw new Error('Trace completion timeout'); })]); }
+    let timer;
+    try { await browserSession.send('Tracing.end'); report.trace_complete = await Promise.race([traceComplete, new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('Trace completion timeout')), 20000); })]); }
     catch (error) { report.trace_error = String(error); failure ??= error; report.completed = false; }
+    finally { clearTimeout(timer); }
   }
   if (sampler && samplerExit === undefined) { await writeFile(stopFile, 'stop'); await samplerFinished; }
   if (samplerError || (sampler && samplerExit !== 0)) { report.sampler_error = samplerError || `exit${samplerExit}`; report.completed = false; failure ??= new Error(report.sampler_error); }
