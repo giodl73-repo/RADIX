@@ -54,3 +54,5 @@ Pulse23 trials digest views (EXP018): final semantic gates pass, normal private-
 Pulse24 measures worker staging inputs (EXP019): first8 cohort5.20MiB, no catalog buffers observable by75 in both explicitly primed diagnostics. Keep handoff semantics; normal post-measurement process attribution is next. No250MiB/mobile acceptance.
 
 Pulse25 attributes normal process costs after sampler exit (EXP020). Full82-phase peaks428.08/387.61MiB still fail; mapped workbench/GPU/UI roles and unclassified bytes retained. Transient process metadata is next, with no budget waiver.
+
+Pulse26 captures transient OS identities with a separate diagnostic sampler (EXP021); original totals and250MiB gate stay intact.
