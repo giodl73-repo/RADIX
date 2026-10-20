@@ -37,6 +37,7 @@ struct Record {
     top_level_roots: BTreeMap<String, Root>,
     v8_domains: BTreeMap<String, Root>,
     compositor_nodes: BTreeMap<String, Root>,
+    global_only: bool,
 }
 #[derive(Default)]
 struct Memory {
@@ -155,6 +156,12 @@ fn stream_memory<'de, D: Deserializer<'de>>(
                         top_level_roots: roots,
                         v8_domains: domains,
                         compositor_nodes: compositor,
+                        global_only: allocators.is_some_and(|nodes| {
+                            !nodes.is_empty()
+                                && nodes
+                                    .keys()
+                                    .all(|name| name == "global" || name.starts_with("global/"))
+                        }),
                     });
                 }
             }
@@ -201,7 +208,7 @@ fn select<'a>(
     let roots: Vec<_> = records
         .iter()
         .copied()
-        .filter(|r| r.allocator_nodes > 0)
+        .filter(|r| r.allocator_nodes > 0 && !r.global_only)
         .collect();
     let totals: Vec<_> = records
         .iter()
@@ -296,6 +303,11 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
             output["global_dump_success"] = json!(true);
             let (record, _) = select(&memory.memory, &RequestGuid(response.guid.clone()), pid)?;
             output["compositor_nodes"] = serde_json::to_value(&record.compositor_nodes)?;
+            let (start, end) = span(&memory.memory, &RequestGuid(response.guid.clone()))?;
+            output["supplemental_global_records"] = json!(memory.memory.records.iter()
+                .filter(|r| r.pid == pid && r.global_only && r.timestamp >= start && r.timestamp <= end)
+                .map(|r| json!({"scope":"global namespace; separate from process-local roots", "exported_id":r.exported_id,"allocator_nodes":r.allocator_nodes,"ownership_edges":r.ownership_edges,"roots":r.top_level_roots}))
+                .collect::<Vec<_>>());
         }
     }
     let expected = if report.workload_mode == "full75" {
@@ -357,6 +369,7 @@ mod tests {
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
                 compositor_nodes: BTreeMap::new(),
+                global_only: false,
             },
             Record {
                 pid: 9,
@@ -369,6 +382,7 @@ mod tests {
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
                 compositor_nodes: BTreeMap::new(),
+                global_only: false,
             },
         ];
         if second_id {
@@ -383,6 +397,7 @@ mod tests {
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
                 compositor_nodes: BTreeMap::new(),
+                global_only: false,
             });
         }
         Memory {
@@ -413,6 +428,26 @@ mod tests {
         let memory = fixture(false);
         let (record, _) = select(&memory, &RequestGuid("0x3".into()), 9).expect("mapping");
         assert_eq!(record.exported_id.0, "0x0");
+    }
+    #[test]
+    fn separate_global_namespace_does_not_hide_duplicate_process_snapshots() {
+        let mut memory = fixture(false);
+        memory.records.push(Record {
+            pid: 9,
+            timestamp: 15,
+            exported_id: ExportId("0x0".into()),
+            level: "detailed".into(),
+            allocator_nodes: 2,
+            ownership_edges: 1,
+            process_totals: Value::Null,
+            top_level_roots: BTreeMap::new(),
+            v8_domains: BTreeMap::new(),
+            compositor_nodes: BTreeMap::new(),
+            global_only: true,
+        });
+        assert!(select(&memory, &RequestGuid("0x3".into()), 9).is_ok());
+        memory.records.last_mut().expect("global").global_only = false;
+        assert!(select(&memory, &RequestGuid("0x3".into()), 9).is_err());
     }
     #[test]
     fn ambiguous_exported_ids_are_rejected() {

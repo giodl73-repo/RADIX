@@ -47,3 +47,14 @@ Strict Rust validation still rejects any failed request. Explicit optional
 failed phases marked provider_values_unavailable:true and NO provider values there.
 Only successful requests get phase/GUID/PID-validated attributes. This cannot prove
 the original data-sufficiency hypothesis or resource acceptance; report its failure.
+
+
+## Export-shape amendment
+
+Run4 successfully exports one process-local allocator block plus a distinct block
+whose every allocator name is global or global/*. The old exactly-one-block guard
+rejects this shape. Keep exactly one process-local block and one totals block per
+native span/PID/export ID; retain supplemental global-only blocks separately in the
+full-mode result. Never merge their roots into the process accounting or add them.
+A negative guard still rejects duplicate process-local blocks. This is a validated
+schema distinction, not permission to accept arbitrary split/missing records.
