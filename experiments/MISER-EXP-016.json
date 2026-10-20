@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-016",
+  "title": "Full-workload allocator lifetimes",
+  "status": "planned",
+  "scope": "Instrumented full75 diagnostic, not normal memory acceptance",
+  "baseline": "Blank owned browser with original launch and sampler",
+  "candidate": "Unchanged full workload with nine nondeterministic detailed dumps",
+  "parity": [
+    "75 ordered packages, eight residents, two official imports,20 queries and restart",
+    "Ten ordered checkpoints, nine directly linked allocator dumps",
+    "Two fresh processes with complete raw data and no trace loss"
+  ],
+  "metrics": [
+    "Raw allocator attributes/units/ownership graph with native process identities",
+    "Data-sufficiency checks; no parent-child/ownership double counting",
+    "Separate OS private and allocator-provider scopes; no250MiB waiver"
+  ],
+  "artifacts": [
+    "experiments/EXP-016-full-allocator-lifetimes.md",
+    "adapters/browser/startup.mjs",
+    "adapters/browser/full-workload.mjs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-21.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

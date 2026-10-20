@@ -36,6 +36,7 @@ struct Record {
     process_totals: Value,
     top_level_roots: BTreeMap<String, Root>,
     v8_domains: BTreeMap<String, Root>,
+    compositor_nodes: BTreeMap<String, Root>,
 }
 #[derive(Default)]
 struct Memory {
@@ -126,8 +127,13 @@ fn stream_memory<'de, D: Deserializer<'de>>(
                     let allocators = dump["allocators"].as_object();
                     let mut roots = BTreeMap::new();
                     let mut domains = BTreeMap::new();
+                    let mut compositor = BTreeMap::new();
                     if let Some(nodes) = allocators {
                         for (name, node) in nodes {
+                            if name.starts_with("cc/") {
+                                compositor
+                                    .insert(name.clone(), root(node).map_err(de::Error::custom)?);
+                            }
                             if !name.contains('/') {
                                 roots.insert(name.clone(), root(node).map_err(de::Error::custom)?);
                             } else if name.starts_with("v8/")
@@ -148,6 +154,7 @@ fn stream_memory<'de, D: Deserializer<'de>>(
                         process_totals: dump["process_totals"].clone(),
                         top_level_roots: roots,
                         v8_domains: domains,
+                        compositor_nodes: compositor,
                     });
                 }
             }
@@ -253,8 +260,28 @@ pub(super) fn analyze(dir: &Path, pid: u32) -> Result<Value> {
         }
         result.push(json!({"phase":snapshot.phase,"request_guid":response.guid,"exported_id":record.exported_id,"native_span_start":start,"native_span_end":end,"allocator_event_timestamp":record.timestamp,"pid":pid,"allocator_nodes":record.allocator_nodes,"ownership_edges":record.ownership_edges,"process_totals":totals.process_totals,"top_level_roots":record.top_level_roots,"v8_domains":record.v8_domains}));
     }
-    if result.len() != 5 {
-        return Err(fail("expected five linked allocator snapshots"));
+    if report.workload_mode == "full75" {
+        for (snapshot, output) in report
+            .snapshots
+            .iter()
+            .filter(|s| s.dump_request.is_some())
+            .zip(&mut result)
+        {
+            let response = snapshot
+                .dump_response
+                .as_ref()
+                .ok_or_else(|| fail("missing response"))?;
+            let (record, _) = select(&memory.memory, &RequestGuid(response.guid.clone()), pid)?;
+            output["compositor_nodes"] = serde_json::to_value(&record.compositor_nodes)?;
+        }
+    }
+    let expected = if report.workload_mode == "full75" {
+        9
+    } else {
+        5
+    };
+    if result.len() != expected {
+        return Err(fail("wrong number of linked allocator snapshots"));
     }
     Ok(
         json!({"scope":"Raw provider attributes and byte-decoded scalars. Roots/children/ownership-adjusted values are not summed or equated with OS private bytes.","data_sufficient":true,"snapshots":result}),
@@ -288,6 +315,7 @@ mod tests {
                 process_totals: Value::Null,
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
+                compositor_nodes: BTreeMap::new(),
             },
             Record {
                 pid: 9,
@@ -299,6 +327,7 @@ mod tests {
                 process_totals: json!({}),
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
+                compositor_nodes: BTreeMap::new(),
             },
         ];
         if second_id {
@@ -312,6 +341,7 @@ mod tests {
                 process_totals: Value::Null,
                 top_level_roots: BTreeMap::new(),
                 v8_domains: BTreeMap::new(),
+                compositor_nodes: BTreeMap::new(),
             });
         }
         Memory {

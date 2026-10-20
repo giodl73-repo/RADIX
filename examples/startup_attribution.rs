@@ -163,6 +163,14 @@ struct Report {
     snapshots: Vec<Snapshot>,
     #[serde(default)]
     allocator_dumps: bool,
+    #[serde(default)]
+    workload_mode: String,
+    #[serde(default)]
+    packages: Vec<Value>,
+    #[serde(default)]
+    imports: Vec<Value>,
+    #[serde(default)]
+    warm_query_ms: Vec<f64>,
 }
 #[derive(Deserialize)]
 struct Process {
@@ -232,6 +240,79 @@ fn worker_links(
     }
     Ok((*sw.first().ok_or_else(|| fail("missing SW PID"))?, engines))
 }
+const STARTUP_PHASES: &[&str] = &[
+    "diagnostic_blank",
+    "diagnostic_catalog_ready",
+    "diagnostic_offline_ready",
+    "diagnostic_idle_15s",
+    "diagnostic_idle_40s",
+    "diagnostic_loaded_one",
+    "diagnostic_engine_restarted",
+];
+const FULL_PHASES: &[&str] = &[
+    "diagnostic_blank",
+    "diagnostic_catalog_ready",
+    "diagnostic_offline_ready",
+    "diagnostic_after_8",
+    "diagnostic_after_9",
+    "diagnostic_after_75",
+    "diagnostic_archive_regular",
+    "diagnostic_archive_playoff",
+    "diagnostic_queries_settled",
+    "diagnostic_engine_restarted",
+];
+fn validate_coverage(report: &Report) -> Result<()> {
+    let expected = match report.workload_mode.as_str() {
+        "" | "startup" => STARTUP_PHASES,
+        "full75" => FULL_PHASES,
+        _ => return Err(fail("unknown workload mode")),
+    };
+    if report
+        .snapshots
+        .iter()
+        .map(|s| s.phase.as_str())
+        .ne(expected.iter().copied())
+    {
+        return Err(fail("wrong diagnostic phase coverage"));
+    }
+    if report.workload_mode == "full75" {
+        let ids: BTreeSet<_> = report
+            .packages
+            .iter()
+            .filter_map(|p| p["id"].as_str())
+            .collect();
+        if report.packages.len() != 75
+            || ids.len() != 75
+            || report
+                .packages
+                .iter()
+                .any(|p| !matches!(p["resident_windows"].as_u64(), Some(1..=8)))
+            || report.imports.len() != 2
+            || report.imports[0]["season_type"] != "regular"
+            || report.imports[0]["rows"] != 905
+            || report.imports[1]["season_type"] != "playoff"
+            || report.imports[1]["rows"] != 332
+            || report.warm_query_ms.len() != 20
+            || report
+                .warm_query_ms
+                .iter()
+                .any(|ms| !ms.is_finite() || *ms < 0.0)
+        {
+            return Err(fail("incomplete/invalid full workload"));
+        }
+        if report
+            .snapshots
+            .iter()
+            .filter(|s| s.dump_request.is_some())
+            .count()
+            != 9
+            || report.snapshots[1].dump_request.is_some()
+        {
+            return Err(fail("wrong full-workload dump coverage"));
+        }
+    }
+    Ok(())
+}
 fn analyze(dir: &Path) -> Result<Value> {
     let report: Report = read(&dir.join("report.json"), 16 << 20)?;
     let trace: Envelope = read(&dir.join("trace.json"), 128 << 20)?;
@@ -242,23 +323,7 @@ fn analyze(dir: &Path) -> Result<Value> {
     {
         return Err(fail("incomplete/lossy diagnostic"));
     }
-    let expected = [
-        "diagnostic_blank",
-        "diagnostic_catalog_ready",
-        "diagnostic_offline_ready",
-        "diagnostic_idle_15s",
-        "diagnostic_idle_40s",
-        "diagnostic_loaded_one",
-        "diagnostic_engine_restarted",
-    ];
-    if report
-        .snapshots
-        .iter()
-        .map(|s| s.phase.as_str())
-        .ne(expected)
-    {
-        return Err(fail("wrong diagnostic phase coverage"));
-    }
+    validate_coverage(&report)?;
     let url = report.snapshots[1].state["url"]
         .as_str()
         .ok_or_else(|| fail("missing application URL"))?;
@@ -293,7 +358,15 @@ fn analyze(dir: &Path) -> Result<Value> {
         {
             return Err(fail("insufficient/misaligned stage samples"));
         }
-        if snap.engine_workers.len() != usize::from(i >= 5) {
+        if snap.engine_workers.len()
+            != usize::from(
+                i >= if report.workload_mode == "full75" {
+                    3
+                } else {
+                    5
+                },
+            )
+        {
             return Err(fail("unexpected engine-worker lifecycle"));
         }
         let roles: BTreeMap<_, _> = snap
@@ -328,6 +401,25 @@ fn analyze(dir: &Path) -> Result<Value> {
             .filter(|t| t.kind == "service_worker")
             .all(|t| t.attached);
         phases.push(json!({"phase":snap.phase,"samples":count,"sample_elapsed_ms":sample.elapsed_ms,"private_bytes_by_role":bytes,"main_heap":snap.main_heap,"engine_workers":snap.engine_workers.len(),"service_worker_targets":snap.target_infos.iter().filter(|t| t.kind=="service_worker").count(),"all_service_workers_attached":sw_attached}));
+    }
+    if report.workload_mode == "full75" {
+        for (phase, snapshot) in phases.iter_mut().zip(&report.snapshots) {
+            phase["state"] = snapshot.state.clone();
+        }
+        for package in &report.packages {
+            let id = package["id"]
+                .as_str()
+                .ok_or_else(|| fail("package ID missing"))?;
+            let phase = format!("package_{id}");
+            if samples
+                .iter()
+                .filter(|sample| sample.phase == phase)
+                .count()
+                < 2
+            {
+                return Err(fail("missing package samples"));
+            }
+        }
     }
     let mut gaps: Vec<_> = samples
         .windows(2)
@@ -372,7 +464,19 @@ fn main() -> Result<()> {
     let refuted = runs
         .iter()
         .all(|run| run["all_app_workers_share_page_pid"] == true);
-    let experiment = if with_allocators {
+    let modes: Vec<Report> = dirs
+        .iter()
+        .map(|dir| read(&Path::new(dir).join("report.json"), 16 << 20))
+        .collect::<Result<_>>()?;
+    if modes[0].workload_mode != modes[1].workload_mode {
+        return Err(fail("mixed diagnostic workload modes"));
+    }
+    let experiment = if modes[0].workload_mode == "full75" {
+        if !with_allocators {
+            return Err(fail("full workload requires allocator analysis"));
+        }
+        "MISER-EXP-016"
+    } else if with_allocators {
         "MISER-EXP-015"
     } else {
         "MISER-EXP-014"
@@ -436,5 +540,52 @@ mod tests {
             ..Trace::default()
         };
         assert!(worker_links(&trace, &BTreeMap::new(), "u/").is_err());
+    }
+}
+
+#[cfg(test)]
+mod full_tests {
+    use super::*;
+    fn fixture() -> Report {
+        serde_json::from_value(json!({
+            "completed":true,"artifact":{},"browser":"test","trace_events":0,"trace_complete":{},
+            "allocator_dumps":true,"workload_mode":"full75",
+            "packages":(0..75).map(|i| json!({"id":format!("p{i}"),"resident_windows":8})).collect::<Vec<_>>(),
+            "imports":[{"season_type":"regular","rows":905},{"season_type":"playoff","rows":332}],
+            "warm_query_ms":vec![1;20],
+            "snapshots":FULL_PHASES.iter().enumerate().map(|(i,p)| json!({
+                "phase":p,"sample_before_index":0,"sample_after_index":0,"process_types":[],"target_infos":[],
+                "engine_workers":[],"frame_tree":{},"main_heap":{},"state":{},
+                "dump_request":if i==1 {Value::Null} else {json!({"deterministic":false,"levelOfDetail":"detailed"})}
+            })).collect::<Vec<_>>()
+        })).expect("fixture")
+    }
+    #[test]
+    fn full_coverage_rejects_swapped_or_missing_checkpoint() {
+        let mut report = fixture();
+        assert!(validate_coverage(&report).is_ok());
+        report.snapshots.swap(3, 4);
+        assert!(validate_coverage(&report).is_err());
+        report.snapshots.swap(3, 4);
+        report.snapshots.pop();
+        assert!(validate_coverage(&report).is_err());
+    }
+    #[test]
+    fn full_coverage_rejects_incomplete_workload_and_residency() {
+        let mut report = fixture();
+        report.packages.pop();
+        assert!(validate_coverage(&report).is_err());
+        let mut report = fixture();
+        report.packages[0]["resident_windows"] = json!(9);
+        assert!(validate_coverage(&report).is_err());
+        let mut report = fixture();
+        report.imports[1]["rows"] = json!(331);
+        assert!(validate_coverage(&report).is_err());
+        let mut report = fixture();
+        report.warm_query_ms.pop();
+        assert!(validate_coverage(&report).is_err());
+        let mut report = fixture();
+        report.snapshots[0].dump_request = None;
+        assert!(validate_coverage(&report).is_err());
     }
 }
