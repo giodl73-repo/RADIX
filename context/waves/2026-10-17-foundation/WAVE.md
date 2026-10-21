@@ -62,3 +62,5 @@ Pulse27 inventories main module owner aliases and per-isolate heaps/WASM capacit
 Pulse28 measures actual native source/repository components in isolated destructive diagnostics (EXP023); inactive-cache prototype remains conditional on measured ownership.
 
 Pulse29 builds isolated cold-resident opt-in source owners and qualifies native parity/retention/reselect peaks/latency (EXP024); no browser/default adoption implied.
+
+Pulse30 qualifies frozen cold-resident source as actual wasm32/browser web bytecode under36 independent Node scopes (EXP025); all95 native states/imports and memory/latency screens precede browser/adoption work.
