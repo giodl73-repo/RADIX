@@ -60,3 +60,5 @@ Pulse26 captures transient OS identities with a separate diagnostic sampler (EXP
 Pulse27 inventories main module owner aliases and per-isolate heaps/WASM capacity (EXP022), with debugger/storage-retry timing explicitly diagnostic.
 
 Pulse28 measures actual native source/repository components in isolated destructive diagnostics (EXP023); inactive-cache prototype remains conditional on measured ownership.
+
+Pulse29 builds isolated cold-resident opt-in source owners and qualifies native parity/retention/reselect peaks/latency (EXP024); no browser/default adoption implied.
