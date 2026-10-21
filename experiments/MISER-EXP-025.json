@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-025",
   "title": "Actual browser-bytecode cold resident WASM qualification",
-  "status": "planned",
+  "status": "measured",
   "scope": "Original wasm32 browser-release code under fresh Node processes, no production adoption",
   "baseline": "Frozen EXP024 source, default/sparse cold off",
   "candidate": "Same source with cold-residents feature; exact generated browser JS/WASM",
@@ -23,7 +23,12 @@
     "adapters/cold-wasm/run.py",
     "examples/wasm_cold_inputs.rs",
     "examples/wasm_cold.rs",
-    "context/waves/2026-10-17-foundation/pulses/pulse-30.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-30.md",
+    "adapters/cold-wasm/audit.py",
+    "evidence/EXP-025.md",
+    "evidence/exp025-summary.json",
+    "evidence/exp025-custody.json",
+    "signals/roles/check/cold-wasm-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

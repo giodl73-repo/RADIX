@@ -39,5 +39,22 @@ Consensus measure/safety/layout requires immutable binding/source identities and
 complete native parity. Amendments:1 exact untouched web binding/direct memory;
 2 Rust import fixtures/native20-query oracle;3 fresh processes/aligned phase-complete
 capacity with independent checker.64 lab tests/strictClippy pass. Retained baseline
-preflight matches95 native states including imports; new four-way builds/captures
-still pending. No browser/default/adoption claim.
+preflight matches95 native states including imports; new four-way builds/captures completed. No browser/default/adoption claim.
+
+## Completed evidence review
+
+The same six lenses reviewed all36 raw captures and exact native/query/build/binding
+identities, generated summary,19 actual-report mutation outcomes and4 replay guards.
+All12 full lifecycle replays match95 native states; both independent windows retain
+all20 query digests at16 selections. All18 findings and3 amendments above remain
+addressed within this scope. Layout notes sparse cold lifecycle10.0625MiB exceeds
+default cold9.375MiB, despite both beating their own warm baselines; no universal
+sparse claim. Measure confirms all3 paired runs meet20% screen and original browser
+metrics remain separate. Safety confirms actual bytes independently hashed, unchanged
+webJS, preserved failed-operation state and all corruptions rejected. Consumer
+requires full original Chromium measurement before adoption; normalizer-sharing
+condition stays explicit. Teach separates valid simulated budget failures from actual
+positive captures and elapsed time from CPU ticks. Keeper verifies281 exact archives,
+initial preflight failure disclosure, two audit passes, source commits and in-progress
+MISER-012.64 all-target tests/strictClippy pass. APPROVED-WITH-CONDITIONS for
+private WASM evidence and subsequent browser trial only; no rollout approval.

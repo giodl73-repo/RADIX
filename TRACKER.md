@@ -95,7 +95,7 @@ Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and al
 
 Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
-Artifact: [evidence/EXP-024.md](evidence/EXP-024.md).
+Artifact: [evidence/EXP-025.md](evidence/EXP-025.md).
 
 Acceptance: Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption.
 

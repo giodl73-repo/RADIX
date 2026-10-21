@@ -94,7 +94,7 @@
       "title": "Prototype cold resident repositories from measured owner split",
       "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
-      "artifact": "evidence/EXP-024.md",
+      "artifact": "evidence/EXP-025.md",
       "acceptance": "Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption."
     }
   ]

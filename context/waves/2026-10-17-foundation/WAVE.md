@@ -64,3 +64,5 @@ Pulse28 measures actual native source/repository components in isolated destruct
 Pulse29 builds isolated cold-resident opt-in source owners and qualifies native parity/retention/reselect peaks/latency (EXP024); no browser/default adoption implied.
 
 Pulse30 qualifies frozen cold-resident source as actual wasm32/browser web bytecode under36 independent Node scopes (EXP025); all95 native states/imports and memory/latency screens precede browser/adoption work.
+
+Pulse30 measured: all36 actual wasm32 scopes pass parity; sparse lifecycle capacity -34.55%, windows -37.95/-43.50%, max reselect3.0102ms in Node. Six lenses approve evidence only. Full original Chromium and consumer adoption remain next; fixed250MiB/Android/private Linux remain open.

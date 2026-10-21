@@ -1,0 +1,164 @@
+{
+  "exact_generated_browser_js_wasm": true,
+  "experiment": "MISER-EXP-025",
+  "fresh_processes": 36,
+  "independent_scope_instances": true,
+  "native95_state_including_imports_parity": true,
+  "scope": "Actual wasm32 linear capacity and Node elapsed selection only; full Chromium/250MiB/Android/private Linux/adoption remain open",
+  "wasm": {
+    "default": {
+      "all75": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          8847360,
+          8847360,
+          8847360
+        ],
+        "paired_reduction_fractions": [
+          0.49626865671641796,
+          0.49626865671641796,
+          0.49626865671641796
+        ],
+        "selection_elapsed": {
+          "max_ms": 2.663,
+          "native_style_node_screen_pass": true,
+          "observations": 48,
+          "p50_ms": 1.2154,
+          "p95_ms": 2.2049
+        },
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          17563648,
+          17563648,
+          17563648
+        ]
+      },
+      "first_eight": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          8585216,
+          8585216,
+          8585216
+        ],
+        "paired_reduction_fractions": [
+          0.44017094017094016,
+          0.44017094017094016,
+          0.44017094017094016
+        ],
+        "selection_elapsed": {
+          "max_ms": 4.1115,
+          "native_style_node_screen_pass": true,
+          "observations": 48,
+          "p50_ms": 2.0209,
+          "p95_ms": 3.6649
+        },
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          15335424,
+          15335424,
+          15335424
+        ]
+      },
+      "lifecycle": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          9830400,
+          9830400,
+          9830400
+        ],
+        "paired_reduction_fractions": [
+          0.48275862068965514,
+          0.48275862068965514,
+          0.48275862068965514
+        ],
+        "selection_elapsed": null,
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          19005440,
+          19005440,
+          19005440
+        ]
+      }
+    },
+    "sparse": {
+      "all75": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          8257536,
+          8257536,
+          8257536
+        ],
+        "paired_reduction_fractions": [
+          0.43497757847533636,
+          0.43497757847533636,
+          0.43497757847533636
+        ],
+        "selection_elapsed": {
+          "max_ms": 1.8938,
+          "native_style_node_screen_pass": true,
+          "observations": 48,
+          "p50_ms": 1.0669,
+          "p95_ms": 1.7867
+        },
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          14614528,
+          14614528,
+          14614528
+        ]
+      },
+      "first_eight": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          7929856,
+          7929856,
+          7929856
+        ],
+        "paired_reduction_fractions": [
+          0.37948717948717947,
+          0.37948717948717947,
+          0.37948717948717947
+        ],
+        "selection_elapsed": {
+          "max_ms": 3.0102,
+          "native_style_node_screen_pass": true,
+          "observations": 48,
+          "p50_ms": 1.5987,
+          "p95_ms": 2.617
+        },
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          12779520,
+          12779520,
+          12779520
+        ]
+      },
+      "lifecycle": {
+        "all_paired20_percent_pass": true,
+        "cold_capacity_repeated_exact": true,
+        "cold_highwater_bytes": [
+          10551296,
+          10551296,
+          10551296
+        ],
+        "paired_reduction_fractions": [
+          0.3455284552845529,
+          0.3455284552845529,
+          0.3455284552845529
+        ],
+        "selection_elapsed": null,
+        "warm_capacity_repeated_exact": true,
+        "warm_highwater_bytes": [
+          16121856,
+          16121856,
+          16121856
+        ]
+      }
+    }
+  }
+}
