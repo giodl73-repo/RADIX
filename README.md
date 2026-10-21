@@ -121,3 +121,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP022 renderer owner inventory](evidence/EXP-022.md) finds identical5.20MiB first8 /3.73MiB after-import buffers and intact aliases in two diagnostics. No named10MiB JS owner lead or rewrite; next native source/repository ownership split.
 
 [EXP023 native owner split](evidence/EXP-023.md) measures inactive repositories at about59% of sparse engine requested retention and69% default, with exact reversed-order/repeated components and pre-release parity. MISER-012 will prototype rebuild-on-selection; no realized saving or browser acceptance claimed.
+
+[EXP024 cold resident prototype](evidence/EXP-024.md) realizes repeatable native59% sparse/69% default retention reductions, full95-state parity and <=15.574ms observed rebuilds. Isolated opt-in only; actual WASM/browser and production adoption remain next.

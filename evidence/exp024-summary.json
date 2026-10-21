@@ -1,0 +1,113 @@
+{
+  "complete95_state_and_resident_query_parity": true,
+  "experiment": "MISER-EXP-024",
+  "fresh_processes": 12,
+  "native": {
+    "default": {
+      "all75": {
+        "cold_construction_peak_bytes": 9227795,
+        "cold_maximum_switch_peak_bytes": 5813309,
+        "cold_reselect_ms": {
+          "max": 10.5292,
+          "p50": 4.79,
+          "p95": 8.439
+        },
+        "cold_retained_bytes": 3925423,
+        "native_latency_pass": true,
+        "retained20_percent_pass": true,
+        "retained_reduction_fraction": 0.6899427312872759,
+        "warm_construction_peak_bytes": 23255110,
+        "warm_retained_bytes": 12660316
+      },
+      "first_eight": {
+        "cold_construction_peak_bytes": 8042495,
+        "cold_maximum_switch_peak_bytes": 10210817,
+        "cold_reselect_ms": {
+          "max": 15.5736,
+          "p50": 7.7344,
+          "p95": 14.5882
+        },
+        "cold_retained_bytes": 6450288,
+        "native_latency_pass": true,
+        "retained20_percent_pass": true,
+        "retained_reduction_fraction": 0.6850343963704691,
+        "warm_construction_peak_bytes": 21278653,
+        "warm_retained_bytes": 20479341
+      }
+    },
+    "sparse": {
+      "all75": {
+        "cold_construction_peak_bytes": 6519804,
+        "cold_maximum_switch_peak_bytes": 4560222,
+        "cold_reselect_ms": {
+          "max": 9.1101,
+          "p50": 4.1589,
+          "p95": 8.1625
+        },
+        "cold_retained_bytes": 3603881,
+        "native_latency_pass": true,
+        "retained20_percent_pass": true,
+        "retained_reduction_fraction": 0.5897676897466766,
+        "warm_construction_peak_bytes": 14043457,
+        "warm_retained_bytes": 8784976
+      },
+      "first_eight": {
+        "cold_construction_peak_bytes": 5680639,
+        "cold_maximum_switch_peak_bytes": 6860002,
+        "cold_reselect_ms": {
+          "max": 13.2162,
+          "p50": 6.5108,
+          "p95": 10.4454
+        },
+        "cold_retained_bytes": 5167110,
+        "native_latency_pass": true,
+        "retained20_percent_pass": true,
+        "retained_reduction_fraction": 0.5924431883657193,
+        "warm_construction_peak_bytes": 12723409,
+        "warm_retained_bytes": 12678257
+      }
+    }
+  },
+  "scope": "Isolated opt-in native candidate only; actual WASM/browser/Android/default adoption gates remain open",
+  "producer_source": "ee76733100d0d9812d67105ee7a8097dcd7a8b49",
+  "analysis_source": "c77cafd4cc30eb2b8ecf2efa07e14e0940c43ff2",
+  "consumer_source": "33fe1ebc522da6784be1f8eb8f813b8030bec347",
+  "checks": {
+    "lab_all_target_tests": 59,
+    "native_engine_unit_executions": 78,
+    "native_four_variant_strict_clippy": true,
+    "actual_report_corruption_cases": 11,
+    "simulated_budget_excursions": 3,
+    "producer_negative_guards": 4,
+    "unchanged_core_data_query_and1277_selected_source_audit": true,
+    "signed_counter_positive_negative_zero_per_process": true,
+    "raw_revision_and_rebuild_rollback_tests": true,
+    "only_p50_definition_corrected_after_capture": true
+  },
+  "native_prototype_qualified": true,
+  "wasm_browser_qualified": false,
+  "host_observed_after_capture": {
+    "observed_after_captures_utc": "2026-10-21T00:43:17.9409831Z",
+    "os": {
+      "Caption": "Microsoft Windows 11 Enterprise Insider Preview",
+      "Version": "10.0.26310",
+      "BuildNumber": "26310"
+    },
+    "ram": {
+      "TotalPhysicalMemory": 34042929152
+    },
+    "architecture": "AMD64",
+    "cpu": {
+      "Name": "12th Gen Intel(R) Core(TM) i7-12800HX",
+      "NumberOfLogicalProcessors": 24
+    },
+    "scope": "Post-capture host observation, not instantaneous frequency/load attestation"
+  },
+  "next": "Validate actual WASM capacity/full lifecycle and original full browser workload before adoption. Factor shared normalization or retain exact-body guard; consumer application remains unchanged.",
+  "remaining": [
+    "Original whole-browser250MiB gate unmet",
+    "Physical Android user-deferred",
+    "Private hosted Linux independently unverified",
+    "No production/default adoption, merge or publication"
+  ]
+}

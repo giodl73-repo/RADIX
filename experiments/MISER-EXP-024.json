@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-024",
   "title": "Cold resident native repository prototype",
-  "status": "planned",
+  "status": "measured",
   "scope": "Isolated opt-in actual BrowserEngine native candidate; no production adoption",
   "baseline": "Default/sparse original prepared owner, cold feature off",
   "candidate": "Inactive source-only packages with rebuild before promotion, cold-residents opt-in",
@@ -24,7 +24,12 @@
     "adapters/cold-resident/candidate-tests.rs.inc",
     "examples/cold_residents.rs",
     "context/waves/2026-10-17-foundation/pulses/pulse-29.md",
-    "adapters/cold-resident/run.py"
+    "adapters/cold-resident/run.py",
+    "evidence/EXP-024.md",
+    "evidence/exp024-summary.json",
+    "evidence/exp024-custody.json",
+    "adapters/cold-resident/README.md",
+    "signals/roles/check/cold-resident-prototype-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

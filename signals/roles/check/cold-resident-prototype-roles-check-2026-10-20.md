@@ -38,6 +38,5 @@ Top finding: successful rebuild must precede every active/LRU mutation. Consensu
 safety/consumer/measure requires exact semantic preservation plus transient/latency
 measurement. Amendments:1 source-only inactive type;2 transactional rebuild and
 normalizer equality guard;3 signed peak accounting with independent corruption
-checks.58 lab tests/strictClippy pass; sparse-cold preflight21 engine tests pass.
-Full four-variant native matrix and final evidence remain pending. Before production
+checks.59 lab tests/strictClippy pass; final four-way78 engine tests and native Clippy pass.12 processes preserve all95 lifecycle states and resident query digests, with repeatable59% sparse/69% default native retention reductions and all native latency gates met.11 corruption/3 budget/4 producer guards and74 custody archives validate. Initial lint failure/p50 correction and all raw inputs survive. Native qualification only; actual WASM/browser remains pending. Before production
 adoption, factor shared normalization deliberately or keep the exact-body guard.
