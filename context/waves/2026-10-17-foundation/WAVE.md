@@ -74,3 +74,5 @@ Pulse31 measured: corrected full-browser pairs mixed; original250MiB fails and o
 Pulse32 audits acceptance preconditions from current raw evidence/source and latest hosted rejection; no new benchmark or gate change. Counter definition/account clearance questions pending; device testing remains explicitly deferred.
 
 Pulse33 instruments two isolated full-workload controls for query-boundary diagnosis (EXP027); no original acceptance replacement or consumer adoption.
+
+Pulse33 measured: both full diagnostics complete, worker roundtrip median14.90/14.95ms versus65.01/66.79ms Node completion;0/20 dominant in each.16 corruptions reject, simulated501ms remains diagnostic data. MISER013 diagnosis done; no Rust latency rewrite, historical529ms cause unknown, original adoption/resource/external gates unchanged. Consumer111/112/113/115 merged and exact-master hosted CI/browser green; see integration receipt.

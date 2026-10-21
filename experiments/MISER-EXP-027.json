@@ -2,12 +2,28 @@
   "schema_version": 1,
   "id": "MISER-EXP-027",
   "title": "Diagnostic completed-query timing boundaries",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Two isolated full browser workloads with explicit timing instrumentation; no normal acceptance",
   "baseline": "Exact retained EXP026 sparse-warm artifact and complete workload",
   "candidate": "No optimization candidate; diagnostic submit/post/reply/DOM observers",
-  "parity": ["75 packages/eight residents/905+332 imports/20 committed queries/restart", "Unchanged application/data/WASM bytes; instrumentation declared"],
-  "metrics": ["Node action and assertion intervals; same-page submit/post/reply/DOM stamps", "Worker roundtrip includes scheduling/engine/serialization/transport, not Rust alone"],
-  "artifacts": ["experiments/EXP-027-query-boundaries.md", "adapters/browser/query-timing.py", "adapters/browser/query-timing-hooks.mjs", "examples/query_boundaries.rs", "context/waves/2026-10-17-foundation/pulses/pulse-33.md"],
+  "parity": [
+    "75 packages/eight residents/905+332 imports/20 committed queries/restart",
+    "Unchanged application/data/WASM bytes; instrumentation declared"
+  ],
+  "metrics": [
+    "Node action and assertion intervals; same-page submit/post/reply/DOM stamps",
+    "Worker roundtrip includes scheduling/engine/serialization/transport, not Rust alone"
+  ],
+  "artifacts": [
+    "experiments/EXP-027-query-boundaries.md",
+    "adapters/browser/query-timing.py",
+    "adapters/browser/query-timing-hooks.mjs",
+    "examples/query_boundaries.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-33.md",
+    "evidence/EXP-027.md",
+    "evidence/exp027-summary.json",
+    "evidence/exp027-custody.json",
+    "signals/roles/check/query-boundaries-roles-check-2026-10-21.md"
+  ],
   "owner_role": ".roles/parliament/measure.md"
 }

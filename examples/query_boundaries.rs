@@ -19,6 +19,10 @@ fn read(p: &Path) -> Result<Value> {
     }
     Ok(serde_json::from_slice(&fs::read(p)?)?)
 }
+fn hex(v: &Value, len: usize) -> bool {
+    v.as_str()
+        .is_some_and(|s| s.len() == len && s.bytes().all(|b| b.is_ascii_hexdigit()))
+}
 fn query(v: &Value, index: usize) -> Result<Value> {
     let submits = array(&v["submits"])?;
     let posts = array(&v["requests"])?;
@@ -75,6 +79,25 @@ fn stats(values: &[Value], key: &str) -> Result<Value> {
 fn run(root: &Path) -> Result<Value> {
     let provenance = read(&root.join("provenance.json"))?;
     let report = read(&root.join("capture/report.json"))?;
+    let files = provenance["artifact_files"]
+        .as_object()
+        .ok_or_else(|| fail("missing artifact inventory"))?;
+    if files.len() != 182
+        || files.values().any(|v| !hex(v, 64))
+        || !files.contains_key("pkg/icelines_wasm_bg.wasm")
+        || !files.contains_key("src/worker.js")
+        || !hex(&provenance["producer_source"], 40)
+        || !hex(&provenance["consumer_source"], 40)
+        || !hex(&provenance["original_producer_sha256"], 64)
+        || !hex(&provenance["generated_producer_sha256"], 64)
+        || !hex(&provenance["hooks_sha256"], 64)
+        || !hex(&provenance["archive_sha256"], 64)
+        || !hex(&report["source_workload_sha256"], 64)
+        || report["artifact"]["verified_files"] != 182
+        || report["artifact"]["packages"] != 75
+    {
+        return Err(fail("missing source/artifact provenance"));
+    }
     if provenance["completed"] != true
         || provenance["exit_code"] != 0
         || provenance["experiment"] != "MISER-EXP-027"
@@ -106,8 +129,13 @@ fn run(root: &Path) -> Result<Value> {
     }
     let mut ids = BTreeSet::new();
     let mut queries = Vec::new();
+    let mut previous_commit = 0.;
     for (i, v) in raw.iter().enumerate() {
         let q = query(v, i)?;
+        if number(&v["submits"][0])? < previous_commit {
+            return Err(fail("overlapping queries"));
+        }
+        previous_commit = number(&v["commit"])?;
         if !ids.insert(q["request_id"].as_u64().unwrap())
             || (number(&totals[i])? - number(&q["node_total_ms"])?).abs() > 0.001
         {

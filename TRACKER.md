@@ -101,9 +101,9 @@ Acceptance: Exact actual-engine owner split and full pre-release parity; then re
 
 ## MISER-013: Diagnose completed browser query timing boundaries
 
-Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+Status: **done**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
 
-Artifact: [experiments/EXP-027-query-boundaries.md](experiments/EXP-027-query-boundaries.md).
+Artifact: [evidence/EXP-027.md](evidence/EXP-027.md).
 
 Acceptance: Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures.
 

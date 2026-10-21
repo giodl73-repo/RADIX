@@ -100,9 +100,9 @@
     {
       "id": "MISER-013",
       "title": "Diagnose completed browser query timing boundaries",
-      "status": "in-progress",
+      "status": "done",
       "owner_role": ".roles/parliament/measure.md",
-      "artifact": "experiments/EXP-027-query-boundaries.md",
+      "artifact": "evidence/EXP-027.md",
       "acceptance": "Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures."
     }
   ]

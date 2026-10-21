@@ -123,3 +123,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP023 native owner split](evidence/EXP-023.md) measures inactive repositories at about59% of sparse engine requested retention and69% default, with exact reversed-order/repeated components and pre-release parity. MISER-012 will prototype rebuild-on-selection; no realized saving or browser acceptance claimed.
 
 [EXP024 cold resident prototype](evidence/EXP-024.md) realizes repeatable native59% sparse/69% default retention reductions, full95-state parity and <=15.574ms observed rebuilds. Isolated opt-in only; actual WASM/browser and production adoption remain next.
+
+[EXP027 query timing boundaries](evidence/EXP-027.md) completes two instrumented full workloads: worker median about15ms versus65/67ms automated completion; worker dominance rejected in both, historical529ms unexplained and gates unchanged. [Consumer integration](evidence/INTEGRATION-2026-10-21.md) records111/112/113/115 merges and successful exact-master CI, separately from private lab/resource acceptance.
