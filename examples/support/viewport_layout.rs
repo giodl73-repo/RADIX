@@ -11,6 +11,7 @@ pub(super) struct Timeline {
     pid: u64,
     marks: BTreeMap<(u64, bool), (u64, i64)>,
     layouts: Vec<Span>,
+    render: bool,
 }
 impl Timeline {
     pub(super) fn new(pid: u64) -> Self {
@@ -18,13 +19,24 @@ impl Timeline {
             pid,
             marks: BTreeMap::new(),
             layouts: Vec::new(),
+            render: false,
         }
+    }
+    pub(super) fn new_render(pid: u64) -> Self {
+        let mut t = Self::new(pid);
+        t.render = true;
+        t
     }
     pub(super) fn observe(&mut self, e: &Event) -> Result<()> {
         if e.pid != self.pid {
             return Ok(());
         }
-        if let Some(s) = e.name.strip_prefix("miser_viewport_draw_") {
+        let prefix = if self.render {
+            "miser_viewport_render_"
+        } else {
+            "miser_viewport_draw_"
+        };
+        if let Some(s) = e.name.strip_prefix(prefix) {
             if !e.cat.split(',').any(|s| s == "blink.user_timing") {
                 return Err(fail("draw marker has wrong category"));
             }
@@ -57,15 +69,18 @@ impl Timeline {
         Ok(())
     }
     pub(super) fn analyze(self, report: &Value) -> Result<Value> {
-        if report["experiment"] != "MISER-EXP-029"
-            || report["diagnostic"] != true
+        if !matches!(
+            report["experiment"].as_str(),
+            Some("MISER-EXP-029" | "MISER-EXP-030")
+        ) || report["diagnostic"] != true
             || report["acceptance_eligible"] != false
             || report["diagnostic_sampler_limit_ms"] != 300000
             || report["viewport_timing"]["overflow"] != false
         {
             return Err(fail("invalid diagnostic timing scope"));
         }
-        let draws = array(&report["viewport_timing"]["draws"])?;
+        let draws =
+            array(&report["viewport_timing"][if self.render { "renders" } else { "draws" }])?;
         if draws.len() < 97 || self.marks.len() != draws.len() * 2 {
             return Err(fail("incomplete draw marker matrix"));
         }
@@ -121,9 +136,13 @@ impl Timeline {
                     return Err(fail("geometry read outside draw"));
                 }
                 if read["tag"] == "TABLE" {
-                    table_reads += 1;
+                    if !self.render {
+                        table_reads += 1;
+                    }
                 } else if read["tag"] != "TBODY" || read["id"] != "rows" {
                     return Err(fail("unexpected draw geometry target"));
+                } else if self.render {
+                    table_reads += 1;
                 }
             }
             spans.push(Span { start, end, tid });
@@ -199,7 +218,13 @@ impl Timeline {
             if s["viewport"].is_null() {
                 continue;
             }
-            let count = unsigned(&s["viewport"]["draw_count"])?;
+            let count = unsigned(
+                &s["viewport"][if self.render {
+                    "render_count"
+                } else {
+                    "draw_count"
+                }],
+            )?;
             if count < previous_count
                 || count > draws.len() as u64
                 || s["viewport"]["overflow"] != false
@@ -239,12 +264,218 @@ impl Timeline {
             json!({"draws":rows,"updating_draws":updating,"updating_draws_with_contained_layout":forced,"all_page_native_layouts":self.layouts.len(),"page_layouts_outside_draws":outside,"first8_has_contained_layout":first8_forced,"warm_queries_have_contained_layout":warm_forced,"checkpoint_metrics":checkpoint_metrics,"synchronous_draw_lead":forced*2>=updating&&first8_forced&&warm_forced}),
         )
     }
+    pub(super) fn analyze_render(mut self, report: &Value, draw_info: &Value) -> Result<Value> {
+        if !self.render || report["experiment"] != "MISER-EXP-030" {
+            return Err(fail("outer-render scope mismatch"));
+        }
+        let renders = array(&report["viewport_timing"]["renders"])?;
+        let raw_draws = array(&report["viewport_timing"]["draws"])?;
+        let native_draws = array(&draw_info["draws"])?;
+        for r in renders {
+            let id = unsigned(&r["id"])?;
+            let nested = raw_draws
+                .iter()
+                .filter(|d| d["render_id"].as_u64() == Some(id))
+                .collect::<Vec<_>>();
+            if nested.len() != 1 {
+                return Err(fail("render must have one matched nested draw"));
+            }
+            let draw_id = unsigned(&nested[0]["id"])?;
+            let d = native_draws
+                .iter()
+                .find(|d| d["id"] == draw_id)
+                .ok_or_else(|| fail("missing native nested draw"))?;
+            let (start, tid) = *self
+                .marks
+                .get(&(id, false))
+                .ok_or_else(|| fail("missing render begin"))?;
+            let (end, end_tid) = *self
+                .marks
+                .get(&(id, true))
+                .ok_or_else(|| fail("missing render end"))?;
+            if tid != end_tid
+                || d["native_tid"] != tid
+                || unsigned(&d["native_start"])? < start
+                || unsigned(&d["native_end"])? > end
+                || r["phase"] != nested[0]["phase"]
+            {
+                return Err(fail("invalid nested render/draw containment"));
+            }
+        }
+        for (raw, d) in raw_draws.iter().zip(native_draws) {
+            let containers = renders
+                .iter()
+                .filter(|r| {
+                    let Some(id) = r["id"].as_u64() else {
+                        return false;
+                    };
+                    let (Some(&(a, tid)), Some(&(b, _))) =
+                        (self.marks.get(&(id, false)), self.marks.get(&(id, true)))
+                    else {
+                        return false;
+                    };
+                    d["native_tid"] == tid
+                        && d["native_start"].as_u64().is_some_and(|s| s >= a)
+                        && d["native_end"].as_u64().is_some_and(|e| e <= b)
+                })
+                .collect::<Vec<_>>();
+            if containers.len() > 1
+                || (raw["render_id"].is_null() && !containers.is_empty())
+                || (!raw["render_id"].is_null()
+                    && (containers.len() != 1 || containers[0]["id"] != raw["render_id"]))
+            {
+                return Err(fail("draw render-parent mismatch"));
+            }
+        }
+        let original = self.layouts.len();
+        let mut contained = 0;
+        let mut partial = 0;
+        self.layouts.retain(|l| {
+            let matches = native_draws
+                .iter()
+                .filter_map(|d| draw_overlap(l, d))
+                .collect::<Vec<_>>();
+            if matches.contains(&true) {
+                contained += 1;
+                false
+            } else if !matches.is_empty() {
+                partial += 1;
+                false
+            } else {
+                true
+            }
+        });
+        let mut result = self.analyze(report)?;
+        let map = result
+            .as_object_mut()
+            .ok_or_else(|| fail("missing render result"))?;
+        for (old, new) in [
+            ("draws", "renders"),
+            ("updating_draws", "render_calls"),
+            (
+                "updating_draws_with_contained_layout",
+                "renders_with_exclusive_layout",
+            ),
+            (
+                "page_layouts_outside_draws",
+                "layout_events_outside_render_after_draw_exclusion",
+            ),
+            (
+                "first8_has_contained_layout",
+                "first8_has_exclusive_render_layout",
+            ),
+            (
+                "warm_queries_have_contained_layout",
+                "warm_has_exclusive_render_layout",
+            ),
+            ("synchronous_draw_lead", "exclusive_outer_render_lead"),
+        ] {
+            let v = map
+                .remove(old)
+                .ok_or_else(|| fail("missing generic analysis field"))?;
+            map.insert(new.into(), v);
+        }
+        map.insert("all_page_native_layouts".into(), json!(original));
+        map.insert(
+            "excluded_layouts_contained_in_draw".into(),
+            json!(contained),
+        );
+        map.insert(
+            "excluded_layouts_partly_overlapping_draw".into(),
+            json!(partial),
+        );
+        for s in map["checkpoint_metrics"]
+            .as_array_mut()
+            .ok_or_else(|| fail("missing checkpoint metrics"))?
+        {
+            let o = s
+                .as_object_mut()
+                .ok_or_else(|| fail("invalid checkpoint"))?;
+            let count = o
+                .remove("draw_count")
+                .ok_or_else(|| fail("missing count"))?;
+            o.insert("render_count".into(), count);
+        }
+        Ok(result)
+    }
+}
+fn draw_overlap(l: &Span, d: &Value) -> Option<bool> {
+    if d["native_tid"] != l.tid {
+        return None;
+    }
+    let (a, b) = (d["native_start"].as_u64()?, d["native_end"].as_u64()?);
+    if a <= l.start && l.end <= b {
+        Some(true)
+    } else if a < l.end && l.start < b {
+        Some(false)
+    } else {
+        None
+    }
 }
 #[cfg(test)]
 mod tests {
     use super::*;
     fn e(v: Value) -> Event {
         serde_json::from_value(v).unwrap()
+    }
+    #[test]
+    fn nested_layout_never_qualifies_as_exclusive_outer_work() {
+        let draw = json!({"native_tid":2,"native_start":10,"native_end":20});
+        assert_eq!(
+            draw_overlap(
+                &Span {
+                    start: 12,
+                    end: 15,
+                    tid: 2
+                },
+                &draw
+            ),
+            Some(true)
+        );
+        assert_eq!(
+            draw_overlap(
+                &Span {
+                    start: 10,
+                    end: 10,
+                    tid: 2
+                },
+                &draw
+            ),
+            Some(true)
+        );
+        assert_eq!(
+            draw_overlap(
+                &Span {
+                    start: 9,
+                    end: 11,
+                    tid: 2
+                },
+                &draw
+            ),
+            Some(false)
+        );
+        assert_eq!(
+            draw_overlap(
+                &Span {
+                    start: 1,
+                    end: 8,
+                    tid: 2
+                },
+                &draw
+            ),
+            None
+        );
+        assert_eq!(
+            draw_overlap(
+                &Span {
+                    start: 12,
+                    end: 15,
+                    tid: 3
+                },
+                &draw
+            ),
+            None
+        );
     }
     #[test]
     fn marker_and_layout_formats_are_strict() {

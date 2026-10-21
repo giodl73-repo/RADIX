@@ -175,10 +175,14 @@ struct Stream<'a> {
     plans: &'a mut [Plan],
     events: usize,
     timeline: Option<viewport_layout::Timeline>,
+    render_timeline: Option<viewport_layout::Timeline>,
 }
 impl Stream<'_> {
     fn event(&mut self, e: Event) -> Result<()> {
         self.events += 1;
+        if let Some(timeline) = &mut self.render_timeline {
+            timeline.observe(&e)?;
+        }
         if let Some(timeline) = &mut self.timeline {
             timeline.observe(&e)?;
         }
@@ -389,7 +393,7 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
     }
     Ok(out)
 }
-fn analyze(dir: &Path, linked: &Value, with_draws: bool) -> Result<Value> {
+fn analyze(dir: &Path, linked: &Value, with_draws: bool, with_renders: bool) -> Result<Value> {
     let report = read(&dir.join("report.json"))?;
     let mut plans = plans(&report, linked)?;
     let path = dir.join("trace.json");
@@ -399,6 +403,13 @@ fn analyze(dir: &Path, linked: &Value, with_draws: bool) -> Result<Value> {
     let mut stream = Stream {
         plans: &mut plans,
         events: 0,
+        render_timeline: if with_renders {
+            Some(viewport_layout::Timeline::new_render(unsigned(
+                &linked["page_pid"],
+            )?))
+        } else {
+            None
+        },
         timeline: if with_draws {
             Some(viewport_layout::Timeline::new(unsigned(
                 &linked["page_pid"],
@@ -419,10 +430,18 @@ fn analyze(dir: &Path, linked: &Value, with_draws: bool) -> Result<Value> {
         .take()
         .map(|t| t.analyze(&report))
         .transpose()?;
+    let render_layout = match (stream.render_timeline.take(), layout.as_ref()) {
+        (Some(t), Some(d)) => Some(t.analyze_render(&report, d)?),
+        (None, _) => None,
+        _ => return Err(fail("render analysis requires nested draw validation")),
+    };
     let records=plans.into_iter().map(|p|Ok(json!({"phase":p.phase,"role":p.role,"pid":p.pid,"exported_id":p.export,"native_span_start":p.start,"native_span_end":p.end,"inventory":p.found.ok_or_else(||fail("missing process-local role checkpoint"))?}))).collect::<Result<Vec<_>>>()?;
     let mut result = json!({"directory":dir,"artifact":report["artifact"],"events_streamed":events,"records":records});
     if let Some(layout) = layout {
         result["viewport_layout"] = layout;
+    }
+    if let Some(render) = render_layout {
+        result["viewport_render"] = render;
     }
     Ok(result)
 }
@@ -457,7 +476,8 @@ fn leads(runs: &[Value]) -> Result<Vec<Value>> {
 }
 fn main() -> Result<()> {
     let mut args = std::env::args().skip(1).collect::<Vec<_>>();
-    let with_draws = args.last().is_some_and(|s| s == "--draws");
+    let with_renders = args.last().is_some_and(|s| s == "--renders");
+    let with_draws = with_renders || args.last().is_some_and(|s| s == "--draws");
     if with_draws {
         args.pop();
     }
@@ -476,7 +496,7 @@ fn main() -> Result<()> {
     let runs = args[1..]
         .iter()
         .enumerate()
-        .map(|(i, p)| analyze(Path::new(p), &replay["runs"][i], with_draws))
+        .map(|(i, p)| analyze(Path::new(p), &replay["runs"][i], with_draws, with_renders))
         .collect::<Result<Vec<_>>>()?;
     if runs[0]["artifact"] != runs[1]["artifact"] {
         return Err(fail("artifact drift"));
@@ -493,6 +513,19 @@ fn main() -> Result<()> {
                 .unwrap()
                 .iter()
                 .all(|r| r["viewport_layout"]["synchronous_draw_lead"] == true)
+        );
+    }
+    if with_renders {
+        result["experiment"] = json!("MISER-EXP-030");
+        result["scope"] = json!(
+            "Instrumented outer render/native-layout linkage, excluding nested draw overlaps; no normal acceptance"
+        );
+        result["exclusive_outer_render_lead"] = json!(
+            result["runs"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .all(|r| r["viewport_render"]["exclusive_outer_render_lead"] == true)
         );
     }
     println!("{}", serde_json::to_string_pretty(&result)?);
@@ -548,6 +581,7 @@ mod tests {
             plans: &mut p,
             events: 0,
             timeline: None,
+            render_timeline: None,
         };
         let e = |id: &str, detail: &str| {
             serde_json::from_value(json!({"ph":"v","pid":1,"ts":15,"id":id,"args":{"dumps":{"level_of_detail":detail,"allocators":{"gpu":{"attrs":{}}}}}})).unwrap()
@@ -565,6 +599,7 @@ mod tests {
                 plans: &mut plans,
                 events: 0,
                 timeline: None,
+                render_timeline: None,
             };
             let mut d = serde_json::Deserializer::from_str(input);
             assert!(EnvelopeSeed(&mut stream).deserialize(&mut d).is_err());

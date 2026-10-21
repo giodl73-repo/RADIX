@@ -84,3 +84,5 @@ Pulse34 measured:36 exact role/checkpoint inventories from retained EXP016 runs3
 Pulse35 measures current viewport draw/native-layout linkage in two complete instrumented controls (EXP029), before selecting a rewrite.
 
 Pulse35 measured:2 full corrected diagnostics, all18 dumps/no trace loss;0/97 updating draws contain Layout in each.626/627 renderer Layout events outside draws; no rewrite. After8 Blink25.553/3.256MiB is variable. Initial sampler final-guard bug/full failed capture preserved.15 corruptions reject; EXP028 replay byte-identical. MISER011/012/resource/external gates remain open.
+
+Pulse36 measures outer render/native-layout linkage with explicit nested draw exclusion (EXP030); previous negative draw result and resource gates remain fixed.
