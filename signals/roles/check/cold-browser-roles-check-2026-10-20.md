@@ -48,3 +48,22 @@ mandatory. Source safety finding includes compressed-size API contract, not just
 integrity. Added Rust cross-variant checker has4 tests; total68 lab tests/strictClippy
 pass. Initial Vec inference failure fixed before analysis; raw compiler log retained.
 Final source/captures/custody review pending. No preliminary result hidden or adopted.
+
+## Completed six-lens evidence review
+
+All18 findings/3 amendments above are addressed within evidence scope. Layout
+confirms real WASM gain does not produce consistent OS saving: final pairs -1.746
+and+12.738MiB private; both working sets regress. Measure checks all82 phases/all
+PIDs/raw maxima/terminal boundaries, actual230/226/234/224ms median sampling and
+all8 retained runs. Original250MiB fails; warm-control529.244ms fails500ms and is
+not rerun away. Safety verifies exact template/app/catalog/data/binary hashes,
+canonical Node compressed metadata and13 corrupted-report rejections/valid simulated
+501ms gate failure. Consumer checks all five exact-cold Chromium UI suites and
+24-page/two-parser933-row PDF, while Android/private Linux/default/normalizer conditions
+remain separate. Teach separates private/summed working set/shared pages/linear
+capacity and observed blank-browser prefix from any immutable-floor claim. Keeper
+checks159 compressed+expanded-verified archives, both sources, corrected staging,
+initial source/type failures, UI/source/PDF/capture provenance and in-progress tracker.
+68 tests/strictClippy/fmt/checker pass. P1:0, P2:6 resolved, P3:12 retained as bounded
+conditions. APPROVED-WITH-CONDITIONS for honest private evidence only. Whole-browser
+optimization qualification fails; do not adopt/default/merge/publish or waive gates.

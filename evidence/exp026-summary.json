@@ -1,0 +1,112 @@
+{
+  "both_paired_private_improve": false,
+  "experiment": "MISER-EXP-026",
+  "fresh_browsers": 4,
+  "paired": [
+    {
+      "cold": "2-sparse-cold",
+      "private_delta_bytes": -1830912,
+      "private_improves": true,
+      "private_reduction_fraction": 0.00450264417023416,
+      "warm": "1-sparse-warm",
+      "working_set_delta_bytes": 786432,
+      "working_set_improves": false
+    },
+    {
+      "cold": "3-sparse-cold",
+      "private_delta_bytes": 13357056,
+      "private_improves": false,
+      "private_reduction_fraction": -0.03296903276683083,
+      "warm": "4-sparse-warm",
+      "working_set_delta_bytes": 17076224,
+      "working_set_improves": false
+    }
+  ],
+  "runs": [
+    {
+      "all20_warm_queries_500ms_pass": true,
+      "all82_phases": true,
+      "blank_browser_private_peak_bytes": 237469696,
+      "blank_browser_working_set_peak_bytes": 491929600,
+      "directory": "1-sparse-warm",
+      "private_250_mib_pass": false,
+      "private_peak_bytes": 406630400,
+      "samples": 233,
+      "sampling": {
+        "actual_max_interval_ms": 1136,
+        "actual_median_interval_ms": 230,
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500
+      },
+      "variant": "sparse-warm",
+      "warm_query_max_ms": 97.9247999999934,
+      "warm_query_p95_ms": 95.87710000001243,
+      "working_set_250_mib_pass": false,
+      "working_set_peak_bytes": 699031552
+    },
+    {
+      "all20_warm_queries_500ms_pass": true,
+      "all82_phases": true,
+      "blank_browser_private_peak_bytes": 243056640,
+      "blank_browser_working_set_peak_bytes": 497102848,
+      "directory": "2-sparse-cold",
+      "private_250_mib_pass": false,
+      "private_peak_bytes": 404799488,
+      "samples": 241,
+      "sampling": {
+        "actual_max_interval_ms": 1114,
+        "actual_median_interval_ms": 226,
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500
+      },
+      "variant": "sparse-cold",
+      "warm_query_max_ms": 97.3240000000078,
+      "warm_query_p95_ms": 95.56489999999758,
+      "working_set_250_mib_pass": false,
+      "working_set_peak_bytes": 699817984
+    },
+    {
+      "all20_warm_queries_500ms_pass": true,
+      "all82_phases": true,
+      "blank_browser_private_peak_bytes": 239603712,
+      "blank_browser_working_set_peak_bytes": 496467968,
+      "directory": "3-sparse-cold",
+      "private_250_mib_pass": false,
+      "private_peak_bytes": 418496512,
+      "samples": 244,
+      "sampling": {
+        "actual_max_interval_ms": 1140,
+        "actual_median_interval_ms": 234,
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500
+      },
+      "variant": "sparse-cold",
+      "warm_query_max_ms": 91.08400000000256,
+      "warm_query_p95_ms": 87.90760000000591,
+      "working_set_250_mib_pass": false,
+      "working_set_peak_bytes": 722096128
+    },
+    {
+      "all20_warm_queries_500ms_pass": false,
+      "all82_phases": true,
+      "blank_browser_private_peak_bytes": 236630016,
+      "blank_browser_working_set_peak_bytes": 482852864,
+      "directory": "4-sparse-warm",
+      "private_250_mib_pass": false,
+      "private_peak_bytes": 405139456,
+      "samples": 231,
+      "sampling": {
+        "actual_max_interval_ms": 1254,
+        "actual_median_interval_ms": 224,
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500
+      },
+      "variant": "sparse-warm",
+      "warm_query_max_ms": 529.2437999999966,
+      "warm_query_p95_ms": 101.507099999988,
+      "working_set_250_mib_pass": false,
+      "working_set_peak_bytes": 705019904
+    }
+  ],
+  "scope": "Original full OS browser group, no PID exclusions; WASM linear capacity separate. No Android/private Linux/adoption acceptance."
+}

@@ -68,3 +68,5 @@ Pulse30 qualifies frozen cold-resident source as actual wasm32/browser web bytec
 Pulse30 measured: all36 actual wasm32 scopes pass parity; sparse lifecycle capacity -34.55%, windows -37.95/-43.50%, max reselect3.0102ms in Node. Six lenses approve evidence only. Full original Chromium and consumer adoption remain next; fixed250MiB/Android/private Linux remain open.
 
 Pulse31 compares exact warm/cold bytecode in four unchanged full Chromium workloads (EXP026); original250MiB and all external/adoption gates stay fixed.
+
+Pulse31 measured: corrected full-browser pairs mixed; original250MiB fails and one529ms warm-control sample fails500ms. Cold semantic/offline/resident/catalog/viewport/PDF checks pass.159 archives retain all8 runs/preliminary metadata correction. No default adoption or budget waiver.

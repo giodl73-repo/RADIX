@@ -73,3 +73,5 @@ EXP-008: [actual core catalog binding](EXP-008.md), [81 semantic checkpoints](ex
 EXP-009: [actual mutable Constraint binding](EXP-009.md), [81 identity-aware checkpoints](exp009-mutable-query-windows-001.json), [custody](exp009-custody.json), and [six-role review](../signals/roles/check/icelines-mutable-query-roles-check-2026-10-18.md). Native query/storage parity passes; production ownership and resource gates remain.
 
 EXP-025: [cold resident actual WASM](EXP-025.md), [generated summary](exp025-summary.json), [exact custody](exp025-custody.json), [six-role review](../signals/roles/check/cold-wasm-roles-check-2026-10-20.md). All36 fresh Node scopes pass native parity and memory/latency screens; no whole-browser/adoption claim.
+
+EXP-026: [full Chromium cold comparison](EXP-026.md), [raw-derived summary](exp026-summary.json), [custody](exp026-custody.json), [six-role review](../signals/roles/check/cold-browser-roles-check-2026-10-20.md). Functional browser suites pass; mixed OS memory directions and original budget/timing failures are retained; candidate not adopted.

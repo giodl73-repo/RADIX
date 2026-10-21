@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-026",
   "title": "Full unchanged Chromium cold-resident comparison",
-  "status": "planned",
+  "status": "measured",
   "scope": "Isolated composite lab browser artifacts, original normal OS workload",
   "baseline": "EXP025 sparse-warm exact bytecode plus unchanged retained9bae UI/data",
   "candidate": "EXP025 sparse-cold bytecode with same UI/data; manifest metadata regenerated",
@@ -22,7 +22,11 @@
     "context/waves/2026-10-17-foundation/pulses/pulse-31.md",
     "adapters/cold-wasm/browser-audit.py",
     "examples/cold_browser.rs",
-    "signals/roles/check/cold-browser-roles-check-2026-10-20.md"
+    "signals/roles/check/cold-browser-roles-check-2026-10-20.md",
+    "adapters/cold-wasm/browser-ui.py",
+    "evidence/EXP-026.md",
+    "evidence/exp026-summary.json",
+    "evidence/exp026-custody.json"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }
