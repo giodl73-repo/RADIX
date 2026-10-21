@@ -20,7 +20,10 @@ def main(out):
     work=out/'full-workload.mjs';work.write_text(workload,encoding='utf-8')
     original=CONSUMER/'icelines-browser/e2e/sample-browser-memory.ps1'
     # Diagnostic duration allowance only. Every counter/process/discovery rule stays.
-    sampler=out/'sample-diagnostic.ps1';sampler.write_text(patched(original.read_text(),'-lt 180000','-lt 300000'),encoding='utf-8')
+    sampler_source=patched(original.read_text(),'-lt 180000','-lt 300000')
+    sampler_source=patched(sampler_source,'-ge 180000','-ge 300000')
+    sampler_source=patched(sampler_source,'180-second limit','300-second limit')
+    sampler=out/'sample-diagnostic.ps1';sampler.write_text(sampler_source,encoding='utf-8')
     code=(ROOT/'adapters/browser/startup.mjs').read_text()
     code="import { installViewportTiming } from '"+(ROOT/'adapters/browser/viewport-timing-hooks.mjs').as_uri()+"';\n"+code
     code=patched(code,"await import('./full-workload.mjs')","await import('"+work.as_uri()+"')")
