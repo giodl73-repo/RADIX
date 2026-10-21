@@ -29,6 +29,11 @@ fn unsigned(v: &Value) -> Result<u64> {
 }
 fn bytes(v: &Value) -> Result<BTreeMap<String, u64>> {
     let mut out = BTreeMap::new();
+    // Structural placeholder nodes may have no attributes. Preserve absence;
+    // never manufacture a zero-valued size/effective_size for them.
+    if v.is_null() {
+        return Ok(out);
+    }
     for (key, a) in v.as_object().ok_or_else(|| fail("missing attributes"))? {
         if a["units"] == "bytes" {
             if a["type"] != "scalar" {
@@ -401,6 +406,7 @@ mod tests {
     use super::*;
     #[test]
     fn byte_units_and_overflow_are_strict() {
+        assert!(bytes(&Value::Null).unwrap().is_empty());
         assert_eq!(
             bytes(&json!({"size":{"units":"bytes","type":"scalar","value":"10"}})).unwrap()["size"],
             16
