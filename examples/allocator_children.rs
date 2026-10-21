@@ -12,6 +12,8 @@ use std::{
     path::Path,
 };
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
+#[path = "support/viewport_layout.rs"]
+mod viewport_layout;
 fn fail(s: &str) -> Box<dyn Error> {
     io::Error::other(s).into()
 }
@@ -151,6 +153,14 @@ struct Plan {
 #[derive(Deserialize)]
 struct Event {
     #[serde(default)]
+    name: String,
+    #[serde(default)]
+    cat: String,
+    #[serde(default)]
+    tid: i64,
+    #[serde(default)]
+    dur: Value,
+    #[serde(default)]
     ph: String,
     #[serde(default)]
     pid: u64,
@@ -164,10 +174,14 @@ struct Event {
 struct Stream<'a> {
     plans: &'a mut [Plan],
     events: usize,
+    timeline: Option<viewport_layout::Timeline>,
 }
 impl Stream<'_> {
     fn event(&mut self, e: Event) -> Result<()> {
         self.events += 1;
+        if let Some(timeline) = &mut self.timeline {
+            timeline.observe(&e)?;
+        }
         if e.ph != "v" || e.args.get("dumps").is_none() {
             return Ok(());
         }
@@ -375,7 +389,7 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
     }
     Ok(out)
 }
-fn analyze(dir: &Path, linked: &Value) -> Result<Value> {
+fn analyze(dir: &Path, linked: &Value, with_draws: bool) -> Result<Value> {
     let report = read(&dir.join("report.json"))?;
     let mut plans = plans(&report, linked)?;
     let path = dir.join("trace.json");
@@ -385,6 +399,13 @@ fn analyze(dir: &Path, linked: &Value) -> Result<Value> {
     let mut stream = Stream {
         plans: &mut plans,
         events: 0,
+        timeline: if with_draws {
+            Some(viewport_layout::Timeline::new(unsigned(
+                &linked["page_pid"],
+            )?))
+        } else {
+            None
+        },
     };
     let mut deserializer = serde_json::Deserializer::from_reader(BufReader::new(File::open(path)?));
     EnvelopeSeed(&mut stream).deserialize(&mut deserializer)?;
@@ -393,10 +414,17 @@ fn analyze(dir: &Path, linked: &Value) -> Result<Value> {
         return Err(fail("trace event count mismatch"));
     }
     let events = stream.events;
+    let layout = stream
+        .timeline
+        .take()
+        .map(|t| t.analyze(&report))
+        .transpose()?;
     let records=plans.into_iter().map(|p|Ok(json!({"phase":p.phase,"role":p.role,"pid":p.pid,"exported_id":p.export,"native_span_start":p.start,"native_span_end":p.end,"inventory":p.found.ok_or_else(||fail("missing process-local role checkpoint"))?}))).collect::<Result<Vec<_>>>()?;
-    Ok(
-        json!({"directory":dir,"artifact":report["artifact"],"events_streamed":events,"records":records}),
-    )
+    let mut result = json!({"directory":dir,"artifact":report["artifact"],"events_streamed":events,"records":records});
+    if let Some(layout) = layout {
+        result["viewport_layout"] = layout;
+    }
+    Ok(result)
 }
 fn leads(runs: &[Value]) -> Result<Vec<Value>> {
     let mut out = Vec::new();
@@ -428,7 +456,11 @@ fn leads(runs: &[Value]) -> Result<Vec<Value>> {
     Ok(out)
 }
 fn main() -> Result<()> {
-    let args = std::env::args().skip(1).collect::<Vec<_>>();
+    let mut args = std::env::args().skip(1).collect::<Vec<_>>();
+    let with_draws = args.last().is_some_and(|s| s == "--draws");
+    if with_draws {
+        args.pop();
+    }
     if args.len() != 3 {
         return Err(fail(
             "provide qualified replay JSON and two original run directories",
@@ -444,17 +476,26 @@ fn main() -> Result<()> {
     let runs = args[1..]
         .iter()
         .enumerate()
-        .map(|(i, p)| analyze(Path::new(p), &replay["runs"][i]))
+        .map(|(i, p)| analyze(Path::new(p), &replay["runs"][i], with_draws))
         .collect::<Result<Vec<_>>>()?;
     if runs[0]["artifact"] != runs[1]["artifact"] {
         return Err(fail("artifact drift"));
     }
-    println!(
-        "{}",
-        serde_json::to_string_pretty(
-            &json!({"experiment":"MISER-EXP-028","scope":"Historical instrumented allocator inventory, no additive totals or normal acceptance","repeated_child_leads":leads(&runs)?,"runs":runs})
-        )?
-    );
+    let mut result = json!({"experiment":"MISER-EXP-028","scope":"Historical instrumented allocator inventory, no additive totals or normal acceptance","repeated_child_leads":leads(&runs)?,"runs":runs});
+    if with_draws {
+        result["experiment"] = json!("MISER-EXP-029");
+        result["scope"] = json!(
+            "Current retained-artifact instrumented viewport/layout linkage; no normal acceptance"
+        );
+        result["synchronous_draw_lead"] = json!(
+            result["runs"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .all(|r| r["viewport_layout"]["synchronous_draw_lead"] == true)
+        );
+    }
+    println!("{}", serde_json::to_string_pretty(&result)?);
     Ok(())
 }
 #[cfg(test)]
@@ -506,6 +547,7 @@ mod tests {
         let mut s = Stream {
             plans: &mut p,
             events: 0,
+            timeline: None,
         };
         let e = |id: &str, detail: &str| {
             serde_json::from_value(json!({"ph":"v","pid":1,"ts":15,"id":id,"args":{"dumps":{"level_of_detail":detail,"allocators":{"gpu":{"attrs":{}}}}}})).unwrap()
@@ -522,6 +564,7 @@ mod tests {
             let mut stream = Stream {
                 plans: &mut plans,
                 events: 0,
+                timeline: None,
             };
             let mut d = serde_json::Deserializer::from_str(input);
             assert!(EnvelopeSeed(&mut stream).deserialize(&mut d).is_err());

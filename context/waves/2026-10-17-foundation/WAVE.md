@@ -80,3 +80,5 @@ Pulse33 measured: both full diagnostics complete, worker roundtrip median14.90/1
 Pulse34 inventories named renderer/GPU allocator children offline from complete EXP016 raw traces (EXP028); no new browser measurement or optimization claim.
 
 Pulse34 measured:36 exact role/checkpoint inventories from retained EXP016 runs3/4, original custody verified.20 matching large aggregate child paths overlap; specific LogicalLineItems9.865/9.774MiB family below screen.15 corruptions reject; no rewrite or memory gain. MISER011/012 remain in progress; next current-artifact viewport/layout lifetime linkage.
+
+Pulse35 measures current viewport draw/native-layout linkage in two complete instrumented controls (EXP029), before selecting a rewrite.
