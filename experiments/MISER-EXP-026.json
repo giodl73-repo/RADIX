@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-026",
+  "title": "Full unchanged Chromium cold-resident comparison",
+  "status": "planned",
+  "scope": "Isolated composite lab browser artifacts, original normal OS workload",
+  "baseline": "EXP025 sparse-warm exact bytecode plus unchanged retained9bae UI/data",
+  "candidate": "EXP025 sparse-cold bytecode with same UI/data; manifest metadata regenerated",
+  "parity": [
+    "75 ordered packages/eight residents/905+332 imports/20 queries/restart/all82 phases",
+    "Original browser launch/viewport/OS sampler; post attribution only after sampler exit",
+    "Exact app/data/source byte custody; full native/WASM semantics qualified in EXP024/025"
+  ],
+  "metrics": [
+    "Four fresh browsers warm/cold/cold/warm, both paired peak directions",
+    "All raw OS private/working-set maxima, no PID exclusions,250MiB gate unchanged",
+    "20 completed warm queries <=500ms; actual sampling intervals retained"
+  ],
+  "artifacts": [
+    "experiments/EXP-026-cold-browser.md",
+    "adapters/cold-wasm/browser.py",
+    "context/waves/2026-10-17-foundation/pulses/pulse-31.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}
