@@ -39,4 +39,4 @@ Consensus layout/measure/safety requires allocation-free releases with exact
 order-independent conservation. Amendments: (1) four components plus exact remaining
 envelope; (2) in-place zero-allocation releases and unchanged allocator; (3) isolated
 append-only source hooks with pre-release full semantics.52 lab tests/strictClippy
-pass. Native capture and final evidence checks remain pending.
+pass. 12 fresh processes/24 scopes, both release orders and3 repetitions agree exactly on components and full pre-release semantics. Both native strictClippy pass;9 actual-report and4 producer negatives reject corruptions;1277-file source audit and52 archive custody checks pass. Inactive repositories meet20% lead in both states/backends. MISER-012 prototypes next; no implemented saving or adoption. Original browser/mobile/private-hosted gates remain open.

@@ -88,6 +88,14 @@
       "owner_role": ".roles/parliament/measure.md",
       "artifact": "evidence/EXP-022.md",
       "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption."
+    },
+    {
+      "id": "MISER-012",
+      "title": "Prototype cold resident repositories from measured owner split",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-023.md",
+      "acceptance": "Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption."
     }
   ]
 }

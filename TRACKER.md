@@ -91,3 +91,11 @@ Artifact: [evidence/EXP-022.md](evidence/EXP-022.md).
 
 Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption.
 
+## MISER-012: Prototype cold resident repositories from measured owner split
+
+Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+
+Artifact: [evidence/EXP-023.md](evidence/EXP-023.md).
+
+Acceptance: Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption.
+
