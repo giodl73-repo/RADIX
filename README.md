@@ -131,3 +131,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP029 viewport/layout linkage](evidence/EXP-029.md) rejects synchronous draw-layout as a rewrite lead:0/97 updating calls in each of two full diagnostics. Renderer layout events occur outside draw markers; contemporary after8 Blink25.6/3.3MiB variability prevents a stable retained-owner claim. No optimization or changed resource gate.
 
 [EXP030 outer render](evidence/EXP-030.md) qualifies a targeted operation:97/97 renders contain exclusive native Layout in both diagnostics, while nested draws remain0. No memory saving yet; a cached pre-write scroll-position trial is proposed with explicit scroll/focus/print parity.
+
+[EXP031 cached-scroll trial](evidence/EXP-031.md) rejects the synthetic component candidate:12 full-render Layout events in all four ABBA processes; outer work moves into nested draw. No eliminated layouts, memory saving or application adoption.

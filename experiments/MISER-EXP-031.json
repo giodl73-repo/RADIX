@@ -2,12 +2,27 @@
   "schema_version": 1,
   "id": "MISER-EXP-031",
   "title": "Cached pre-write scroll component trial",
-  "status": "planned",
+  "status": "measured",
   "scope": "Synthetic component ABBA; no full-workload memory acceptance",
   "baseline": "Original EXP026 retained HTML/CSS/ViewportTable with application bootstrap disabled",
   "candidate": "Reuse pre-write scrollY in the later render condition",
-  "parity": ["Identical synthetic snapshots in four fresh browser processes", "Complete render totals include nested draw layouts"],
-  "metrics": ["At least25% fewer complete-render Layout events in both opposite-order pairs", "Nested/exclusive/outside counts and native durations remain separate"],
-  "artifacts": ["experiments/EXP-031-cached-scroll.md", "adapters/browser/cached-scroll.mjs", "adapters/browser/cached-scroll-analysis.py", "context/waves/2026-10-17-foundation/pulses/pulse-37.md"],
+  "parity": [
+    "Identical synthetic snapshots in four fresh browser processes",
+    "Complete render totals include nested draw layouts"
+  ],
+  "metrics": [
+    "At least25% fewer complete-render Layout events in both opposite-order pairs",
+    "Nested/exclusive/outside counts and native durations remain separate"
+  ],
+  "artifacts": [
+    "experiments/EXP-031-cached-scroll.md",
+    "adapters/browser/cached-scroll.mjs",
+    "adapters/browser/cached-scroll-analysis.py",
+    "context/waves/2026-10-17-foundation/pulses/pulse-37.md",
+    "evidence/EXP-031.md",
+    "evidence/exp031-summary.json",
+    "evidence/exp031-custody.json",
+    "signals/roles/check/cached-scroll-roles-check-2026-10-21.md"
+  ],
   "owner_role": ".roles/parliament/measure.md"
 }
