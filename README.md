@@ -129,3 +129,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP028 allocator children](evidence/EXP-028.md) streams retained renderer/GPU traces into36 checkpoint inventories. Large repeatable paths are overlapping aggregates; Blink layout-object9.8MiB family is an exploratory lead below the declared screen. No realized saving or changed acceptance.
 
 [EXP029 viewport/layout linkage](evidence/EXP-029.md) rejects synchronous draw-layout as a rewrite lead:0/97 updating calls in each of two full diagnostics. Renderer layout events occur outside draw markers; contemporary after8 Blink25.6/3.3MiB variability prevents a stable retained-owner claim. No optimization or changed resource gate.
+
+[EXP030 outer render](evidence/EXP-030.md) qualifies a targeted operation:97/97 renders contain exclusive native Layout in both diagnostics, while nested draws remain0. No memory saving yet; a cached pre-write scroll-position trial is proposed with explicit scroll/focus/print parity.
