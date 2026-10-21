@@ -1,0 +1,56 @@
+{
+  "audit": "Validation preconditions and completion audit",
+  "source": "b888b76073dd50e9f9ba6eab8369b64f79ebc6a5",
+  "consumer_source": "3844d42e0ba873131978cf3b7efa062f31eae584",
+  "files": [
+    {
+      "path": "evidence/validation-audit-20261020/validation-preconditions-audit.json.gz",
+      "bytes": 2071,
+      "sha256": "017b64d56bdc431c23cd88b4b14757267ef594843a0eae407091760f563db39f",
+      "expanded_bytes": 6483,
+      "expanded_sha256": "ceed400d04453b917d6fd78314ccad379eef69172e87194f367c0b0462b2a031"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-ci-jobs-current.json.gz",
+      "bytes": 415,
+      "sha256": "b96c6dac449e2870a52d5bb2e75b145682fb5ea1f85eff6bd0d346227916ef1b",
+      "expanded_bytes": 861,
+      "expanded_sha256": "422ba5794d66fe51bfbf99534e3894c5f37c38cc3a90428b24044d78645f24a1"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-ci-checks-current.json.gz",
+      "bytes": 1160,
+      "sha256": "6b665bee2280d756400ab4e05b757a6173ace5365f854a7d2e02ac0620352db6",
+      "expanded_bytes": 3080,
+      "expanded_sha256": "2ae3454c178a501755510d947672fe1bff74338ce60274c444031725ff30457c"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-ci-annotations-current.json.gz",
+      "bytes": 422,
+      "sha256": "eab37751e93d6957399cddb4a07cc968039292e926a348b3c0311ced0e5b30ac",
+      "expanded_bytes": 856,
+      "expanded_sha256": "971c0eb9396d5faceeaa4e6db897558d65f76ca22889bc05b70223acaf161c4f"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-environment-current.json.gz",
+      "bytes": 465,
+      "sha256": "d977b3f4a1f42e5b8fc855e9ba7cf2592d315f0dff4258014b0ea49064746f42",
+      "expanded_bytes": 918,
+      "expanded_sha256": "5c06a09661ecefd5ec2573229c0f53c78069535c2a763e9e6c1b4d4f04d2ca66"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-audit-checks-20261020.log.gz",
+      "bytes": 2070,
+      "sha256": "a13bbe75afcec8ed3dcf355ecd617a594fc8f6fe384ef3e3ee3273158bfb4eed",
+      "expanded_bytes": 7670,
+      "expanded_sha256": "3d4795f91fd80e4306e976a0800019ebd076656fc8e49b896b97813b1dd52283"
+    },
+    {
+      "path": "evidence/validation-audit-20261020/validation-android-tools-20261020.json.gz",
+      "bytes": 600,
+      "sha256": "9b1cc5487b1436849cf55fb332f70098abef05b97224405f9b34cf70aff038a2",
+      "expanded_bytes": 1114,
+      "expanded_sha256": "4265cf9a44359b9a8406af0ab5caa122649df517993ba3ed72c192d5c5d48dae"
+    }
+  ]
+}

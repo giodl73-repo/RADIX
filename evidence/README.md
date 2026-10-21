@@ -75,3 +75,5 @@ EXP-009: [actual mutable Constraint binding](EXP-009.md), [81 identity-aware che
 EXP-025: [cold resident actual WASM](EXP-025.md), [generated summary](exp025-summary.json), [exact custody](exp025-custody.json), [six-role review](../signals/roles/check/cold-wasm-roles-check-2026-10-20.md). All36 fresh Node scopes pass native parity and memory/latency screens; no whole-browser/adoption claim.
 
 EXP-026: [full Chromium cold comparison](EXP-026.md), [raw-derived summary](exp026-summary.json), [custody](exp026-custody.json), [six-role review](../signals/roles/check/cold-browser-roles-check-2026-10-20.md). Functional browser suites pass; mixed OS memory directions and original budget/timing failures are retained; candidate not adopted.
+
+[Current validation completion audit](VALIDATION-AUDIT-2026-10-20.md) rechecks raw blank/full sums and current CI/tooling state; [audit/tooling/check custody](validation-audit-custody-20261020.json). All original gates stay intact pending owner metric/account clarification; no completion claim.
