@@ -266,14 +266,51 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
     {
         return Err(fail("unqualified prior diagnostic/replay"));
     }
+    let expected = [
+        "diagnostic_blank",
+        "diagnostic_offline_ready",
+        "diagnostic_after_8",
+        "diagnostic_after_9",
+        "diagnostic_after_75",
+        "diagnostic_archive_regular",
+        "diagnostic_archive_playoff",
+        "diagnostic_queries_settled",
+        "diagnostic_engine_restarted",
+    ];
+    let packages = array(&report["packages"])?;
+    let queries = array(&report["warm_query_ms"])?;
+    if report["allocator_dumps"] != true
+        || packages.len() != 75
+        || array(&report["imports"])?.len() != 2
+        || report["imports"][0]["rows"] != 905
+        || report["imports"][1]["rows"] != 332
+        || queries.len() != 20
+        || queries
+            .iter()
+            .any(|v| !v.as_f64().is_some_and(|n| n.is_finite() && n >= 0.))
+    {
+        return Err(fail("incomplete full workload"));
+    }
+    let mut package_ids = BTreeSet::new();
+    for (i, p) in packages.iter().enumerate() {
+        let id = p["id"]
+            .as_str()
+            .ok_or_else(|| fail("missing package identity"))?;
+        if !package_ids.insert(id) || p["resident_windows"] != (i + 1).min(8) {
+            return Err(fail("package identity/resident mismatch"));
+        }
+    }
     let links = array(&linked["allocator_provider_dumps"]["snapshots"])?;
     if links.len() != 9 {
         return Err(fail("expected9 linked checkpoints"));
     }
     let mut out = Vec::new();
     let mut phases = BTreeSet::new();
-    for l in links {
+    for (index, l) in links.iter().enumerate() {
         let phase = l["phase"].as_str().ok_or_else(|| fail("missing phase"))?;
+        if phase != expected[index] {
+            return Err(fail("wrong phase order"));
+        }
         if !phases.insert(phase) {
             return Err(fail("duplicate linked phase"));
         }
