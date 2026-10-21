@@ -150,8 +150,8 @@ fn lifecycle(buffers: &[Vec<u8>], queries: &[QueryRequest]) -> Result<Value> {
     {
         return Err("evicted selection changed state".into());
     }
-    for i in 0..2 {
-        let mut v: Value = serde_json::from_slice(&buffers[i]).map_err(error)?;
+    for (i, bytes) in buffers.iter().take(2).enumerate() {
+        let mut v: Value = serde_json::from_slice(bytes).map_err(error)?;
         v["source"] = json!(format!("miser-cold-import-{i}"));
         let b = serde_json::to_vec(&v).map_err(error)?;
         let revision = engine.load_bytes(&b).map_err(error)?;
