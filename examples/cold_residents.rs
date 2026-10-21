@@ -64,6 +64,18 @@ fn equivalent(a: &Value, b: &Value) -> Result<()> {
     }
     Ok(())
 }
+fn percentile(values: &[u64], percent: usize) -> Result<u64> {
+    if values.is_empty() || !(1..=100).contains(&percent) || values.windows(2).any(|w| w[0] > w[1])
+    {
+        return Err(fail("invalid sorted percentile input"));
+    }
+    let rank = values
+        .len()
+        .checked_mul(percent)
+        .ok_or_else(|| fail("percentile rank overflow"))?
+        .div_ceil(100);
+    Ok(values[rank - 1])
+}
 fn main() -> Result<()> {
     let args: Vec<_> = std::env::args().skip(1).collect();
     if args.len() != 1 {
@@ -132,12 +144,12 @@ fn main() -> Result<()> {
                 }
             }
             times.sort_unstable();
-            let p95 = times[(times.len() * 95).div_ceil(100) - 1];
+            let p95 = percentile(&times, 95)?;
             let max = *times.last().ok_or_else(|| fail("missing timing"))?;
             let warm_bytes = n(&warm["retained_requested_bytes"])?;
             let cold_bytes = n(&cold["retained_requested_bytes"])?;
             let saving = 1.0 - cold_bytes as f64 / warm_bytes as f64;
-            states.insert(state,json!({"warm_retained_bytes":warm_bytes,"cold_retained_bytes":cold_bytes,"retained_reduction_fraction":saving,"warm_construction_peak_bytes":warm["construction_peak_requested_bytes"],"cold_construction_peak_bytes":cold["construction_peak_requested_bytes"],"cold_maximum_switch_peak_bytes":peaks.iter().max(),"cold_reselect_ms":{"p50":times[times.len()/2]as f64/1e6,"p95":p95 as f64/1e6,"max":max as f64/1e6},"retained20_percent_pass":u128::from(cold_bytes)*5<=u128::from(warm_bytes)*4,"native_latency_pass":p95<=100_000_000&&max<=250_000_000}));
+            states.insert(state,json!({"warm_retained_bytes":warm_bytes,"cold_retained_bytes":cold_bytes,"retained_reduction_fraction":saving,"warm_construction_peak_bytes":warm["construction_peak_requested_bytes"],"cold_construction_peak_bytes":cold["construction_peak_requested_bytes"],"cold_maximum_switch_peak_bytes":peaks.iter().max(),"cold_reselect_ms":{"p50":percentile(&times,50)? as f64/1e6,"p95":p95 as f64/1e6,"max":max as f64/1e6},"retained20_percent_pass":u128::from(cold_bytes)*5<=u128::from(warm_bytes)*4,"native_latency_pass":p95<=100_000_000&&max<=250_000_000}));
         }
         summary.insert(backend, states);
     }
@@ -155,6 +167,14 @@ mod tests {
     fn fixture() -> Value {
         let samples:Vec<_>=(0..16).map(|i|json!({"key_index":i%8,"live_delta":0,"peak_over_start":0,"peak_engine_requested_bytes":100,"elapsed_ns":1,"allocation_calls":0,"cumulative_requested_bytes":0,"query_results_sha256":vec![0;32]})).collect();
         json!({"packages_loaded":8,"retained_requested_bytes":100,"construction_peak_requested_bytes":110,"switches":samples,"post_drop_delta":0})
+    }
+    #[test]
+    fn nearest_rank_percentiles_handle_even_samples_and_invalid_input() {
+        assert_eq!(percentile(&[1, 2, 3, 4], 50).unwrap(), 2);
+        assert_eq!(percentile(&[1, 2, 3, 4], 95).unwrap(), 4);
+        assert!(percentile(&[], 50).is_err());
+        assert!(percentile(&[2, 1], 50).is_err());
+        assert!(percentile(&[1], 0).is_err());
     }
     #[test]
     fn accepts_conserved_signed_deallocation() {
