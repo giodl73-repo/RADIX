@@ -78,3 +78,5 @@ Pulse33 instruments two isolated full-workload controls for query-boundary diagn
 Pulse33 measured: both full diagnostics complete, worker roundtrip median14.90/14.95ms versus65.01/66.79ms Node completion;0/20 dominant in each.16 corruptions reject, simulated501ms remains diagnostic data. MISER013 diagnosis done; no Rust latency rewrite, historical529ms cause unknown, original adoption/resource/external gates unchanged. Consumer111/112/113/115 merged and exact-master hosted CI/browser green; see integration receipt.
 
 Pulse34 inventories named renderer/GPU allocator children offline from complete EXP016 raw traces (EXP028); no new browser measurement or optimization claim.
+
+Pulse34 measured:36 exact role/checkpoint inventories from retained EXP016 runs3/4, original custody verified.20 matching large aggregate child paths overlap; specific LogicalLineItems9.865/9.774MiB family below screen.15 corruptions reject; no rewrite or memory gain. MISER011/012 remain in progress; next current-artifact viewport/layout lifetime linkage.

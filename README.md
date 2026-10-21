@@ -125,3 +125,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP024 cold resident prototype](evidence/EXP-024.md) realizes repeatable native59% sparse/69% default retention reductions, full95-state parity and <=15.574ms observed rebuilds. Isolated opt-in only; actual WASM/browser and production adoption remain next.
 
 [EXP027 query timing boundaries](evidence/EXP-027.md) completes two instrumented full workloads: worker median about15ms versus65/67ms automated completion; worker dominance rejected in both, historical529ms unexplained and gates unchanged. [Consumer integration](evidence/INTEGRATION-2026-10-21.md) records111/112/113/115 merges and successful exact-master CI, separately from private lab/resource acceptance.
+
+[EXP028 allocator children](evidence/EXP-028.md) streams retained renderer/GPU traces into36 checkpoint inventories. Large repeatable paths are overlapping aggregates; Blink layout-object9.8MiB family is an exploratory lead below the declared screen. No realized saving or changed acceptance.

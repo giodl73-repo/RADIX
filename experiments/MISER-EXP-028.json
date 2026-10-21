@@ -2,12 +2,26 @@
   "schema_version": 1,
   "id": "MISER-EXP-028",
   "title": "Renderer and GPU allocator child inventory",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Offline reanalysis of two complete EXP016 instrumented traces, no new browser capture",
   "baseline": "Original EXP016 runs3/4 strict linkage replay and immutable raw traces",
   "candidate": "No candidate rewrite; exact process-local provider child inventory",
-  "parity": ["All9 successful native-span/export-ID checkpoints for renderer and GPU", "Original75-package/eight-resident workload and byte custody retained"],
-  "metrics": ["Separate size/effective_size/other byte fields, ranked children with ancestors", "Repeated exact child paths >=10MiB effective_size at same after8/queries phase; no sums"],
-  "artifacts": ["experiments/EXP-028-allocator-children.md", "examples/allocator_children.rs", "context/waves/2026-10-17-foundation/pulses/pulse-34.md"],
+  "parity": [
+    "All9 successful native-span/export-ID checkpoints for renderer and GPU",
+    "Original75-package/eight-resident workload and byte custody retained"
+  ],
+  "metrics": [
+    "Separate size/effective_size/other byte fields, ranked children with ancestors",
+    "Repeated exact child paths >=10MiB effective_size at same after8/queries phase; no sums"
+  ],
+  "artifacts": [
+    "experiments/EXP-028-allocator-children.md",
+    "examples/allocator_children.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-34.md",
+    "evidence/EXP-028.md",
+    "evidence/exp028-summary.json",
+    "evidence/exp028-custody.json",
+    "signals/roles/check/allocator-children-roles-check-2026-10-21.md"
+  ],
   "owner_role": ".roles/parliament/measure.md"
 }
