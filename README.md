@@ -127,3 +127,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP027 query timing boundaries](evidence/EXP-027.md) completes two instrumented full workloads: worker median about15ms versus65/67ms automated completion; worker dominance rejected in both, historical529ms unexplained and gates unchanged. [Consumer integration](evidence/INTEGRATION-2026-10-21.md) records111/112/113/115 merges and successful exact-master CI, separately from private lab/resource acceptance.
 
 [EXP028 allocator children](evidence/EXP-028.md) streams retained renderer/GPU traces into36 checkpoint inventories. Large repeatable paths are overlapping aggregates; Blink layout-object9.8MiB family is an exploratory lead below the declared screen. No realized saving or changed acceptance.
+
+[EXP029 viewport/layout linkage](evidence/EXP-029.md) rejects synchronous draw-layout as a rewrite lead:0/97 updating calls in each of two full diagnostics. Renderer layout events occur outside draw markers; contemporary after8 Blink25.6/3.3MiB variability prevents a stable retained-owner claim. No optimization or changed resource gate.
