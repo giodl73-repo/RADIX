@@ -19,7 +19,10 @@
   "artifacts": [
     "experiments/EXP-026-cold-browser.md",
     "adapters/cold-wasm/browser.py",
-    "context/waves/2026-10-17-foundation/pulses/pulse-31.md"
+    "context/waves/2026-10-17-foundation/pulses/pulse-31.md",
+    "adapters/cold-wasm/browser-audit.py",
+    "examples/cold_browser.rs",
+    "signals/roles/check/cold-browser-roles-check-2026-10-20.md"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

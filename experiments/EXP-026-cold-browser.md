@@ -35,3 +35,12 @@ OS private bytes and summed working sets remain distinct. No mobile/private Linu
 or causality/immutable-floor claim. Phone is user-deferred; no hosted retry. Do not
 adopt/default/merge/publish from this trial; MISER-012 stays in progress unless its
 full original acceptance is proven, including250MiB and other remaining gates.
+
+Protocol correction before final qualification: initial four completed browser runs
+used Python gzip9 sizes in regenerated manifests. Their actual app/data/WASM bytes
+and OS counters remain valid preliminary observations, but metadata did not match
+the original Node gzipSync contract. Retain all four runs and both paired regressions;
+use fresh final artifacts/ABBA paths with exact Node/zlib default gzip measurements
+verified independently for all27 shell assets. Do not overwrite initial evidence or
+select whichever set looks better. Initial clean-source guard failure and analysis
+compile/type fix remain separate from measured runs.

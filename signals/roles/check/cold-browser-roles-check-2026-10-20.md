@@ -40,3 +40,11 @@ percentage can certify the250MiB browser target. Three amendments:1 exact curren
 warm/cold bytecode and unchanged app/data inventories;2 explicit composite source
 metadata distinct from integrity verifier;3 original sampler/boundary and two paired
 directions with all failed outcomes retained. Results/checker/custody review pending.
+
+Pre-final amendment: preserve initial4 full preliminary runs with noncanonical Python
+gzip-size metadata and mixed working-set/both private regressions. Stage with original
+Node gzipSync and verify all27 compressed sizes independently; fresh final ABBA paths
+mandatory. Source safety finding includes compressed-size API contract, not just raw
+integrity. Added Rust cross-variant checker has4 tests; total68 lab tests/strictClippy
+pass. Initial Vec inference failure fixed before analysis; raw compiler log retained.
+Final source/captures/custody review pending. No preliminary result hidden or adopted.
