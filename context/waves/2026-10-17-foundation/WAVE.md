@@ -72,3 +72,5 @@ Pulse31 compares exact warm/cold bytecode in four unchanged full Chromium worklo
 Pulse31 measured: corrected full-browser pairs mixed; original250MiB fails and one529ms warm-control sample fails500ms. Cold semantic/offline/resident/catalog/viewport/PDF checks pass.159 archives retain all8 runs/preliminary metadata correction. No default adoption or budget waiver.
 
 Pulse32 audits acceptance preconditions from current raw evidence/source and latest hosted rejection; no new benchmark or gate change. Counter definition/account clearance questions pending; device testing remains explicitly deferred.
+
+Pulse33 instruments two isolated full-workload controls for query-boundary diagnosis (EXP027); no original acceptance replacement or consumer adoption.

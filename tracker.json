@@ -96,6 +96,14 @@
       "owner_role": ".roles/parliament/layout.md",
       "artifact": "evidence/EXP-026.md",
       "acceptance": "Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption."
+    },
+    {
+      "id": "MISER-013",
+      "title": "Diagnose completed browser query timing boundaries",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "experiments/EXP-027-query-boundaries.md",
+      "acceptance": "Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures."
     }
   ]
 }

@@ -99,3 +99,11 @@ Artifact: [evidence/EXP-026.md](evidence/EXP-026.md).
 
 Acceptance: Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption.
 
+## MISER-013: Diagnose completed browser query timing boundaries
+
+Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+
+Artifact: [experiments/EXP-027-query-boundaries.md](experiments/EXP-027-query-boundaries.md).
+
+Acceptance: Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures.
+
