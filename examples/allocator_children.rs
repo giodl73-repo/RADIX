@@ -77,6 +77,7 @@ fn summarize(nodes: &serde_json::Map<String, Value>) -> Result<Value> {
         .collect::<BTreeMap<_, _>>();
     let mut retained = BTreeSet::new();
     let mut ranks = serde_json::Map::new();
+    let mut per_provider = serde_json::Map::new();
     for metric in ["effective_size", "size"] {
         let mut ranked = local
             .iter()
@@ -97,6 +98,24 @@ fn summarize(nodes: &serde_json::Map<String, Value>) -> Result<Value> {
         {
             retained.insert(name.clone());
         }
+        // Generic allocator aggregates otherwise crowd named Blink/GPU children
+        // out of a global top list. Keep each provider's independent rankings.
+        for provider in roots.keys() {
+            let prefix = format!("{provider}/");
+            let names = ranked
+                .iter()
+                .filter(|(_, name)| name.starts_with(&prefix))
+                .take(16)
+                .map(|(_, name)| name.clone())
+                .collect::<Vec<_>>();
+            for name in &names {
+                retained.insert(name.clone());
+            }
+            let entry = per_provider
+                .entry(provider.clone())
+                .or_insert_with(|| json!({}));
+            entry[metric] = json!(names);
+        }
     }
     let selected = retained.clone();
     for name in selected {
@@ -116,7 +135,7 @@ fn summarize(nodes: &serde_json::Map<String, Value>) -> Result<Value> {
         })
         .collect::<BTreeMap<_, _>>();
     Ok(
-        json!({"process_local_nodes":local.len(),"global_namespace_nodes_excluded_from_ranking":globals,"roots":roots,"ranked_child_paths":ranks,"selected_children_and_ancestors":children}),
+        json!({"process_local_nodes":local.len(),"global_namespace_nodes_excluded_from_ranking":globals,"roots":roots,"ranked_child_paths":ranks,"per_provider_ranked_child_paths":per_provider,"selected_children_and_ancestors":children}),
     )
 }
 #[derive(Clone)]
@@ -458,5 +477,17 @@ mod tests {
         assert!(s.event(e("0x0", "light")).is_err());
         s.event(e("0x0", "detailed")).unwrap();
         assert!(s.event(e("0x0", "detailed")).is_err());
+    }
+    #[test]
+    fn trace_envelope_cannot_hide_missing_or_duplicate_events() {
+        for input in [r#"{}"#, r#"{"traceEvents":[],"traceEvents":[]}"#] {
+            let mut plans = [];
+            let mut stream = Stream {
+                plans: &mut plans,
+                events: 0,
+            };
+            let mut d = serde_json::Deserializer::from_str(input);
+            assert!(EnvelopeSeed(&mut stream).deserialize(&mut d).is_err());
+        }
     }
 }
