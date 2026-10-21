@@ -161,7 +161,16 @@ fn main() -> Result<()> {
             return Err(fail("forged budget gate"));
         }
         let (p95, max) = timing(&report["warm_query_ms"])?;
-        results.push(json!({"directory":name,"variant":variant,"private_peak_bytes":private,"working_set_peak_bytes":working,"private_250_mib_pass":private_pass,"working_set_250_mib_pass":working_pass,"warm_query_p95_ms":p95,"warm_query_max_ms":max,"all20_warm_queries_500ms_pass":max<=500.,"samples":array(&samples)?.len(),"sampling":report["sampling"],"all82_phases":true}));
+        let blank = Value::Array(
+            array(&samples)?
+                .iter()
+                .filter(|s| s["phase"] == "blank_browser")
+                .cloned()
+                .collect(),
+        );
+        let blank_private = raw_max(&blank, "private_bytes")?;
+        let blank_working = raw_max(&blank, "working_set_bytes")?;
+        results.push(json!({"directory":name,"variant":variant,"private_peak_bytes":private,"working_set_peak_bytes":working,"private_250_mib_pass":private_pass,"working_set_250_mib_pass":working_pass,"blank_browser_private_peak_bytes":blank_private,"blank_browser_working_set_peak_bytes":blank_working,"warm_query_p95_ms":p95,"warm_query_max_ms":max,"all20_warm_queries_500ms_pass":max<=500.,"samples":array(&samples)?.len(),"sampling":report["sampling"],"all82_phases":true}));
         reports.push(report);
     }
     let mut pairs = Vec::new();
