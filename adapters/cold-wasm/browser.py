@@ -56,12 +56,13 @@ def stage(out):
         provenance['variants'][variant]={'files':actual,'changed_from_template':changed,'artifact_verification':verify(dest),'wasm_build':build,'compression_tool':compressed}
     assert filemap(TEMPLATE)==original and source()==revision
     write(out/'provenance.json',provenance);print(json.dumps({k:v['changed_from_template'] for k,v in provenance['variants'].items()}))
-def run(staged,out):
+def run(staged,out,experiment='MISER-EXP-026',order=None,extra_dependencies=()):
     revision=source();meta=read(staged/'provenance.json');assert meta['producer_source']==revision
-    out.mkdir();order=['sparse-warm','sparse-cold','sparse-cold','sparse-warm']
+    out.mkdir();order=order or ['sparse-warm','sparse-cold','sparse-cold','sparse-warm']
     dependencies=[Path(__file__).resolve(),ROOT/'adapters/browser/normal-post-binding.mjs',ROOT/'adapters/browser/post-binding.mjs',CONSUMER/'icelines-browser/e2e/memory.mjs',CONSUMER/'icelines-browser/e2e/memory-scope.mjs',CONSUMER/'icelines-browser/e2e/sample-browser-memory.ps1',CONSUMER/'scripts/verify-browser-artifact.py']
+    dependencies.extend(extra_dependencies)
     dependency_hashes={str(p):sha(p) for p in dependencies}
-    provenance={'experiment':'MISER-EXP-026','completed':False,'producer_source':revision,'legacy_report_experiment':'MISER-EXP-020 (unchanged producer reused)','order':order,'dependencies':dependency_hashes,'staging_provenance_sha256':sha(staged/'provenance.json'),'archive_sha256':sha(ARCHIVE),'runs':[]}
+    provenance={'experiment':experiment,'completed':False,'producer_source':revision,'legacy_report_experiment':'MISER-EXP-020 (unchanged producer reused)','order':order,'dependencies':dependency_hashes,'staging_provenance_sha256':sha(staged/'provenance.json'),'archive_sha256':sha(ARCHIVE),'runs':[]}
     for index,variant in enumerate(order,1):
         assert source()==revision
         assert all(sha(Path(p))==h for p,h in dependency_hashes.items())
@@ -76,6 +77,7 @@ def run(staged,out):
         print(dest.name,flush=True)
     assert source()==revision and all(sha(Path(p))==h for p,h in dependency_hashes.items())
     provenance['completed']=True;write(out/'provenance.json',provenance)
-if sys.argv[1]=='stage':stage(Path(sys.argv[2]).resolve())
-elif sys.argv[1]=='run':run(Path(sys.argv[2]).resolve(),Path(sys.argv[3]).resolve())
-else:raise ValueError('stage fresh-output | run staged-root fresh-output')
+if __name__=='__main__':
+    if sys.argv[1]=='stage':stage(Path(sys.argv[2]).resolve())
+    elif sys.argv[1]=='run':run(Path(sys.argv[2]).resolve(),Path(sys.argv[3]).resolve())
+    else:raise ValueError('stage fresh-output | run staged-root fresh-output')

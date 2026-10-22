@@ -47,7 +47,16 @@ fn raw_max(samples: &Value, key: &str) -> Result<u64> {
     })
 }
 fn main() -> Result<()> {
-    let args: Vec<_> = std::env::args().skip(1).collect();
+    let mut args: Vec<_> = std::env::args().skip(1).collect();
+    let render_state = args.last().is_some_and(|a| a == "--render-state");
+    if render_state {
+        args.pop();
+    }
+    let experiment = if render_state {
+        "MISER-EXP-033"
+    } else {
+        "MISER-EXP-026"
+    };
     if args.len() != 4 {
         return Err(fail(
             "provide browser-root,staging-root,warm-analysis,cold-analysis",
@@ -59,9 +68,13 @@ fn main() -> Result<()> {
     let staged = read(&stage.join("provenance.json"))?;
     let warm = read(Path::new(&args[2]))?;
     let cold = read(Path::new(&args[3]))?;
-    let order = ["sparse-warm", "sparse-cold", "sparse-cold", "sparse-warm"];
+    let order = if render_state {
+        ["baseline", "candidate", "candidate", "baseline"]
+    } else {
+        ["sparse-warm", "sparse-cold", "sparse-cold", "sparse-warm"]
+    };
     if provenance["completed"] != true
-        || provenance["experiment"] != "MISER-EXP-026"
+        || provenance["experiment"] != experiment
         || provenance["order"] != json!(order)
         || array(&provenance["runs"])?.len() != 4
         || staged["composite_lab_artifacts"] != true
@@ -71,8 +84,8 @@ fn main() -> Result<()> {
     {
         return Err(fail("wrong experiment/provenance/scope"));
     }
-    let catalog = read(&stage.join("sparse-warm/catalog.json"))?;
-    if catalog != read(&stage.join("sparse-cold/catalog.json"))?
+    let catalog = read(&stage.join(order[0]).join("catalog.json"))?;
+    if catalog != read(&stage.join(order[1]).join("catalog.json"))?
         || array(&catalog["packages"])?.len() != 75
     {
         return Err(fail("changed catalog"));
@@ -184,7 +197,7 @@ fn main() -> Result<()> {
     println!(
         "{}",
         serde_json::to_string_pretty(
-            &json!({"experiment":"MISER-EXP-026","fresh_browsers":4,"runs":results,"paired":pairs,"both_paired_private_improve":pairs.iter().all(|p|p["private_improves"]==true),"scope":"Original full OS browser group, no PID exclusions; WASM linear capacity separate. No Android/private Linux/adoption acceptance."})
+            &json!({"experiment":experiment,"fresh_browsers":4,"runs":results,"paired":pairs,"both_paired_private_improve":pairs.iter().all(|p|p["private_improves"]==true),"scope":"Original full OS browser group, no PID exclusions; WASM linear capacity separate. No Android/private Linux/adoption acceptance."})
         )?
     );
     Ok(())

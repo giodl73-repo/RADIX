@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-033",
+  "title": "Full browser trial of batched render completion",
+  "status": "planned",
+  "scope": "Normal full75 ABBA composite artifacts; no product adoption",
+  "baseline": "Original EXP026 sparse-warm engine/data/UI",
+  "candidate": "Only EXP032 render completion placement plus required artifact metadata",
+  "parity": ["182-file exact allowed diff and production gzip manifest", "Full75/eight/905+332/20/restart normal workload"],
+  "metrics": ["All-PID private and summed working-set peaks, both opposite-order pairs", "Original250MiB/500ms gates unchanged"],
+  "artifacts": ["experiments/EXP-033-render-state-browser.md", "adapters/browser/render-state.py", "adapters/cold-wasm/browser.py", "examples/cold_browser.rs", "context/waves/2026-10-17-foundation/pulses/pulse-39.md"],
+  "owner_role": ".roles/parliament/measure.md"
+}
