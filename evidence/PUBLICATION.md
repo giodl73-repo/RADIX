@@ -34,3 +34,33 @@ blocked; no automatic retry loop is configured. After the account permits jobs,
 run `gh workflow run check.yml --repo giodl73-repo/MISER --ref main` once and inspect
 that current-source result. Public IceLines CI success does not prove private
 MISER billing eligibility. No full Linux-hosted validation claim is made.
+
+## Evidence backlog recovered — 2026-10-22
+
+Remote main verified equal to local46d1407134be84b39c151535780d4bdc97b0acae.
+The original five commits after f1a339f are now published without rewriting their
+trees/history: EXP029 result, EXP030 producer/result and EXP031 producer/result.
+This closes the prior upload backlog; it does not revise their measurements.
+
+The bounded buffered full push timed out. Recovery sent the five exact large
+gzip blobs in2MiB prefix increments through an isolated index and temporary branch.
+The final whole-main attempt still timed out: ordinary negative commit traversal
+continued including blobs at their different paths. Temporary custom refs then
+advertised those exact existing blob IDs, allowing the original main commits to
+push sequentially. Final full-blob hashes matched their original Git object IDs.
+No force push, changed evidence bytes, amended original commits or main merge.
+
+All five incremental main pushes succeeded, then remote main matched local.
+All five custom refs and the one temporary branch were deleted successfully.
+An API-created annotated tag object used during diagnosis never received a tag ref.
+Original failures, transfer scripts, successful pushes and cleanup receipts survive
+under publication-recovery-20261022/ with compressed/expanded SHA256 custody.
+Only the existing task-owned temporary refs were deleted; consumer worktrees stayed
+untouched. The main pushes/transport commits use [skip ci]; no hosted retry or
+billing change was requested. Private Linux acceptance and Android remain open.
+
+The most recent experiment checks passed75 local Rust tests, strict Clippy,
+formatting and repository references. Publication is not new browser, WASM,
+whole-browser-memory or phone validation. In particular EXP031 rejects cached
+scroll (12 complete-render Layout events in every ABBA process) and claims no
+saved bytes. Original250MiB/500ms gates are unchanged.
