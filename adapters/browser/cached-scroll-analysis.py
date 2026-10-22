@@ -3,12 +3,15 @@ from pathlib import Path
 import json, re, sys
 
 
-def analyze(folder):
+def analyze(folder, experiment='MISER-EXP-031'):
     report = json.loads((folder / 'report.json').read_text())
     trace = json.loads((folder / 'trace.json').read_text())['traceEvents']
     assert report['completed'] and not report['errors']
     assert report['synthetic'] and report['diagnostic'] and not report['acceptance_eligible']
-    assert report['experiment'] == 'MISER-EXP-031'
+    assert experiment in ('MISER-EXP-031', 'MISER-EXP-032') and report['experiment'] == experiment
+    if experiment == 'MISER-EXP-032':
+        assert report['failure_probe'] == dict(error='simulated draw failure', disabled=False,
+                                              pending=False, result_count='3', rows=3, goalie=False)
     assert report['trace_complete'].get('dataLossOccurred') is False
     calls = {c['id']: c for c in report['renders']}
     assert len(calls) == len(report['renders'])
@@ -78,10 +81,10 @@ def analyze(folder):
                 metric_deltas={k: after[k] - before[k] for k in ['LayoutCount', 'LayoutDuration', 'RecalcStyleCount', 'RecalcStyleDuration']}), report['snapshots']
 
 
-def main(root):
+def main(root, experiment='MISER-EXP-031'):
     results, snapshots = [], []
     for index, variant in enumerate(['baseline', 'candidate', 'candidate', 'baseline'], 1):
-        result, snapshot = analyze(root / f'run{index}-{variant}')
+        result, snapshot = analyze(root / f'run{index}-{variant}', experiment)
         assert result['variant'] == variant
         results.append(result)
         snapshots.append(snapshot)
@@ -90,10 +93,10 @@ def main(root):
     qualified = parity and all(results[b]['full_render_layouts'] > 0 and
                               results[c]['full_render_layouts'] <= results[b]['full_render_layouts'] * .75
                               for b, c in pairs)
-    print(json.dumps(dict(experiment='MISER-EXP-031', synthetic=True, acceptance_eligible=False,
+    print(json.dumps(dict(experiment=experiment, synthetic=True, acceptance_eligible=False,
                          semantic_snapshots_identical=parity, targeted_full_workload_trial_qualified=qualified,
                          runs=results), indent=2))
 
 
 if __name__ == '__main__':
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), 'MISER-EXP-032' if '--batch-render-state' in sys.argv[2:] else 'MISER-EXP-031')

@@ -1,4 +1,4 @@
-// EXP031 synthetic component screen; no full-workload or memory acceptance.
+// EXP031/032 synthetic component screens; no full-workload or memory acceptance.
 import { createRequire } from 'node:module';
 import { createServer } from 'node:http';
 import { createHash } from 'node:crypto';
@@ -9,6 +9,8 @@ import { execFileSync } from 'node:child_process';
 const root = resolve('target/exp026-artifacts-final/sparse-warm');
 const consumer = 'C:/Users/giodl/.codex/worktrees/miser-read/icelines';
 const output = resolve(process.argv[2]);
+const batchRender = process.argv.includes('--batch-render-state');
+const experiment = batchRender ? 'MISER-EXP-032' : 'MISER-EXP-031';
 const sha = value => createHash('sha256').update(value).digest('hex');
 const source = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 if (execFileSync('git', ['status', '--porcelain'], { encoding: 'utf8' }).trim()) throw Error('Commit producer first');
@@ -19,7 +21,10 @@ const replaceOnce = (text, before, after) => {
   if (text.split(before).length !== 2) throw Error(`Ambiguous patch: ${before}`);
   return text.replace(before, after);
 };
-const candidate = replaceOnce(replaceOnce(original,
+const completion = '        this.mode.disabled = false;\n        this.body.dataset.resultCount = String(rows.length);';
+const candidate = batchRender ? replaceOnce(replaceOnce(original, completion + '\n', ''),
+  '        this.draw(0, false);',
+  '        try {\n            this.draw(0, false);\n        } finally {\n            this.mode.disabled = false;\n            this.body.dataset.resultCount = String(rows.length);\n        }') : replaceOnce(replaceOnce(original,
   'const tableTop = this.body.getBoundingClientRect().top + window.scrollY;',
   'const bodyTop = this.body.getBoundingClientRect().top;\n        const scrollY = window.scrollY;\n        const tableTop = bodyTop + scrollY;'),
   'if (window.scrollY > tableTop + ROW_HEIGHT)', 'if (scrollY > tableTop + ROW_HEIGHT)');
@@ -31,7 +36,7 @@ for (const [index, variant] of ['baseline', 'candidate', 'candidate', 'baseline'
   const dir = resolve(output, `run${index + 1}-${variant}`); await mkdir(dir);
   let browser, server, session, tracing = false;
   const events = [], errors = [];
-  const report = { experiment: 'MISER-EXP-031', diagnostic: true, synthetic: true,
+  const report = { experiment, diagnostic: true, synthetic: true,
     acceptance_eligible: false, source, variant, completed: false, snapshots: [], renders: [] };
   try {
     server = createServer(async (request, response) => {
@@ -100,6 +105,20 @@ for (const [index, variant] of ['baseline', 'candidate', 'candidate', 'baseline'
     }
     report.renders = await page.evaluate(() => fixture.calls);
     report.metrics_after = await session.send('Performance.getMetrics');
+    const complete = new Promise(accept => session.once('Tracing.tracingComplete', accept));
+    await session.send('Tracing.end'); report.trace_complete = await complete; tracing = false;
+    if (batchRender) report.failure_probe = await page.evaluate(() => {
+      const { table, rows } = fixture;
+      const draw = table.draw;
+      table.suspend();
+      table.draw = () => { throw Error('simulated draw failure'); };
+      let error;
+      try { table.render(rows.slice(0, 3), false); }
+      catch (caught) { error = caught.message; }
+      finally { table.draw = draw; }
+      return { error, disabled: table.mode.disabled, pending: table.pending,
+        result_count: table.body.dataset.resultCount, rows: table.rows.length, goalie: table.goalie };
+    });
     report.completed = true;
   } catch (error) { report.error = String(error.stack); }
   finally {
@@ -117,4 +136,4 @@ for (const [index, variant] of ['baseline', 'candidate', 'candidate', 'baseline'
   console.log(`run${index + 1} ${variant}: ${report.completed}, ${report.renders.length} calls`);
   if (!report.completed || errors.length || report.trace_complete?.dataLossOccurred) throw Error(`Retained failed run ${index + 1}`);
 }
-await writeFile(resolve(output, 'provenance.json'), JSON.stringify({ experiment: 'MISER-EXP-031', source, served_sha256: served, order: reports.map(r => r.variant) }, null, 2) + '\n');
+await writeFile(resolve(output, 'provenance.json'), JSON.stringify({ experiment, source, served_sha256: served, order: reports.map(r => r.variant) }, null, 2) + '\n');
