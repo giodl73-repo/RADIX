@@ -22,7 +22,7 @@ def stage(out):
     assert baseline.count(completion)==1 and baseline.count(draw)==1
     expected=baseline.replace(completion,b'').replace(draw,b'        try {\n            this.draw(0, false);\n        } finally {\n            this.mode.disabled = false;\n            this.body.dataset.resultCount = String(rows.length);\n        }')
     assert candidate==expected
-    sw=(TEMPLATE/'sw.js').read_text();match=re.search(r'^const manifest = (.+);\r?$',sw,re.MULTILINE);assert match
+    sw=(TEMPLATE/'sw.js').read_bytes().decode('utf-8');match=re.search(r'^const manifest = (.+);\r?$',sw,re.MULTILINE);assert match
     template=sw[:match.start(1)]+'__SHELL_MANIFEST__'+sw[match.end(1):]
     assert hashlib.sha256(template.encode()).hexdigest()==support.read(TEMPLATE/'shell-manifest.json')['worker_sha256']
     out.mkdir()
