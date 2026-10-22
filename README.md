@@ -133,3 +133,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP030 outer render](evidence/EXP-030.md) qualifies a targeted operation:97/97 renders contain exclusive native Layout in both diagnostics, while nested draws remain0. No memory saving yet; a cached pre-write scroll-position trial is proposed with explicit scroll/focus/print parity.
 
 [EXP031 cached-scroll trial](evidence/EXP-031.md) rejects the synthetic component candidate:12 full-render Layout events in all four ABBA processes; outer work moves into nested draw. No eliminated layouts, memory saving or application adoption.
+
+[EXP032 component batching](evidence/EXP-032.md) reduces full-render Layout12 to7 in both synthetic pairs, but [EXP033 full browser](evidence/EXP-033.md) has mixed private peaks (+0.266/-8.359MiB) and rejects a repeatable memory benefit. All250MiB comparisons fail; no application adoption.

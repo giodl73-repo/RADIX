@@ -12,6 +12,9 @@ def analyze(folder, experiment='MISER-EXP-031'):
     if experiment == 'MISER-EXP-032':
         assert report['failure_probe'] == dict(error='simulated draw failure', disabled=False,
                                               pending=False, result_count='3', rows=3, goalie=False)
+        assert [s['action'] for s in report['snapshots']] == [
+            'initial', 'same', 'scroll', 'reverse', 'focus', 'filter', 'all', 'goalie',
+            'empty', 'refill', 'keyboard', 'resize', 'beforeprint', 'afterprint']
     assert report['trace_complete'].get('dataLossOccurred') is False
     calls = {c['id']: c for c in report['renders']}
     assert len(calls) == len(report['renders'])

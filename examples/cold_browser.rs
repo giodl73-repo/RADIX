@@ -46,6 +46,12 @@ fn raw_max(samples: &Value, key: &str) -> Result<u64> {
         Ok(maximum.max(sum))
     })
 }
+fn both_counters_improve(pairs: &[Value]) -> bool {
+    pairs.len() == 2
+        && pairs
+            .iter()
+            .all(|p| p["private_improves"] == true && p["working_set_improves"] == true)
+}
 fn main() -> Result<()> {
     let mut args: Vec<_> = std::env::args().skip(1).collect();
     let render_state = args.last().is_some_and(|a| a == "--render-state");
@@ -83,6 +89,32 @@ fn main() -> Result<()> {
         || array(&cold["runs"])?.len() != 2
     {
         return Err(fail("wrong experiment/provenance/scope"));
+    }
+    if render_state {
+        let baseline = staged["variants"]["baseline"]["files"]
+            .as_object()
+            .ok_or_else(|| fail("missing baseline files"))?;
+        let candidate = staged["variants"]["candidate"]["files"]
+            .as_object()
+            .ok_or_else(|| fail("missing candidate files"))?;
+        let changed: BTreeSet<_> = baseline
+            .iter()
+            .filter(|(k, v)| candidate.get(*k) != Some(*v))
+            .map(|(k, _)| k.as_str())
+            .collect();
+        let allowed = BTreeSet::from([
+            "build-info.json",
+            "shell-manifest.json",
+            "sw.js",
+            "src/viewport-table.js",
+        ]);
+        if staged["experiment"] != experiment
+            || baseline.len() != 182
+            || baseline.keys().ne(candidate.keys())
+            || changed != allowed
+        {
+            return Err(fail("render trial changed unsupported artifact files"));
+        }
     }
     let catalog = read(&stage.join(order[0]).join("catalog.json"))?;
     if catalog != read(&stage.join(order[1]).join("catalog.json"))?
@@ -194,17 +226,36 @@ fn main() -> Result<()> {
         let y = n(&results[c]["working_set_peak_bytes"])?;
         pairs.push(json!({"warm":results[w]["directory"],"cold":results[c]["directory"],"private_delta_bytes":i128::from(b)-i128::from(a),"private_reduction_fraction":1.-b as f64/a as f64,"private_improves":b<a,"working_set_delta_bytes":i128::from(y)-i128::from(x),"working_set_improves":y<x}));
     }
-    println!(
-        "{}",
-        serde_json::to_string_pretty(
-            &json!({"experiment":experiment,"fresh_browsers":4,"runs":results,"paired":pairs,"both_paired_private_improve":pairs.iter().all(|p|p["private_improves"]==true),"scope":"Original full OS browser group, no PID exclusions; WASM linear capacity separate. No Android/private Linux/adoption acceptance."})
-        )?
-    );
+    let mut output = json!({"experiment":experiment,"fresh_browsers":4,"runs":results,"paired":pairs,"both_paired_private_improve":pairs.iter().all(|p|p["private_improves"]==true),"scope":"Original full OS browser group, no PID exclusions; WASM linear capacity separate. No Android/private Linux/adoption acceptance."});
+    if render_state {
+        output["both_paired_counters_improve"] = json!(both_counters_improve(&pairs));
+        output["all_private_and_working_250_mib_pass"] = json!(results.iter().all(
+                |r| r["private_250_mib_pass"] == true && r["working_set_250_mib_pass"] == true
+            ));
+        output["all_warm_queries_500_ms_pass"] = json!(
+            results
+                .iter()
+                .all(|r| r["all20_warm_queries_500ms_pass"] == true)
+        );
+    }
+    println!("{}", serde_json::to_string_pretty(&output)?);
     Ok(())
 }
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn private_improvement_cannot_hide_working_set_regression_or_missing_pair() {
+        let yes = json!({"private_improves":true,"working_set_improves":true});
+        let regression = json!({"private_improves":true,"working_set_improves":false});
+        assert!(both_counters_improve(&[yes.clone(), yes.clone()]));
+        assert!(!both_counters_improve(&[yes.clone(), regression]));
+        assert!(!both_counters_improve(std::slice::from_ref(&yes)));
+        assert!(!both_counters_improve(&[
+            yes,
+            json!({"private_improves":true})
+        ]));
+    }
     #[test]
     fn complete_timing_and_nearest_rank() {
         let t = json!((1..=20).collect::<Vec<_>>());

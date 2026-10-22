@@ -90,3 +90,7 @@ Pulse36 measures outer render/native-layout linkage with explicit nested draw ex
 Pulse36 measured: two complete diagnostics qualify outer render at97/97 each,139/140 exclusive native Layout events and0 nested draw layouts.15 corruptions reject,2 synthetic nested/partial cases excluded without inflating outer totals; EXP028/029 replays byte-identical. No candidate measured, resource/adoption gates stay open.
 
 Pulse37 measured: EXP031 ABBA synthetic component rejects cached scroll:12 full-render Layout events in every process, outer11 to8 offset by nested1 to4;14 snapshots identical.11 corruptions reject. No full-workload escalation, product change or resource acceptance.
+
+Pulse38 measured: EXP032 synthetic ABBA Layout12-to7,14 snapshots and throwing-draw state equal; durations higher, no bytes claimed.17 corruptions reject, EXP031 replay exact.
+
+Pulse39 measured: EXP033 four normal full75 ABBA private pairs+0.266/-8.359MiB, working-0.328/-7.754MiB; memory screen fails, all250MiB fail, all80 warm queries pass500ms here.15 corruptions reject/valid simulated501ms retained; EXP026 replay exact. No adoption/UI/PDF escalation, source newline-stage failure preserved; resource/device/private-CI gates unchanged.
