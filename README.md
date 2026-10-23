@@ -7,6 +7,8 @@ The unit of progress is a reproducible experiment with preserved semantics and
 measured tradeoffs. Guidance follows evidence. A smaller struct is a hypothesis;
 a smaller complete workload is the consumer result we ultimately want.
 
+Current priority: [bounded Rust structure trials](context/waves/2026-10-22-rust-structures/WAVE.md). Browser-observer research is parked; the250MiB browser target remains unmet.
+
 ## Run the lab
 
 Requires Rust 1.95.0 and git. Run from this repository root:

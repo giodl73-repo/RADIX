@@ -83,11 +83,11 @@
     },
     {
       "id": "MISER-011",
-      "title": "Attribute and reduce remaining browser memory outside Rust storage",
-      "status": "in-progress",
+      "title": "Deferred: remaining browser memory attribution",
+      "status": "planned",
       "owner_role": ".roles/parliament/measure.md",
       "artifact": "evidence/EXP-036.md",
-      "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption."
+      "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption. Parked by owner after EXP036; resume only for a concrete product decision, not another observer-only experiment."
     },
     {
       "id": "MISER-012",
@@ -104,6 +104,14 @@
       "owner_role": ".roles/parliament/measure.md",
       "artifact": "evidence/EXP-027.md",
       "acceptance": "Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures."
+    },
+    {
+      "id": "MISER-014",
+      "title": "Measure native inline versus boxed stats map values",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "experiments/EXP-037-boxed-native-stats.md",
+      "acceptance": "One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption."
     }
   ]
 }

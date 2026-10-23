@@ -15,4 +15,4 @@ a universal container recommendation, or public Pages deployment of private work
 First consumer: IceLines. Second consumer: select RLINE or SLICE based on measured
 need. FERRIS, MAXIM, and portfolio trackers are explicit later integration targets.
 Canonical task status and acceptance criteria: tracker.json / TRACKER.md. The current
-wave is context/waves/2026-10-17-foundation/WAVE.md.
+wave is context/waves/2026-10-22-rust-structures/WAVE.md.

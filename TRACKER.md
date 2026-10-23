@@ -83,13 +83,13 @@ Artifact: [evidence/EXP-010.md](evidence/EXP-010.md).
 
 Acceptance: Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption.
 
-## MISER-011: Attribute and reduce remaining browser memory outside Rust storage
+## MISER-011: Deferred: remaining browser memory attribution
 
-Status: **in-progress**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
+Status: **planned**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/measure.md).
 
 Artifact: [evidence/EXP-036.md](evidence/EXP-036.md).
 
-Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption.
+Acceptance: Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption. Parked by owner after EXP036; resume only for a concrete product decision, not another observer-only experiment.
 
 ## MISER-012: Prototype cold resident repositories from measured owner split
 
@@ -106,4 +106,12 @@ Status: **done**. Reviewer: [.roles/parliament/measure.md](.roles/parliament/mea
 Artifact: [evidence/EXP-027.md](evidence/EXP-027.md).
 
 Acceptance: Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures.
+
+## MISER-014: Measure native inline versus boxed stats map values
+
+Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+
+Artifact: [experiments/EXP-037-boxed-native-stats.md](experiments/EXP-037-boxed-native-stats.md).
+
+Acceptance: One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption.
 

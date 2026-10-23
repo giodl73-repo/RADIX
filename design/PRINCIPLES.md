@@ -11,3 +11,7 @@
 - **P05 Density is an input.** Sparse storage can lose on dense data. Test: none/sparse/dense cases.
 - **P06 Learning must survive a failed hypothesis.** Preserve regressions and failed experiments.
   Test: tracker and raw reports retain rejected candidates and state why.
+
+- **P07 Bound the investigation.** Start with a measured owner and one simple candidate.
+  Declare a stopping rule before running; park repeated diagnostics that do not produce
+  an actionable structure/product decision. Keep tooling/evidence proportional to risk.
