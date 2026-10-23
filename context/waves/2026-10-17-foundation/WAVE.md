@@ -98,3 +98,5 @@ Pulse39 measured: EXP033 four normal full75 ABBA private pairs+0.266/-8.359MiB, 
 Pulse40 measured: two unchanged normal full75 prefixes plus separate40s tails show private median declines51.63/37.47MiB; both >=10MiB lead. Renderer33.30/26.25MiB and GPU9.90/3.02MiB declines, unknowns conserved.23 corruptions reject;2 valid diagnostics retained. Incorrect8-sample guard corrected to declared5, both7-sample captures retained. No optimization/resource waiver; next allocator lifetimes.
 
 Pulse41 EXP035 measured: two full unchanged-artifact diagnostics,20 successful dumps/no trace loss; no repeated10MiB provider-family lead. Large renderer decline from EXP034 not reproduced under dump instrumentation; GPU OS decline not explained by fixed provider screen.25 corruptions reject/2 valid diagnostics; EXP028/030 replay exact. No saving, causal mechanism, rewrite or resource/adoption claim; next compare observer conditions.
+
+Pulse42 plans EXP036 ABBA late-observer comparison with identical normal prefixes and separate40s idle tails; fixed10MiB paired screen, no rewrite or budget waiver.

@@ -1,6 +1,8 @@
 //! EXP034 diagnostic idle windows; original normal peaks are never revised.
 use serde_json::{Value, json};
 use std::{collections::BTreeSet, error::Error, fs, io, path::Path};
+#[path = "support/observer_idle.rs"]
+mod observer_idle;
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 fn fail(message: &str) -> Box<dyn Error> {
     io::Error::other(message).into()
@@ -156,11 +158,13 @@ fn main() -> Result<()> {
     let root = Path::new(&args[0]);
     let provenance = read(&root.join("provenance.json"))?;
     let normal = read(Path::new(&args[1]))?;
-    if provenance["experiment"] != "MISER-EXP-034"
+    let observer = provenance["experiment"] == "MISER-EXP-036";
+    let count = if observer { 4 } else { 2 };
+    if (!observer && provenance["experiment"] != "MISER-EXP-034")
         || provenance["completed"] != true
         || provenance["normal_prefix_reversibly_unchanged"] != true
-        || array(&provenance["runs"])?.len() != 2
-        || array(&normal["runs"])?.len() != 2
+        || array(&provenance["runs"])?.len() != count
+        || array(&normal["runs"])?.len() != count
         || provenance["artifact_files"]
             .as_object()
             .is_none_or(|m| m.len() != 182)
@@ -168,9 +172,15 @@ fn main() -> Result<()> {
         return Err(fail("wrong study/provenance"));
     }
     let mut results = Vec::new();
-    for index in 0..2 {
+    if observer && provenance["conditions"] != json!(["A", "B", "B", "A"]) {
+        return Err(fail("wrong observer order"));
+    }
+    for index in 0..count {
         let name = format!("run{}", index + 1);
         let dir = root.join(&name);
+        if observer && provenance["runs"][index]["condition"] != ["A", "B", "B", "A"][index] {
+            return Err(fail("changed run condition"));
+        }
         let r = read(&dir.join("report.json"))?;
         let prefix = read(&dir.join("samples.json"))?;
         let t = read(&dir.join("idle-tail-report.json"))?;
@@ -295,15 +305,22 @@ fn main() -> Result<()> {
             "idle_private_range_bytes":[private.iter().min(),private.iter().max()],"idle_working_range_bytes":[working.iter().min(),working.iter().max()],"idle_sample_count":tail.len(),
             "idle_interval_ms":{"median":intervals[intervals.len()/2],"max":intervals.last()},
             "private_median_sample_process_changes":process_changes(&restart[restart.len()-5..],&tail[tail.len()-5..],prefix,prior,pid)?}));
+        if observer {
+            results.last_mut().expect("inserted run")["observer"] =
+                observer_idle::validate(&dir, &r, &t, index)?;
+        }
     }
-    println!(
-        "{}",
-        serde_json::to_string_pretty(
-            &json!({"experiment":"MISER-EXP-034","diagnostic_tail":true,"acceptance_eligible":false,
+    let mut output = json!({"experiment":"MISER-EXP-034","diagnostic_tail":true,"acceptance_eligible":false,
         "both_private_decline_10_mib":results.iter().all(|r|r["private_declines_10_mib"]==true),"runs":results,
-        "scope":"Natural idle observations only; no GC, no saved-byte/leak claim and no normal peak replacement."})
-        )?
-    );
+        "scope":"Natural idle observations only; no GC, no saved-byte/leak claim and no normal peak replacement."});
+    if observer {
+        output["experiment"] = json!("MISER-EXP-036");
+        output["observer_comparison"] = observer_idle::compare(array(&output["runs"])?)?;
+        output["scope"] = json!(
+            "Late observer bundle only; whole-group bytes include observer costs. No mechanism, saved-byte claim or normal peak replacement."
+        );
+    }
+    println!("{}", serde_json::to_string_pretty(&output)?);
     Ok(())
 }
 #[cfg(test)]
