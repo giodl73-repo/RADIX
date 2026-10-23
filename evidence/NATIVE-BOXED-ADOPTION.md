@@ -50,5 +50,6 @@ scheduled.
 Owner subsequently requested finishing the validation steps. EXP038 and pulse02
 now define a bounded native loader/career/query comparison against the unchanged
 PR116 consumer commit. The experiment spec fixes workload, ordering, metrics and
-regression screens before measurement. Release builds are in progress; no native
-query-latency or process-memory result is certified by this paragraph.
+regression screens before measurement. Both optimized builds and full-parity preflight checks now pass. Preflight ran
+on a busy host and does not certify timing or memory gains. See the
+[EXP038 checkpoint](EXP-038.md); acceptance captures have not started.
