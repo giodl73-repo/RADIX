@@ -60,7 +60,7 @@
     {
       "id": "MISER-008",
       "title": "Clear account billing blocker and verify hosted Linux CI",
-      "status": "blocked",
+      "status": "done",
       "owner_role": ".roles/stakeholders/keeper.md",
       "artifact": "evidence/PUBLICATION.md",
       "acceptance": "Account permits GitHub Actions jobs; run current-main CI and retain actual Linux test, parity, checker, and release-smoke results."
@@ -116,7 +116,7 @@
     {
       "id": "MISER-015",
       "title": "Review opt-in native boxed stats adoption",
-      "status": "in-progress",
+      "status": "done",
       "owner_role": ".roles/stakeholders/consumer.md",
       "artifact": "evidence/NATIVE-BOXED-ADOPTION.md",
       "acceptance": "Concrete default-off ICELINES proposal with rich-row mutation/eviction coverage and both native feature configurations checked. Finish EXP038 actual native loader/career occupancy and query timing with complete parity, requested/process memory, all raw outcomes and an explicit adoption decision. WASM/browser work stays parked; no default activation is implied."

@@ -77,3 +77,5 @@ EXP-025: [cold resident actual WASM](EXP-025.md), [generated summary](exp025-sum
 EXP-026: [full Chromium cold comparison](EXP-026.md), [raw-derived summary](exp026-summary.json), [custody](exp026-custody.json), [six-role review](../signals/roles/check/cold-browser-roles-check-2026-10-20.md). Functional browser suites pass; mixed OS memory directions and original budget/timing failures are retained; candidate not adopted.
 
 [Current validation completion audit](VALIDATION-AUDIT-2026-10-20.md) rechecks raw blank/full sums and current CI/tooling state; [audit/tooling/check custody](validation-audit-custody-20261020.json). All original gates stay intact pending owner metric/account clarification; no completion claim.
+
+EXP038: [native loader/career validation](EXP-038.md), [raw custody](exp038-custody.json), [summary](exp038-summary.json). Completed with an opt-in-only decision; the all-pairs default latency screen is not cleared.

@@ -61,7 +61,7 @@ Acceptance: Owner-approved access boundary; same Rust core in a useful browser e
 
 ## MISER-008: Clear account billing blocker and verify hosted Linux CI
 
-Status: **blocked**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholders/keeper.md).
+Status: **done**. Reviewer: [.roles/stakeholders/keeper.md](.roles/stakeholders/keeper.md).
 
 Artifact: [evidence/PUBLICATION.md](evidence/PUBLICATION.md).
 
@@ -117,7 +117,7 @@ Acceptance: Four actual-engine ABBA samples, complete resident/query/detail/expo
 
 ## MISER-015: Review opt-in native boxed stats adoption
 
-Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
+Status: **done**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
 
 Artifact: [evidence/NATIVE-BOXED-ADOPTION.md](evidence/NATIVE-BOXED-ADOPTION.md).
 

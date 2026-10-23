@@ -11,3 +11,9 @@ compile failure (borrowed team string needed an owned projection). No acceptance
 samples preceded that correction. Commit producer before captures; one ABBA pass
 per workload after both builds and quiet-host check. Record negative and
 inconclusive screens. Finish by updating the adoption decision, tracker and PR.
+
+Completed: one fixed 12-process native ABBA pass, complete parity and lower
+requested retention in all workloads. The all-pairs latency screen is inconclusive;
+keep boxing opt-in and the native default inline. Final evidence and six lenses
+are in evidence/EXP-038.md. MISER-015 and Linux lab validation MISER-008 are done;
+browser/Android acceptance remains separate. No follow-on campaign is scheduled.

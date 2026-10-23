@@ -26,3 +26,42 @@ PR116 at `4d5764244dd7a2239a2496961397e715cf10a50c`; no representation redesign.
 
 Pre-measurement review only. Build/capture results and the adoption verdict remain
 unproven until the raw evidence and final completion audit are inspected.
+
+## Final review after the fixed pass
+
+Reviewed EXP038 spec, unchanged Rust probe/Python runner, preflight/build archives,
+12 raw reports/stderr files, runs/source/lock/input/binary custody, generated
+summary, separate raw-report audit, prior PR116 test receipts and hosted attempt-2
+job/step/log receipts. This is one agent applying six lenses.
+
+- **layout — PASS, bounded:** Requested retention is lower in both pairs for all
+  three workloads, with full row counts unchanged. Distinguish net resident bytes
+  from peak loading (including discarded active-season setup in the cohort).
+  Keep extra box allocations and mixed RSS observations visible.
+- **measure — PASS for completion, default screen NOT CLEARED:** Four fresh
+  processes per workload used pinned inputs, identical optimized profiles and
+  distinct compiled variants. Raw hashes/parity and recomputed medians/p95s pass.
+  User-requested waiting was respected; OSW jobs and compilation ended first.
+  Normal desktop activity remains a limit. No repeatable paired regression,
+  but 18 single-pair flags prevent a latency-equivalence/default claim. Preserve
+  them; no rerun is authorized by this result.
+- **safety — PASS:** New Rust is safe and the allocator forwarding is unchanged.
+  Complete stored rows, sorted roster memberships and query projections match
+  in all variants. All 12 repository drops release exactly measured retention.
+  Prior rich lifecycle tests cover mutation/eviction and both configurations;
+  the observed corpus has zero contracts and is not all possible input coverage.
+- **consumer — PASS for opt-in only:** Actual production native loading and career
+  fan-out close the declared workload-validation step. Shared query evaluation
+  does not certify HTTP/rendering or every CLI cohort. Keep the default inline;
+  Cargo feature removal remains the reversal path. WASM already boxes.
+- **teach — PASS:** Evidence explains allocation versus process metrics, extra
+  calls, small-query timing swings and the failed all-pairs screen. No universal
+  boxing, speed, browser-memory or hosted-cost claim is warranted.
+- **keeper — PASS:** Source committed before capture; original failures/preflight
+  and all acceptance raw records preserved separately with hashes. MISER-008
+  closes from actual hosted Linux steps, MISER-015 from completed bounded native
+  validation. PR116 remains an opt-in implementation, not a default activation.
+
+No unresolved P1/P2 blocks reporting this completed experiment or reviewing the
+opt-in proposal. The global-default screen remains false; browser acceptance,
+Android and broad whole-crate adoption remain outside this completed pulse.

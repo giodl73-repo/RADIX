@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-038",
   "title": "Native boxed storage adoption validation",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Production native loader/career and shared query path; no defaults or browser changes",
   "baseline": "PR116 feature off, optimized native release",
   "candidate": "PR116 boxed-stats feature on, same locked consumer and profile",
@@ -19,7 +19,10 @@
     "adapters/native/adoption_validation.rs",
     "adapters/native/adoption-validation.py",
     "context/waves/2026-10-22-rust-structures/pulses/pulse-02.md",
-    "signals/roles/check/native-adoption-validation-roles-check-2026-10-23.md"
+    "signals/roles/check/native-adoption-validation-roles-check-2026-10-23.md",
+    "evidence/EXP-038.md",
+    "evidence/exp038-custody.json",
+    "evidence/exp038-summary.json"
   ],
   "owner_role": ".roles/parliament/measure.md"
 }

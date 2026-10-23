@@ -1,0 +1,1884 @@
+{
+  "experiment": "MISER-EXP-038",
+  "workloads": {
+    "active": {
+      "semantic": {
+        "complete_query_rows": 3262,
+        "contracts": 0,
+        "identities": 1031,
+        "sha256": "8b17b0fd06e245b0f526820cf940423682092dd91be0de2de6bf61e08ee251be",
+        "stats": 1031,
+        "windows": [
+          [
+            20252026,
+            "regular"
+          ]
+        ]
+      },
+      "cohort": [],
+      "samples_ABBA": [
+        {
+          "requested_retained": 2918184,
+          "repository_released": 2918184,
+          "requested_peak": 4480454,
+          "allocation_calls": 76118,
+          "cumulative_requested": 12183659,
+          "construction_ns": 29209000,
+          "private_delta": 3682304,
+          "rss_delta": 5009408
+        },
+        {
+          "requested_retained": 2104696,
+          "repository_released": 2104696,
+          "requested_peak": 2973699,
+          "allocation_calls": 77149,
+          "cumulative_requested": 9718619,
+          "construction_ns": 29717300,
+          "private_delta": 3063808,
+          "rss_delta": 4472832
+        },
+        {
+          "requested_retained": 2104696,
+          "repository_released": 2104696,
+          "requested_peak": 2973699,
+          "allocation_calls": 77149,
+          "cumulative_requested": 9718619,
+          "construction_ns": 29210700,
+          "private_delta": 2953216,
+          "rss_delta": 4427776
+        },
+        {
+          "requested_retained": 2918184,
+          "repository_released": 2918184,
+          "requested_peak": 4480454,
+          "allocation_calls": 76118,
+          "cumulative_requested": 12183659,
+          "construction_ns": 28115800,
+          "private_delta": 3616768,
+          "rss_delta": 5025792
+        }
+      ],
+      "queries": [
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-points",
+            933
+          ],
+          "medians_ns": [
+            231768,
+            224875,
+            217337,
+            206362
+          ],
+          "p95_ns": [
+            372475,
+            275256,
+            302468,
+            226031
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9702590521556039,
+              1.0531832411005901
+            ],
+            "p95": [
+              0.7389918786495738,
+              1.3381704279501485
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-goals",
+            933
+          ],
+          "medians_ns": [
+            223400,
+            211487,
+            199656,
+            220350
+          ],
+          "p95_ns": [
+            263012,
+            248200,
+            240681,
+            241356
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.946674127126231,
+              0.9060857726344452
+            ],
+            "p95": [
+              0.9436831779538576,
+              0.9972033013473872
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-pace",
+            772
+          ],
+          "medians_ns": [
+            182143,
+            178081,
+            169918,
+            186581
+          ],
+          "p95_ns": [
+            196737,
+            233725,
+            205750,
+            209193
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9776988410205169,
+              0.9106929430113463
+            ],
+            "p95": [
+              1.1880073397479884,
+              0.9835415142954114
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "bio-boolean",
+            264
+          ],
+          "medians_ns": [
+            94275,
+            102106,
+            102918,
+            101893
+          ],
+          "p95_ns": [
+            120912,
+            115193,
+            182050,
+            133562
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.0830654998674092,
+              1.0100595722964285
+            ],
+            "p95": [
+              0.9527011380177319,
+              1.36303739087465
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "defense",
+            262
+          ],
+          "medians_ns": [
+            215087,
+            239156,
+            214500,
+            232768
+          ],
+          "p95_ns": [
+            289868,
+            286593,
+            252037,
+            255337
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.1119035553055274,
+              0.9215184217761891
+            ],
+            "p95": [
+              0.988701753901776,
+              0.9870759036097393
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "goalie-wins",
+            98
+          ],
+          "medians_ns": [
+            21950,
+            24343,
+            24312,
+            26125
+          ],
+          "p95_ns": [
+            28537,
+            25550,
+            25325,
+            31525
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.1090205011389522,
+              0.9306028708133971
+            ],
+            "p95": [
+              0.8953288712899043,
+              0.8033306899286281
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        }
+      ],
+      "requested_lower_both_pairs": true,
+      "private_lower_both_pairs": true,
+      "repeatable_regressions": 0,
+      "all_pairs_within_latency_screen": false
+    },
+    "active-careers": {
+      "semantic": {
+        "complete_query_rows": 3537,
+        "contracts": 0,
+        "identities": 1031,
+        "sha256": "c05768edcc310c0dafc50563ac7150be0182c4c0f1633ac9e18cd206267c9023",
+        "stats": 1117,
+        "windows": [
+          [
+            20052006,
+            "regular"
+          ],
+          [
+            20062007,
+            "regular"
+          ],
+          [
+            20062007,
+            "playoff"
+          ],
+          [
+            20072008,
+            "regular"
+          ],
+          [
+            20072008,
+            "playoff"
+          ],
+          [
+            20082009,
+            "regular"
+          ],
+          [
+            20082009,
+            "playoff"
+          ],
+          [
+            20092010,
+            "regular"
+          ],
+          [
+            20092010,
+            "playoff"
+          ],
+          [
+            20102011,
+            "regular"
+          ],
+          [
+            20102011,
+            "playoff"
+          ],
+          [
+            20112012,
+            "regular"
+          ],
+          [
+            20112012,
+            "playoff"
+          ],
+          [
+            20122013,
+            "regular"
+          ],
+          [
+            20122013,
+            "playoff"
+          ],
+          [
+            20132014,
+            "regular"
+          ],
+          [
+            20132014,
+            "playoff"
+          ],
+          [
+            20142015,
+            "regular"
+          ],
+          [
+            20142015,
+            "playoff"
+          ],
+          [
+            20152016,
+            "regular"
+          ],
+          [
+            20152016,
+            "playoff"
+          ],
+          [
+            20162017,
+            "regular"
+          ],
+          [
+            20162017,
+            "playoff"
+          ],
+          [
+            20172018,
+            "regular"
+          ],
+          [
+            20172018,
+            "playoff"
+          ],
+          [
+            20182019,
+            "regular"
+          ],
+          [
+            20182019,
+            "playoff"
+          ],
+          [
+            20192020,
+            "regular"
+          ],
+          [
+            20192020,
+            "playoff"
+          ],
+          [
+            20202021,
+            "regular"
+          ],
+          [
+            20202021,
+            "playoff"
+          ],
+          [
+            20212022,
+            "regular"
+          ],
+          [
+            20212022,
+            "playoff"
+          ],
+          [
+            20222023,
+            "regular"
+          ],
+          [
+            20222023,
+            "playoff"
+          ],
+          [
+            20232024,
+            "regular"
+          ],
+          [
+            20232024,
+            "playoff"
+          ],
+          [
+            20242025,
+            "regular"
+          ],
+          [
+            20242025,
+            "playoff"
+          ],
+          [
+            20252026,
+            "regular"
+          ]
+        ]
+      },
+      "cohort": [
+        8478402,
+        8471675,
+        8471214
+      ],
+      "samples_ABBA": [
+        {
+          "requested_retained": 2974830,
+          "repository_released": 2974830,
+          "requested_peak": 4480454,
+          "allocation_calls": 1386548,
+          "cumulative_requested": 168794381,
+          "construction_ns": 377420600,
+          "private_delta": 5726208,
+          "rss_delta": 37167104
+        },
+        {
+          "requested_retained": 2231518,
+          "repository_released": 2231518,
+          "requested_peak": 2973699,
+          "allocation_calls": 1387668,
+          "cumulative_requested": 166401965,
+          "construction_ns": 367504600,
+          "private_delta": 4952064,
+          "rss_delta": 36593664
+        },
+        {
+          "requested_retained": 2231518,
+          "repository_released": 2231518,
+          "requested_peak": 2973699,
+          "allocation_calls": 1387668,
+          "cumulative_requested": 166401965,
+          "construction_ns": 381987600,
+          "private_delta": 4952064,
+          "rss_delta": 36593664
+        },
+        {
+          "requested_retained": 2974830,
+          "repository_released": 2974830,
+          "requested_peak": 4480454,
+          "allocation_calls": 1386548,
+          "cumulative_requested": 168794381,
+          "construction_ns": 376447800,
+          "private_delta": 4960256,
+          "rss_delta": 36810752
+        }
+      ],
+      "queries": [
+        {
+          "key": [
+            20052006,
+            false,
+            "skater-points",
+            2
+          ],
+          "medians_ns": [
+            1306,
+            2218,
+            1393,
+            1993
+          ],
+          "p95_ns": [
+            1362,
+            2250,
+            1412,
+            2031
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.6983154670750382,
+              0.6989463120923232
+            ],
+            "p95": [
+              1.6519823788546255,
+              0.6952240275726244
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20052006,
+            false,
+            "skater-goals",
+            2
+          ],
+          "medians_ns": [
+            1343,
+            2093,
+            1425,
+            2006
+          ],
+          "p95_ns": [
+            1431,
+            2187,
+            1656,
+            2018
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.5584512285927028,
+              0.7103688933200398
+            ],
+            "p95": [
+              1.528301886792453,
+              0.8206144697720515
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20052006,
+            false,
+            "skater-pace",
+            2
+          ],
+          "medians_ns": [
+            1281,
+            2150,
+            1418,
+            1993
+          ],
+          "p95_ns": [
+            1293,
+            2275,
+            1506,
+            2006
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.678376268540203,
+              0.711490215755143
+            ],
+            "p95": [
+              1.7594740912606341,
+              0.7507477567298105
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20052006,
+            false,
+            "bio-boolean",
+            1
+          ],
+          "medians_ns": [
+            1362,
+            2093,
+            1493,
+            2031
+          ],
+          "p95_ns": [
+            1406,
+            2218,
+            1525,
+            2062
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.5367107195301029,
+              0.7351058591826687
+            ],
+            "p95": [
+              1.577524893314367,
+              0.7395732298739088
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20052006,
+            false,
+            "defense",
+            0
+          ],
+          "medians_ns": [
+            2612,
+            2493,
+            2418,
+            2756
+          ],
+          "p95_ns": [
+            2775,
+            2531,
+            2618,
+            2768
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9544410413476263,
+              0.8773584905660378
+            ],
+            "p95": [
+              0.9120720720720721,
+              0.9458092485549133
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20052006,
+            false,
+            "goalie-wins",
+            0
+          ],
+          "medians_ns": [
+            2393,
+            2112,
+            2243,
+            2337
+          ],
+          "p95_ns": [
+            2468,
+            2118,
+            2281,
+            2350
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.8825741746761387,
+              0.9597774925117672
+            ],
+            "p95": [
+              0.8581847649918962,
+              0.9706382978723405
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "skater-points",
+            2
+          ],
+          "medians_ns": [
+            2362,
+            1412,
+            1487,
+            2256
+          ],
+          "p95_ns": [
+            2375,
+            1456,
+            1518,
+            2275
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.5977984758679086,
+              0.6591312056737588
+            ],
+            "p95": [
+              0.6130526315789474,
+              0.6672527472527473
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "skater-goals",
+            2
+          ],
+          "medians_ns": [
+            2343,
+            1412,
+            1531,
+            2256
+          ],
+          "p95_ns": [
+            2443,
+            1418,
+            1712,
+            2268
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.6026461801109688,
+              0.6786347517730497
+            ],
+            "p95": [
+              0.5804338927548096,
+              0.7548500881834215
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "skater-pace",
+            2
+          ],
+          "medians_ns": [
+            2343,
+            1412,
+            1512,
+            2243
+          ],
+          "p95_ns": [
+            2350,
+            1418,
+            1543,
+            2268
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.6026461801109688,
+              0.6740971912617031
+            ],
+            "p95": [
+              0.603404255319149,
+              0.6803350970017636
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "bio-boolean",
+            0
+          ],
+          "medians_ns": [
+            2412,
+            2181,
+            2256,
+            2350
+          ],
+          "p95_ns": [
+            2425,
+            2400,
+            2343,
+            2362
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.904228855721393,
+              0.96
+            ],
+            "p95": [
+              0.9896907216494846,
+              0.9919559695173582
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "defense",
+            0
+          ],
+          "medians_ns": [
+            2775,
+            2562,
+            2381,
+            2706
+          ],
+          "p95_ns": [
+            2787,
+            2575,
+            2518,
+            2725
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9232432432432433,
+              0.8798965262379896
+            ],
+            "p95": [
+              0.9239325439540724,
+              0.9240366972477064
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            true,
+            "goalie-wins",
+            0
+          ],
+          "medians_ns": [
+            2381,
+            2175,
+            1962,
+            2343
+          ],
+          "p95_ns": [
+            2418,
+            2181,
+            2050,
+            2356
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9134817303653927,
+              0.8373879641485276
+            ],
+            "p95": [
+              0.901985111662531,
+              0.870118845500849
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-points",
+            933
+          ],
+          "medians_ns": [
+            216981,
+            218918,
+            209743,
+            227950
+          ],
+          "p95_ns": [
+            264256,
+            373193,
+            248068,
+            262037
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.0089270489121167,
+              0.9201272208817723
+            ],
+            "p95": [
+              1.412240403245338,
+              0.9466907345145914
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-goals",
+            933
+          ],
+          "medians_ns": [
+            202900,
+            202918,
+            209843,
+            206406
+          ],
+          "p95_ns": [
+            241681,
+            225737,
+            270506,
+            233818
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.0000887136520453,
+              1.0166516477234189
+            ],
+            "p95": [
+              0.9340287403643646,
+              1.1569083646254779
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-pace",
+            772
+          ],
+          "medians_ns": [
+            175793,
+            168787,
+            172718,
+            176881
+          ],
+          "p95_ns": [
+            192962,
+            191768,
+            194925,
+            212337
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9601463084423156,
+              0.9764644026209711
+            ],
+            "p95": [
+              0.9938122531897472,
+              0.9179982763248986
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "bio-boolean",
+            264
+          ],
+          "medians_ns": [
+            99362,
+            98593,
+            101700,
+            107825
+          ],
+          "p95_ns": [
+            121518,
+            117200,
+            129687,
+            146868
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9922606227732936,
+              0.9431949918849989
+            ],
+            "p95": [
+              0.9644661696209615,
+              0.8830174033826294
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "defense",
+            262
+          ],
+          "medians_ns": [
+            216343,
+            226593,
+            215612,
+            212587
+          ],
+          "p95_ns": [
+            257781,
+            275681,
+            264525,
+            245056
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.0473784684505623,
+              1.0142294684058761
+            ],
+            "p95": [
+              1.069438787187574,
+              1.0794471467746147
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "goalie-wins",
+            98
+          ],
+          "medians_ns": [
+            25500,
+            23412,
+            24650,
+            24293
+          ],
+          "p95_ns": [
+            31512,
+            23931,
+            34031,
+            33481
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9181176470588235,
+              1.0146955913226032
+            ],
+            "p95": [
+              0.7594249809596344,
+              1.0164272273826946
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        }
+      ],
+      "requested_lower_both_pairs": true,
+      "private_lower_both_pairs": true,
+      "repeatable_regressions": 0,
+      "all_pairs_within_latency_screen": false
+    },
+    "career-cohort": {
+      "semantic": {
+        "complete_query_rows": 1675,
+        "contracts": 0,
+        "identities": 20,
+        "sha256": "80f5e935e48cea91e26e4b2eb77c22341652f0fb94ca2e2c5b9d735526c4e3eb",
+        "stats": 485,
+        "windows": [
+          [
+            20032004,
+            "regular"
+          ],
+          [
+            20052006,
+            "regular"
+          ],
+          [
+            20062007,
+            "regular"
+          ],
+          [
+            20062007,
+            "playoff"
+          ],
+          [
+            20072008,
+            "regular"
+          ],
+          [
+            20072008,
+            "playoff"
+          ],
+          [
+            20082009,
+            "regular"
+          ],
+          [
+            20082009,
+            "playoff"
+          ],
+          [
+            20092010,
+            "regular"
+          ],
+          [
+            20092010,
+            "playoff"
+          ],
+          [
+            20102011,
+            "regular"
+          ],
+          [
+            20102011,
+            "playoff"
+          ],
+          [
+            20112012,
+            "regular"
+          ],
+          [
+            20112012,
+            "playoff"
+          ],
+          [
+            20122013,
+            "regular"
+          ],
+          [
+            20122013,
+            "playoff"
+          ],
+          [
+            20132014,
+            "regular"
+          ],
+          [
+            20132014,
+            "playoff"
+          ],
+          [
+            20142015,
+            "regular"
+          ],
+          [
+            20142015,
+            "playoff"
+          ],
+          [
+            20152016,
+            "regular"
+          ],
+          [
+            20152016,
+            "playoff"
+          ],
+          [
+            20162017,
+            "regular"
+          ],
+          [
+            20162017,
+            "playoff"
+          ],
+          [
+            20172018,
+            "regular"
+          ],
+          [
+            20172018,
+            "playoff"
+          ],
+          [
+            20182019,
+            "regular"
+          ],
+          [
+            20182019,
+            "playoff"
+          ],
+          [
+            20192020,
+            "regular"
+          ],
+          [
+            20192020,
+            "playoff"
+          ],
+          [
+            20202021,
+            "regular"
+          ],
+          [
+            20202021,
+            "playoff"
+          ],
+          [
+            20212022,
+            "regular"
+          ],
+          [
+            20212022,
+            "playoff"
+          ],
+          [
+            20222023,
+            "regular"
+          ],
+          [
+            20222023,
+            "playoff"
+          ],
+          [
+            20232024,
+            "regular"
+          ],
+          [
+            20232024,
+            "playoff"
+          ],
+          [
+            20242025,
+            "regular"
+          ],
+          [
+            20242025,
+            "playoff"
+          ],
+          [
+            20252026,
+            "regular"
+          ]
+        ]
+      },
+      "cohort": [
+        8476967,
+        8470613,
+        8471214,
+        8473512,
+        8473604,
+        8473986,
+        8474013,
+        8474150,
+        8474564,
+        8475166,
+        8475200,
+        8475208,
+        8475218,
+        8475279,
+        8475314,
+        8475455,
+        8475745,
+        8475764,
+        8476331,
+        8476374
+      ],
+      "samples_ABBA": [
+        {
+          "requested_retained": 1158041,
+          "repository_released": 1158041,
+          "requested_peak": 4480454,
+          "allocation_calls": 8715105,
+          "cumulative_requested": 1024370913,
+          "construction_ns": 2153509800,
+          "private_delta": 3072000,
+          "rss_delta": 35307520
+        },
+        {
+          "requested_retained": 726409,
+          "repository_released": 726409,
+          "requested_peak": 2973699,
+          "allocation_calls": 8716621,
+          "cumulative_requested": 1020650081,
+          "construction_ns": 2254577900,
+          "private_delta": 2981888,
+          "rss_delta": 35381248
+        },
+        {
+          "requested_retained": 726409,
+          "repository_released": 726409,
+          "requested_peak": 2973699,
+          "allocation_calls": 8716621,
+          "cumulative_requested": 1020650081,
+          "construction_ns": 2164977100,
+          "private_delta": 2588672,
+          "rss_delta": 35057664
+        },
+        {
+          "requested_retained": 1158041,
+          "repository_released": 1158041,
+          "requested_peak": 4480454,
+          "allocation_calls": 8715105,
+          "cumulative_requested": 1024370913,
+          "construction_ns": 2130211700,
+          "private_delta": 3141632,
+          "rss_delta": 35319808
+        }
+      ],
+      "queries": [
+        {
+          "key": [
+            20032004,
+            false,
+            "skater-points",
+            1
+          ],
+          "medians_ns": [
+            643,
+            975,
+            606,
+            737
+          ],
+          "p95_ns": [
+            656,
+            981,
+            618,
+            750
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.516329704510109,
+              0.8222523744911805
+            ],
+            "p95": [
+              1.4954268292682926,
+              0.824
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20032004,
+            false,
+            "skater-goals",
+            1
+          ],
+          "medians_ns": [
+            625,
+            968,
+            593,
+            762
+          ],
+          "p95_ns": [
+            656,
+            981,
+            606,
+            768
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.5488,
+              0.7782152230971129
+            ],
+            "p95": [
+              1.4954268292682926,
+              0.7890625
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20032004,
+            false,
+            "skater-pace",
+            1
+          ],
+          "medians_ns": [
+            625,
+            968,
+            600,
+            762
+          ],
+          "p95_ns": [
+            625,
+            987,
+            618,
+            768
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.5488,
+              0.7874015748031497
+            ],
+            "p95": [
+              1.5792,
+              0.8046875
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20032004,
+            false,
+            "bio-boolean",
+            0
+          ],
+          "medians_ns": [
+            856,
+            850,
+            925,
+            937
+          ],
+          "p95_ns": [
+            893,
+            862,
+            981,
+            975
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9929906542056075,
+              0.9871931696905016
+            ],
+            "p95": [
+              0.9652855543113102,
+              1.0061538461538462
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20032004,
+            false,
+            "defense",
+            1
+          ],
+          "medians_ns": [
+            825,
+            1150,
+            762,
+            918
+          ],
+          "p95_ns": [
+            843,
+            1237,
+            781,
+            937
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.393939393939394,
+              0.8300653594771242
+            ],
+            "p95": [
+              1.4673784104389087,
+              0.8335112059765208
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20032004,
+            false,
+            "goalie-wins",
+            0
+          ],
+          "medians_ns": [
+            850,
+            925,
+            881,
+            856
+          ],
+          "p95_ns": [
+            968,
+            931,
+            893,
+            906
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.088235294117647,
+              1.0292056074766356
+            ],
+            "p95": [
+              0.9617768595041323,
+              0.9856512141280354
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "skater-points",
+            19
+          ],
+          "medians_ns": [
+            3756,
+            3512,
+            3650,
+            3787
+          ],
+          "p95_ns": [
+            3931,
+            3768,
+            3750,
+            3818
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9350372736954207,
+              0.9638236070768418
+            ],
+            "p95": [
+              0.9585347239888069,
+              0.9821896280775275
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "skater-goals",
+            19
+          ],
+          "medians_ns": [
+            3868,
+            3462,
+            3693,
+            3900
+          ],
+          "p95_ns": [
+            3987,
+            3518,
+            3818,
+            3975
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.8950361944157187,
+              0.946923076923077
+            ],
+            "p95": [
+              0.8823676950087785,
+              0.960503144654088
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "skater-pace",
+            18
+          ],
+          "medians_ns": [
+            3693,
+            3293,
+            3587,
+            3437
+          ],
+          "p95_ns": [
+            3862,
+            3337,
+            3743,
+            3512
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.8916869753587869,
+              1.0436427116671516
+            ],
+            "p95": [
+              0.8640600725012947,
+              1.0657744874715263
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "bio-boolean",
+            9
+          ],
+          "medians_ns": [
+            3106,
+            2862,
+            3012,
+            3087
+          ],
+          "p95_ns": [
+            3250,
+            2875,
+            3131,
+            7025
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9214423696072118,
+              0.9757045675413022
+            ],
+            "p95": [
+              0.8846153846153846,
+              0.44569395017793595
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "defense",
+            9
+          ],
+          "medians_ns": [
+            5325,
+            5075,
+            5356,
+            5181
+          ],
+          "p95_ns": [
+            5493,
+            5100,
+            5400,
+            5556
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9530516431924883,
+              1.0337772630766262
+            ],
+            "p95": [
+              0.9284543965046422,
+              0.9719222462203023
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20152016,
+            false,
+            "goalie-wins",
+            0
+          ],
+          "medians_ns": [
+            1137,
+            1031,
+            1056,
+            1087
+          ],
+          "p95_ns": [
+            1262,
+            1037,
+            1093,
+            1137
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9067722075637643,
+              0.9714811407543699
+            ],
+            "p95": [
+              0.8217115689381933,
+              0.961301671064204
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-points",
+            20
+          ],
+          "medians_ns": [
+            4106,
+            3837,
+            4012,
+            3606
+          ],
+          "p95_ns": [
+            4643,
+            3868,
+            4050,
+            3675
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9344861178762787,
+              1.112590127565169
+            ],
+            "p95": [
+              0.8330820590135688,
+              1.1020408163265305
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-goals",
+            20
+          ],
+          "medians_ns": [
+            3956,
+            3806,
+            4006,
+            3712
+          ],
+          "p95_ns": [
+            4193,
+            3843,
+            4031,
+            3925
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.962082912032356,
+              1.0792025862068966
+            ],
+            "p95": [
+              0.9165275459098498,
+              1.0270063694267515
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "skater-pace",
+            20
+          ],
+          "medians_ns": [
+            3968,
+            3993,
+            4031,
+            3712
+          ],
+          "p95_ns": [
+            4187,
+            5893,
+            4062,
+            4025
+          ],
+          "paired_B_over_A": {
+            "median": [
+              1.0063004032258065,
+              1.0859375
+            ],
+            "p95": [
+              1.4074516360162408,
+              1.009192546583851
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "bio-boolean",
+            10
+          ],
+          "medians_ns": [
+            3231,
+            3218,
+            3156,
+            2900
+          ],
+          "p95_ns": [
+            3400,
+            3287,
+            3168,
+            3087
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9959764778706283,
+              1.0882758620689654
+            ],
+            "p95": [
+              0.966764705882353,
+              1.0262390670553936
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "defense",
+            10
+          ],
+          "medians_ns": [
+            5743,
+            5681,
+            5637,
+            5025
+          ],
+          "p95_ns": [
+            5818,
+            5768,
+            8137,
+            5406
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.989204248650531,
+              1.1217910447761195
+            ],
+            "p95": [
+              0.9914059814369199,
+              1.505179430262671
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": true
+        },
+        {
+          "key": [
+            20252026,
+            false,
+            "goalie-wins",
+            0
+          ],
+          "medians_ns": [
+            1200,
+            1118,
+            1093,
+            1087
+          ],
+          "p95_ns": [
+            1231,
+            1137,
+            1143,
+            1137
+          ],
+          "paired_B_over_A": {
+            "median": [
+              0.9316666666666666,
+              1.0055197792088317
+            ],
+            "p95": [
+              0.9236393176279447,
+              1.0052770448548813
+            ]
+          },
+          "repeatable_regression": false,
+          "any_pair_above_screen": false
+        }
+      ],
+      "requested_lower_both_pairs": true,
+      "private_lower_both_pairs": true,
+      "repeatable_regressions": 0,
+      "all_pairs_within_latency_screen": false
+    }
+  },
+  "scope": "Native Windows release; requested allocations and process memory are different metrics; observed latency screen, not statistical equivalence",
+  "global_default_screen_pass": false
+}

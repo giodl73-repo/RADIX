@@ -64,3 +64,18 @@ formatting and repository references. Publication is not new browser, WASM,
 whole-browser-memory or phone validation. In particular EXP031 rejects cached
 scroll (12 complete-render Layout events in every ABBA process) and claims no
 saved bytes. Original250MiB/500ms gates are unchanged.
+
+## Billing cleared; actual Linux validation passed — 2026-10-23
+
+After the owner added budget, the existing single-job run
+[39966601245, attempt 2](https://github.com/giodl73-repo/MISER/actions/runs/39966601245/attempts/2)
+completed successfully against then-current main producer
+59ee86b42fc40839e9c76a91856407631e4bc58f. The job actually ran fmt, strict all-target
+Clippy, all 89 Rust tests, repository/tracker checks, four retained-report
+validations and the small release benchmark/validation. Job 120467759944 and
+every required step report success. Original rejected attempt remains retained.
+[Attempt-2 receipt hashes](exp038-hosted-attempt2-custody.json) cover the compressed
+API JSON and complete job log in exp038-preflight-raw/. MISER-008 is now done.
+This is Linux lab validation, not Linux execution of the separate ICELINES native
+feature workloads. Subsequent evidence/documentation commits use local checks
+and [skip ci]; no additional hosted matrix is needed.

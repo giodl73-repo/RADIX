@@ -53,3 +53,19 @@ PR116 consumer commit. The experiment spec fixes workload, ordering, metrics and
 regression screens before measurement. Both optimized builds and full-parity preflight checks now pass. Preflight ran
 on a busy host and does not certify timing or memory gains. See the
 [EXP038 checkpoint](EXP-038.md); acceptance captures have not started.
+
+## Final native validation decision — 2026-10-23
+
+[EXP038](EXP-038.md) now completes the promised actual native loader/career and
+shared-query evaluation against unchanged PR116 code. All 12 processes have full
+semantic parity. Requested retention falls 27.88%, 24.99% and 37.27%; process
+private-byte deltas favor boxing in both pairs, though one difference is 8 KiB.
+There are 1,031/1,120/1,516 extra construction allocation calls.
+
+No repeatable >10% query regression appears in both reversed pairs, but 18 of 42
+query series exceed 10% in one pair. The strict all-pairs default screen does not
+pass. Accept the proposal for explicit opt-in use with these tradeoffs; keep the
+native default inline. This concludes MISER-015 validation rather than deferring
+another observer or retry campaign. Browser/Android and broad MISER-004 adoption
+remain separate open work. The small MISER Linux lab workflow passed attempt 2;
+it is not Linux validation of this ICELINES native workload.

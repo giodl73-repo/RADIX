@@ -38,3 +38,12 @@ Owner requested finishing validation: [pulse02](pulses/pulse-02.md) scopes EXP03
 to native production loader/career repositories and shared-query latency, with
 requested/process memory and complete parity. This explicitly continues native
 adoption validation; it does not resume the parked browser observer campaign.
+
+EXP038 completed one fixed 12-process native ABBA pass: full parity, requested
+retention 27.88%/24.99%/37.27% lower, favorable paired private-byte deltas, extra
+allocation calls retained. No repeatable >10% query regression in both pairs;
+18/42 series exceed it in one pair, so the all-pairs default screen is false.
+MISER-015 validation is done with an opt-in-only decision; no default activation
+or follow-on campaign. All six final lenses and raw custody are in evidence/EXP-038.md.
+MISER Linux attempt 2 passed actual checks; MISER-008 is done. Browser work stays
+parked, 250 MiB unmet, Android deferred.
