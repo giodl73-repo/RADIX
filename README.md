@@ -135,3 +135,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP031 cached-scroll trial](evidence/EXP-031.md) rejects the synthetic component candidate:12 full-render Layout events in all four ABBA processes; outer work moves into nested draw. No eliminated layouts, memory saving or application adoption.
 
 [EXP032 component batching](evidence/EXP-032.md) reduces full-render Layout12 to7 in both synthetic pairs, but [EXP033 full browser](evidence/EXP-033.md) has mixed private peaks (+0.266/-8.359MiB) and rejects a repeatable memory benefit. All250MiB comparisons fail; no application adoption.
+
+[EXP034 natural idle](evidence/EXP-034.md) observes51.63/37.47MiB private decline after restart plus40s idle, with renderer/GPU contributions conserved. This qualifies lifetime investigation, not an optimization; original396/398MiB peaks and250MiB failures remain.

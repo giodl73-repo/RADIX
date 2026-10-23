@@ -94,3 +94,5 @@ Pulse37 measured: EXP031 ABBA synthetic component rejects cached scroll:12 full-
 Pulse38 measured: EXP032 synthetic ABBA Layout12-to7,14 snapshots and throwing-draw state equal; durations higher, no bytes claimed.17 corruptions reject, EXP031 replay exact.
 
 Pulse39 measured: EXP033 four normal full75 ABBA private pairs+0.266/-8.359MiB, working-0.328/-7.754MiB; memory screen fails, all250MiB fail, all80 warm queries pass500ms here.15 corruptions reject/valid simulated501ms retained; EXP026 replay exact. No adoption/UI/PDF escalation, source newline-stage failure preserved; resource/device/private-CI gates unchanged.
+
+Pulse40 measured: two unchanged normal full75 prefixes plus separate40s tails show private median declines51.63/37.47MiB; both >=10MiB lead. Renderer33.30/26.25MiB and GPU9.90/3.02MiB declines, unknowns conserved.23 corruptions reject;2 valid diagnostics retained. Incorrect8-sample guard corrected to declared5, both7-sample captures retained. No optimization/resource waiver; next allocator lifetimes.
