@@ -19,3 +19,8 @@ Keep evidence proportional: source diff/hashes, four raw reports/build/check log
 functional comparison and six single-agent role lenses. Reuse existing tools;
 add machinery only for an observed correctness risk. No large corruption matrix
 for unchanged instrumentation. Allocation bytes, RSS and browser acceptance differ.
+
+Outcome: EXP037 implemented/unmeasured. First baseline tests lacked current root
+example fixtures; corrected once. Corrected baseline compile exhausted disk before
+any test pass/candidate build/capture. Stop; no candidate verdict. Compiler-cache
+cleanup automatically rejected, no deletion. MISER014 blocked; see evidence/EXP-037.md.

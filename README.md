@@ -143,3 +143,7 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP035 idle allocator screen](evidence/EXP-035.md) finds no repeated10MiB provider-family lead in two full instrumented diagnostics. The earlier large renderer decline does not repeat under this method; no causal explanation or memory saving established.
 
 [EXP036 late observers](evidence/EXP-036.md) shifts whole-group idle deltas by29/25MiB in ABBA pairs, including observer-process costs. Renderer reclamation persists in all four runs; no app saving or explanation for035 flat renderer established.
+
+[EXP037 native boxed stats](evidence/EXP-037.md) is implemented but unmeasured: after
+one fixture correction, baseline compilation exhausted disk. No captures or new
+savings; bounded trial stopped. Browser attribution remains parked.
