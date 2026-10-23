@@ -171,6 +171,25 @@ fn main() -> Result<()> {
     {
         return Err(fail("wrong study/provenance"));
     }
+    if observer {
+        if normal["experiment"] != "MISER-EXP-020" {
+            return Err(fail("wrong normal qualification study"));
+        }
+        for field in [
+            "artifact",
+            "browser",
+            "archive",
+            "package_ids",
+            "source_workload_sha256",
+        ] {
+            if array(&normal["runs"])?
+                .iter()
+                .any(|run| run[field] != normal["runs"][0][field])
+            {
+                return Err(fail("changed ABBA workload identity"));
+            }
+        }
+    }
     let mut results = Vec::new();
     if observer && provenance["conditions"] != json!(["A", "B", "B", "A"]) {
         return Err(fail("wrong observer order"));

@@ -100,3 +100,5 @@ Pulse40 measured: two unchanged normal full75 prefixes plus separate40s tails sh
 Pulse41 EXP035 measured: two full unchanged-artifact diagnostics,20 successful dumps/no trace loss; no repeated10MiB provider-family lead. Large renderer decline from EXP034 not reproduced under dump instrumentation; GPU OS decline not explained by fixed provider screen.25 corruptions reject/2 valid diagnostics; EXP028/030 replay exact. No saving, causal mechanism, rewrite or resource/adoption claim; next compare observer conditions.
 
 Pulse42 plans EXP036 ABBA late-observer comparison with identical normal prefixes and separate40s idle tails; fixed10MiB paired screen, no rewrite or budget waiver.
+
+Measured EXP036: four complete ABBA normal prefixes/tails; late observer paired whole-group deltas+29.125/+25.074MiB qualify screen, but include new14.8/14.7MiB trace candidates. Renderer still releases24–31MiB in all runs;035 flat renderer not reproduced.29 corruptions reject/two valid diagnostics;89 tests and034 replay exact. No app saving, owner/rewrite or budget/adoption claim; deferred post-idle snapshot proposed.

@@ -23,6 +23,11 @@ fn trace(value: &Value, root: u64, count: u64) -> Result<Value> {
     if events.len() as u64 != count {
         return Err(fail("observer trace count mismatch"));
     }
+    for event in events.iter().filter(|e| e["name"] == "clock_sync") {
+        if event["pid"] != root {
+            return Err(fail("observer clock from wrong process"));
+        }
+    }
     let times = [
         native(events, "observer_before_dump")?,
         native(events, "observer_idle_start")?,
@@ -112,12 +117,17 @@ pub(super) fn validate(dir: &Path, r: &Value, tail: &Value, index: usize) -> Res
         if requests.len() != 2 || observer["trace_complete"]["dataLossOccurred"] != false {
             return Err(fail("observer dumps/trace incomplete"));
         }
+        if requests[0]["response"]["dumpGuid"] == requests[1]["response"]["dumpGuid"] {
+            return Err(fail("duplicate requested dump guid"));
+        }
         for (i, request) in requests.iter().enumerate() {
             if request["phase"] != ["before", "after"][i]
                 || request["deterministic"] != false
                 || request["levelOfDetail"] != "detailed"
                 || request["response"]["success"] != true
-                || request["response"]["dumpGuid"].as_str().is_none()
+                || request["response"]["dumpGuid"]
+                    .as_str()
+                    .is_none_or(str::is_empty)
             {
                 return Err(fail("observer dump request mismatch"));
             }
@@ -215,7 +225,7 @@ mod tests {
             ("observer_idle_end", 40_000_100),
             ("observer_after_dump", 40_000_200),
         ]
-        .map(|(key, ts)| json!({"name":"clock_sync","args":{"sync_id":key},"ts":ts}))
+        .map(|(key, ts)| json!({"name":"clock_sync","pid":1,"args":{"sync_id":key},"ts":ts}))
         .to_vec();
         for (id, ts) in [("0x0", 50), ("0x1", 40_000_150)] {
             events.push(json!({"ph":"v","pid":1,"id":id,"ts":ts,"args":{"dumps":{"level_of_detail":"detailed","process_totals":{}}}}));

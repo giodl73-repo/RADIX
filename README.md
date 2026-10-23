@@ -139,3 +139,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP034 natural idle](evidence/EXP-034.md) observes51.63/37.47MiB private decline after restart plus40s idle, with renderer/GPU contributions conserved. This qualifies lifetime investigation, not an optimization; original396/398MiB peaks and250MiB failures remain.
 
 [EXP035 idle allocator screen](evidence/EXP-035.md) finds no repeated10MiB provider-family lead in two full instrumented diagnostics. The earlier large renderer decline does not repeat under this method; no causal explanation or memory saving established.
+
+[EXP036 late observers](evidence/EXP-036.md) shifts whole-group idle deltas by29/25MiB in ABBA pairs, including observer-process costs. Renderer reclamation persists in all four runs; no app saving or explanation for035 flat renderer established.
