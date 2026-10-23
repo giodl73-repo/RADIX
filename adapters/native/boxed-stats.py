@@ -40,9 +40,12 @@ def prepare(consumer,out):
     core=Path('icelines-core/src/stats_repository.rs');p=out/'B'/core;inline=p.read_text()
     yes='#[cfg(target_arch = "wasm32")]';no='#[cfg(not(target_arch = "wasm32"))]'
     assert inline.count(yes)==inline.count(no)==2
-    boxed=inline.replace(yes,'#[cfg(all())]').replace(no,'#[cfg(any())]')
+    enabled='#[cfg(any(target_arch = "wasm32", target_arch = "x86_64"))]'
+    disabled='#[cfg(not(any(target_arch = "wasm32", target_arch = "x86_64")))]'
+    boxed=inline.replace(yes,enabled).replace(no,disabled)
     p.write_text(boxed)
-    assert boxed.replace('#[cfg(all())]',yes).replace('#[cfg(any())]',no)==inline
+    assert boxed.replace(enabled,yes).replace(disabled,no)==inline
+    assert 'host: x86_64-pc-windows-msvc' in subprocess.check_output(['rustc','+1.95.0','-Vv'],text=True)
     # Apart from the four cfg attributes, both snapshots must be byte-identical.
     a={p.relative_to(out/'A').as_posix():sha(p)for p in(out/'A').rglob('*')if p.is_file()}
     b={p.relative_to(out/'B').as_posix():sha(p)for p in(out/'B').rglob('*')if p.is_file()}

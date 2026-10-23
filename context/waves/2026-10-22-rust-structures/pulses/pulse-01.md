@@ -24,3 +24,9 @@ Pre-capture cache audit: shared Cargo target reused A for B (identical executabl
 hashes; B no-recompile logs). A suites passed; B validation invalid, no captures.
 Renewed build isolates B cache and rejects identical binaries before any run.
 Candidate/hypothesis/parity/thresholds unchanged; retain invalid B logs explicitly.
+
+Isolated boxed core/engine suites passed1183+18, then Clippy rejected empty cfg
+selectors from the trial generator. Preserve this preflight. Replace them with
+explicit wasm32-or-x86_64 conditions (four attrs only); native scope pinned to
+x86_64-pc-windows-msvc. Same Box path, fields and workload; full fresh validation
+before first capture. No lints disabled, memory threshold or instrumentation change.
