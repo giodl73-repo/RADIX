@@ -155,6 +155,10 @@ struct DumpResponse {
 }
 #[derive(Deserialize)]
 struct Report {
+    #[serde(default)]
+    experiment: String,
+    #[serde(default)]
+    allocator_idle: Option<Value>,
     completed: bool,
     artifact: Value,
     browser: String,
@@ -261,12 +265,46 @@ const FULL_PHASES: &[&str] = &[
     "diagnostic_queries_settled",
     "diagnostic_engine_restarted",
 ];
+fn idle_mode(report: &Report) -> Result<bool> {
+    let Some(idle) = &report.allocator_idle else {
+        if report.experiment == "MISER-EXP-035" {
+            return Err(fail("idle metadata missing"));
+        }
+        return Ok(false);
+    };
+    let clock = |name: &str| -> Result<u128> {
+        Ok(idle[name]
+            .as_str()
+            .ok_or_else(|| fail("idle clock missing"))?
+            .parse()?)
+    };
+    let duration = clock("finished_monotonic_ns")?
+        .checked_sub(clock("started_monotonic_ns")?)
+        .ok_or_else(|| fail("backwards idle clock"))?;
+    if report.experiment != "MISER-EXP-035"
+        || report.workload_mode != "full75"
+        || idle["requested_ms"] != 40000
+        || idle["diagnostic"] != true
+        || idle["acceptance_eligible"] != false
+        || idle["root_alive_before"] != true
+        || idle["root_alive_after"] != true
+        || !(40_000_000_000..=45_000_000_000).contains(&duration)
+    {
+        return Err(fail("invalid allocator idle protocol"));
+    }
+    Ok(true)
+}
 fn validate_coverage(report: &Report) -> Result<()> {
-    let expected = match report.workload_mode.as_str() {
+    let idle = idle_mode(report)?;
+    let mut expected = match report.workload_mode.as_str() {
         "" | "startup" => STARTUP_PHASES,
         "full75" => FULL_PHASES,
         _ => return Err(fail("unknown workload mode")),
-    };
+    }
+    .to_vec();
+    if idle {
+        expected.push("diagnostic_restart_idle_40s");
+    }
     if report
         .snapshots
         .iter()
@@ -305,7 +343,7 @@ fn validate_coverage(report: &Report) -> Result<()> {
             .iter()
             .filter(|s| s.dump_request.is_some())
             .count()
-            != 9
+            != 9 + usize::from(idle)
             || report.snapshots[1].dump_request.is_some()
         {
             return Err(fail("wrong full-workload dump coverage"));
@@ -315,7 +353,14 @@ fn validate_coverage(report: &Report) -> Result<()> {
 }
 fn analyze(dir: &Path) -> Result<Value> {
     let report: Report = read(&dir.join("report.json"), 16 << 20)?;
-    let trace: Envelope = read(&dir.join("trace.json"), 128 << 20)?;
+    let trace: Envelope = read(
+        &dir.join("trace.json"),
+        if idle_mode(&report)? {
+            192 << 20
+        } else {
+            128 << 20
+        },
+    )?;
     let samples: Vec<Sample> = read(&dir.join("samples.json"), 32 << 20)?;
     if !report.completed
         || report.trace_complete["dataLossOccurred"] != false
@@ -481,7 +526,15 @@ fn main() -> Result<()> {
     if modes[0].workload_mode != modes[1].workload_mode {
         return Err(fail("mixed diagnostic workload modes"));
     }
-    let experiment = if modes[0].workload_mode == "full75" {
+    if idle_mode(&modes[0])? != idle_mode(&modes[1])? {
+        return Err(fail("mixed allocator idle modes"));
+    }
+    let experiment = if idle_mode(&modes[0])? {
+        if !with_allocators {
+            return Err(fail("idle workload requires allocator analysis"));
+        }
+        "MISER-EXP-035"
+    } else if modes[0].workload_mode == "full75" {
         if !with_allocators {
             return Err(fail("full workload requires allocator analysis"));
         }
@@ -569,6 +622,20 @@ mod full_tests {
                 "dump_request":if i==1 {Value::Null} else {json!({"deterministic":false,"levelOfDetail":"detailed"})}
             })).collect::<Vec<_>>()
         })).expect("fixture")
+    }
+    #[test]
+    fn idle_mode_requires_exact_metadata_and_extra_checkpoint() {
+        let mut r = fixture();
+        r.experiment = "MISER-EXP-035".into();
+        assert!(validate_coverage(&r).is_err());
+        r.allocator_idle = Some(
+            json!({"requested_ms":40000,"diagnostic":true,"acceptance_eligible":false,"root_alive_before":true,"root_alive_after":true,"started_monotonic_ns":"0","finished_monotonic_ns":"40000000000"}),
+        );
+        assert!(validate_coverage(&r).is_err());
+        r.snapshots.push(serde_json::from_value(json!({"phase":"diagnostic_restart_idle_40s","sample_before_index":0,"sample_after_index":0,"process_types":[],"target_infos":[],"engine_workers":[],"frame_tree":{},"main_heap":{},"state":{},"dump_request":{"deterministic":false,"levelOfDetail":"detailed"}})).unwrap());
+        assert!(validate_coverage(&r).is_ok());
+        r.allocator_idle.as_mut().unwrap()["acceptance_eligible"] = json!(true);
+        assert!(validate_coverage(&r).is_err());
     }
     #[test]
     fn full_coverage_rejects_swapped_or_missing_checkpoint() {

@@ -172,6 +172,7 @@ struct Event {
     args: Value,
 }
 struct Stream<'a> {
+    idle: bool,
     plans: &'a mut [Plan],
     events: usize,
     timeline: Option<viewport_layout::Timeline>,
@@ -215,6 +216,22 @@ impl Stream<'_> {
                 return Err(fail("duplicate process-local block"));
             }
             let mut result = summarize(nodes)?;
+            if self.idle {
+                for path in [
+                    "blink_gc/main/heap",
+                    "partition_alloc/partitions/array_buffer",
+                    "partition_alloc/partitions/buffer",
+                    "malloc/partitions/allocator",
+                    "malloc/partitions/allocator/thread_cache",
+                    "v8/main/heap",
+                    "v8/workers/heap",
+                    "gpu/shared_images",
+                ] {
+                    if let Some(node) = nodes.get(path) {
+                        result["selected_children_and_ancestors"][path] = json!({"guid":node["guid"],"raw_attributes":node["attrs"],"byte_values":bytes(&node["attrs"])?});
+                    }
+                }
+            }
             result["timestamp"] = json!(e.ts);
             result["ownership_edge_count"] =
                 json!(dump["allocators_graph"].as_array().map_or(0, Vec::len));
@@ -284,7 +301,8 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
     {
         return Err(fail("unqualified prior diagnostic/replay"));
     }
-    let expected = [
+    let idle = report["experiment"] == "MISER-EXP-035";
+    let mut expected = vec![
         "diagnostic_blank",
         "diagnostic_offline_ready",
         "diagnostic_after_8",
@@ -295,6 +313,9 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
         "diagnostic_queries_settled",
         "diagnostic_engine_restarted",
     ];
+    if idle {
+        expected.push("diagnostic_restart_idle_40s");
+    }
     let packages = array(&report["packages"])?;
     let queries = array(&report["warm_query_ms"])?;
     if report["allocator_dumps"] != true
@@ -319,7 +340,7 @@ fn plans(report: &Value, linked: &Value) -> Result<Vec<Plan>> {
         }
     }
     let links = array(&linked["allocator_provider_dumps"]["snapshots"])?;
-    if links.len() != 9 {
+    if links.len() != expected.len() {
         return Err(fail("expected9 linked checkpoints"));
     }
     let mut out = Vec::new();
@@ -397,10 +418,17 @@ fn analyze(dir: &Path, linked: &Value, with_draws: bool, with_renders: bool) -> 
     let report = read(&dir.join("report.json"))?;
     let mut plans = plans(&report, linked)?;
     let path = dir.join("trace.json");
-    if fs::metadata(&path)?.len() > 128 << 20 {
+    if fs::metadata(&path)?.len()
+        > if report["experiment"] == "MISER-EXP-035" {
+            192 << 20
+        } else {
+            128 << 20
+        }
+    {
         return Err(fail("trace exceeds bound"));
     }
     let mut stream = Stream {
+        idle: report["experiment"] == "MISER-EXP-035",
         plans: &mut plans,
         events: 0,
         render_timeline: if with_renders {
@@ -490,7 +518,11 @@ fn main() -> Result<()> {
         return Err(fail("duplicate run directories"));
     }
     let replay = read(Path::new(&args[0]))?;
-    if replay["experiment"] != "MISER-EXP-016" || array(&replay["runs"])?.len() != 2 {
+    if !matches!(
+        replay["experiment"].as_str(),
+        Some("MISER-EXP-016" | "MISER-EXP-035")
+    ) || array(&replay["runs"])?.len() != 2
+    {
         return Err(fail("expected strict full-workload replay"));
     }
     let runs = args[1..]
@@ -502,6 +534,15 @@ fn main() -> Result<()> {
         return Err(fail("artifact drift"));
     }
     let mut result = json!({"experiment":"MISER-EXP-028","scope":"Historical instrumented allocator inventory, no additive totals or normal acceptance","repeated_child_leads":leads(&runs)?,"runs":runs});
+    if replay["experiment"] == "MISER-EXP-035" {
+        if with_draws {
+            return Err(fail("idle allocator run is not a viewport wrapper run"));
+        }
+        result["experiment"] = json!("MISER-EXP-035");
+        result["scope"] = json!(
+            "Instrumented allocator idle lifetime; fixed paths retained without ranking loss, no normal acceptance"
+        );
+    }
     if with_draws {
         result["experiment"] = json!("MISER-EXP-029");
         result["scope"] = json!(
@@ -534,6 +575,44 @@ fn main() -> Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn idle_fixed_path_survives_a_crowded_provider_ranking() {
+        let mut nodes = serde_json::Map::new();
+        let node = |size: &str| json!({"guid":"a","attrs":{"size":{"type":"scalar","units":"bytes","value":size}}});
+        nodes.insert("v8".into(), node("20000000"));
+        for i in 0..20 {
+            nodes.insert(format!("v8/main/item{i}"), node("1000000"));
+        }
+        nodes.insert("v8/workers/heap".into(), node("1"));
+        let ordinary = summarize(&nodes).unwrap();
+        assert!(
+            ordinary["selected_children_and_ancestors"]
+                .get("v8/workers/heap")
+                .is_none()
+        );
+        let mut plans = [Plan {
+            phase: "idle".into(),
+            role: "application_renderer".into(),
+            pid: 1,
+            start: 10,
+            end: 20,
+            export: "0x0".into(),
+            found: None,
+        }];
+        let mut stream = Stream {
+            idle: true,
+            plans: &mut plans,
+            events: 0,
+            timeline: None,
+            render_timeline: None,
+        };
+        stream.event(serde_json::from_value(json!({"ph":"v","pid":1,"ts":15,"id":"0x0","args":{"dumps":{"level_of_detail":"detailed","allocators":nodes}}})).unwrap()).unwrap();
+        assert_eq!(
+            plans[0].found.as_ref().unwrap()["selected_children_and_ancestors"]["v8/workers/heap"]
+                ["byte_values"]["size"],
+            1
+        );
+    }
     #[test]
     fn byte_units_and_overflow_are_strict() {
         assert!(bytes(&Value::Null).unwrap().is_empty());
@@ -578,6 +657,7 @@ mod tests {
             found: None,
         }];
         let mut s = Stream {
+            idle: false,
             plans: &mut p,
             events: 0,
             timeline: None,
@@ -596,6 +676,7 @@ mod tests {
         for input in [r#"{}"#, r#"{"traceEvents":[],"traceEvents":[]}"#] {
             let mut plans = [];
             let mut stream = Stream {
+                idle: false,
                 plans: &mut plans,
                 events: 0,
                 timeline: None,

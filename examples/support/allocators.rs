@@ -238,7 +238,11 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
     if !report.allocator_dumps {
         return Err(fail("allocator capture flag missing"));
     }
-    let memory: Envelope = read(&dir.join("trace.json"), 128 << 20)?;
+    let idle = super::idle_mode(&report)?;
+    let memory: Envelope = read(
+        &dir.join("trace.json"),
+        if idle { 192 << 20 } else { 128 << 20 },
+    )?;
     if memory.memory.events != report.trace_events {
         return Err(fail("trace event count mismatch"));
     }
@@ -311,7 +315,7 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
         }
     }
     let expected = if report.workload_mode == "full75" {
-        9
+        9 + usize::from(idle)
     } else {
         5
     };
