@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-034",
+  "title": "Natural idle after unchanged full workload and engine restart",
+  "status": "planned",
+  "scope": "Two normal prefixes plus separate diagnostic idle samplers; no optimization",
+  "baseline": "Original EXP026 sparse-warm artifact, original82 normal phases",
+  "candidate": "No product change;40s idle after normal sampler ends and before process probes",
+  "parity": ["Original182 files and full75/eight/905+332/20/restart", "Frozen normal counters, rooted separate tail sampler and no CDP/GC during tail"],
+  "metrics": ["Last-five engine-restarted versus final-five-after35s private/working medians", "At least10MiB natural private decline in BOTH runs to qualify reclamation lead"],
+  "artifacts": ["experiments/EXP-034-natural-idle.md", "adapters/browser/idle-tail.mjs", "adapters/browser/idle-tail.py", "examples/idle_tail.rs", "context/waves/2026-10-17-foundation/pulses/pulse-40.md"],
+  "owner_role": ".roles/parliament/measure.md"
+}
