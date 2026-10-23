@@ -37,3 +37,9 @@ One candidate, at most one correctness/source correction, one fixed measurement
 pass. Preserve failures and stop rather than extending into attribution. A win
 qualifies only an adoption proposal; actual native rich reports/mutation coverage,
 query performance and production migration remain separate gates.250MiB stays unmet.
+
+Pre-measurement build integrity amendment: use distinct A/B Cargo target caches
+and require different executable hashes. First resumed shared-cache B checks were
+invalid (same binary as A), detected before any measurement. Preserve them; do not
+count as boxed correctness coverage. This changes build isolation, not candidate,
+workload, thresholds or measured allocation instrumentation.

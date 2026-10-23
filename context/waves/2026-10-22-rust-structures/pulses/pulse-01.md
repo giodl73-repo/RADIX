@@ -19,3 +19,8 @@ after safe Cargo-managed cleanup of MISER's old consumer-native cache (3077 file
 9.8GiB; dry run/containment/reparse checks first). Original source/datasets/raw
 untouched. About11GiB free before retry; new8GiB pre-build guard. Fresh resume
 output path, old failures retained; no browser work or validation reduction.
+
+Pre-capture cache audit: shared Cargo target reused A for B (identical executable
+hashes; B no-recompile logs). A suites passed; B validation invalid, no captures.
+Renewed build isolates B cache and rejects identical binaries before any run.
+Candidate/hypothesis/parity/thresholds unchanged; retain invalid B logs explicitly.

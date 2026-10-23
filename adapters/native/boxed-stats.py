@@ -55,8 +55,9 @@ def prepare(consumer,out):
 def build(out):
     assert shutil.disk_usage(ROOT/'target').free>=8*1024**3,'Need at least8GiB free before native test compilation'
     env=os.environ.copy();env.update(CARGO_INCREMENTAL='0',CARGO_PROFILE_DEV_DEBUG='0',CARGO_PROFILE_TEST_DEBUG='0',CARGO_BUILD_JOBS='1')
-    target=ROOT/'target/exp037-cargo'
     for variant in ['A','B']:
+        # Distinct source trees can otherwise reuse relative-path fingerprints.
+        target=ROOT/'target'/('exp037-cargo' if variant=='A' else 'exp037-cargo-boxed')
         manifest=out/variant/'icelines-wasm/Cargo.toml'
         commands=[['test','-p','icelines-core','--lib'],['test','-p','icelines-wasm','--lib'],['clippy','-p','icelines-wasm','--bin','miser-boxed-stats','--','-D','warnings'],['build','-p','icelines-wasm','--bin','miser-boxed-stats']]
         for args in commands:
@@ -69,11 +70,13 @@ def build(out):
             print(variant,name,r.returncode,flush=True)
             assert r.returncode==0,'Retain failure; stop before measurements'
         shutil.copy2(target/'debug/miser-boxed-stats.exe',out/(variant+'.exe'))
+    assert sha(out/'A.exe')!=sha(out/'B.exe'),'Variants unexpectedly produced identical executables'
 
 
 def run(out,corpus):
     revision=clean();source=json.loads((out/'source.json').read_text());assert source['miser_source']==revision
     bins={v:sha(out/(v+'.exe'))for v in ['A','B']}
+    assert bins['A']!=bins['B'],'Refuse an uncompiled/stale candidate'
     reports=out/'reports';reports.mkdir()
     meta={'experiment':'MISER-EXP-037','completed':False,'miser_source':revision,'source':source,'binaries_sha256':bins,'order':['A','B','B','A'],'profile':'debug; incremental0/debug0/jobs1; Rust1.95.0; original consumer lock','runs':[]}
     def save():(out/'runs.json').write_text(json.dumps(meta,indent=2)+'\n')
