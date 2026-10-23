@@ -69,3 +69,16 @@ native default inline. This concludes MISER-015 validation rather than deferring
 another observer or retry campaign. Browser/Android and broad MISER-004 adoption
 remain separate open work. The small MISER Linux lab workflow passed attempt 2;
 it is not Linux validation of this ICELINES native workload.
+
+Final PR read-back: PR116 is open and ready for review at
+`f79351cdba42ce898d89e6c6acbbc6df4f6f50fa`. Its only changes after measured
+commit 4d576424 are README/review documentation. The body now records EXP038's
+actual results and limits. No hosted runs exist for this branch; no merge or
+default activation occurred. The original draft status above is historical.
+
+The owner's separate local-first cost policy is ready in
+[ICELINES PR117](https://github.com/giodl73-repo/ICELINES/pull/117), commit
+`b02fe9fab997fb140c01d9a8c60e85a606bcddf4`. All six workflows parse as manual-only;
+local actionlint and workflow-contract checks passed before commit. No hosted
+runs exist for that branch. It remains unmerged, so the default branch's automatic
+triggers have not yet changed. Routine checks should be run locally.
