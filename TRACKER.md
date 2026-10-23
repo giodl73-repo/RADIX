@@ -121,5 +121,5 @@ Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stak
 
 Artifact: [evidence/NATIVE-BOXED-ADOPTION.md](evidence/NATIVE-BOXED-ADOPTION.md).
 
-Acceptance: Concrete default-off ICELINES proposal with rich-row mutation/eviction coverage and both native feature configurations checked. Representative native query performance and CLI/server occupancy remain gates before a default change; WASM/browser work stays parked.
+Acceptance: Concrete default-off ICELINES proposal with rich-row mutation/eviction coverage and both native feature configurations checked. Finish EXP038 actual native loader/career occupancy and query timing with complete parity, requested/process memory, all raw outcomes and an explicit adoption decision. WASM/browser work stays parked; no default activation is implied.
 

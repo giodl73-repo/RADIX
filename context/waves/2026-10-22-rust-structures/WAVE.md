@@ -33,3 +33,8 @@ Both native configurations pass local core/read/engine suites and strict Clippy;
 WASM and send-sync compatibility checks pass. MISER015 tracks the still-open
 representative native/query-performance gates; no global default or browser
 activation. See [review record](../../../evidence/NATIVE-BOXED-ADOPTION.md).
+
+Owner requested finishing validation: [pulse02](pulses/pulse-02.md) scopes EXP038
+to native production loader/career repositories and shared-query latency, with
+requested/process memory and complete parity. This explicitly continues native
+adoption validation; it does not resume the parked browser observer campaign.

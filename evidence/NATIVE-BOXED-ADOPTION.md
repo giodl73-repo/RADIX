@@ -46,3 +46,9 @@ MISER-015 remains in progress for adoption review and its representative workloa
 gates. The draft is a concrete opt-in implementation, not a global native default
 recommendation. No new browser investigation or automatic benchmark campaign is
 scheduled.
+
+Owner subsequently requested finishing the validation steps. EXP038 and pulse02
+now define a bounded native loader/career/query comparison against the unchanged
+PR116 consumer commit. The experiment spec fixes workload, ordering, metrics and
+regression screens before measurement. Release builds are in progress; no native
+query-latency or process-memory result is certified by this paragraph.
