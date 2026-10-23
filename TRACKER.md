@@ -115,3 +115,11 @@ Artifact: [evidence/EXP-037.md](evidence/EXP-037.md).
 
 Acceptance: Four actual-engine ABBA samples, complete resident/query/detail/export parity, retained/peak/calls/time tradeoffs and review preserved. Native21.34%/10.58% retained reduction qualifies adoption review only; setup budget overrun and failures retained. No WASM/browser/default adoption claim.
 
+## MISER-015: Review opt-in native boxed stats adoption
+
+Status: **in-progress**. Reviewer: [.roles/stakeholders/consumer.md](.roles/stakeholders/consumer.md).
+
+Artifact: [evidence/NATIVE-BOXED-ADOPTION.md](evidence/NATIVE-BOXED-ADOPTION.md).
+
+Acceptance: Concrete default-off ICELINES proposal with rich-row mutation/eviction coverage and both native feature configurations checked. Representative native query performance and CLI/server occupancy remain gates before a default change; WASM/browser work stays parked.
+
