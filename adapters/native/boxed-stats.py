@@ -1,6 +1,6 @@
 """EXP037: one native structure change, reusing the existing actual-engine probe."""
 from pathlib import Path
-import hashlib,json,os,shutil,subprocess,sys
+import hashlib,io,json,os,shutil,subprocess,sys,tarfile
 
 ROOT=Path.cwd()
 PIN='393304d72518453a25371c4675356ceb3bee6dee'
@@ -17,6 +17,9 @@ def prepare(consumer,out):
     assert subprocess.check_output(['git','-C',str(consumer),'rev-parse','HEAD'],text=True).strip()==PIN
     with(out/'prepare.log').open('xb')as log:
         subprocess.run(['python','adapters/native/prepare_owner_components.py',str(consumer),str(out/'A')],stdout=log,stderr=subprocess.STDOUT,check=True)
+    # Current core unit tests include tracked root example fixtures at compile time.
+    fixtures=subprocess.check_output(['git','-C',str(consumer),'archive',PIN,'examples'])
+    with tarfile.open(fileobj=io.BytesIO(fixtures))as tar:tar.extractall(out/'A',filter='data')
     probe=(ROOT/'adapters/native/owner_components.rs').read_text()
     def patch(old,new):
         nonlocal probe
@@ -86,7 +89,7 @@ def run(out,corpus):
 
 def analyze(out):
     meta=json.loads((out/'runs.json').read_text())
-    assert meta['completed'] and meta['order']==['A','B','B','A'] and len(meta['runs'])==4
+    assert meta['experiment']=='MISER-EXP-037' and meta['completed']is True and meta['order']==['A','B','B','A'] and len(meta['runs'])==4
     for v in ['A','B']:
         assert sha(out/(v+'.exe'))==meta['binaries_sha256'][v]
         for name,digest in meta['source']['snapshot_files'][v].items():assert sha(out/v/name)==digest,name
