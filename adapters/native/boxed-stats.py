@@ -53,6 +53,7 @@ def prepare(consumer,out):
 
 
 def build(out):
+    assert shutil.disk_usage(ROOT/'target').free>=8*1024**3,'Need at least8GiB free before native test compilation'
     env=os.environ.copy();env.update(CARGO_INCREMENTAL='0',CARGO_PROFILE_DEV_DEBUG='0',CARGO_PROFILE_TEST_DEBUG='0',CARGO_BUILD_JOBS='1')
     target=ROOT/'target/exp037-cargo'
     for variant in ['A','B']:

@@ -109,9 +109,9 @@ Acceptance: Two fresh full-workload diagnostic runs with correlated submit/post/
 
 ## MISER-014: Measure native inline versus boxed stats map values
 
-Status: **blocked**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
+Status: **in-progress**. Reviewer: [.roles/parliament/layout.md](.roles/parliament/layout.md).
 
 Artifact: [evidence/EXP-037.md](evidence/EXP-037.md).
 
-Acceptance: One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption. Baseline compilation exhausted disk after the single fixture correction; no captures. Requires disk headroom and a separately bounded retry; candidate unmeasured.
+Acceptance: One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption. Baseline compilation exhausted disk after the single fixture correction; no captures. Requires disk headroom and a separately bounded retry; candidate unmeasured. Owner resumed after Cargo-managed compiler-cache cleanup; retry same native protocol with8GiB pre-build guard.
 

@@ -108,10 +108,10 @@
     {
       "id": "MISER-014",
       "title": "Measure native inline versus boxed stats map values",
-      "status": "blocked",
+      "status": "in-progress",
       "owner_role": ".roles/parliament/layout.md",
       "artifact": "evidence/EXP-037.md",
-      "acceptance": "One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption. Baseline compilation exhausted disk after the single fixture correction; no captures. Requires disk headroom and a separately bounded retry; candidate unmeasured."
+      "acceptance": "One bounded actual-engine ABBA trial, complete resident/query/detail/export parity, retained/peak/calls/timing tradeoffs, raw negative/positive outcomes and review; no automatic adoption. Baseline compilation exhausted disk after the single fixture correction; no captures. Requires disk headroom and a separately bounded retry; candidate unmeasured. Owner resumed after Cargo-managed compiler-cache cleanup; retry same native protocol with8GiB pre-build guard."
     }
   ]
 }

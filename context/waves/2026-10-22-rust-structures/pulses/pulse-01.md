@@ -13,3 +13,9 @@ Outcome: EXP037 implemented/unmeasured. First baseline tests lacked current root
 example fixtures; corrected once. Corrected baseline compile exhausted disk before
 any test pass/candidate build/capture. Stop; no candidate verdict. Compiler-cache
 cleanup automatically rejected, no deletion. MISER014 blocked; see evidence/EXP-037.md.
+
+Renewed scope on owner 'go': retry the SAME candidate/threshold/full native tests
+after safe Cargo-managed cleanup of MISER's old consumer-native cache (3077 files,
+9.8GiB; dry run/containment/reparse checks first). Original source/datasets/raw
+untouched. About11GiB free before retry; new8GiB pre-build guard. Fresh resume
+output path, old failures retained; no browser work or validation reduction.
