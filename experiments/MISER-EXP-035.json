@@ -2,12 +2,30 @@
   "schema_version": 1,
   "id": "MISER-EXP-035",
   "title": "Instrumented allocator families across restart idle",
-  "status": "planned",
+  "status": "measured",
   "scope": "Two full diagnostics; observer can change natural reclamation",
   "baseline": "Original EXP026 sparse-warm artifact; existing nine dump protocol",
   "candidate": "No product change; tenth native dump after40s idle",
-  "parity": ["Original182 files/full75/eight/905+332/20/restart", "Ten detailed deterministic:false native links and fixed-path missingness"],
-  "metrics": ["Independent role/path/metric endpoint changes, no provider sums", "Same-PID decrease>=10MiB at both endpoints in BOTH runs to qualify lifetime lead"],
-  "artifacts": ["experiments/EXP-035-idle-allocators.md", "adapters/browser/idle-allocators.py", "examples/startup_attribution.rs", "examples/support/allocators.rs", "examples/allocator_children.rs", "examples/idle_allocators.rs", "context/waves/2026-10-17-foundation/pulses/pulse-41.md"],
+  "parity": [
+    "Original182 files/full75/eight/905+332/20/restart",
+    "Ten detailed deterministic:false native links and fixed-path missingness"
+  ],
+  "metrics": [
+    "Independent role/path/metric endpoint changes, no provider sums",
+    "Same-PID decrease>=10MiB at both endpoints in BOTH runs to qualify lifetime lead"
+  ],
+  "artifacts": [
+    "experiments/EXP-035-idle-allocators.md",
+    "adapters/browser/idle-allocators.py",
+    "examples/startup_attribution.rs",
+    "examples/support/allocators.rs",
+    "examples/allocator_children.rs",
+    "examples/idle_allocators.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-41.md",
+    "evidence/EXP-035.md",
+    "evidence/exp035-summary.json",
+    "evidence/exp035-custody.json",
+    "signals/roles/check/idle-allocators-roles-check-2026-10-22.md"
+  ],
   "owner_role": ".roles/parliament/measure.md"
 }

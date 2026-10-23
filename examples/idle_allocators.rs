@@ -36,7 +36,50 @@ fn optional(v: &Value) -> Result<Option<u64>> {
         Ok(Some(number(v)?))
     }
 }
-fn comparison(a: Option<u64>, b: Option<u64>, same: bool) -> Value {
+fn metric(node: &Value, name: &str) -> Result<Option<u64>> {
+    let decoded = optional(&node["byte_values"][name])?;
+    let raw = &node["raw_attributes"][name];
+    if raw.is_null() {
+        if decoded.is_some() {
+            return Err(fail("decoded bytes lack raw attribute"));
+        }
+        return Ok(None);
+    }
+    if raw["units"] != "bytes" || raw["type"] != "scalar" {
+        return Err(fail("family metric is not scalar bytes"));
+    }
+    let text = raw["value"]
+        .as_str()
+        .ok_or_else(|| fail("raw byte metric lacks hex text"))?;
+    let parsed = u64::from_str_radix(text.strip_prefix("0x").unwrap_or(text), 16)?;
+    if decoded != Some(parsed) {
+        return Err(fail("decoded/raw family bytes disagree"));
+    }
+    Ok(decoded)
+}
+fn idle_protocol(report: &Value) -> Result<()> {
+    let idle = &report["allocator_idle"];
+    let clock = |key: &str| -> Result<u128> {
+        Ok(idle[key]
+            .as_str()
+            .ok_or_else(|| fail("missing idle clock"))?
+            .parse()?)
+    };
+    let elapsed = clock("finished_monotonic_ns")?
+        .checked_sub(clock("started_monotonic_ns")?)
+        .ok_or_else(|| fail("backwards idle clock"))?;
+    if !(40_000_000_000..=45_000_000_000).contains(&elapsed)
+        || idle["requested_ms"] != 40000
+        || idle["diagnostic"] != true
+        || idle["acceptance_eligible"] != false
+        || idle["root_alive_before"] != true
+        || idle["root_alive_after"] != true
+    {
+        return Err(fail("idle protocol mismatch"));
+    }
+    Ok(())
+}
+fn comparison(a: Option<u64>, b: Option<u64>, same: bool) -> Result<Value> {
     let delta = if same {
         a.zip(b).map(|(a, b)| i128::from(b) - i128::from(a))
     } else {
@@ -45,7 +88,10 @@ fn comparison(a: Option<u64>, b: Option<u64>, same: bool) -> Value {
     let qualifies = same
         && a.zip(b)
             .is_some_and(|(a, b)| a.saturating_sub(b) >= 10 * 1048576);
-    json!({"before_bytes":a,"after_bytes":b,"delta_bytes":delta,"same_process":same,"qualifies_10_mib_decline":qualifies})
+    let delta = serde_json::to_value(delta)?;
+    Ok(
+        json!({"before_bytes":a,"after_bytes":b,"delta_bytes":delta,"same_process":same,"qualifies_10_mib_decline":qualifies}),
+    )
 }
 fn record<'a>(records: &'a [Value], role: &str, phase: &str) -> Result<&'a Value> {
     let matches = records
@@ -87,6 +133,7 @@ fn main() -> Result<()> {
     for index in 0..2 {
         let name = format!("run{}", index + 1);
         let report = read(&root.join(&name).join("report.json"))?;
+        idle_protocol(&report)?;
         let r = &children["runs"][index];
         let linked = &strict["runs"][index];
         let records = array(&r["records"])?;
@@ -129,6 +176,11 @@ fn main() -> Result<()> {
                 {
                     return Err(fail("endpoint native linkage drift"));
                 }
+                if endpoint["phase"] == "diagnostic_restart_idle_40s"
+                    && !(40_000_000..=50_000_000).contains(&number(&l["idle_native_wait_us"])?)
+                {
+                    return Err(fail("native idle interval missing/short"));
+                }
                 let snapshots = array(&report["snapshots"])?;
                 let matches = snapshots
                     .iter()
@@ -163,11 +215,8 @@ fn main() -> Result<()> {
                     "committed_size",
                     "allocated_objects_size",
                 ] {
-                    let mut row = comparison(
-                        optional(&a["byte_values"][metric])?,
-                        optional(&b["byte_values"][metric])?,
-                        same,
-                    );
+                    let mut row =
+                        comparison(self::metric(a, metric)?, self::metric(b, metric)?, same)?;
                     row["role"] = json!(role);
                     row["exact_path"] = json!(path);
                     row["metric"] = json!(metric);
@@ -213,26 +262,35 @@ fn main() -> Result<()> {
 mod tests {
     use super::*;
     #[test]
+    fn decoded_inventory_cannot_disagree_with_raw_bytes_or_invent_a_zero() {
+        let mut n = json!({"byte_values":{"size":16},"raw_attributes":{"size":{"type":"scalar","units":"bytes","value":"10"}}});
+        assert_eq!(metric(&n, "size").unwrap(), Some(16));
+        n["byte_values"]["size"] = json!(0);
+        assert!(metric(&n, "size").is_err());
+        assert_eq!(metric(&Value::Null, "size").unwrap(), None);
+    }
+    #[test]
     fn missing_is_not_zero_and_new_pid_is_not_reclamation() {
         assert_eq!(
-            comparison(Some(20 * 1048576), None, true)["delta_bytes"],
+            comparison(Some(20 * 1048576), None, true).unwrap()["delta_bytes"],
             Value::Null
         );
         assert_eq!(
-            comparison(Some(20 * 1048576), Some(0), true)["qualifies_10_mib_decline"],
+            comparison(Some(20 * 1048576), Some(0), true).unwrap()["qualifies_10_mib_decline"],
             true
         );
         assert_eq!(
-            comparison(Some(20 * 1048576), Some(0), false)["delta_bytes"],
+            comparison(Some(20 * 1048576), Some(0), false).unwrap()["delta_bytes"],
             Value::Null
         );
         assert_eq!(
-            comparison(Some(0), Some(20 * 1048576), true)["qualifies_10_mib_decline"],
+            comparison(Some(0), Some(20 * 1048576), true).unwrap()["qualifies_10_mib_decline"],
             false
         );
     }
     #[test]
     fn family_attributes_reject_wrong_types_without_narrowing() {
+        assert!(comparison(Some(u64::MAX), Some(0), true).is_err());
         assert!(optional(&json!(-1)).is_err());
         assert!(optional(&json!(1.5)).is_err());
         assert_eq!(optional(&json!(u64::MAX)).unwrap(), Some(u64::MAX));

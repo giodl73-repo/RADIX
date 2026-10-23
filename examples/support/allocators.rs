@@ -278,6 +278,11 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
         if start < *phase_start || next.is_some_and(|next| end > *next) {
             return Err(fail("dump crosses diagnostic phase boundary"));
         }
+        let idle_wait = if idle && snapshot.phase == "diagnostic_restart_idle_40s" {
+            Some(idle_native_wait(start, *phase_start)?)
+        } else {
+            None
+        };
         let (record, totals) = select(&memory.memory, &guid, pid)?;
         for name in ["malloc", "partition_alloc", "v8"] {
             if !record
@@ -289,6 +294,9 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
             }
         }
         result.push(json!({"phase":snapshot.phase,"request_guid":response.guid,"exported_id":record.exported_id,"native_span_start":start,"native_span_end":end,"allocator_event_timestamp":record.timestamp,"pid":pid,"allocator_nodes":record.allocator_nodes,"ownership_edges":record.ownership_edges,"process_totals":totals.process_totals,"top_level_roots":record.top_level_roots,"v8_domains":record.v8_domains}));
+        if let Some(wait) = idle_wait {
+            result.last_mut().expect("inserted dump")["idle_native_wait_us"] = json!(wait);
+        }
     }
     if report.workload_mode == "full75" {
         for (snapshot, output) in report
@@ -326,10 +334,23 @@ pub(super) fn analyze(dir: &Path, pid: u32, allow_incomplete: bool) -> Result<Va
         json!({"scope":"Raw provider attributes and byte-decoded scalars. Roots/children/ownership-adjusted values are not summed or equated with OS private bytes.","data_sufficient":all_successful,"snapshots":result}),
     )
 }
+fn idle_native_wait(start: u64, phase_start: u64) -> Result<u64> {
+    start
+        .checked_sub(phase_start)
+        .filter(|us| (40_000_000..=50_000_000).contains(us))
+        .ok_or_else(|| fail("native idle interval not40-50s"))
+}
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn native_idle_clock_must_independently_cover_forty_seconds() {
+        assert!(idle_native_wait(100, 200).is_err());
+        assert!(idle_native_wait(40_000_099, 100).is_err());
+        assert_eq!(idle_native_wait(40_000_100, 100).unwrap(), 40_000_000);
+        assert!(idle_native_wait(50_000_101, 100).is_err());
+    }
     #[test]
     fn failed_dumps_require_explicit_partial_mode_and_gc_stays_rejected() {
         let mut request = DumpRequest {

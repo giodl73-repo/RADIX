@@ -137,3 +137,5 @@ legacy replay compatibility; this is diagnostic evidence, not a memory-budget pa
 [EXP032 component batching](evidence/EXP-032.md) reduces full-render Layout12 to7 in both synthetic pairs, but [EXP033 full browser](evidence/EXP-033.md) has mixed private peaks (+0.266/-8.359MiB) and rejects a repeatable memory benefit. All250MiB comparisons fail; no application adoption.
 
 [EXP034 natural idle](evidence/EXP-034.md) observes51.63/37.47MiB private decline after restart plus40s idle, with renderer/GPU contributions conserved. This qualifies lifetime investigation, not an optimization; original396/398MiB peaks and250MiB failures remain.
+
+[EXP035 idle allocator screen](evidence/EXP-035.md) finds no repeated10MiB provider-family lead in two full instrumented diagnostics. The earlier large renderer decline does not repeat under this method; no causal explanation or memory saving established.
