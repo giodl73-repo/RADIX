@@ -48,3 +48,11 @@
   component versus whole-workload success criteria before measuring, retain every
   raw pair and semantic failure, and reverse trials that miss the adoption gate.
   Collection scheduling is a possible confounder here, not an established cause.
+
+## Comparing source variants with a shared Cargo target cache
+
+EXP037's first resumed B checks reused A and produced the identical executable.
+Source directories and successful test exit codes alone did not qualify the variant.
+Use isolated target caches for changed representations, retain compile/source/bin
+hashes, and reject identical binaries before measuring an expected layout change.
+This incident does not establish the exact Cargo fingerprint mechanism.

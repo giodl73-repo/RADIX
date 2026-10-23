@@ -30,3 +30,5 @@ selectors from the trial generator. Preserve this preflight. Replace them with
 explicit wasm32-or-x86_64 conditions (four attrs only); native scope pinned to
 x86_64-pc-windows-msvc. Same Box path, fields and workload; full fresh validation
 before first capture. No lints disabled, memory threshold or instrumentation change.
+
+Final measured EXP037: one actual-engine ABBA pass, retained native bytes21.34%/10.58% lower and construction peaks24.09%/23.61% lower, complete outputs identical. Extra6304/48674 allocation calls; no large time penalty here, no speed claim. Both variants1183+18 tests/Clippy pass. Setup exceeded intended correction budget (cache/lint/operational fixes), all failures/invalid B retained; no candidate/threshold change or repeated measurement. Close trial; qualify native adoption review only. WASM already boxes; browser parked/250MiB unmet.

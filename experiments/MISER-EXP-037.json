@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MISER-EXP-037",
   "title": "Native inline versus boxed SeasonStats map values",
-  "status": "implemented",
+  "status": "measured",
   "scope": "Actual native engine first8/full75, isolated snapshots; no product adoption",
   "baseline": "Native inline StatsRepository values at393304d7",
   "candidate": "Existing boxed wasm32 value path enabled for native in isolated snapshot only",
@@ -21,7 +21,9 @@
     "context/waves/2026-10-22-rust-structures/pulses/pulse-01.md",
     "evidence/EXP-037.md",
     "evidence/exp037-custody.json",
-    "signals/roles/check/rust-refocus-roles-check-2026-10-22.md"
+    "signals/roles/check/rust-refocus-roles-check-2026-10-22.md",
+    "evidence/exp037-summary.json",
+    "signals/roles/check/boxed-native-stats-roles-check-2026-10-22.md"
   ],
   "owner_role": ".roles/parliament/layout.md"
 }
