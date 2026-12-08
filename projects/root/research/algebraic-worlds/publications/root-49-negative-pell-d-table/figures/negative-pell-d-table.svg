@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">verified D table for negative Pell</title>
+  <desc id="desc">A diagram showing verified D table, D equals 2 through 30, odd period, even period, seed exists, and blocked by parity labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">verified D table</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">D = 2..30, nonsquares only</text>
+
+  <rect x="72" y="145" width="430" height="265" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="108" y="190" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">odd period</text>
+  <text x="108" y="228" font-family="Arial, sans-serif" font-size="17" fill="#263238">seed exists</text>
+  <text x="108" y="268" font-family="Arial, sans-serif" font-size="17" fill="#263238">D: 2, 5, 10, 13, 17, 26, 29</text>
+  <text x="108" y="308" font-family="Arial, sans-serif" font-size="17" fill="#263238">branch: x^2 - D y^2 = -1</text>
+  <text x="108" y="348" font-family="Arial, sans-serif" font-size="17" fill="#263238">largest sampled seed: D = 29</text>
+
+  <rect x="598" y="145" width="430" height="265" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="634" y="190" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#672d27">even period</text>
+  <text x="634" y="228" font-family="Arial, sans-serif" font-size="17" fill="#263238">blocked by parity</text>
+  <text x="634" y="268" font-family="Arial, sans-serif" font-size="17" fill="#263238">18 sampled nonsquare rows</text>
+  <text x="634" y="308" font-family="Arial, sans-serif" font-size="17" fill="#263238">negative Pell has no seed</text>
+  <text x="634" y="348" font-family="Arial, sans-serif" font-size="17" fill="#263238">proof remains source-gated</text>
+
+  <path d="M502 278 L598 278" fill="none" stroke="#5a6268" stroke-width="3" stroke-dasharray="8 8"/>
+  <text x="462" y="466" font-family="Arial, sans-serif" font-size="19" fill="#263238">computed period -> parity -> branch status</text>
+  <rect x="322" y="438" width="456" height="60" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="360" y="475" font-family="Arial, sans-serif" font-size="17" fill="#263238">table is evidence, not theorem proof</text>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: no decimal approximations, no symbolic meaning assigned to parity</text>
+</svg>

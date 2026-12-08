@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="600" viewBox="0 0 940 600" role="img" aria-labelledby="title desc">
+  <title id="title">SPDF angular momentum map</title>
+  <desc id="desc">A schematic map from orbital letters s p d f to angular momentum quantum numbers, orientation counts, and approximate shape families.</desc>
+  <rect width="940" height="600" fill="#f8f6ef"/>
+  <text x="470" y="50" font-family="Arial, sans-serif" font-size="31" fill="#22313f" text-anchor="middle">SPDF names quantum shape families, not electron paths</text>
+  <g font-family="Arial, sans-serif" fill="#22313f">
+    <rect x="60" y="105" width="190" height="360" rx="6" fill="#fffdf7" stroke="#22313f" stroke-width="2"/>
+    <text x="155" y="150" font-size="40" text-anchor="middle">s</text>
+    <circle cx="155" cy="245" r="54" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+    <text x="155" y="350" font-size="22" text-anchor="middle">l = 0</text>
+    <text x="155" y="386" font-size="20" text-anchor="middle">2l + 1 = 1</text>
+    <text x="155" y="424" font-size="19" text-anchor="middle">spherical</text>
+
+    <rect x="275" y="105" width="190" height="360" rx="6" fill="#fffdf7" stroke="#22313f" stroke-width="2"/>
+    <text x="370" y="150" font-size="40" text-anchor="middle">p</text>
+    <ellipse cx="370" cy="214" rx="34" ry="62" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+    <ellipse cx="370" cy="286" rx="34" ry="62" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+    <line x1="320" y1="250" x2="420" y2="250" stroke="#22313f" stroke-width="2"/>
+    <text x="370" y="350" font-size="22" text-anchor="middle">l = 1</text>
+    <text x="370" y="386" font-size="20" text-anchor="middle">2l + 1 = 3</text>
+    <text x="370" y="424" font-size="19" text-anchor="middle">one angular node</text>
+
+    <rect x="490" y="105" width="190" height="360" rx="6" fill="#fffdf7" stroke="#22313f" stroke-width="2"/>
+    <text x="585" y="150" font-size="40" text-anchor="middle">d</text>
+    <ellipse cx="550" cy="220" rx="30" ry="54" transform="rotate(-45 550 220)" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+    <ellipse cx="620" cy="220" rx="30" ry="54" transform="rotate(45 620 220)" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+    <ellipse cx="550" cy="290" rx="30" ry="54" transform="rotate(45 550 290)" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+    <ellipse cx="620" cy="290" rx="30" ry="54" transform="rotate(-45 620 290)" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+    <text x="585" y="350" font-size="22" text-anchor="middle">l = 2</text>
+    <text x="585" y="386" font-size="20" text-anchor="middle">2l + 1 = 5</text>
+    <text x="585" y="424" font-size="19" text-anchor="middle">two angular nodes</text>
+
+    <rect x="705" y="105" width="190" height="360" rx="6" fill="#fffdf7" stroke="#22313f" stroke-width="2"/>
+    <text x="800" y="150" font-size="40" text-anchor="middle">f</text>
+    <circle cx="800" cy="250" r="62" fill="none" stroke="#7c3aed" stroke-width="4"/>
+    <path d="M800 188 C830 220 830 280 800 312 C770 280 770 220 800 188 Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="4"/>
+    <path d="M738 250 C770 220 830 220 862 250 C830 280 770 280 738 250 Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="4"/>
+    <text x="800" y="350" font-size="22" text-anchor="middle">l = 3</text>
+    <text x="800" y="386" font-size="20" text-anchor="middle">2l + 1 = 7</text>
+    <text x="800" y="424" font-size="19" text-anchor="middle">three angular nodes</text>
+  </g>
+  <text x="470" y="530" font-family="Arial, sans-serif" font-size="22" fill="#5b6570" text-anchor="middle">Schematic probability-density surfaces. Exact forms depend on wavefunction and convention.</text>
+</svg>

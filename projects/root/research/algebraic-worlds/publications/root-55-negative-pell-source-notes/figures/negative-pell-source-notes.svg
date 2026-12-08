@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">Negative Pell Source Notes</title>
+  <desc id="desc">A source custody diagram for negative Pell parity references and the indexing gate.</desc>
+  <rect width="1120" height="680" fill="#f6f2e8"/>
+  <rect x="70" y="60" width="980" height="560" rx="8" fill="#ffffff" stroke="#2f3a3d" stroke-width="3"/>
+  <text x="560" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1e2b2e">source custody</text>
+  <text x="560" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">negative Pell period parity remains proof-gated</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="120" y="210" width="200" height="110" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="220" y="250" text-anchor="middle" font-size="23" fill="#1f3f24">MathWorld</text>
+    <text x="220" y="282" text-anchor="middle" font-size="16" fill="#315537">formula checks</text>
+
+    <rect x="360" y="210" width="200" height="110" rx="8" fill="#d7e7f7" stroke="#416f9f" stroke-width="2"/>
+    <text x="460" y="250" text-anchor="middle" font-size="23" fill="#173a5c">Ikenaga</text>
+    <text x="460" y="282" text-anchor="middle" font-size="16" fill="#2d5275">theorem orientation</text>
+
+    <rect x="600" y="210" width="200" height="110" rx="8" fill="#f8e3b5" stroke="#a06b20" stroke-width="2"/>
+    <text x="700" y="250" text-anchor="middle" font-size="23" fill="#653d08">Chiang 2018</text>
+    <text x="700" y="282" text-anchor="middle" font-size="16" fill="#7b5316">peer-reviewed context</text>
+
+    <rect x="840" y="210" width="160" height="110" rx="8" fill="#ead8ef" stroke="#79528b" stroke-width="2"/>
+    <text x="920" y="250" text-anchor="middle" font-size="23" fill="#4f3060">Lenstra 2002</text>
+    <text x="920" y="282" text-anchor="middle" font-size="16" fill="#624273">Pell background</text>
+  </g>
+
+  <g stroke="#2f3a3d" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M220 320 L430 410"/>
+    <path d="M460 320 L500 405"/>
+    <path d="M700 320 L620 405"/>
+    <path d="M920 320 L690 410"/>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2f3a3d"/>
+    </marker>
+  </defs>
+
+  <rect x="350" y="408" width="420" height="122" rx="8" fill="#fff8da" stroke="#806f25" stroke-width="3"/>
+  <text x="560" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" fill="#4f4310">indexing gate</text>
+  <text x="560" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#5c501d">translate source conventions before citing parity</text>
+  <text x="560" y="514" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5c501d">MathWorld r even maps to ROOT L odd</text>
+
+  <path d="M560 530 L560 574" stroke="#2f3a3d" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="395" y="574" width="330" height="48" rx="8" fill="#f1f4f5" stroke="#59676a" stroke-width="2"/>
+  <text x="560" y="605" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#2f3a3d">publication proof remains gated</text>
+</svg>

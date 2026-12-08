@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Continued fraction derivations</title>
+  <desc id="desc">A diagram showing remainder cycles for sqrt 3 and sqrt 5 with continued fraction labels.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">continued fraction derivations</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">Exact remainder cycles, no decimal pattern spotting</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="60" y="140" width="444" height="286" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="90" y="180" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#173e42">sqrt(3)</text>
+  <text x="90" y="216" font-family="Arial, sans-serif" font-size="17" fill="#263238">sqrt(3) - 1</text>
+  <line x1="210" y1="212" x2="312" y2="212" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="330" y="216" font-family="Arial, sans-serif" font-size="17" fill="#263238">(sqrt(3) - 1) / 2</text>
+  <line x1="350" y1="236" x2="216" y2="298" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="90" y="320" font-family="Arial, sans-serif" font-size="17" fill="#263238">remainder cycle returns</text>
+  <text x="90" y="360" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#173e42">[1; overline(1, 2)]</text>
+
+  <rect x="576" y="140" width="444" height="286" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="606" y="180" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#3e3518">sqrt(5)</text>
+  <text x="606" y="216" font-family="Arial, sans-serif" font-size="17" fill="#263238">sqrt(5) - 2</text>
+  <line x1="730" y1="212" x2="858" y2="212" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="876" y="216" font-family="Arial, sans-serif" font-size="17" fill="#263238">sqrt(5) - 2</text>
+  <path d="M880 236 C930 270, 810 308, 724 260" fill="none" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="606" y="320" font-family="Arial, sans-serif" font-size="17" fill="#263238">remainder cycle returns after term 4</text>
+  <text x="606" y="360" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3e3518">[2; overline(4)]</text>
+
+  <rect x="220" y="462" width="640" height="48" rx="6" fill="#e9ece8" stroke="#9aa09a" stroke-width="1.5"/>
+  <text x="254" y="493" font-family="Arial, sans-serif" font-size="16" fill="#5e2323">boundary: example derivations, not the full periodicity theorem</text>
+</svg>

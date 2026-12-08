@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" role="img" aria-labelledby="title desc">
+  <title id="title">Molecular measurement evidence gate</title>
+  <desc id="desc">Workflow diagram showing model count, teaching value, source card, allowed claim, and publication table.</desc>
+  <rect width="980" height="360" fill="#f7f3ea"/>
+  <text x="40" y="48" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#1d252c">Molecular Measurement Evidence Gate</text>
+  <text x="40" y="76" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#51606a">A number becomes a ROOT publication claim only after its context is recorded.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15">
+    <rect x="55" y="126" width="160" height="82" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+    <text x="80" y="158" font-weight="700" fill="#1d252c">model count</text>
+    <text x="76" y="184" fill="#51606a">bond order,</text>
+    <text x="76" y="202" fill="#51606a">unpaired count</text>
+
+    <rect x="280" y="126" width="160" height="82" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+    <text x="307" y="158" font-weight="700" fill="#1d252c">teaching value</text>
+    <text x="305" y="184" fill="#51606a">draft trend,</text>
+    <text x="305" y="202" fill="#51606a">not authority</text>
+
+    <rect x="505" y="110" width="180" height="114" rx="8" fill="#d8e7e1" stroke="#7c8f88"/>
+    <text x="548" y="143" font-weight="700" fill="#1d252c">source card</text>
+    <text x="532" y="169" fill="#1d252c">species, charge,</text>
+    <text x="532" y="187" fill="#1d252c">state, method,</text>
+    <text x="532" y="205" fill="#1d252c">unit, source</text>
+
+    <rect x="750" y="126" width="170" height="82" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+    <text x="788" y="158" font-weight="700" fill="#1d252c">allowed claim</text>
+    <text x="779" y="184" fill="#51606a">exact sentence</text>
+    <text x="779" y="202" fill="#51606a">ROOT may support</text>
+
+    <path d="M218 167 L276 167" stroke="#b42318" stroke-width="3" fill="none"/>
+    <path d="M438 167 L501 167" stroke="#b42318" stroke-width="3" fill="none"/>
+    <path d="M688 167 L746 167" stroke="#b42318" stroke-width="3" fill="none"/>
+    <polygon points="276,167 264,160 264,174" fill="#b42318"/>
+    <polygon points="501,167 489,160 489,174" fill="#b42318"/>
+    <polygon points="746,167 734,160 734,174" fill="#b42318"/>
+  </g>
+
+  <rect x="305" y="270" width="370" height="48" rx="8" fill="#fffdf8" stroke="#d4b28c"/>
+  <text x="332" y="300" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#7a4b20">Publication table only after source custody passes.</text>
+</svg>

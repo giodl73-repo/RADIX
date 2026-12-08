@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Unit square diagonal construction for sqrt(2)</title>
+  <desc id="desc">A unit square with a diagonal labeled d equals square root of 2, derived from d squared equals 1 squared plus 1 squared.</desc>
+  <rect width="720" height="520" fill="#faf9f6"/>
+  <g transform="translate(140 70)">
+    <rect x="0" y="0" width="320" height="320" fill="#fffdf8" stroke="#1f2933" stroke-width="4"/>
+    <line x1="0" y1="320" x2="320" y2="0" stroke="#b42318" stroke-width="5"/>
+    <line x1="0" y1="320" x2="80" y2="320" stroke="#1f2933" stroke-width="3"/>
+    <line x1="0" y1="320" x2="0" y2="240" stroke="#1f2933" stroke-width="3"/>
+    <path d="M 52 320 L 52 268 L 0 268" fill="none" stroke="#1f2933" stroke-width="3"/>
+    <text x="160" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1f2933">1</text>
+    <text x="-34" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1f2933" transform="rotate(-90 -34 166)">1</text>
+    <text x="186" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#b42318" transform="rotate(-45 186 146)">d = sqrt(2)</text>
+  </g>
+  <g transform="translate(500 160)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2933">Modern notation</text>
+    <text x="0" y="52" font-family="Arial, sans-serif" font-size="30" fill="#1f2933">d^2 = 1^2 + 1^2</text>
+    <text x="0" y="96" font-family="Arial, sans-serif" font-size="30" fill="#1f2933">d^2 = 2</text>
+    <text x="0" y="140" font-family="Arial, sans-serif" font-size="30" fill="#1f2933">d = sqrt(2)</text>
+  </g>
+  <text x="360" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#52606d">
+    Construction claim: the diagonal length is exact. Historical claims require separate source notes.
+  </text>
+</svg>

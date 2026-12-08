@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">even period nonexistence</title>
+  <desc id="desc">A diagram showing even period, endpoint norm 1, no minus one branch, global proof gate, contrapositive, and not endpoint alone labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">even period</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">nonexistence direction for negative Pell</text>
+
+  <rect x="74" y="158" width="286" height="136" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="110" y="206" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#27434d">endpoint norm 1</text>
+  <text x="110" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">p_{L-1}^2 - D q_{L-1}^2</text>
+  <text x="110" y="270" font-family="Arial, sans-serif" font-size="16" fill="#263238">one distinguished convergent</text>
+
+  <path d="M370 226 L486 226" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M486 226 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="502" y="158" width="248" height="136" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="548" y="206" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#672d27">not endpoint alone</text>
+  <text x="540" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">one row is not a theorem</text>
+
+  <path d="M760 226 L876 226" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M876 226 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="892" y="158" width="150" height="136" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="920" y="206" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1f4a35">no -1 branch</text>
+  <text x="918" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">global result</text>
+
+  <rect x="182" y="408" width="304" height="104" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="240" y="451" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#4f4117">contrapositive</text>
+  <text x="220" y="486" font-family="Arial, sans-serif" font-size="16" fill="#263238">solution implies odd period</text>
+
+  <rect x="614" y="408" width="304" height="104" rx="6" fill="#e8e5f0" stroke="#6f6297" stroke-width="2"/>
+  <text x="668" y="451" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#40376e">global proof gate</text>
+  <text x="650" y="486" font-family="Arial, sans-serif" font-size="16" fill="#263238">complete quotients needed</text>
+
+  <path d="M626 306 C573 370 432 394 334 408" fill="none" stroke="#8b7840" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M626 306 C683 366 748 388 766 408" fill="none" stroke="#6f6297" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: theorem direction scaffold, not finished proof</text>
+</svg>

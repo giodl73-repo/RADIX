@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Real quadratic units</title>
+  <desc id="desc">A diagram showing Z sqrt D, norm 1, unit action, x squared minus D y squared equals N, and solution ladder labels.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">real quadratic units</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">Norm-one multiplication preserves a Pell-style branch</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="64" y="144" width="260" height="116" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="92" y="184" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#173e42">Z[sqrt(D)]</text>
+  <text x="92" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">x + y sqrt(D)</text>
+  <text x="92" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">integer coefficient order</text>
+
+  <line x1="324" y1="202" x2="406" y2="202" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="406" y="144" width="268" height="116" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="434" y="184" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3e3518">norm 1</text>
+  <text x="434" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">u has inverse in order</text>
+  <text x="434" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">unit action</text>
+
+  <line x1="674" y1="202" x2="756" y2="202" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="756" y="144" width="270" height="116" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="784" y="184" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203f61">x^2 - D y^2 = N</text>
+  <text x="784" y="220" font-family="Arial, sans-serif" font-size="16" fill="#263238">branch is preserved</text>
+  <text x="784" y="244" font-family="Arial, sans-serif" font-size="16" fill="#263238">N(alpha u) = N(alpha)</text>
+
+  <rect x="210" y="360" width="660" height="98" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="242" y="400" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#4b2b51">solution ladder</text>
+  <text x="242" y="434" font-family="Arial, sans-serif" font-size="16" fill="#263238">one solution times powers of a norm-one unit gives more rows on the same branch</text>
+
+  <line x1="540" y1="260" x2="540" y2="360" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="54" y="526" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">source gate: full unit classification and ring-of-integers nuance are not proved here</text>
+</svg>

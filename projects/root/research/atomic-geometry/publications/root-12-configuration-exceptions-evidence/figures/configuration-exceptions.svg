@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620" role="img" aria-labelledby="title desc">
+  <title id="title">Chromium and copper configuration exceptions</title>
+  <desc id="desc">A comparison of naive Aufbau predictions and reference configurations for chromium and copper, with a boundary between model and evidence.</desc>
+  <rect width="980" height="620" fill="#f8f6ef"/>
+  <text x="490" y="52" font-family="Arial, sans-serif" font-size="31" fill="#22313f" text-anchor="middle">Configuration exceptions are evidence, not trivia</text>
+  <g font-family="Arial, sans-serif" fill="#22313f">
+    <rect x="70" y="115" width="390" height="160" rx="6" fill="#fffdf7" stroke="#2563eb" stroke-width="3"/>
+    <text x="265" y="155" font-size="27" text-anchor="middle">Chromium</text>
+    <text x="110" y="205" font-size="23">Aufbau first pass:</text>
+    <text x="318" y="205" font-size="23">[Ar] 4s^2 3d^4</text>
+    <text x="110" y="246" font-size="23">Reference occupancy:</text>
+    <text x="345" y="246" font-size="23">[Ar] 3d^5 4s^1</text>
+
+    <rect x="520" y="115" width="390" height="160" rx="6" fill="#fffdf7" stroke="#0f766e" stroke-width="3"/>
+    <text x="715" y="155" font-size="27" text-anchor="middle">Copper</text>
+    <text x="560" y="205" font-size="23">Aufbau first pass:</text>
+    <text x="768" y="205" font-size="23">[Ar] 4s^2 3d^9</text>
+    <text x="560" y="246" font-size="23">Reference occupancy:</text>
+    <text x="795" y="246" font-size="23">[Ar] 3d^10 4s^1</text>
+
+    <rect x="170" y="340" width="640" height="68" rx="6" fill="#fffdf7" stroke="#b45309" stroke-width="3"/>
+    <text x="490" y="383" font-size="24" text-anchor="middle">half-filled/full-filled stability = useful shorthand</text>
+    <rect x="170" y="438" width="640" height="68" rx="6" fill="#fffdf7" stroke="#7c2d12" stroke-width="3"/>
+    <text x="490" y="481" font-size="24" text-anchor="middle">many-electron energies and evaluated data decide the case</text>
+  </g>
+  <text x="490" y="565" font-family="Arial, sans-serif" font-size="21" fill="#5b6570" text-anchor="middle">Notation order is not filling history. Check element-specific claims against references.</text>
+</svg>

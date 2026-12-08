@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Wilson half-factorial pairing</title>
+  <desc id="desc">Wilson's theorem and a half-factorial pairing show x squared is congruent to minus one modulo p when p is one modulo four.</desc>
+  <rect width="1080" height="560" fill="#f7f4ed"/>
+  <text x="42" y="56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">Wilson half-factorial pairing</text>
+  <text x="42" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">For prime p with p == 1 mod 4, the lower half pairs with negatives from the upper half.</text>
+
+  <g transform="translate(62 132)">
+    <rect x="0" y="0" width="452" height="306" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="28" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">Wilson</text>
+    <text x="28" y="84" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">(p - 1)! == -1 mod p</text>
+    <text x="28" y="134" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">x = ((p - 1) / 2)!</text>
+    <text x="28" y="184" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">upper half == negatives</text>
+    <text x="28" y="234" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">p == 1 mod 4 -> even count</text>
+    <text x="28" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#b42318">x^2 == -1 mod p</text>
+  </g>
+
+  <g transform="translate(576 136)">
+    <rect x="0" y="0" width="420" height="300" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="26" y="40" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17202a">factorial split</text>
+    <text x="26" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">1 * 2 * ... * h</text>
+    <text x="178" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#b42318">= x</text>
+    <line x1="26" y1="108" x2="226" y2="108" stroke="#8ba59b" stroke-width="4"/>
+    <text x="26" y="156" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">(p - h) * ... * (p - 2) * (p - 1)</text>
+    <text x="26" y="202" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#17202a">== (-h) * ... * (-2) * (-1)</text>
+    <line x1="26" y1="226" x2="350" y2="226" stroke="#8ba59b" stroke-width="4"/>
+    <text x="26" y="270" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#52616b">h = (p - 1) / 2 is even</text>
+  </g>
+
+  <text x="154" y="512" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52616b">ROOT-31 proves this modular bridge from Wilson; ROOT-32 still has to assemble the full two-square theorem.</text>
+</svg>

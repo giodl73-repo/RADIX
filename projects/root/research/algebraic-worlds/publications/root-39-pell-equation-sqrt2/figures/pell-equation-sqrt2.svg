@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Pell equation for sqrt(2)</title>
+  <desc id="desc">A diagram showing Q sqrt 2, one plus sqrt 2, convergents, x squared minus 2 y squared, and norm plus or minus one.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">Pell equation</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">sqrt(2) convergents as norm equations</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="58" y="146" width="240" height="112" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="86" y="184" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#173e42">Q(sqrt(2))</text>
+  <text x="86" y="218" font-family="Arial, sans-serif" font-size="16" fill="#263238">x + y sqrt(2)</text>
+  <text x="86" y="242" font-family="Arial, sans-serif" font-size="16" fill="#263238">conjugate x - y sqrt(2)</text>
+
+  <line x1="298" y1="202" x2="372" y2="202" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="372" y="146" width="220" height="112" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="400" y="184" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#3e3518">1 + sqrt(2)</text>
+  <text x="400" y="218" font-family="Arial, sans-serif" font-size="16" fill="#263238">generator ladder</text>
+  <text x="400" y="242" font-family="Arial, sans-serif" font-size="16" fill="#263238">powers give pairs</text>
+
+  <line x1="592" y1="202" x2="668" y2="202" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="668" y="146" width="350" height="112" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="696" y="184" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#203f61">convergents</text>
+  <text x="696" y="218" font-family="Arial, sans-serif" font-size="16" fill="#263238">1/1, 3/2, 7/5, 17/12</text>
+  <text x="696" y="242" font-family="Arial, sans-serif" font-size="16" fill="#263238">41/29, 99/70</text>
+
+  <rect x="178" y="348" width="330" height="116" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="206" y="388" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#4b2b51">x^2 - 2y^2</text>
+  <text x="206" y="422" font-family="Arial, sans-serif" font-size="16" fill="#263238">norm of x + y sqrt(2)</text>
+  <text x="206" y="446" font-family="Arial, sans-serif" font-size="16" fill="#263238">measures near-square error</text>
+
+  <rect x="624" y="348" width="278" height="116" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="652" y="388" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#5e2323">norm +/-1</text>
+  <text x="652" y="422" font-family="Arial, sans-serif" font-size="16" fill="#263238">sign alternates by power</text>
+  <text x="652" y="446" font-family="Arial, sans-serif" font-size="16" fill="#263238">Pell equation rows</text>
+
+  <line x1="482" y1="258" x2="343" y2="348" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="843" y1="258" x2="763" y2="348" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="508" y1="406" x2="624" y2="406" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

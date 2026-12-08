@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">negative Pell period parity</title>
+  <desc id="desc">A diagram showing sqrt D period parity, odd period, even period, negative Pell seed, and no minus one branch labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">period parity</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">sqrt(D) continued fraction has period length L</text>
+
+  <rect x="385" y="132" width="330" height="120" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="438" y="180" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#27434d">sqrt(D)</text>
+  <text x="438" y="215" font-family="Arial, sans-serif" font-size="17" fill="#263238">read the repeating block length</text>
+
+  <path d="M500 260 C388 316 290 345 220 398" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M220 398 l16 -1 l-10 -13 z" fill="#5a6268"/>
+  <path d="M600 260 C712 316 810 345 880 398" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M880 398 l-16 -1 l10 -13 z" fill="#5a6268"/>
+
+  <rect x="92" y="394" width="338" height="138" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="126" y="438" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">L odd</text>
+  <text x="126" y="474" font-family="Arial, sans-serif" font-size="17" fill="#263238">negative Pell seed</text>
+  <text x="126" y="505" font-family="Arial, sans-serif" font-size="17" fill="#263238">x^2 - D y^2 = -1</text>
+
+  <rect x="670" y="394" width="338" height="138" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="704" y="438" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#672d27">L even</text>
+  <text x="704" y="474" font-family="Arial, sans-serif" font-size="17" fill="#263238">no -1 branch</text>
+  <text x="704" y="505" font-family="Arial, sans-serif" font-size="17" fill="#263238">no integer solution</text>
+
+  <rect x="280" y="286" width="540" height="58" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="318" y="322" font-family="Arial, sans-serif" font-size="17" fill="#263238">source gate: convergent norm proof still required</text>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: theorem scaffold only, no symbolic meaning assigned to parity</text>
+</svg>

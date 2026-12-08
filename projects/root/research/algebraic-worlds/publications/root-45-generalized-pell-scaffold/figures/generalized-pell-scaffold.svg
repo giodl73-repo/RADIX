@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Generalized Pell scaffold</title>
+  <desc id="desc">A branching diagram for x squared minus D y squared equals N, with N equals 1, N equals minus 1, general N, and source gate labels.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">generalized Pell scaffold</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">One norm equation family, separate arithmetic branches</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="310" y="136" width="460" height="92" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="354" y="192" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#173e42">x^2 - D y^2 = N</text>
+
+  <line x1="540" y1="228" x2="226" y2="316" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="228" x2="540" y2="316" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="228" x2="854" y2="316" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="76" y="316" width="300" height="116" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="104" y="356" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203f61">N = 1</text>
+  <text x="104" y="390" font-family="Arial, sans-serif" font-size="16" fill="#263238">classical Pell</text>
+  <text x="104" y="414" font-family="Arial, sans-serif" font-size="16" fill="#263238">unit generation target</text>
+
+  <rect x="390" y="316" width="300" height="116" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="418" y="356" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3e3518">N = -1</text>
+  <text x="418" y="390" font-family="Arial, sans-serif" font-size="16" fill="#263238">negative Pell</text>
+  <text x="418" y="414" font-family="Arial, sans-serif" font-size="16" fill="#263238">not always solvable</text>
+
+  <rect x="704" y="316" width="300" height="116" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="732" y="356" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#4b2b51">general N</text>
+  <text x="732" y="390" font-family="Arial, sans-serif" font-size="16" fill="#263238">generalized Pell</text>
+  <text x="732" y="414" font-family="Arial, sans-serif" font-size="16" fill="#263238">existence is arithmetic</text>
+
+  <rect x="310" y="468" width="460" height="52" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="350" y="501" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#5e2323">source gate</text>
+  <text x="474" y="501" font-family="Arial, sans-serif" font-size="16" fill="#263238">solution theory needs citations</text>
+</svg>

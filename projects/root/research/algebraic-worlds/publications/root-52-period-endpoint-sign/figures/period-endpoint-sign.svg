@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">period endpoint sign</title>
+  <desc id="desc">A diagram showing period endpoint, L, p L minus one over q L minus one, negative one to the L, odd gives minus one, and seed direction labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">period endpoint</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">one repeating block fixes the Pell norm sign</text>
+
+  <rect x="76" y="160" width="210" height="128" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="160" y="208" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#27434d">L</text>
+  <text x="108" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">period length</text>
+
+  <path d="M296 224 L420 224" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M420 224 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="436" y="160" width="248" height="128" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="478" y="208" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">p_{L-1} / q_{L-1}</text>
+  <text x="478" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">endpoint convergent</text>
+
+  <path d="M694 224 L818 224" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M818 224 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="834" y="160" width="210" height="128" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="896" y="208" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#4f4117">(-1)^L</text>
+  <text x="872" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">norm sign</text>
+
+  <rect x="210" y="390" width="305" height="104" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="266" y="433" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">odd gives -1</text>
+  <text x="266" y="468" font-family="Arial, sans-serif" font-size="16" fill="#263238">negative Pell seed</text>
+
+  <rect x="586" y="390" width="305" height="104" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="646" y="433" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#672d27">seed direction</text>
+  <text x="646" y="468" font-family="Arial, sans-serif" font-size="16" fill="#263238">not full iff proof</text>
+
+  <path d="M938 300 C885 358 803 386 745 390" fill="none" stroke="#9b584e" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M938 300 C756 366 503 376 370 390" fill="none" stroke="#4d7962" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <text x="54" y="574" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: endpoint sign scaffold, not complete negative Pell theorem</text>
+</svg>

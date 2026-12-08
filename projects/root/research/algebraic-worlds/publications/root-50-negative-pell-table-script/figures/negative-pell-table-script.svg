@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">reproducible table script</title>
+  <desc id="desc">A diagram showing reproducible table, script, generated rows, ROOT-49 table, check passed, and not theorem proof labels.</desc>
+  <rect width="1100" height="620" fill="#f8f6ef"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">reproducible table</text>
+  <text x="54" y="92" font-family="Arial, sans-serif" font-size="20" fill="#4a4f54">negative Pell D table computation loop</text>
+
+  <rect x="76" y="184" width="210" height="130" rx="6" fill="#e8eef1" stroke="#58707b" stroke-width="2"/>
+  <text x="122" y="234" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#27434d">script</text>
+  <text x="108" y="270" font-family="Arial, sans-serif" font-size="16" fill="#263238">negative-pell-table.py</text>
+
+  <path d="M296 249 L420 249" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M420 249 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="436" y="184" width="228" height="130" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="476" y="234" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f4a35">generated rows</text>
+  <text x="476" y="270" font-family="Arial, sans-serif" font-size="16" fill="#263238">D = 2..30</text>
+
+  <path d="M674 249 L798 249" fill="none" stroke="#5a6268" stroke-width="3"/>
+  <path d="M798 249 l-14 -9 v18 z" fill="#5a6268"/>
+
+  <rect x="814" y="184" width="210" height="130" rx="6" fill="#f1eddb" stroke="#8b7840" stroke-width="2"/>
+  <text x="848" y="234" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#4f4117">ROOT-49 table</text>
+  <text x="848" y="270" font-family="Arial, sans-serif" font-size="16" fill="#263238">expected rows</text>
+
+  <rect x="346" y="402" width="408" height="84" rx="6" fill="#e4f0ea" stroke="#4d7962" stroke-width="2"/>
+  <text x="440" y="454" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#1f4a35">check passed</text>
+
+  <path d="M919 326 C880 396 788 431 754 444" fill="none" stroke="#4d7962" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M181 326 C222 395 311 431 346 444" fill="none" stroke="#4d7962" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <rect x="348" y="520" width="404" height="44" rx="6" fill="#f2e3df" stroke="#9b584e" stroke-width="2"/>
+  <text x="462" y="548" font-family="Arial, sans-serif" font-size="17" fill="#672d27">not theorem proof</text>
+  <text x="54" y="588" font-family="Arial, sans-serif" font-size="15" fill="#5e2323">boundary: computation evidence stays separate from proof and interpretation</text>
+</svg>

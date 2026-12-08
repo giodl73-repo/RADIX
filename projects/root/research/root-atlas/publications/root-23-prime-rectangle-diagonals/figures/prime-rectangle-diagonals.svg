@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img" aria-labelledby="title desc">
+  <title id="title">Prime rectangle diagonal classification</title>
+  <desc id="desc">Small primes are split into rectangle-diagonal roots and mean-proportional-route roots using the two-square classification.</desc>
+  <rect width="980" height="520" fill="#f7f3ea"/>
+  <text x="40" y="50" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1d252c">Prime Rectangle Diagonals</text>
+  <text x="40" y="80" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#51606a">Classification rule: p = 2 or p == 1 mod 4 gives p = a^2 + b^2.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="55" y="120" width="410" height="300" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+    <text x="85" y="158" font-size="21" font-weight="700" fill="#2f6f55">integer-rectangle diagonal</text>
+    <text x="85" y="185" font-size="14" fill="#51606a">sqrt(p) = sqrt(a^2 + b^2)</text>
+    <text x="85" y="230" font-size="18" fill="#1d252c">2 = 1^2 + 1^2</text>
+    <text x="85" y="260" font-size="18" fill="#1d252c">5 = 1^2 + 2^2</text>
+    <text x="85" y="290" font-size="18" fill="#1d252c">13 = 2^2 + 3^2</text>
+    <text x="85" y="320" font-size="18" fill="#1d252c">17 = 1^2 + 4^2</text>
+    <text x="85" y="350" font-size="18" fill="#1d252c">29 = 2^2 + 5^2</text>
+    <text x="85" y="380" font-size="18" fill="#1d252c">37 = 1^2 + 6^2</text>
+    <text x="85" y="410" font-size="18" fill="#1d252c">41 = 4^2 + 5^2</text>
+
+    <rect x="515" y="120" width="410" height="300" rx="8" fill="#fffdf8" stroke="#aab5b0"/>
+    <text x="545" y="158" font-size="21" font-weight="700" fill="#b42318">not an integer rectangle</text>
+    <text x="545" y="185" font-size="14" fill="#51606a">still constructible by another route</text>
+    <text x="545" y="230" font-size="18" fill="#1d252c">3 == 3 mod 4</text>
+    <text x="545" y="260" font-size="18" fill="#1d252c">7 == 3 mod 4</text>
+    <text x="545" y="290" font-size="18" fill="#1d252c">11 == 3 mod 4</text>
+    <text x="545" y="320" font-size="18" fill="#1d252c">19 == 3 mod 4</text>
+    <text x="545" y="350" font-size="18" fill="#1d252c">23 == 3 mod 4</text>
+    <text x="545" y="380" font-size="18" fill="#1d252c">31 == 3 mod 4</text>
+    <text x="545" y="410" font-size="18" fill="#1d252c">43, 47 == 3 mod 4</text>
+  </g>
+
+  <line x1="40" y1="455" x2="940" y2="455" stroke="#aab5b0"/>
+  <text x="40" y="482" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#51606a">Boundary: this classifies rectangle representations, not value, importance, or symbolic meaning.</text>
+</svg>

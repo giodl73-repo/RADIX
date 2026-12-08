@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">Stark Source Audit</title>
+  <desc id="desc">A source audit diagram showing the citation trail to Stark and the direct text gate.</desc>
+  <rect width="1120" height="680" fill="#f5f1e6"/>
+  <rect x="76" y="58" width="968" height="564" rx="8" fill="#ffffff" stroke="#263238" stroke-width="3"/>
+  <text x="560" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1e2b2e">Stark audit</text>
+  <text x="560" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">citation trail is credible; direct theorem text remains gated</text>
+
+  <g font-family="Arial, sans-serif" font-size="20" fill="#263238">
+    <rect x="132" y="226" width="230" height="90" rx="8" fill="#d7e7f7" stroke="#416f9f" stroke-width="2"/>
+    <text x="247" y="265" text-anchor="middle">Gawron-Kobos</text>
+    <text x="247" y="292" text-anchor="middle" font-size="15">citation trail</text>
+
+    <rect x="445" y="226" width="230" height="90" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="560" y="265" text-anchor="middle">Fouvry-Kluners</text>
+    <text x="560" y="292" text-anchor="middle" font-size="15">peer-reviewed context</text>
+
+    <rect x="758" y="226" width="230" height="90" rx="8" fill="#f8e3b5" stroke="#a06b20" stroke-width="2"/>
+    <text x="873" y="265" text-anchor="middle">Ikenaga</text>
+    <text x="873" y="292" text-anchor="middle" font-size="15">theorem orientation</text>
+
+    <rect x="328" y="430" width="464" height="100" rx="8" fill="#fff8da" stroke="#806f25" stroke-width="3"/>
+    <text x="560" y="470" text-anchor="middle" font-size="25">direct text gate</text>
+    <text x="560" y="502" text-anchor="middle" font-size="17">Stark Theorem 7.26 not yet checked directly</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <g stroke="#263238" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M247 316 C285 376 386 410 470 430"/>
+    <path d="M560 316 L560 430"/>
+    <path d="M873 316 C835 376 734 410 650 430"/>
+  </g>
+
+  <text x="560" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">reverse direction stays source-gated until direct proof support is checked</text>
+</svg>

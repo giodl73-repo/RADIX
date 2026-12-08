@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-labelledby="title desc">
+  <title id="title">Cube duplication boundary</title>
+  <desc id="desc">A diagram showing double cube, cuberoot(2), degree 3, quadratic tower, boundary, and not constructible labels.</desc>
+  <rect width="1080" height="540" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">double cube</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">A simple volume request crosses the straightedge-compass boundary</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="54" y="150" width="210" height="116" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="78" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#173e42">volume target</text>
+  <text x="78" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">unit cube to volume 2</text>
+  <text x="78" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">x^3 = 2</text>
+
+  <line x1="264" y1="208" x2="334" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="334" y="150" width="210" height="116" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="358" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3e3518">cuberoot(2)</text>
+  <text x="358" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">root of t^3 - 2</text>
+  <text x="358" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">exact algebraic length</text>
+
+  <line x1="544" y1="208" x2="614" y2="208" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="614" y="150" width="188" height="116" rx="6" fill="#ffffff" stroke="#7a4c83" stroke-width="2"/>
+  <text x="638" y="188" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#4b2b51">degree 3</text>
+  <text x="638" y="222" font-family="Arial, sans-serif" font-size="16" fill="#263238">irreducible over Q</text>
+  <text x="638" y="246" font-family="Arial, sans-serif" font-size="16" fill="#263238">not power-of-two degree</text>
+
+  <rect x="176" y="344" width="312" height="104" rx="6" fill="#ffffff" stroke="#365f8f" stroke-width="2"/>
+  <text x="200" y="382" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203f61">quadratic tower</text>
+  <text x="200" y="416" font-family="Arial, sans-serif" font-size="16" fill="#263238">degree one or two at each step</text>
+
+  <line x1="614" y1="266" x2="488" y2="344" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="604" y="344" width="300" height="104" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="628" y="382" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5e2323">boundary</text>
+  <text x="628" y="416" font-family="Arial, sans-serif" font-size="16" fill="#263238">not constructible by straightedge compass</text>
+
+  <line x1="488" y1="396" x2="604" y2="396" stroke="#8f3d3d" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="512" y="326" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">degree mismatch</text>
+</svg>

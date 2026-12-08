@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Gaussian integer norm proof roadmap</title>
+  <desc id="desc">A lattice point a plus bi shows the norm a squared plus b squared, with a roadmap to the two-square theorem.</desc>
+  <rect width="1080" height="560" fill="#f7f4ed"/>
+  <text x="42" y="56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17202a">Gaussian integer proof roadmap</text>
+  <text x="42" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">The sum of two squares becomes a norm in Z[i].</text>
+
+  <g transform="translate(72 134)">
+    <line x1="0" y1="260" x2="420" y2="260" stroke="#52616b" stroke-width="2"/>
+    <line x1="70" y1="320" x2="70" y2="0" stroke="#52616b" stroke-width="2"/>
+    <text x="392" y="286" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">real</text>
+    <text x="28" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">imaginary</text>
+    <line x1="70" y1="260" x2="310" y2="260" stroke="#8ba59b" stroke-width="4"/>
+    <line x1="310" y1="260" x2="310" y2="100" stroke="#8ba59b" stroke-width="4"/>
+    <line x1="70" y1="260" x2="310" y2="100" stroke="#b42318" stroke-width="4"/>
+    <circle cx="310" cy="100" r="7" fill="#b42318"/>
+    <text x="318" y="92" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">a + bi</text>
+    <text x="184" y="284" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">a</text>
+    <text x="322" y="184" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17202a">b</text>
+    <text x="152" y="164" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b42318">N(a + bi) = a^2 + b^2</text>
+  </g>
+
+  <g transform="translate(552 130)">
+    <rect x="0" y="0" width="460" height="338" rx="4" fill="#ffffff" stroke="#d0c7b5"/>
+    <text x="26" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#17202a">proof roadmap</text>
+    <text x="26" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">1. translate p = a^2 + b^2 into N(z) = p</text>
+    <text x="26" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">2. use multiplication through N(zw)</text>
+    <text x="26" y="160" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">3. establish factorization in Z[i]</text>
+    <text x="26" y="198" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">4. use p == 1 mod 4 to get sqrt(-1) mod p</text>
+    <text x="26" y="236" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">5. factor p as (a + bi)(a - bi)</text>
+    <text x="26" y="274" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">6. conclude p = a^2 + b^2</text>
+    <text x="26" y="314" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52616b">Roadmap only: missing lemmas require proof or citation.</text>
+  </g>
+
+  <text x="72" y="516" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#17202a">ROOT-23 states the theorem. ROOT-27 identifies the proof machinery.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">Least-Unit Reverse Route</title>
+  <desc id="desc">A proof-route diagram from least negative unit to odd period with convergent and endpoint gates.</desc>
+  <rect width="1120" height="680" fill="#f5f1e6"/>
+  <rect x="70" y="58" width="980" height="564" rx="8" fill="#ffffff" stroke="#263238" stroke-width="3"/>
+  <text x="560" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1e2b2e">least-unit reverse route</text>
+  <text x="560" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">negative Pell solution must be pulled back into period structure</text>
+
+  <g font-family="Arial, sans-serif" font-size="19" fill="#263238">
+    <rect x="104" y="250" width="145" height="86" rx="8" fill="#d9ead3" stroke="#4d7c4b" stroke-width="2"/>
+    <text x="176" y="288" text-anchor="middle">least unit</text>
+    <text x="176" y="314" text-anchor="middle" font-size="14">choose minimum</text>
+
+    <rect x="296" y="250" width="175" height="86" rx="8" fill="#d7e7f7" stroke="#416f9f" stroke-width="2"/>
+    <text x="384" y="286" text-anchor="middle" font-size="17">approximation pressure</text>
+    <text x="384" y="312" text-anchor="middle" font-size="14">from norm equation</text>
+
+    <rect x="518" y="250" width="165" height="86" rx="8" fill="#fff8da" stroke="#806f25" stroke-width="2"/>
+    <text x="600" y="286" text-anchor="middle">convergent</text>
+    <text x="600" y="312" text-anchor="middle">gate</text>
+
+    <rect x="730" y="250" width="155" height="86" rx="8" fill="#f8e3b5" stroke="#a06b20" stroke-width="2"/>
+    <text x="808" y="286" text-anchor="middle">endpoint</text>
+    <text x="808" y="312" text-anchor="middle">gate</text>
+
+    <rect x="410" y="440" width="145" height="82" rx="8" fill="#ead8ef" stroke="#79528b" stroke-width="2"/>
+    <text x="482" y="488" text-anchor="middle">norm sign</text>
+
+    <rect x="620" y="440" width="145" height="82" rx="8" fill="#e7edf0" stroke="#59676a" stroke-width="2"/>
+    <text x="692" y="488" text-anchor="middle">odd period</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <g stroke="#263238" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M249 293 L296 293"/>
+    <path d="M471 293 L518 293"/>
+    <path d="M683 293 L730 293"/>
+    <path d="M808 336 C790 402 610 420 530 440"/>
+    <path d="M555 481 L620 481"/>
+  </g>
+
+  <text x="560" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#536164">route status: proof-needed at convergent gate and endpoint gate</text>
+</svg>

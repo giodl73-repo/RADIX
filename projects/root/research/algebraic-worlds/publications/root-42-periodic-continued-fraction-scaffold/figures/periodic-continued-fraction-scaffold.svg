@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Periodic continued fractions</title>
+  <desc id="desc">A theorem scaffold diagram connecting quadratic irrational and eventually periodic continued fractions with forward direction, reverse direction, and source gate labels.</desc>
+  <rect width="1080" height="560" fill="#f7f6f0"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202326">periodic continued fractions</text>
+  <text x="54" y="88" font-family="Arial, sans-serif" font-size="15" fill="#4c5258">The theorem target behind the square-root examples</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#4c5258"/>
+    </marker>
+  </defs>
+
+  <rect x="76" y="188" width="298" height="132" rx="6" fill="#ffffff" stroke="#2f6f73" stroke-width="2"/>
+  <text x="104" y="232" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#173e42">quadratic irrational</text>
+  <text x="104" y="268" font-family="Arial, sans-serif" font-size="16" fill="#263238">examples: sqrt(2), sqrt(3), sqrt(5)</text>
+  <text x="104" y="292" font-family="Arial, sans-serif" font-size="16" fill="#263238">ROOT examples derived</text>
+
+  <rect x="706" y="188" width="298" height="132" rx="6" fill="#ffffff" stroke="#6b5b2b" stroke-width="2"/>
+  <text x="734" y="232" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#3e3518">eventually periodic</text>
+  <text x="734" y="268" font-family="Arial, sans-serif" font-size="16" fill="#263238">continued fraction repeats</text>
+  <text x="734" y="292" font-family="Arial, sans-serif" font-size="16" fill="#263238">theorem target</text>
+
+  <line x1="374" y1="232" x2="706" y2="232" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="468" y="216" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#203f61">forward direction</text>
+  <text x="440" y="260" font-family="Arial, sans-serif" font-size="15" fill="#263238">finite-state remainder proof needed</text>
+
+  <line x1="706" y1="292" x2="374" y2="292" stroke="#4c5258" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="468" y="322" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#203f61">reverse direction</text>
+  <text x="444" y="350" font-family="Arial, sans-serif" font-size="15" fill="#263238">repeating tail gives quadratic equation</text>
+
+  <rect x="290" y="400" width="500" height="72" rx="6" fill="#ffffff" stroke="#8f3d3d" stroke-width="2"/>
+  <text x="324" y="444" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#5e2323">source gate</text>
+  <text x="470" y="444" font-family="Arial, sans-serif" font-size="16" fill="#263238">cite or prove before publication</text>
+</svg>
