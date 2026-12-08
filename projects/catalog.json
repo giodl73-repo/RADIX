@@ -1,0 +1,41 @@
+{
+  "schema": "portfolio.project-catalog.v1",
+  "portfolio": "radix",
+  "projects": [
+    {
+      "id": "ROOT",
+      "label": "Radicals and generative geometry",
+      "path": "projects/root",
+      "source": "https://github.com/giodl73-repo/RADIX/tree/main/projects/root",
+      "workbench": null
+    },
+    {
+      "id": "SQUAREBIT",
+      "label": "Dimensional bit computing",
+      "path": "projects/squarebit",
+      "source": "https://github.com/giodl73-repo/RADIX/tree/main/projects/squarebit",
+      "workbench": null
+    },
+    {
+      "id": "OXIGEN",
+      "label": "Checked semantics for Rust",
+      "path": "projects/oxigen",
+      "source": "https://github.com/giodl73-repo/RADIX/tree/main/projects/oxigen",
+      "workbench": null
+    },
+    {
+      "id": "MISER",
+      "label": "Memory representation experiments",
+      "path": "projects/miser",
+      "source": "https://github.com/giodl73-repo/RADIX/tree/main/projects/miser",
+      "workbench": null
+    },
+    {
+      "id": "CONTOUR",
+      "label": "Persistent structures in physical systems",
+      "path": "projects/contour",
+      "source": "https://github.com/giodl73-repo/RADIX/tree/main/projects/contour",
+      "workbench": null
+    }
+  ]
+}

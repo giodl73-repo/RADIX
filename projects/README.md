@@ -9,3 +9,5 @@
 | [CONTOUR](../projects/contour/) | [137a5d1d70a6](https://github.com/giodl73-repo/CONTOUR/commit/137a5d1d70a6548d3e792e9796cc1897c4de63b8) |
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
+
+[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=radix) · [Project catalog data](catalog.json)
