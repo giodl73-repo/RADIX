@@ -1,0 +1,27 @@
+[package]
+name = "miser-icelines-read"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[dependencies]
+icelines-core = { git = "https://github.com/giodl73-repo/ICELINES.git", rev = "fdd9f9b9cbc5bafc7d88b53536ed4a7706118d2c" }
+icelines-data = { git = "https://github.com/giodl73-repo/ICELINES.git", rev = "fdd9f9b9cbc5bafc7d88b53536ed4a7706118d2c" }
+icelines-wasm = { git = "https://github.com/giodl73-repo/ICELINES.git", rev = "fdd9f9b9cbc5bafc7d88b53536ed4a7706118d2c" }
+icelines-sources = { git = "https://github.com/giodl73-repo/ICELINES.git", rev = "fdd9f9b9cbc5bafc7d88b53536ed4a7706118d2c" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+toml = "0.8"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(miser_core_read)', 'cfg(miser_query_read)'] }
+
+
+[[bin]]
+name = "miser-icelines-read"
+path = "../icelines/src/main.rs"

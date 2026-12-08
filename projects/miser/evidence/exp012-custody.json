@@ -1,0 +1,87 @@
+{
+  "experiment": "MISER-EXP-012",
+  "producer": "bac77d67ef4b5fe94590ed3bd564c22ef7cb093a",
+  "protocol_initial": "e17310c",
+  "protocol_clarification": "2b0cd51",
+  "files": [
+    {
+      "path": "evidence/exp012-raw/run-1-report.json.gz",
+      "sha256": "c39e995a1fbfa2e962755f36b8cd93effc6dbc06299e36b2db168fe40a9169ab",
+      "expanded_sha256": "c2ce187ca750e7ace0df2649ed2fec7aa417932424bf7f479a76a94de2e6b20c",
+      "bytes": 6966
+    },
+    {
+      "path": "evidence/exp012-raw/run-1-samples.json.gz",
+      "sha256": "26ca5c1a206a20bd7ac2dddef3d9c106f4618d61f5621ff9270bdbe3289aca2c",
+      "expanded_sha256": "82da9e9ed854a2ab873164092e71e117cba2bd4f9694df3cf6ca88e7704a5d48",
+      "bytes": 8663
+    },
+    {
+      "path": "evidence/exp012-raw/run-1.log.gz",
+      "sha256": "578e1d184374eb0973803b70e358173537f0b79c6f6c6a25968a43440bf01641",
+      "expanded_sha256": "4cdc16f9203502986be6c185ca1a6f7bc4451a4c0268cf6a556bb5f84a179f20",
+      "bytes": 621
+    },
+    {
+      "path": "evidence/exp012-raw/run-2-report.json.gz",
+      "sha256": "b54c8f5763da83c6fe950f2e9565c8992b7c6d4c7fc61004d6ef80fabdc9ae39",
+      "expanded_sha256": "c9bdb0001fdead9dac13b41d7d6385ebd358d785b1b71560708b2f8e2b7d17ac",
+      "bytes": 7059
+    },
+    {
+      "path": "evidence/exp012-raw/run-2-samples.json.gz",
+      "sha256": "9075b5fce46ced2e566dc8c612f2707cec7e913c9f3642abf1270ac893500371",
+      "expanded_sha256": "8f3b804af2eb9046bdf3bc6b665e096066acded89d1d8a1a592256836399b580",
+      "bytes": 8838
+    },
+    {
+      "path": "evidence/exp012-raw/run-2.log.gz",
+      "sha256": "0ce5361b9a49ea15c9be9824d00b25a388b0858f2e288bd8aafd8ee0b9c38227",
+      "expanded_sha256": "154a333f1b951dfdf525a2b8257b7011562b8de75a716f13e51884d1f322a8bc",
+      "bytes": 622
+    },
+    {
+      "path": "evidence/exp012-tools/memory.mjs.raw.gz",
+      "sha256": "628e4699d374d80ba54edfad19b6d17bba030d1421bd4f9cad206082bcc94119",
+      "expanded_sha256": "65c70f10d721bb6d5a126a1c9af725e1e52d99a71b16f0670c07ea0a7407be7c",
+      "bytes": 5273
+    },
+    {
+      "path": "evidence/exp012-tools/memory-renderer-diagnostics.mjs.raw.gz",
+      "sha256": "ab63100f5bb758009bf455b06ffc3000b3d7f81b9f05e1b253a9d684f583f2d4",
+      "expanded_sha256": "028418a25ae8b4e9996a942d54069a3d39045bffa61906d248b43593e44c5809",
+      "bytes": 1141
+    },
+    {
+      "path": "evidence/exp012-tools/memory-scope.mjs.raw.gz",
+      "sha256": "1d28977d063d3329da06420f25c87deffef33f9ee8a5beb361c6c08e9d003ecf",
+      "expanded_sha256": "99023e429d7d2aca4847e2e093b5b65b40e2e9022673ff4ca875255bcf6ac330",
+      "bytes": 205
+    },
+    {
+      "path": "evidence/exp012-tools/sample-browser-memory.ps1.raw.gz",
+      "sha256": "78a5bf734e9f6d391d063ff8e89aff777856346b1e0f6596c740f6ace18e1719",
+      "expanded_sha256": "17195785c7b1a75aa296ec5cefac1ea11d1a1ae9401c018f94004ccf59ec998f",
+      "bytes": 851
+    },
+    {
+      "path": "evidence/exp012-tools/analyze-rendering.py.raw.gz",
+      "sha256": "294ef7d7ade9d9cefbb7fc7ad85bc97d201c7249279756f0201da89753cd3362",
+      "expanded_sha256": "75ecd56c0ccb9c9c9f0ad1c93948d7b7ed09770f69ec30b637bed9c984bd41e6",
+      "bytes": 1143
+    },
+    {
+      "path": "evidence/exp012-raw/initial-analysis-failure.log.gz",
+      "sha256": "52d7cb461e938e41eaee998533db7ff848a4747fcbfb8817745e7f91c8d1c924",
+      "expanded_sha256": "8307385ab20fbee8c26f50120e104324e17fc6c18aa50386e7907e2d9ad82356",
+      "bytes": 208
+    },
+    {
+      "path": "evidence/exp012-tools/analyze-rendering.initial.py.raw.gz",
+      "sha256": "b4a9c9abb5fdbe47872134d01225e0796bfdeff90d81a8d819ed694a7d64c421",
+      "expanded_sha256": "d71ba56661e6cda126d008a40448567da630baa8ffdf6df13902739bb34dd7dd",
+      "bytes": 1104
+    }
+  ],
+  "note": "Gzip retains exact Windows source/report bytes despite Git newline normalization. Early analyzer required five samples per stage and failed; corrected analyzer records that qualification as false rather than treating it as passed. No positive memory claim."
+}

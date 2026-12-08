@@ -1,0 +1,246 @@
+{
+  "experiment": "MISER-EXP-013",
+  "producer": "477e76754a9b3da729823389ecf87c31f39aa15b",
+  "scope": "Fresh ABBA complete unchanged normal workload; observed OS private and summed working-set counters are separate from physical RAM, JS heap and WASM capacity.",
+  "runs": [
+    {
+      "label": "control-1",
+      "artifact": {
+        "commit": "c92d4e006027bf7cb6f1480527399250582d2754",
+        "shell_build": "f98c2c05a5f13868cc2a329d817e80762297116b489e8674db77b12eb25e73f6",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "browser": "153.0.8010.12",
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "phases": 82,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 237,
+        "actual_max_interval_ms": 1130
+      },
+      "peak_private_bytes": 405942272,
+      "peak_summed_working_set_bytes": 713637888,
+      "blank_private_peak": 245858304,
+      "startup_private_peak": 295530496,
+      "settled_private_last": 369504256,
+      "restart_private_last": 359075840,
+      "warm_query_ms": [
+        98.29039999999804,
+        64.1308999999892,
+        67.51410000000033,
+        74.84200000000419,
+        72.44800000000396,
+        67.34780000000319,
+        69.6533999999956,
+        63.00779999999213,
+        77.38959999999497,
+        68.91999999999825,
+        95.09329999999318,
+        57.85420000000158,
+        59.79420000000391,
+        72.85469999999623,
+        67.454899999997,
+        74.5283999999956,
+        70.47369999998773,
+        77.0558999999921,
+        65.60029999999097,
+        74.5630999999994
+      ],
+      "warm_max_below_governing_500ms": true,
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "reuse-1",
+      "artifact": {
+        "commit": "ff77c2141f4818a57c63bd3b90a9e09bc814d88c",
+        "shell_build": "e6296bbad07ab003a87848acda99a032d7cab11edd462cc0628e555c35ae8779",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "browser": "153.0.8010.12",
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "phases": 82,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 234,
+        "actual_max_interval_ms": 1155
+      },
+      "peak_private_bytes": 421789696,
+      "peak_summed_working_set_bytes": 712544256,
+      "blank_private_peak": 240238592,
+      "startup_private_peak": 293236736,
+      "settled_private_last": 379273216,
+      "restart_private_last": 362762240,
+      "warm_query_ms": [
+        65.29330000000482,
+        93.38919999999052,
+        47.43430000000808,
+        67.13150000000314,
+        87.6467999999877,
+        66.9542000000074,
+        76.55040000000736,
+        65.31029999999737,
+        47.78729999999632,
+        73.1938999999984,
+        76.01810000000114,
+        72.34829999999783,
+        72.42029999999795,
+        71.44469999999274,
+        61.748099999997066,
+        72.43900000001304,
+        90.05489999998827,
+        51.63989999999467,
+        73.39440000000468,
+        64.98669999999402
+      ],
+      "warm_max_below_governing_500ms": true,
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "reuse-2",
+      "artifact": {
+        "commit": "ff77c2141f4818a57c63bd3b90a9e09bc814d88c",
+        "shell_build": "e6296bbad07ab003a87848acda99a032d7cab11edd462cc0628e555c35ae8779",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "browser": "153.0.8010.12",
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "phases": 82,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 217,
+        "actual_max_interval_ms": 1057
+      },
+      "peak_private_bytes": 405716992,
+      "peak_summed_working_set_bytes": 694697984,
+      "blank_private_peak": 239607808,
+      "startup_private_peak": 291188736,
+      "settled_private_last": 372785152,
+      "restart_private_last": 358494208,
+      "warm_query_ms": [
+        166.7829000000056,
+        53.32719999999972,
+        76.17140000000654,
+        76.59649999999965,
+        61.082399999999325,
+        78.01260000000184,
+        64.21890000000712,
+        78.59100000000035,
+        63.865399999995134,
+        76.57740000000922,
+        66.24709999999322,
+        75.68159999999625,
+        61.409599999999045,
+        60.64220000000205,
+        98.79230000000098,
+        60.17239999999583,
+        76.91640000000189,
+        63.44410000000789,
+        77.24619999999413,
+        65.23599999998987
+      ],
+      "warm_max_below_governing_500ms": true,
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    },
+    {
+      "label": "control-2",
+      "artifact": {
+        "commit": "c92d4e006027bf7cb6f1480527399250582d2754",
+        "shell_build": "f98c2c05a5f13868cc2a329d817e80762297116b489e8674db77b12eb25e73f6",
+        "verified_files": 182,
+        "packages": 75
+      },
+      "browser": "153.0.8010.12",
+      "archive": {
+        "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+        "bytes": 149672
+      },
+      "phases": 82,
+      "sampling": {
+        "requested_interval_ms": 100,
+        "tree_discovery_interval_ms": 500,
+        "actual_median_interval_ms": 206,
+        "actual_max_interval_ms": 1001
+      },
+      "peak_private_bytes": 419385344,
+      "peak_summed_working_set_bytes": 727527424,
+      "blank_private_peak": 247193600,
+      "startup_private_peak": 294252544,
+      "settled_private_last": 388005888,
+      "restart_private_last": 370585600,
+      "warm_query_ms": [
+        75.42169999999169,
+        77.43020000000251,
+        77.51119999999355,
+        63.536899999991874,
+        60.42519999999786,
+        71.52670000000217,
+        63.70840000000317,
+        76.60269999998854,
+        61.849600000001374,
+        89.13180000000284,
+        78.96830000000773,
+        64.39199999999255,
+        78.15260000000126,
+        49.411999999996624,
+        68.15260000000126,
+        86.73030000001017,
+        76.72939999999653,
+        64.8411999999953,
+        79.3753999999899,
+        66.68979999999283
+      ],
+      "warm_max_below_governing_500ms": true,
+      "target": {
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false,
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "control": "control-1",
+      "candidate": "reuse-1",
+      "private_peak_reduction_bytes": -15847424,
+      "blank_peak_control_minus_candidate_bytes": 5619712,
+      "settled_last_control_minus_candidate_bytes": -9768960,
+      "primary_10mib_met": false
+    },
+    {
+      "control": "control-2",
+      "candidate": "reuse-2",
+      "private_peak_reduction_bytes": 13668352,
+      "blank_peak_control_minus_candidate_bytes": 7585792,
+      "settled_last_control_minus_candidate_bytes": 15220736,
+      "primary_10mib_met": true
+    }
+  ],
+  "primary_criterion_met": false
+}

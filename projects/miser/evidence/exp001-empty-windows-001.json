@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-001",
+  "scope": "synthetic-native-requested-allocation",
+  "config": {
+    "rows": 0,
+    "seed": 42,
+    "goalie_every": 0,
+    "report_every": 0
+  },
+  "repetitions": 2,
+  "source_revision": "fa5ed21aa14c11ceecd33bd0b81c4d0f232a7855",
+  "source_dirty": false,
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "platform": "windows-x86_64",
+  "pointer_bits": 64,
+  "profile": "release",
+  "allocator": "std::alloc::System with requested-byte counters",
+  "samples": [
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 0,
+      "peak_requested_bytes": 0,
+      "allocation_calls": 0,
+      "cumulative_requested_bytes": 0,
+      "construction_ns": 500,
+      "query_ns": 200,
+      "digest": 12638153115695167455
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 0,
+      "peak_requested_bytes": 0,
+      "allocation_calls": 0,
+      "cumulative_requested_bytes": 0,
+      "construction_ns": 500,
+      "query_ns": 200,
+      "digest": 12638153115695167455
+    },
+    {
+      "variant": "sparse",
+      "retained_requested_bytes": 0,
+      "peak_requested_bytes": 0,
+      "allocation_calls": 0,
+      "cumulative_requested_bytes": 0,
+      "construction_ns": 600,
+      "query_ns": 300,
+      "digest": 12638153115695167455
+    },
+    {
+      "variant": "inline",
+      "retained_requested_bytes": 0,
+      "peak_requested_bytes": 0,
+      "allocation_calls": 0,
+      "cumulative_requested_bytes": 0,
+      "construction_ns": 500,
+      "query_ns": 300,
+      "digest": 12638153115695167455
+    }
+  ]
+}

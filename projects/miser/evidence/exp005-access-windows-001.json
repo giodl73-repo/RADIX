@@ -1,0 +1,1316 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-005",
+  "scope": "native-borrowed-access-first-eight",
+  "source_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "catalog_sha256": "8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
+  "rt_sha256": "048d8b6c9c7e30f01f0e1f137210c49321b78c27789f705656a884396dc12b65",
+  "toi_sha256": "117487479617cd07c8c3f0bbfa5ec4af3d1be6c85861abf79f9626cd13e5c689",
+  "realtime_season_context": "20252026 regular supplied by cache path; rows contain no seasonId",
+  "adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "miser_revision": "c8018140f2caa331901f0c74ff6986a3955d3d13",
+  "miser_dirty": false,
+  "platform": "windows-x86_64",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "profile": "release",
+  "pointer_bits": 64,
+  "allocator": "std::alloc::System with requested-byte counters",
+  "repetitions": 5,
+  "direct_handle_bytes": 8,
+  "eager_handle_bytes": 112,
+  "lazy_handle_bytes": 16,
+  "current_player_view_bytes": 24,
+  "proposed_player_view_bytes": 32,
+  "samples": [
+    {
+      "variant": "inline-direct",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 4166700
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 27773900
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 22615300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 4191400
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 76188400
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 80240500
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 3473100
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 27681500
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 35496300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1786400
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 9868800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 9974600
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 5832300
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 73593600
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 74206800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 4513000
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 33709800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 53541800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 5161200
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 30746200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 37097800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1888100
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 28722100
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 36659000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 5067500
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 34705800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 27958100
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 2091300
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 15853700
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 20193500
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 2197000
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 32769500
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 31577300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 3146500
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 11158200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 9240600
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 3883300
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 19921000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 13863300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 2698100
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 41906600
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 37375900
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "base",
+      "rows": 6304,
+      "realtime_present": 0,
+      "toi_present": 0,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 3669200
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 37884100
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 17879200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 4409000
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 44914300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 35552000
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 1934500
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 31020100
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 24931900
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 3629700
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 34156200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 22135100
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 2366700
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 22780100
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 20969700
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 3757400
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 52884000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 64495200
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 2511100
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 10716300
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 9275500
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 4502800
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 29958000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 32198300
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 3774400
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 57595800
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 67252800
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 3744800
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 13096000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 11625900
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 5943100
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 67398000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 47759800
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 1870800
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 27204500
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 26504100
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 5568000
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 35420200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 35143300
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "inline-direct",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 3808800
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 24282700
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 102792,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 3365920,
+            "elapsed_ns": 26433600
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-eager",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 5412800
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 61684200
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 1439088,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 47122880,
+            "elapsed_ns": 62564600
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    },
+    {
+      "variant": "sparse-lazy",
+      "case": "cached-reports",
+      "rows": 6304,
+      "realtime_present": 910,
+      "toi_present": 895,
+      "construction": {
+        "retained_requested_bytes": 2288443,
+        "peak_requested_bytes": 2288443,
+        "allocation_calls": 13294,
+        "cumulative_requested_bytes": 2427163,
+        "elapsed_ns": 2010300
+      },
+      "normalized_sha256": "a544b59a29815c4baf21e38613195e6ab222c6c51e94489e8f7dc411a0621c01",
+      "queries": [
+        {
+          "profile": "hot-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 10951000
+          },
+          "checksum": 5221545811590042368,
+          "result_rows": 4657,
+          "projection_sha256": "6911ed10e72785fc680754e0382f0462074db9b874ddea435f420270580481cf"
+        },
+        {
+          "profile": "report-projection",
+          "allocation": {
+            "retained_requested_bytes": 0,
+            "peak_requested_bytes": 205584,
+            "allocation_calls": 260,
+            "cumulative_requested_bytes": 6731840,
+            "elapsed_ns": 11794100
+          },
+          "checksum": 11049273862023427136,
+          "result_rows": 4657,
+          "projection_sha256": "416a95161f1c61d7999db5bc3bd4b90a5ac2f22b26c60a81dad6e947795a55f4"
+        }
+      ]
+    }
+  ]
+}

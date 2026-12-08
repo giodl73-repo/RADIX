@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "commit": "c92d4e006027bf7cb6f1480527399250582d2754",
+  "working_tree_dirty": false,
+  "wasm_features": [],
+  "tools": {
+    "rust": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "node": "v22.22.3",
+    "wasm_bindgen": "wasm-bindgen 0.2.118"
+  },
+  "wasm_sha256": "c9b21648c634f422a496ac7cd75741ca983ba4a48588a99c7b4b0785d7f8dede",
+  "measurement_build": {
+    "profile": "browser-release",
+    "corpus": "pinned75",
+    "engine_source_revision": "c92d4e006027bf7cb6f1480527399250582d2754",
+    "sparse_raw_reuse_verified_unchanged_rust_manifests_lock": false
+  }
+}

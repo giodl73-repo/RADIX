@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-004",
+  "recorded_at_utc": "2026-10-18T03:08:41.895038+00:00",
+  "measurement_revision": "58584e8dd5159badf8a6864975821b7507867d38",
+  "measurement_dirty": false,
+  "binary_sha256": "69e5ed867681200aed971b2e9c93d1e9f024ad05a6e1cf60e5333582cf131cf7",
+  "binary_path_at_measurement": "target/icelines-probe/release/miser-icelines.exe",
+  "command": "target/icelines-probe/release/miser-icelines.exe sparse C:/Users/giodl/.codex/worktrees/browser-wasm/icelines/target/wasm-validation-75e6ba97 5 target/exp004-sparse-windows-001.json",
+  "artifacts": [
+    {
+      "path": "adapters/icelines/src/sparse.rs",
+      "bytes": 29115,
+      "sha256": "877d253dc8f2fadec5aa38de9299b8cc22a7e7e4bf9bd57c275d22a0f1e589ab"
+    },
+    {
+      "path": "adapters/icelines/src/main.rs",
+      "bytes": 34130,
+      "sha256": "71dfa4e8160d284d2702cfa9e6dd702a087d8da313b1b171b58cee2439e39ec6"
+    },
+    {
+      "path": "adapters/icelines/src/stints.rs",
+      "bytes": 17169,
+      "sha256": "03f5c178b1e0b852eb44641ca2657eae5ac09710d823b95ce1cece69687c592c"
+    },
+    {
+      "path": "adapters/icelines/Cargo.lock",
+      "bytes": 25452,
+      "sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace"
+    },
+    {
+      "path": "evidence/exp004-sparse-windows-001.json",
+      "bytes": 45911,
+      "sha256": "542b7d566f3c8f86e95b88004944e561a628ccde95eada8d51d64b6a19e2ab33"
+    },
+    {
+      "path": "evidence/exp004-pr110-ci-green.json",
+      "bytes": 11582,
+      "sha256": "1a60b38e2a021a56486fa48ae650b32ad5c3d36149466b31438c38fc6908636d"
+    }
+  ],
+  "note": "Reports are retained unchanged. Binary hash identifies this local build; binary is not redistributed. Source hashes use local byte representation; source commit is authoritative."
+}

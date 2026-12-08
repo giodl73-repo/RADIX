@@ -1,0 +1,161 @@
+{
+  "experiment": "MISER-EXP-017",
+  "runs": [
+    {
+      "artifact": {
+        "commit": "023138e8705d39a41472fcad8e935143506b97c9",
+        "packages": 75,
+        "shell_build": "3ed407485fff619001ecb46f6158c6f9dac0da9c4f5112677049a5f6e3e2d372",
+        "verified_files": 182
+      },
+      "browser": "153.0.8010.12",
+      "instrumented_peak_private_bytes": 408711168,
+      "scope": "Cumulative main-context explicit JS digest input clones in this verified source; weak observations are not exact liveness. Not native/RSS/normal acceptance.",
+      "source_acquisition_sha256": "0f00abb38bfe32175283bc7941c8a93a4351c57f3fbb8baeaa88710cd3e6cddf",
+      "source_memory_sha256": "65c70f10d721bb6d5a126a1c9af725e1e52d99a71b16f0670c07ea0a7407be7c",
+      "stages": [
+        {
+          "calls": 0,
+          "checkpoint": "catalog_ready",
+          "explicit_clone_input_bytes": 0,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        },
+        {
+          "calls": 3,
+          "checkpoint": "after_1",
+          "explicit_clone_input_bytes": 1973812,
+          "not_collected_buffers": 3,
+          "not_collected_bytes": 1973812
+        },
+        {
+          "calls": 24,
+          "checkpoint": "after_8",
+          "explicit_clone_input_bytes": 11611747,
+          "not_collected_buffers": 24,
+          "not_collected_bytes": 11611747
+        },
+        {
+          "calls": 27,
+          "checkpoint": "after_9",
+          "explicit_clone_input_bytes": 12168081,
+          "not_collected_buffers": 27,
+          "not_collected_bytes": 12168081
+        },
+        {
+          "calls": 225,
+          "checkpoint": "after_75",
+          "explicit_clone_input_bytes": 86973999,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        },
+        {
+          "calls": 226,
+          "checkpoint": "archive_regular",
+          "explicit_clone_input_bytes": 87881752,
+          "not_collected_buffers": 1,
+          "not_collected_bytes": 907753
+        },
+        {
+          "calls": 227,
+          "checkpoint": "archive_playoff",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 2,
+          "not_collected_bytes": 1167161
+        },
+        {
+          "calls": 227,
+          "checkpoint": "queries_settled",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        },
+        {
+          "calls": 227,
+          "checkpoint": "engine_restarted",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "commit": "023138e8705d39a41472fcad8e935143506b97c9",
+        "packages": 75,
+        "shell_build": "3ed407485fff619001ecb46f6158c6f9dac0da9c4f5112677049a5f6e3e2d372",
+        "verified_files": 182
+      },
+      "browser": "153.0.8010.12",
+      "instrumented_peak_private_bytes": 430891008,
+      "scope": "Cumulative main-context explicit JS digest input clones in this verified source; weak observations are not exact liveness. Not native/RSS/normal acceptance.",
+      "source_acquisition_sha256": "0f00abb38bfe32175283bc7941c8a93a4351c57f3fbb8baeaa88710cd3e6cddf",
+      "source_memory_sha256": "65c70f10d721bb6d5a126a1c9af725e1e52d99a71b16f0670c07ea0a7407be7c",
+      "stages": [
+        {
+          "calls": 0,
+          "checkpoint": "catalog_ready",
+          "explicit_clone_input_bytes": 0,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        },
+        {
+          "calls": 3,
+          "checkpoint": "after_1",
+          "explicit_clone_input_bytes": 1973812,
+          "not_collected_buffers": 3,
+          "not_collected_bytes": 1973812
+        },
+        {
+          "calls": 24,
+          "checkpoint": "after_8",
+          "explicit_clone_input_bytes": 11611747,
+          "not_collected_buffers": 24,
+          "not_collected_bytes": 11611747
+        },
+        {
+          "calls": 27,
+          "checkpoint": "after_9",
+          "explicit_clone_input_bytes": 12168081,
+          "not_collected_buffers": 27,
+          "not_collected_bytes": 12168081
+        },
+        {
+          "calls": 225,
+          "checkpoint": "after_75",
+          "explicit_clone_input_bytes": 86973999,
+          "not_collected_buffers": 3,
+          "not_collected_bytes": 596041
+        },
+        {
+          "calls": 226,
+          "checkpoint": "archive_regular",
+          "explicit_clone_input_bytes": 87881752,
+          "not_collected_buffers": 4,
+          "not_collected_bytes": 1503794
+        },
+        {
+          "calls": 227,
+          "checkpoint": "archive_playoff",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 1,
+          "not_collected_bytes": 259408
+        },
+        {
+          "calls": 227,
+          "checkpoint": "queries_settled",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        },
+        {
+          "calls": 227,
+          "checkpoint": "engine_restarted",
+          "explicit_clone_input_bytes": 88141160,
+          "not_collected_buffers": 0,
+          "not_collected_bytes": 0
+        }
+      ]
+    }
+  ]
+}

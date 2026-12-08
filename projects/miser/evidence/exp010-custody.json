@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-010",
+  "miser_producer": "97cfbdf245fecbb24d9f3a7520c2c49792e4d895",
+  "source": [
+    {
+      "path": "adapters/icelines/src/consumer.rs",
+      "worktree_sha256": "b6449d46001bf703e3a64b82f9f60b602ff16252b35a749d5437f218b0884ce1",
+      "git_blob_sha256": "b6449d46001bf703e3a64b82f9f60b602ff16252b35a749d5437f218b0884ce1",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/engine_storage.rs",
+      "worktree_sha256": "dc15feff728210fad46b99c815802b05e025859882b69b926c72cb7e83c6aa13",
+      "git_blob_sha256": "dc15feff728210fad46b99c815802b05e025859882b69b926c72cb7e83c6aa13",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/main.rs",
+      "worktree_sha256": "ac93696d7381d28cb991c384e19e763068753adf1f3ed981d83ecb712a90ef08",
+      "git_blob_sha256": "ac93696d7381d28cb991c384e19e763068753adf1f3ed981d83ecb712a90ef08",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse.rs",
+      "worktree_sha256": "d3332210f16972012bd9a576ddf85c3c27d88ff84ec0ee313be52261dc82dbed",
+      "git_blob_sha256": "d3332210f16972012bd9a576ddf85c3c27d88ff84ec0ee313be52261dc82dbed",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_access.rs",
+      "worktree_sha256": "9ce103d3f8077ae0822e38ea5bb34480b1fd45cd8e3a107886a8528fec4a9a61",
+      "git_blob_sha256": "9ce103d3f8077ae0822e38ea5bb34480b1fd45cd8e3a107886a8528fec4a9a61",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_bridge.rs",
+      "worktree_sha256": "adccc75c476eb4ceeefb62f5b1fa8b2656ef23f6ebead1bc01743f1f756e2698",
+      "git_blob_sha256": "adccc75c476eb4ceeefb62f5b1fa8b2656ef23f6ebead1bc01743f1f756e2698",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_core_read.rs",
+      "worktree_sha256": "fe86ceb3307b1bcfa055c2a0b8323208da100a766864a57300dd8c11eedadb84",
+      "git_blob_sha256": "fe86ceb3307b1bcfa055c2a0b8323208da100a766864a57300dd8c11eedadb84",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_core_trait.rs",
+      "worktree_sha256": "5e8f8f44f1dcd32ae9491f9dba206dcd166f7ea424e9777e51c374f8daa867f2",
+      "git_blob_sha256": "5e8f8f44f1dcd32ae9491f9dba206dcd166f7ea424e9777e51c374f8daa867f2",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_lifecycle.rs",
+      "worktree_sha256": "adc72ff4a9581b9656acce35504b5d3a185101c17dd816653c4d603cabed95dc",
+      "git_blob_sha256": "adc72ff4a9581b9656acce35504b5d3a185101c17dd816653c4d603cabed95dc",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/sparse_query_read.rs",
+      "worktree_sha256": "f660994777d67ef5e11c76d4720cbcac9224812922d9ec0c1e82ee60c6a43356",
+      "git_blob_sha256": "f660994777d67ef5e11c76d4720cbcac9224812922d9ec0c1e82ee60c6a43356",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "adapters/icelines/src/stints.rs",
+      "worktree_sha256": "03f5c178b1e0b852eb44641ca2657eae5ac09710d823b95ce1cece69687c592c",
+      "git_blob_sha256": "03f5c178b1e0b852eb44641ca2657eae5ac09710d823b95ce1cece69687c592c",
+      "normalized_bytes_match": true
+    },
+    {
+      "path": "src/allocator.rs",
+      "worktree_sha256": "d66ef900436ef13ed49980bb78800aa8d971da587624ba940b033e62e6bb0a8c",
+      "git_blob_sha256": "d66ef900436ef13ed49980bb78800aa8d971da587624ba940b033e62e6bb0a8c",
+      "normalized_bytes_match": true
+    }
+  ],
+  "native_builds": {
+    "control": {
+      "variant": "control",
+      "consumer_revision": "43629445b8cfa349bac77bd3acf86d940933e5e8",
+      "consumer_clean": true,
+      "manifest_sha256": "6c1b2045303d7dfdd5928a204e65a612b8a82be84cbf404a1cd5303a65aab398",
+      "lock_sha256": "88bebf268f139c25d645857204198281ebc86bbe860f5c5dea91195726ba0dc9",
+      "executable_sha256": "fa49ca3774e3c28ab4c87b064b5942d36c51f562f87d01a7ce4c7bb2b6fae8e0",
+      "profile": "debug",
+      "incremental": false,
+      "dev_debug": 0,
+      "jobs": 1,
+      "icelines_wasm_features": [],
+      "external_lock_records": 100
+    },
+    "inline": {
+      "variant": "inline",
+      "consumer_revision": "fc0d320be5c10257e676f26eca963c6229a674e9",
+      "consumer_clean": true,
+      "manifest_sha256": "cc1d1af9792cde417b9be75fd8fd7e700492360f4b4f7f6830b6ab99742708c3",
+      "lock_sha256": "3b90dca4de5e5c671c60f472754715cc2b5729cb65472b75ae32857914194454",
+      "executable_sha256": "901764d326dbb31ad3702da63c23ba82528e160c5c4a9f0a36b8e1331d46d8af",
+      "profile": "debug",
+      "incremental": false,
+      "dev_debug": 0,
+      "jobs": 1,
+      "icelines_wasm_features": [],
+      "external_lock_records": 100
+    },
+    "sparse": {
+      "variant": "sparse",
+      "consumer_revision": "fc0d320be5c10257e676f26eca963c6229a674e9",
+      "consumer_clean": true,
+      "manifest_sha256": "0ac688384c503a5e8e5b9ddb72609be15949bd824e8c20175b8fa669c61403b6",
+      "lock_sha256": "0a89f19b00215a8ba47252ebec77b1e98adb36afeb5ffc3dd9d2fadea56c23a1",
+      "executable_sha256": "5f2dffc99ce90e191fe759948fddcf896d50191184569bc8fa7f271d9c9231b0",
+      "profile": "debug",
+      "incremental": false,
+      "dev_debug": 0,
+      "jobs": 1,
+      "icelines_wasm_features": [
+        "sparse-storage"
+      ],
+      "external_lock_records": 100
+    }
+  },
+  "raw_reports": [
+    {
+      "path": "exp010-control-001.json",
+      "sha256": "8edbbdcf3ef219526989862e4a30d3a635f9eef043c6cd234c547d7d71586a65",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-control-002.json",
+      "sha256": "77b637c49222ba8e7f99d4a1acd5e93a1e491f45a93a3bd43cc7bd2bea390423",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-control-003.json",
+      "sha256": "ca0cb8799a20c29ecf03ce9125cdb0a254d6c51bc5cacf09a2c972898c6dd009",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-inline-001.json",
+      "sha256": "eb63292f963c4a4efe6ec40ca07ce3c7a9e687e7588f7f66fc06f2dc3bc8edde",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-inline-002.json",
+      "sha256": "055471fb38414d1d0cb3cebeaf4832632d2baf4a0ae9b61fc5ecead673471597",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-inline-003.json",
+      "sha256": "e877d740d726261c2b35dfe60cbbd241a5b6891c81709a2d6d12d916b887b70a",
+      "bytes": 125767
+    },
+    {
+      "path": "exp010-sparse-001.json",
+      "sha256": "a63ef74d0dcff2c529e8a332cecfc42b68484fbccf7832ffa0be53aed556b24d",
+      "bytes": 125766
+    },
+    {
+      "path": "exp010-sparse-002.json",
+      "sha256": "99572ba82ca9ba92f5dd8d60dde4caa928c53eea689d77b53c9c1ca38bb51120",
+      "bytes": 125766
+    },
+    {
+      "path": "exp010-sparse-003.json",
+      "sha256": "20bb4ad7688930f4e9617199d4fb083cd6b8a5561b657118ef2749073339146f",
+      "bytes": 125766
+    }
+  ],
+  "fresh_processes": 9,
+  "native_profile": "debug; incremental=0; dev_debug=0; jobs=1",
+  "measurement_boundary": "Requested bytes counted only in each actual native child process. Some samples overlap separate Rust compilation/guard tests; diagnostic elapsed values are not isolated speed measurements. No OS memory or speed claim.",
+  "source_buffers_excluded_bytes": 41006884,
+  "wasm_builds": {
+    "control": {
+      "variant": "control",
+      "consumer_revision": "43629445b8cfa349bac77bd3acf86d940933e5e8",
+      "source_clean": true,
+      "profile": "browser-release",
+      "features": [],
+      "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+      "bindgen": "wasm-bindgen 0.2.118",
+      "consumer_lock_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+      "raw_wasm_sha256": "2df6d83e64a0ac06977c697dd31032f984c180bca5b7c4a0b76ae1dea0630aad",
+      "bound_wasm_sha256": "41f309fe90c1ffacf086ba08a9b4ccffe7ddd0d506bc50f0da5a842b9f77ca27",
+      "bound_wasm_bytes": 638794,
+      "javascript_sha256": "7680176d0b6e7cc9a692b4e3754435798f197a26151bf5d70308a472efaedac7",
+      "command": [
+        "cargo",
+        "+1.95.0",
+        "build",
+        "-p",
+        "icelines-wasm",
+        "--target",
+        "wasm32-unknown-unknown",
+        "--profile",
+        "browser-release",
+        "--locked",
+        "-j",
+        "1"
+      ],
+      "instrumented_javascript_sha256": "2c5b52de61ca25ca64ca53dbd3d3a3dc23ab388af123b67a4309ef871b71b01a",
+      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged",
+      "recorded_build_inputs": [
+        {
+          "source_path": "Cargo.lock",
+          "raw_archive": "exp010-builds/wasm-control/Cargo.lock.raw.gz",
+          "raw_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+          "raw_archive_sha256": "b137552c268a7232ef7d288bfe65382648515d1b80d869c5140dd0b4272d5b4f",
+          "normalized_git_copy": "exp010-builds/wasm-control/Cargo.lock",
+          "normalized_git_sha256": "912c4181e1f804516c6bbcc3ade229e9836a32446fbeac0b76d5e1fb06dc29cd"
+        },
+        {
+          "source_path": "Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-control/Cargo.toml.raw.gz",
+          "raw_sha256": "09fbd1f943bc537aeb39d01df83fd06077e25e47e7579ca72a3ddf331ee30fa0",
+          "raw_archive_sha256": "d136c235072e027940eeaf7af6ab9e8e8234f31f3937e0263e2614eef0824ada",
+          "normalized_git_copy": "exp010-builds/wasm-control/Cargo.toml",
+          "normalized_git_sha256": "34e038b9e8eac16bc78978bc97631a2f3ddc48390a077e48ff1263699a1b3671"
+        },
+        {
+          "source_path": "icelines-wasm/Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-control/icelines-wasm-Cargo.toml.raw.gz",
+          "raw_sha256": "52f13bfde8dfc3eccb1369cabe4e8544ae53b083433709208f08de5ad0b03277",
+          "raw_archive_sha256": "b982f99e2602917b780e6a00f9fafdfc213a1b5f4e69218048a115dd90adf944",
+          "normalized_git_copy": "exp010-builds/wasm-control/icelines-wasm-Cargo.toml",
+          "normalized_git_sha256": "e854a8ec8e2f1a5b1a8c2ae37ceedc95a00101792152b71609775e9bac8bd1c1"
+        }
+      ]
+    },
+    "sparse-recovery": {
+      "variant": "sparse-recovery",
+      "consumer_revision": "fc0d320be5c10257e676f26eca963c6229a674e9",
+      "source_clean": true,
+      "profile": "browser-release",
+      "features": [
+        "sparse-storage"
+      ],
+      "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+      "bindgen": "wasm-bindgen 0.2.118",
+      "consumer_lock_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+      "raw_wasm_sha256": "3bc14ddc2e351ab720769acc2fd2cdc9f7e022b24a1713898b1a3e1b9202b0f0",
+      "bound_wasm_sha256": "f0f6c2f1c84cd3a4f0aa9ccabfc460ab3f01cc9592c5e694a390fc49d738cb99",
+      "bound_wasm_bytes": 620100,
+      "javascript_sha256": "7680176d0b6e7cc9a692b4e3754435798f197a26151bf5d70308a472efaedac7",
+      "command": [
+        "cargo",
+        "+1.95.0",
+        "build",
+        "-p",
+        "icelines-wasm",
+        "--target",
+        "wasm32-unknown-unknown",
+        "--profile",
+        "browser-release",
+        "--locked",
+        "-j",
+        "1",
+        "--features",
+        "sparse-storage"
+      ],
+      "instrumented_javascript_sha256": "2c5b52de61ca25ca64ca53dbd3d3a3dc23ab388af123b67a4309ef871b71b01a",
+      "instrumentation": "Unmodified generated JS plus one export of existing wasm.memory in a separate wrapper; WASM bytes unchanged",
+      "recorded_build_inputs": [
+        {
+          "source_path": "Cargo.lock",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/Cargo.lock.raw.gz",
+          "raw_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+          "raw_archive_sha256": "b137552c268a7232ef7d288bfe65382648515d1b80d869c5140dd0b4272d5b4f",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/Cargo.lock",
+          "normalized_git_sha256": "912c4181e1f804516c6bbcc3ade229e9836a32446fbeac0b76d5e1fb06dc29cd"
+        },
+        {
+          "source_path": "Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/Cargo.toml.raw.gz",
+          "raw_sha256": "09fbd1f943bc537aeb39d01df83fd06077e25e47e7579ca72a3ddf331ee30fa0",
+          "raw_archive_sha256": "d136c235072e027940eeaf7af6ab9e8e8234f31f3937e0263e2614eef0824ada",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/Cargo.toml",
+          "normalized_git_sha256": "34e038b9e8eac16bc78978bc97631a2f3ddc48390a077e48ff1263699a1b3671"
+        },
+        {
+          "source_path": "icelines-wasm/Cargo.toml",
+          "raw_archive": "exp010-builds/wasm-sparse-recovery/icelines-wasm-Cargo.toml.raw.gz",
+          "raw_sha256": "af02371129cd49675daf68d9f7fb77c7ef3a5f400fc4f1bab8c4155ff64c6b4e",
+          "raw_archive_sha256": "3130be94a9c1a6aaaccaca0fb7f0f33c66ea337cb3e38e0edc12b832c782a1eb",
+          "normalized_git_copy": "exp010-builds/wasm-sparse-recovery/icelines-wasm-Cargo.toml",
+          "normalized_git_sha256": "af02371129cd49675daf68d9f7fb77c7ef3a5f400fc4f1bab8c4155ff64c6b4e"
+        }
+      ]
+    }
+  },
+  "wasm_reports": [
+    {
+      "path": "exp010-wasm-control-001.json",
+      "sha256": "9f3e9983df0b5549266201001966c5e81a249bb3ef79f9d61679d793108eef00"
+    },
+    {
+      "path": "exp010-wasm-control-002.json",
+      "sha256": "9f3e9983df0b5549266201001966c5e81a249bb3ef79f9d61679d793108eef00"
+    },
+    {
+      "path": "exp010-wasm-direct-parity.json",
+      "sha256": "fcb514c91dc3590fb2545d919b16adb9cc70433e0b098b2e8059c1ebb72b4724"
+    },
+    {
+      "path": "exp010-wasm-sparse-001.json",
+      "sha256": "b2ce8939664a0b86f61dac9a56fa39ecdbec538d35e666c6bb5d0e9e1f9c09b2"
+    },
+    {
+      "path": "exp010-wasm-sparse-002.json",
+      "sha256": "b2ce8939664a0b86f61dac9a56fa39ecdbec538d35e666c6bb5d0e9e1f9c09b2"
+    },
+    {
+      "path": "exp010-wasm-summary.json",
+      "sha256": "8f274237dcd52401a36e133a08790f76f9e1ec14fab980c93db23aea4014a6e1"
+    }
+  ],
+  "logs": [
+    {
+      "path": "exp010-logs/browser-sparse-check-recovery.log.gz",
+      "uncompressed_sha256": "2138d58def45cdbda1dd712db74d9c2965274beee216c252346ea7238f8a383d",
+      "compressed_sha256": "87b99a980b2c4374cde01c610bc2824b596380012c4ed57f8fcfc4fc96a6e8ac"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-clippy.log.gz",
+      "uncompressed_sha256": "4c34de3f71a8c75fa98e33c1af5760154007a1db7adcce77ee0c960ef98cf728",
+      "compressed_sha256": "a85873e02783d6e0507bafcd6fbacd05b080792a6fc8970f910019ea437f52ca"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-control-build.log.gz",
+      "uncompressed_sha256": "375668526dae88ba03e91bc894f1cd67c6705b17bfdd00079cf5608b57fddbcc",
+      "compressed_sha256": "fd6ab1c25306980877a95c147fc7fa2236691c003ae82361dcce0f4faa98997c"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-default-tests.log.gz",
+      "uncompressed_sha256": "fd729452d9734cc2052724eceff82e16dbf628025310d48e727f344d2c4d838b",
+      "compressed_sha256": "fbe553b8d603a5341b6a832632bfaf95b3f435fbe2066389780d65b1b12bfe22"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-final-clippy.log.gz",
+      "uncompressed_sha256": "d0a2ab6f9845abd05d77d4606453c234779c1845d4a7dc5717728439f65541e0",
+      "compressed_sha256": "1a19e0873af318ce22acd6d22394847d99d77106cb87d35de01e32064d9c2811"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-final-default.log.gz",
+      "uncompressed_sha256": "8947444ad370e74f7123eb55c0bb5f533382f133043b4977601b5f8fe88e828c",
+      "compressed_sha256": "dfe758c3e11f78225b1dfbfda991d5da0c16edfaf3292d49bc1ac6f8ffbfeae2"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-final-feature.log.gz",
+      "uncompressed_sha256": "ead6b35ece4b3389a220de2117dcf9f74ae9b953e0b03bedab0b0efda47c288e",
+      "compressed_sha256": "aa367664fdc16fdfc7cceba109a3b8f8a60ccce55611a1b62c7cbc1a5a6b4122"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-final-regression.log.gz",
+      "uncompressed_sha256": "00e7f135f5beb08e0cf10b4d84fefcffc41d4604769f6b0a948cf3332e3af8e8",
+      "compressed_sha256": "5e5a8a838069517b17cf7caf10a604906dc54549dd56e3ee29cb96965f215999"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-final-wasm-default-check.log.gz",
+      "uncompressed_sha256": "e334f53ef280c0eabdc60f1abf7a94da90a99d544c701cbad2eeff93a23dd549",
+      "compressed_sha256": "61802e3ce40c26838c5dde14bee45faab2983d2647b05c2f5e9aaeeb3bc0dda8"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-first-check.log.gz",
+      "uncompressed_sha256": "3765f6c536e8f281660b1d18a43bf68338699acb9244872f28f3adb248e955f1",
+      "compressed_sha256": "d6c2be42de780fbfea0350162eb81c310f6568c8567eb901b75afb2f0412ceec"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-inline-build.log.gz",
+      "uncompressed_sha256": "80ecec81940f3cf6a1da5e98e7800ab961017b0b2712ad96995719518c09b5ec",
+      "compressed_sha256": "204cb0da12969935fdc325507f633e041bba9495b03c3363404fcc2d8af0a44e"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-regression-tests.log.gz",
+      "uncompressed_sha256": "e060d4be993eeaa586d2a1b43d09fb225e9d3ba389903af8ea56111e50996c33",
+      "compressed_sha256": "03b4216cd6980a6daedf35038837c350cd1940e192e91ce76137662917e912c6"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-sparse-build.log.gz",
+      "uncompressed_sha256": "6bff7b99e09e20ce4e3dceb12f88df74e7271761c78658be594e4a4826d6fc07",
+      "compressed_sha256": "b06cba5e267a4b2eacd4fae579ce1f047d9f7df7310f8a360378416eaf53cf6f"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-store-tests.log.gz",
+      "uncompressed_sha256": "315971fae0257e277cb285693f1a0d1724b82e173885ef20687dde134debe041",
+      "compressed_sha256": "bdc09f9db8283f6f6883549cb1141d8061dea34c6a15b34229d84c34c70c8756"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-wasm-native-recovery.log.gz",
+      "uncompressed_sha256": "d73c63c5696ef07ad41b7b94eaa62441ebd3527be5779d52dcef77b75cf7df4a",
+      "compressed_sha256": "b0bb4f0e0dc8ba2fe0b0fe427c512893b64b0b166c79b5ce4ca697b348d8b58b"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-wasm-native-tests.log.gz",
+      "uncompressed_sha256": "5533fa2834312c02276d625ba6d527b366ec7a1b08d6ed35cf76ce6873e76c9a",
+      "compressed_sha256": "f7cdc3d782db8bf222fd512c04b28689e8dd32221a7a07f82f342c663c324f1e"
+    },
+    {
+      "path": "exp010-logs/browser-sparse-workspace-check.log.gz",
+      "uncompressed_sha256": "7070986cf6b3d1f088c2acd1d5a4a1ce97f28c7aaff51e6e8a69a8252323a9c1",
+      "compressed_sha256": "334502fbfaa178ca0fb8d2ed6c82f8392f6a012caab881694b426476fc6d9bd9"
+    },
+    {
+      "path": "exp010-logs/wasm-stale-cache-failure.log.gz",
+      "uncompressed_sha256": "44a5e6ad88b6fa515f4abb34f1b855d3de675ab8bbd9ae574c45c360df415a5b",
+      "compressed_sha256": "f7fac0254cc37ba3f113b3916dea1bb329b36026a4f932e72fba22704658bc15"
+    },
+    {
+      "path": "exp010-logs/exp010-control-001.log.gz",
+      "uncompressed_sha256": "21b094af1b709f8b37163ff209b81a4ae4ffd5be8e431197d3cc6676e1c6ea17",
+      "compressed_sha256": "9209bebbcb4f07aa1dee4766f8efab3f02dc0e3684400296bf0c67169e4ec6f8"
+    },
+    {
+      "path": "exp010-logs/exp010-control-002.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-control-003.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-clippy.log.gz",
+      "uncompressed_sha256": "b5ecfa13ec033b66f7bdd431953483fe6d9b5d7802a85239c324be6f358d652c",
+      "compressed_sha256": "3bc00b76f5c692a5ca340f49d73f2788ca6d88e73ce02bc394349e598c38262f"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-fmt.log.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compressed_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-query-read-clippy.log.gz",
+      "uncompressed_sha256": "30164222c040fabb54877f55120a289fa7bb17e12ba1e91804d619a40d48a0d5",
+      "compressed_sha256": "c721faa2ba6010f8621fc0f020d293c07f3519325087d9999781c9cf5d883622"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-query-read-fmt.log.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compressed_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-query-read-test.log.gz",
+      "uncompressed_sha256": "3983dacfb85c5875645fa6e9b7ff337a5f88196e80c991d19f5fe971514583fc",
+      "compressed_sha256": "ceced3617e8f6260b20e33b2599514a8d2051b57a111eb6100db074f518460d1"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-read-clippy.log.gz",
+      "uncompressed_sha256": "bbf46ce58ef9e7bfcd355e836cef1ea90cadd6a618b6ae6084fb3ea929fa7aee",
+      "compressed_sha256": "e457e667b5e177534a2d14fbd5ae423f880bf1f011f9342be59e407ea121d93d"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-read-fmt.log.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compressed_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-read-test.log.gz",
+      "uncompressed_sha256": "110de9eed30133bb775162f8da2bfa978fdaeb001c83ae44115bc118e84d4b02",
+      "compressed_sha256": "e0b765701d3f80b701956e7c7c133e70bc5317241da8f7ce6e0fd32a1f265a6e"
+    },
+    {
+      "path": "exp010-logs/exp010-icelines-test.log.gz",
+      "uncompressed_sha256": "ed5f45f0505f37f42b11916bb481bcb7c0389efe099c6ccdf03c940ca7e40a51",
+      "compressed_sha256": "c9c1853682ca97738af815ef2b7096e7787968c3c50dcb56240d75a17b735f99"
+    },
+    {
+      "path": "exp010-logs/exp010-inline-001.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-inline-002.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-inline-003.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-native-runs.log.gz",
+      "uncompressed_sha256": "60f7a03d69f16cccb1fce80b0e4627731c90dc8e0e89f9c1a8298df2b71842d9",
+      "compressed_sha256": "1c21d261db2048b58946896ee894dfb02932876120cd3c89e8bde736733da574"
+    },
+    {
+      "path": "exp010-logs/exp010-negative-catalog.log.gz",
+      "uncompressed_sha256": "67a061e633b3a74aebb0d14c711362aae1d4754d2a07e434861298844221059a",
+      "compressed_sha256": "bc92deceeee3f106f56113a3e47e2c6ac894ba26f084ce67bd2e536a8ee68028"
+    },
+    {
+      "path": "exp010-logs/exp010-negative-dirty.log.gz",
+      "uncompressed_sha256": "778fc3675f14905b86c5c3ddfb9aaa0e18d536ba1417c4ea355c2ef716aa2c75",
+      "compressed_sha256": "a94bf8a3d9db2bdf2c1b1e3bbd918467cfd4cd895eb325cd06b01aae05824097"
+    },
+    {
+      "path": "exp010-logs/exp010-negative-overwrite.log.gz",
+      "uncompressed_sha256": "4cc1cca3c0eb3594d3b19894d080dfd0d98a2e2de105d7dfd998e77ecc59e945",
+      "compressed_sha256": "fe0e4ee1e9cbca797349229b53020433de62611be4450143cd5b26532448e9c7"
+    },
+    {
+      "path": "exp010-logs/exp010-negative-package.log.gz",
+      "uncompressed_sha256": "3484fbf756e94d32ecb5c1eb567dccf39825bacb1fe38f9adc71a7703f66b636",
+      "compressed_sha256": "8e78682bc2ff3e7387b3f7af7f2ac6a686266c5c841b8206b251b9747e954075"
+    },
+    {
+      "path": "exp010-logs/exp010-root-check.log.gz",
+      "uncompressed_sha256": "a210a698bfff3fdf611b57028aa1b79f9b8e398f0ef9a33dbeeb5f202b04d78f",
+      "compressed_sha256": "8330f8fd3600dccd1f54b785f71a6e2a1e63e15487c31aa02173629bae7d2c4f"
+    },
+    {
+      "path": "exp010-logs/exp010-root-clippy.log.gz",
+      "uncompressed_sha256": "3a546d3cc7b429c74f044fde827e9d8af0b503812d57f546e03b4c66c76db3a3",
+      "compressed_sha256": "3462f2e5139cb1fe37620f66a393f6e66846110368454cc2e5661376fe4ffc19"
+    },
+    {
+      "path": "exp010-logs/exp010-root-fmt.log.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compressed_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    {
+      "path": "exp010-logs/exp010-root-test.log.gz",
+      "uncompressed_sha256": "c26698536af7007df251c7dd90ed08476e412286d2d533438b152e1d8904c4fc",
+      "compressed_sha256": "b0f2319519742462440ff281c4c8f0bf5bd1a02305d35a1a345f89546595f93d"
+    },
+    {
+      "path": "exp010-logs/exp010-sparse-001.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-sparse-002.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-sparse-003.log.gz",
+      "uncompressed_sha256": "58d8404846f22d37934aa0f3b59909df1e64b35f6df82bcc4c914697018a27a9",
+      "compressed_sha256": "d1ee306fa5c0642c5e39952b6865eb1c519cc0904926dcd88e9d364b486c150a"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-builds.log.gz",
+      "uncompressed_sha256": "a013b85e27ff8fb33f4c36008deaeea8caf68b05f1ba85a1482e40dd87d2f64c",
+      "compressed_sha256": "215a48871a6fcbfcadbd0c76abff17dc9d63b2bf933b6b19a661a65c06131b8a"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-control-001.log.gz",
+      "uncompressed_sha256": "211eba371f301e57ca190735757bf9d724bf719f3abcf2fc45f85f05c14da97c",
+      "compressed_sha256": "89d86627e86ee3fc5395cd0edbdebdb18d9b0ead6858747094541bb7721cc565"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-control-002.log.gz",
+      "uncompressed_sha256": "483bab5ccb429a6e72fb3229803a0fd2e419dbaaa85a5fc2d315ac7c10e7b3d1",
+      "compressed_sha256": "b994ae97b69cb00f2c25c78507b8108cd5e374558303999b4b007cafe2e2224b"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-direct-parity.log.gz",
+      "uncompressed_sha256": "bed722c190024b9fbcd35e33a796e75dbc39fe72beb793eca880e630d51073cb",
+      "compressed_sha256": "9cc7068e5af2bbd537a71414be76319beea027df70d69c16d042750d6f2f2040"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-recovery.log.gz",
+      "uncompressed_sha256": "6b38bf96b6df851db03c4ce089c81a7e39b18241633a86ad90848eb700bc0ab2",
+      "compressed_sha256": "6519b780e878307f54fbbc3b51478a95a1bbed3ea81da98b5ef3ec63cc1496d0"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-runs.log.gz",
+      "uncompressed_sha256": "74482c69e2d7cca0cc6cea5a9255d7d13d198d3238066d78c1807359564e1553",
+      "compressed_sha256": "cb8d8326a7d2137fc082bdd4c9f9c5352c6c5412ca09eec5f1e69260e3094ccf"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-sparse-001.log.gz",
+      "uncompressed_sha256": "e033c7a33f32682cadf0c9ce1fec00f837280c56df90b6ed80117fbf8774eeea",
+      "compressed_sha256": "26a584245d72c89a7e83ba8474aed1246105beb1e58f60de85acce8823bb4f44"
+    },
+    {
+      "path": "exp010-logs/exp010-wasm-sparse-002.log.gz",
+      "uncompressed_sha256": "ae077ca5a8ddb50cbeae1da271567e5169c2850d884e412f9604a4628df157e9",
+      "compressed_sha256": "d58c936e2de63ba98587e16366c1d7ae9511e3cfb4e543dfecb488748c7cba03"
+    }
+  ],
+  "build_recovery": "The original shared-cache sparse attempt reused parent core APIs and failed. All candidate workspace library roots/manifests were touched without content changes; recovery log explicitly compiles all five candidate crates. Separate source-specific target directories are recommended (F11). Both source/build outputs and failure/recovery retained.",
+  "disk_scope": "Only completed native intermediate libicelines_*.rlib and icelines_core-*.exe files inside verified C:/src/MISER/target/read-facade/debug/deps were cleared for disk space. Native measurement binaries, original checkout and all evidence preserved.",
+  "newline_boundary": "Product Windows build inputs use CRLF where checked out; Git normalizes display copies to LF. Exact compiled manifest/lock bytes are in raw.gz archives with both actual-input and normalized-Git hashes. Generated native build inputs are LF and match Git bytes directly."
+}

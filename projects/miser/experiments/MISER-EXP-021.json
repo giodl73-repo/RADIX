@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-021",
+  "title": "Transient process metadata diagnostic",
+  "status": "measured",
+  "scope": "Separately instrumented OS metadata across full original workload",
+  "baseline": "Original sampler selection and restored sparse artifact",
+  "candidate": "Owned discovery type/parent/birth/name plus per-counter birth/name",
+  "parity": [
+    "All original82 phases and workload actions",
+    "Original counter selection and all bytes retained, including invalid ancestry",
+    "No application or launch changes; diagnostic timing explicitly separate"
+  ],
+  "metrics": [
+    "Role breakdown and observed one-sample lifetimes",
+    "Root/name/birth/ancestry consistency; unknowns retained",
+    "Diagnostic full private/working totals, not normal controls"
+  ],
+  "artifacts": [
+    "experiments/EXP-021-transient-process-metadata.md",
+    "adapters/browser/diagnostic-process-metadata.ps1",
+    "adapters/browser/diagnostic-process-metadata.mjs",
+    "examples/transient_processes.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-26.md",
+    "evidence/EXP-021.md",
+    "evidence/exp021-summary.json",
+    "evidence/exp021-custody.json",
+    "docs/research/2026-10-20-transient-process-identities.md",
+    "signals/roles/check/transient-process-metadata-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

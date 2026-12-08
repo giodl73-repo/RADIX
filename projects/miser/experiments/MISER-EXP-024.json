@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-024",
+  "title": "Cold resident native repository prototype",
+  "status": "measured",
+  "scope": "Isolated opt-in actual BrowserEngine native candidate; no production adoption",
+  "baseline": "Default/sparse original prepared owner, cold feature off",
+  "candidate": "Inactive source-only packages with rebuild before promotion, cold-residents opt-in",
+  "parity": [
+    "95 complete native lifecycle states and timed-resident query digests",
+    "All existing engine tests plus cached corruption/rollback and raw revision cases",
+    "8 keys/LRU/input accounting/source/export/API preserved; no consumer source changes"
+  ],
+  "metrics": [
+    "Native requested retained/construction/switch peaks and zero post-drop",
+    "Three fresh processes per default/sparse x warm/cold; full parity and feature-off baseline equivalence",
+    "Native per-state reselect p95<=100ms/max<=250ms; full browser500ms/250MiB unchanged"
+  ],
+  "artifacts": [
+    "experiments/EXP-024-cold-resident-native-prototype.md",
+    "adapters/cold-resident/prepare.py",
+    "adapters/cold-resident/probe.rs",
+    "adapters/cold-resident/signed-scope.rs.inc",
+    "adapters/cold-resident/candidate-tests.rs.inc",
+    "examples/cold_residents.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-29.md",
+    "adapters/cold-resident/run.py",
+    "evidence/EXP-024.md",
+    "evidence/exp024-summary.json",
+    "evidence/exp024-custody.json",
+    "adapters/cold-resident/README.md",
+    "signals/roles/check/cold-resident-prototype-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

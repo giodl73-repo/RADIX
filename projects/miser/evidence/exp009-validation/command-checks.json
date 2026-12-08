@@ -1,0 +1,79 @@
+[
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 0,
+    "stdout": "Query replay structure/coverage valid; not independent attestation.",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: report already exists"
+  },
+  {
+    "args": [
+      "core-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: usage: miser-icelines-query-read query-read CORPUS REALTIME TOI NEW_REPORT.json | validate-query-read REPORT.json; historical commands unavailable"
+  },
+  {
+    "args": [
+      "query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: actual report bytes differ from pinned inputs"
+  },
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: invalid query checkpoint counts/order/digests",
+    "case": "overflow"
+  },
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: invalid query replay metadata/coverage",
+    "case": "provider-claim"
+  },
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: restoration changed rows or query results",
+    "case": "restoration"
+  },
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: invalid query replay metadata/coverage",
+    "case": "coverage"
+  },
+  {
+    "args": [
+      "validate-query-read"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "miser-icelines: unknown field `unknown`, expected one of `schema_version`, `experiment`, `scope`, `consumer_revision`, `miser_revision`, `adapter_manifest_sha256`, `adapter_lock_sha256`, `catalog_sha256`, `rt_sha256`, `toi_sha256`, `rustc`, `platform`, `profile`, `pointer_bits`, `packages`, `normalized_rows`, `identity_policy`, `identity_variants`, `identity_sha256`, `provider`, `report_context`, `constraints`, `checkpoints`, `boundary` at line 1 column 171626",
+    "case": "unknown-field"
+  }
+]

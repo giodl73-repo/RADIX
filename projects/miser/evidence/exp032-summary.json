@@ -1,0 +1,109 @@
+{
+  "experiment": "MISER-EXP-032",
+  "synthetic": true,
+  "acceptance_eligible": false,
+  "semantic_snapshots_identical": true,
+  "targeted_full_workload_trial_qualified": true,
+  "runs": [
+    {
+      "variant": "baseline",
+      "render_count": 8,
+      "full_render_layouts": 12,
+      "nested_draw_layouts": 1,
+      "exclusive_outer_layouts": 11,
+      "outside_layouts": 30,
+      "render_layout_duration_us": 6964,
+      "per_render_counts": [
+        2,
+        2,
+        2,
+        3,
+        1,
+        0,
+        0,
+        2
+      ],
+      "metric_deltas": {
+        "LayoutCount": 41,
+        "LayoutDuration": 0.21428,
+        "RecalcStyleCount": 46,
+        "RecalcStyleDuration": 0.094609
+      }
+    },
+    {
+      "variant": "candidate",
+      "render_count": 8,
+      "full_render_layouts": 7,
+      "nested_draw_layouts": 1,
+      "exclusive_outer_layouts": 6,
+      "outside_layouts": 29,
+      "render_layout_duration_us": 7108,
+      "per_render_counts": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "metric_deltas": {
+        "LayoutCount": 36,
+        "LayoutDuration": 0.279773,
+        "RecalcStyleCount": 41,
+        "RecalcStyleDuration": 0.160128
+      }
+    },
+    {
+      "variant": "candidate",
+      "render_count": 8,
+      "full_render_layouts": 7,
+      "nested_draw_layouts": 1,
+      "exclusive_outer_layouts": 6,
+      "outside_layouts": 29,
+      "render_layout_duration_us": 7097,
+      "per_render_counts": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "metric_deltas": {
+        "LayoutCount": 36,
+        "LayoutDuration": 0.267107,
+        "RecalcStyleCount": 41,
+        "RecalcStyleDuration": 0.16314
+      }
+    },
+    {
+      "variant": "baseline",
+      "render_count": 8,
+      "full_render_layouts": 12,
+      "nested_draw_layouts": 1,
+      "exclusive_outer_layouts": 11,
+      "outside_layouts": 29,
+      "render_layout_duration_us": 6572,
+      "per_render_counts": [
+        2,
+        2,
+        2,
+        3,
+        1,
+        0,
+        0,
+        2
+      ],
+      "metric_deltas": {
+        "LayoutCount": 41,
+        "LayoutDuration": 0.199273,
+        "RecalcStyleCount": 46,
+        "RecalcStyleDuration": 0.094487
+      }
+    }
+  ]
+}

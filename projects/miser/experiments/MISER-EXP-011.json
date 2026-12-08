@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-011",
+  "title": "Whole-browser sparse prepared-owner comparison",
+  "status": "measured",
+  "scope": "Actual isolated Windows Chromium process counters over the unchanged75-package consumer workload",
+  "baseline": "PR113 default inline prepared owner and identical frontend/fixture",
+  "candidate": "Same source with sparse-storage enabled, explicitly recorded in build-info",
+  "parity": [
+    "All75 full query result counts and resident-window limits",
+    "Both official archive imports,20 warm queries and engine restart",
+    "Verified clean source artifacts and identical authenticated input bytes"
+  ],
+  "metrics": [
+    "Four alternating fresh browser samples, phase-level private bytes and summed working sets",
+    "Raw process traces and cadence, complete workload checks, unchanged250MiB gate"
+  ],
+  "artifacts": [
+    "experiments/EXP-011-browser-sparse.md",
+    "evidence/EXP-011.md",
+    "evidence/exp011-browser-summary.json",
+    "evidence/exp011-custody.json",
+    "evidence/exp011-standard-entrypoint.json",
+    "evidence/exp011-process-attribution.json",
+    "signals/roles/check/browser-process-roles-check-2026-10-18.md",
+    "context/waves/2026-10-17-foundation/pulses/pulse-16.md"
+  ],
+  "owner_role": ".roles/stakeholders/consumer.md"
+}

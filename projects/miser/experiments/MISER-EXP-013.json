@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-013",
+  "title": "Keyed resident-list allocation comparison",
+  "status": "measured",
+  "scope": "Actual Windows whole-browser process measurement with unchanged sparse engine/corpus",
+  "baseline": "EXP011 sparse c92d4e00: resident list recreated on every updateState",
+  "candidate": "Revision-keyed DOM rows and one delegated current-map selection handler",
+  "parity": [
+    "Existing full75-package/eight-window/archive/query/restart workload",
+    "Resident-row identity/order/selection/refresh/eviction/unload and exact exports",
+    "Offline/viewport/keyboard/AX/catalog/persisted/PDF browser checks and default backend"
+  ],
+  "metrics": [
+    "Four fresh ABBA normal process traces and raw peaks; unchanged250MiB target",
+    "At least10MiB private-peak reduction in both opposite-order pairs before claiming primary success",
+    "Separate functional DOM mutation counts and ownership observations"
+  ],
+  "artifacts": [
+    "experiments/EXP-013-resident-list.md",
+    "context/waves/2026-10-17-foundation/pulses/pulse-18.md",
+    "evidence/EXP-013.md",
+    "evidence/exp013-summary.json",
+    "evidence/exp013-custody.json",
+    "signals/roles/check/resident-list-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

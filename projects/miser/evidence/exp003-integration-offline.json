@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-10-18T02:04:45.356Z",
+  "verified": true,
+  "scope": "Isolated Chromium process close/reopen with offline network control; saved versus unsaved seasons, fresh query and player detail. Not physical-phone, total-memory or remote-rollback proof.",
+  "evidence": {
+    "saved_unfiltered_rows": 933,
+    "browser_process_closed": true,
+    "local_server_stopped": true,
+    "offline_viewport_rows": 42,
+    "offline": {
+      "online": false,
+      "probe_failed": true
+    },
+    "fresh_filtered_rows": 835,
+    "player_detail": "Connor McDavid",
+    "failed_requests": [
+      {
+        "url": "http://127.0.0.1:50505/ICELINES/workbench/uncached-acceptance-probe-1792289094896",
+        "error": "net::ERR_INTERNET_DISCONNECTED"
+      }
+    ]
+  },
+  "profile_retained": "C:\\Users\\giodl\\AppData\\Local\\Temp\\icelines-acceptance-XfqbU3",
+  "retained_artifact": {
+    "commit": "c4232db05168c8f6c14853e84de2ac39ddb52953",
+    "shell_build": "99ae2f78948b716e54c9cb51913c156f0e023f8e16d02a488e47b312b5dbaf05",
+    "verified_files": 182,
+    "packages": 75
+  },
+  "url": "http://127.0.0.1:50505/ICELINES/workbench/",
+  "browser": "153.0.8010.12",
+  "build": {
+    "schema_version": 1,
+    "commit": "c4232db05168c8f6c14853e84de2ac39ddb52953",
+    "working_tree_dirty": false,
+    "tools": {
+      "rust": "rustc 1.95.0 (59807616e 2026-04-14)",
+      "node": "v22.22.3",
+      "python": "Python 3.14.2",
+      "wasm_bindgen": "wasm-bindgen 0.2.118"
+    },
+    "wasm_sha256": "df32a3316d30c3bf109c2048820abe9fce672741dacd42242c6eb737934e4763"
+  },
+  "saved_package": "20252026-regular",
+  "unsaved_package": "20242025-regular",
+  "finished_at": "2026-10-18T02:04:55.666Z"
+}

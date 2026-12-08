@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "case": "overwrite",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_reason": "output already exists"
+    },
+    {
+      "case": "catalog",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_reason": "catalog hash changed"
+    },
+    {
+      "case": "package",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_reason": "input bytes changed"
+    },
+    {
+      "case": "dirty",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_reason": "commit and clean MISER before evidence"
+    }
+  ],
+  "overwrite_original_sha256": "8edbbdcf3ef219526989862e4a30d3a635f9eef043c6cd234c547d7d71586a65"
+}

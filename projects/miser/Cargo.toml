@@ -1,0 +1,19 @@
+[package]
+name = "miser"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Measured Rust space-efficiency experiments and evidence checks"
+license = "MIT"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+debug = 1
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-014",
+  "title": "Cold startup process and worker attribution",
+  "status": "measured",
+  "scope": "Tracing-instrumented Windows cold-start diagnostic, not normal resource acceptance",
+  "baseline": "Owned blank Chromium with the original launch and sampler",
+  "candidate": "Unchanged application through offline readiness, idle and one real engine load/restart",
+  "parity": [
+    "Verified retained artifact and unchanged app/launch",
+    "Offline shell ready; full first-season count/detail and engine restart",
+    "Two fresh diagnostic processes with trace/sample custody"
+  ],
+  "metrics": [
+    "Process IDs/types, worker target lifecycle and directly observed trace thread/PID mapping",
+    "At least eight OS samples per stage; main heap/DOM and timing/cadence",
+    "No normal250MiB acceptance interpretation of instrumented diagnostic"
+  ],
+  "artifacts": [
+    "experiments/EXP-014-startup-attribution.md",
+    "context/waves/2026-10-17-foundation/pulses/pulse-19.md",
+    "adapters/browser/startup.mjs",
+    "examples/startup_attribution.rs",
+    "evidence/EXP-014.md",
+    "evidence/exp014-summary.json",
+    "evidence/exp014-custody.json",
+    "signals/roles/check/startup-attribution-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

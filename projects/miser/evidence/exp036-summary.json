@@ -1,0 +1,603 @@
+{
+  "acceptance_eligible": false,
+  "both_private_decline_10_mib": true,
+  "diagnostic_tail": true,
+  "experiment": "MISER-EXP-036",
+  "observer_comparison": {
+    "both_pairs_suppress_10_mib": true,
+    "pairs": [
+      {
+        "a_directory": "run1",
+        "b_directory": "run2",
+        "b_minus_a_private_delta_bytes": 30539776,
+        "b_minus_a_working_delta_bytes": 59387904,
+        "suppression_10_mib": true
+      },
+      {
+        "a_directory": "run4",
+        "b_directory": "run3",
+        "b_minus_a_private_delta_bytes": 26292224,
+        "b_minus_a_working_delta_bytes": 56254464,
+        "suppression_10_mib": true
+      }
+    ]
+  },
+  "runs": [
+    {
+      "directory": "run1",
+      "idle_final_five": {
+        "elapsed_ms": [
+          38860,
+          39029,
+          39770,
+          39933,
+          40107
+        ],
+        "private_median_bytes": 325472256,
+        "process_counts": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "working_median_bytes": 646946816
+      },
+      "idle_interval_ms": {
+        "max": 841,
+        "median": 173
+      },
+      "idle_private_range_bytes": [
+        325472256,
+        371126272
+      ],
+      "idle_sample_count": 113,
+      "idle_working_range_bytes": [
+        646828032,
+        684560384
+      ],
+      "normal_all20_queries_500ms_pass": true,
+      "normal_private_peak_bytes": 404762624,
+      "normal_query_max_ms": 98.73399999999674,
+      "normal_working_peak_bytes": 709533696,
+      "observer": {
+        "condition": "A",
+        "native_qualification": null,
+        "prefix_to_tail_ms": 0
+      },
+      "original_250_mib_flags": {
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision.",
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false
+      },
+      "prefix_final_five": {
+        "elapsed_ms": [
+          74933,
+          75638,
+          75817,
+          75984,
+          76703
+        ],
+        "private_median_bytes": 371613696,
+        "process_counts": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "working_median_bytes": 685559808
+      },
+      "private_declines_10_mib": true,
+      "private_delta_bytes": -46141440,
+      "private_median_sample_process_changes": {
+        "birth_bound_unix_ms": 1792720929170,
+        "prefix_elapsed_ms": 74933,
+        "processes": [
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 10264576,
+            "pid": 6124,
+            "prefix_private_bytes": 10264576,
+            "role": "storage.mojom.StorageService"
+          },
+          {
+            "delta_bytes": -2453504,
+            "idle_private_bytes": 47292416,
+            "pid": 19024,
+            "prefix_private_bytes": 49745920,
+            "role": "browser"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 38678528,
+            "pid": 20000,
+            "prefix_private_bytes": 38678528,
+            "role": "chrome_browser_ui_renderer"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 2895872,
+            "pid": 23840,
+            "prefix_private_bytes": 2895872,
+            "role": "unclassified"
+          },
+          {
+            "delta_bytes": -2170880,
+            "idle_private_bytes": 15392768,
+            "pid": 25484,
+            "prefix_private_bytes": 17563648,
+            "role": "network.mojom.NetworkService"
+          },
+          {
+            "delta_bytes": -9134080,
+            "idle_private_bytes": 104280064,
+            "pid": 68112,
+            "prefix_private_bytes": 113414144,
+            "role": "GPU"
+          },
+          {
+            "delta_bytes": -32382976,
+            "idle_private_bytes": 88461312,
+            "pid": 75160,
+            "prefix_private_bytes": 120844288,
+            "role": "workbench_renderer_group"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 18206720,
+            "pid": 76520,
+            "prefix_private_bytes": 18206720,
+            "role": "unclassified_renderer"
+          }
+        ],
+        "scope": "Exact two group-private-median samples, not sums of per-PID medians. Late/unknown identities remain counted.",
+        "tail_elapsed_ms": 39770
+      },
+      "working_delta_bytes": -38612992
+    },
+    {
+      "directory": "run2",
+      "idle_final_five": {
+        "elapsed_ms": [
+          38696,
+          38867,
+          39673,
+          39844,
+          40025
+        ],
+        "private_median_bytes": 346279936,
+        "process_counts": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "working_median_bytes": 697282560
+      },
+      "idle_interval_ms": {
+        "max": 882,
+        "median": 184
+      },
+      "idle_private_range_bytes": [
+        344039424,
+        389861376
+      ],
+      "idle_sample_count": 102,
+      "idle_working_range_bytes": [
+        696397824,
+        733413376
+      ],
+      "normal_all20_queries_500ms_pass": true,
+      "normal_private_peak_bytes": 407433216,
+      "normal_query_max_ms": 94.83619999999064,
+      "normal_working_peak_bytes": 711139328,
+      "observer": {
+        "condition": "B",
+        "native_qualification": {
+          "exported_root_dump_ids": [
+            "0x0",
+            "0x1"
+          ],
+          "native_markers_us": [
+            591688427975,
+            591688548622,
+            591729008741,
+            591729117330
+          ]
+        },
+        "prefix_to_tail_ms": 275
+      },
+      "original_250_mib_flags": {
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision.",
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false
+      },
+      "prefix_final_five": {
+        "elapsed_ms": [
+          73202,
+          74080,
+          74258,
+          74420,
+          75273
+        ],
+        "private_median_bytes": 361881600,
+        "process_counts": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "working_median_bytes": 676507648
+      },
+      "private_declines_10_mib": true,
+      "private_delta_bytes": -15601664,
+      "private_median_sample_process_changes": {
+        "birth_bound_unix_ms": 1792721050554,
+        "prefix_elapsed_ms": 74420,
+        "processes": [
+          {
+            "delta_bytes": 376832,
+            "idle_private_bytes": 10612736,
+            "pid": 3232,
+            "prefix_private_bytes": 10235904,
+            "role": "storage.mojom.StorageService"
+          },
+          {
+            "delta_bytes": -29761536,
+            "idle_private_bytes": 86900736,
+            "pid": 18436,
+            "prefix_private_bytes": 116662272,
+            "role": "workbench_renderer_group"
+          },
+          {
+            "delta_bytes": 1376256,
+            "idle_private_bytes": 40112128,
+            "pid": 29688,
+            "prefix_private_bytes": 38735872,
+            "role": "chrome_browser_ui_renderer"
+          },
+          {
+            "delta_bytes": 966656,
+            "idle_private_bytes": 18575360,
+            "pid": 36508,
+            "prefix_private_bytes": 17608704,
+            "role": "unclassified_renderer"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 2904064,
+            "pid": 49112,
+            "prefix_private_bytes": 2904064,
+            "role": "unclassified"
+          },
+          {
+            "delta_bytes": -1613824,
+            "idle_private_bytes": 47853568,
+            "pid": 65616,
+            "prefix_private_bytes": 49467392,
+            "role": "browser"
+          },
+          {
+            "delta_bytes": -1933312,
+            "idle_private_bytes": 15450112,
+            "pid": 67632,
+            "prefix_private_bytes": 17383424,
+            "role": "network.mojom.NetworkService"
+          },
+          {
+            "delta_bytes": -548864,
+            "idle_private_bytes": 108335104,
+            "pid": 67852,
+            "prefix_private_bytes": 108883968,
+            "role": "GPU"
+          },
+          {
+            "delta_bytes": 15536128,
+            "idle_private_bytes": 15536128,
+            "pid": 72180,
+            "prefix_private_bytes": 0,
+            "role": "unclassified"
+          }
+        ],
+        "scope": "Exact two group-private-median samples, not sums of per-PID medians. Late/unknown identities remain counted.",
+        "tail_elapsed_ms": 38696
+      },
+      "working_delta_bytes": 20774912
+    },
+    {
+      "directory": "run3",
+      "idle_final_five": {
+        "elapsed_ms": [
+          38535,
+          39262,
+          39454,
+          39637,
+          40416
+        ],
+        "private_median_bytes": 347181056,
+        "process_counts": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "working_median_bytes": 700702720
+      },
+      "idle_interval_ms": {
+        "max": 866,
+        "median": 187
+      },
+      "idle_private_range_bytes": [
+        347156480,
+        389644288
+      ],
+      "idle_sample_count": 103,
+      "idle_working_range_bytes": [
+        699949056,
+        734318592
+      ],
+      "normal_all20_queries_500ms_pass": true,
+      "normal_private_peak_bytes": 405868544,
+      "normal_query_max_ms": 93.3304000000062,
+      "normal_working_peak_bytes": 715550720,
+      "observer": {
+        "condition": "B",
+        "native_qualification": {
+          "exported_root_dump_ids": [
+            "0x0",
+            "0x1"
+          ],
+          "native_markers_us": [
+            591811212669,
+            591811361896,
+            591852240431,
+            591852345640
+          ]
+        },
+        "prefix_to_tail_ms": 368
+      },
+      "original_250_mib_flags": {
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision.",
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false
+      },
+      "prefix_final_five": {
+        "elapsed_ms": [
+          75986,
+          76789,
+          76952,
+          77145,
+          77850
+        ],
+        "private_median_bytes": 364658688,
+        "process_counts": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "working_median_bytes": 680329216
+      },
+      "private_declines_10_mib": true,
+      "private_delta_bytes": -17477632,
+      "private_median_sample_process_changes": {
+        "birth_bound_unix_ms": 1792721173162,
+        "prefix_elapsed_ms": 77145,
+        "processes": [
+          {
+            "delta_bytes": -7208960,
+            "idle_private_bytes": 105582592,
+            "pid": 40032,
+            "prefix_private_bytes": 112791552,
+            "role": "GPU"
+          },
+          {
+            "delta_bytes": 376832,
+            "idle_private_bytes": 10649600,
+            "pid": 43812,
+            "prefix_private_bytes": 10272768,
+            "role": "storage.mojom.StorageService"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 2932736,
+            "pid": 47244,
+            "prefix_private_bytes": 2932736,
+            "role": "unclassified"
+          },
+          {
+            "delta_bytes": -1777664,
+            "idle_private_bytes": 15601664,
+            "pid": 61572,
+            "prefix_private_bytes": 17379328,
+            "role": "network.mojom.NetworkService"
+          },
+          {
+            "delta_bytes": 978944,
+            "idle_private_bytes": 18145280,
+            "pid": 65148,
+            "prefix_private_bytes": 17166336,
+            "role": "unclassified_renderer"
+          },
+          {
+            "delta_bytes": -25149440,
+            "idle_private_bytes": 87048192,
+            "pid": 70672,
+            "prefix_private_bytes": 112197632,
+            "role": "workbench_renderer_group"
+          },
+          {
+            "delta_bytes": 1327104,
+            "idle_private_bytes": 42733568,
+            "pid": 70888,
+            "prefix_private_bytes": 41406464,
+            "role": "chrome_browser_ui_renderer"
+          },
+          {
+            "delta_bytes": -1474560,
+            "idle_private_bytes": 49037312,
+            "pid": 71924,
+            "prefix_private_bytes": 50511872,
+            "role": "browser"
+          },
+          {
+            "delta_bytes": 15450112,
+            "idle_private_bytes": 15450112,
+            "pid": 72424,
+            "prefix_private_bytes": 0,
+            "role": "unclassified"
+          }
+        ],
+        "scope": "Exact two group-private-median samples, not sums of per-PID medians. Late/unknown identities remain counted.",
+        "tail_elapsed_ms": 39454
+      },
+      "working_delta_bytes": 20373504
+    },
+    {
+      "directory": "run4",
+      "idle_final_five": {
+        "elapsed_ms": [
+          38616,
+          39437,
+          39602,
+          39782,
+          40515
+        ],
+        "private_median_bytes": 329306112,
+        "process_counts": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "working_median_bytes": 664477696
+      },
+      "idle_interval_ms": {
+        "max": 861,
+        "median": 185
+      },
+      "idle_private_range_bytes": [
+        329306112,
+        371585024
+      ],
+      "idle_sample_count": 106,
+      "idle_working_range_bytes": [
+        664473600,
+        699162624
+      ],
+      "normal_all20_queries_500ms_pass": true,
+      "normal_private_peak_bytes": 413478912,
+      "normal_query_max_ms": 96.43430000000808,
+      "normal_working_peak_bytes": 730873856,
+      "observer": {
+        "condition": "A",
+        "native_qualification": null,
+        "prefix_to_tail_ms": 0
+      },
+      "original_250_mib_flags": {
+        "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision.",
+        "sampled_private_bytes_below_target": false,
+        "sampled_sum_working_set_below_target": false
+      },
+      "prefix_final_five": {
+        "elapsed_ms": [
+          74248,
+          75025,
+          75200,
+          75380,
+          76185
+        ],
+        "private_median_bytes": 373075968,
+        "process_counts": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "working_median_bytes": 700358656
+      },
+      "private_declines_10_mib": true,
+      "private_delta_bytes": -43769856,
+      "private_median_sample_process_changes": {
+        "birth_bound_unix_ms": 1792721296306,
+        "prefix_elapsed_ms": 75025,
+        "processes": [
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 20008960,
+            "pid": 32688,
+            "prefix_private_bytes": 20008960,
+            "role": "unclassified_renderer"
+          },
+          {
+            "delta_bytes": -2150400,
+            "idle_private_bytes": 15679488,
+            "pid": 33632,
+            "prefix_private_bytes": 17829888,
+            "role": "network.mojom.NetworkService"
+          },
+          {
+            "delta_bytes": -7680000,
+            "idle_private_bytes": 106061824,
+            "pid": 46196,
+            "prefix_private_bytes": 113741824,
+            "role": "GPU"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 3014656,
+            "pid": 57588,
+            "prefix_private_bytes": 3014656,
+            "role": "unclassified"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 10276864,
+            "pid": 57816,
+            "prefix_private_bytes": 10276864,
+            "role": "storage.mojom.StorageService"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 36995072,
+            "pid": 70196,
+            "prefix_private_bytes": 36995072,
+            "role": "chrome_browser_ui_renderer"
+          },
+          {
+            "delta_bytes": 0,
+            "idle_private_bytes": 2719744,
+            "pid": 76592,
+            "prefix_private_bytes": 2719744,
+            "role": "unclassified"
+          },
+          {
+            "delta_bytes": -31059968,
+            "idle_private_bytes": 87527424,
+            "pid": 77252,
+            "prefix_private_bytes": 118587392,
+            "role": "workbench_renderer_group"
+          },
+          {
+            "delta_bytes": -2879488,
+            "idle_private_bytes": 47022080,
+            "pid": 79744,
+            "prefix_private_bytes": 49901568,
+            "role": "browser"
+          }
+        ],
+        "scope": "Exact two group-private-median samples, not sums of per-PID medians. Late/unknown identities remain counted.",
+        "tail_elapsed_ms": 39602
+      },
+      "working_delta_bytes": -35880960
+    }
+  ],
+  "scope": "Late observer bundle only; whole-group bytes include observer costs. No mechanism, saved-byte claim or normal peak replacement."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-005",
+  "title": "Lazy borrowed access with actual cached report payloads",
+  "status": "measured",
+  "scope": "Native private indexed stores and borrowed query projections; no consumer adoption",
+  "baseline": "Indexed inline rows borrowed directly and EXP-004 sparse eager views on identical first-eight data",
+  "candidate": "Private lazy borrowed enum resolving typed payloads on access, no full-row clone cache",
+  "parity": [
+    "Full typed field, indexed lookup and row JSON equality for base and cached-report first-eight inputs",
+    "Complete ordered hot/report query projections equal before timing and across isolated variants",
+    "Native/WASM consumer API, update and export/revision parity remain adoption gates"
+  ],
+  "metrics": [
+    "constructed-store retained/peak requested bytes",
+    "query scratch retained/peak requested bytes and calls",
+    "20-query elapsed time",
+    "borrowed handle/player-view native size"
+  ],
+  "artifacts": [
+    "adapters/icelines/src/sparse_access.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-08.md",
+    "docs/research/2026-10-17-borrowed-storage-seam.md",
+    "evidence/EXP-005.md",
+    "evidence/exp005-access-windows-001.json"
+  ],
+  "owner_role": ".roles/stakeholders/consumer.md"
+}

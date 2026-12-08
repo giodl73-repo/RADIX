@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-032",
+  "title": "Batch render completion after geometry and draw",
+  "status": "measured",
+  "scope": "Synthetic component ABBA; no full-workload memory acceptance",
+  "baseline": "Original EXP026 retained HTML/CSS/table modules, bootstrap disabled",
+  "candidate": "Complete disabled/resultCount writes in finally after draw, preserving thrown draw state",
+  "parity": [
+    "Identical14 synthetic snapshots and throwing-draw final state",
+    "Full native render totals include nested draw"
+  ],
+  "metrics": [
+    "At least25% fewer full-render Layout events in both opposite-order pairs",
+    "Native durations and outside layout kept separate"
+  ],
+  "artifacts": [
+    "experiments/EXP-032-render-state.md",
+    "adapters/browser/cached-scroll.mjs",
+    "adapters/browser/cached-scroll-analysis.py",
+    "context/waves/2026-10-17-foundation/pulses/pulse-38.md",
+    "evidence/EXP-032.md",
+    "evidence/exp032-summary.json",
+    "evidence/exp032-custody.json",
+    "signals/roles/check/render-state-roles-check-2026-10-22.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

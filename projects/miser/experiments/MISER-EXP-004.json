@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-004",
+  "title": "Typed hot rows with sparse real report payloads",
+  "status": "measured",
+  "scope": "measured native private indexed-row-store prototype; real base and synthetic enrichment; WASM and consumer adoption pending",
+  "baseline": "Pinned EXP-002 normalized rows; identically cloned inner buffers; indexed Vec<SeasonStats>, not full StatsRepository",
+  "candidate": "Private hot row and separately typed sparse stores; borrowed-view seam and lookup costs explicit",
+  "parity": [
+    "Every field, missing bit, source/export/revision, goalie and stint ordering invariant preserved",
+    "Full native and WASM serialization and query parity before adoption"
+  ],
+  "metrics": [
+    "retained requested bytes",
+    "construction/conversion peak requested bytes",
+    "allocation/reallocation calls",
+    "load/query/export time",
+    "separate WASM linear and browser memory"
+  ],
+  "artifacts": [
+    "docs/research/2026-10-17-optimized-storage-design.md",
+    "evidence/EXP-002.md",
+    "adapters/icelines/src/sparse.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-07.md",
+    "evidence/EXP-004.md",
+    "evidence/exp004-sparse-windows-001.json"
+  ],
+  "owner_role": ".roles/parliament/layout.md"
+}

@@ -1,0 +1,1323 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-004",
+  "scope": "native-private-indexed-row-store-first-eight",
+  "source_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "catalog_sha256": "8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
+  "adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "miser_revision": "58584e8dd5159badf8a6864975821b7507867d38",
+  "miser_dirty": false,
+  "platform": "windows-x86_64",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "profile": "release",
+  "pointer_bits": 64,
+  "allocator": "std::alloc::System with requested-byte counters",
+  "parity_packages": 75,
+  "parity_rows": 48674,
+  "repetitions": 5,
+  "inline_row_bytes": 816,
+  "hot_row_bytes": 192,
+  "table_owner_bytes": 192,
+  "base_occupancy": [
+    0,
+    0,
+    607,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "samples": [
+    {
+      "variant": "inline",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 1896900
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14482400
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6231400
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1863800
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 65536,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1736300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 12870500
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 5761000
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1511300
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 8297590,
+        "peak_requested_bytes": 8297590,
+        "allocation_calls": 26543,
+        "cumulative_requested_bytes": 8362870,
+        "elapsed_ns": 3771600
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 65536,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1644500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 20064900
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6113700
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1967800
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 8297590,
+        "peak_requested_bytes": 8297590,
+        "allocation_calls": 26543,
+        "cumulative_requested_bytes": 8362870,
+        "elapsed_ns": 3901200
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 2734500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 28797900
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6674200
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1913900
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 1830400
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16001800
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6597400
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 2292100
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 65536,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1523300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16801100
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6207300
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1894000
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 8297590,
+        "peak_requested_bytes": 8297590,
+        "allocation_calls": 26543,
+        "cumulative_requested_bytes": 8362870,
+        "elapsed_ns": 4323700
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 65536,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 2229500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14380700
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 7493500
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1536600
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 8297590,
+        "peak_requested_bytes": 8297590,
+        "allocation_calls": 26543,
+        "cumulative_requested_bytes": 8362870,
+        "elapsed_ns": 4239600
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 1978600
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 18975200
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 6384500
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1976700
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6082875,
+        "peak_requested_bytes": 6082875,
+        "allocation_calls": 13267,
+        "cumulative_requested_bytes": 6082875,
+        "elapsed_ns": 2130100
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 15625800
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 5696500
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 2238400
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "base",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 65536,
+      "construction": {
+        "retained_requested_bytes": 2214715,
+        "peak_requested_bytes": 2214715,
+        "allocation_calls": 13276,
+        "cumulative_requested_bytes": 2279995,
+        "elapsed_ns": 1503000
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14503400
+      },
+      "query_checksum": 153070530177454820,
+      "serialization": {
+        "retained_requested_bytes": 8388608,
+        "peak_requested_bytes": 9094656,
+        "allocation_calls": 18,
+        "cumulative_requested_bytes": 17483136,
+        "elapsed_ns": 7007600
+      },
+      "normalized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "materialization": {
+        "retained_requested_bytes": 5878059,
+        "peak_requested_bytes": 5878059,
+        "allocation_calls": 13266,
+        "cumulative_requested_bytes": 5878059,
+        "elapsed_ns": 1714900
+      },
+      "materialized_sha256": "665003d0d0b1c4299ab1f4104da2ad8e76d2340e8cec49f6386ba07cb0ae424b",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 8297590,
+        "peak_requested_bytes": 8297590,
+        "allocation_calls": 26543,
+        "cumulative_requested_bytes": 8362870,
+        "elapsed_ns": 4055700
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6099752,
+        "peak_requested_bytes": 6099752,
+        "allocation_calls": 14481,
+        "cumulative_requested_bytes": 6099752,
+        "elapsed_ns": 2087800
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 15393800
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 13184900
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 2554800
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 2392064,
+      "construction": {
+        "retained_requested_bytes": 4558120,
+        "peak_requested_bytes": 4558120,
+        "allocation_calls": 14565,
+        "cumulative_requested_bytes": 6947560,
+        "elapsed_ns": 1863300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 20922400
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11896000
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 1927400
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 10657872,
+        "peak_requested_bytes": 10657872,
+        "allocation_calls": 29046,
+        "cumulative_requested_bytes": 13047312,
+        "elapsed_ns": 4592600
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 2392064,
+      "construction": {
+        "retained_requested_bytes": 4558120,
+        "peak_requested_bytes": 4558120,
+        "allocation_calls": 14565,
+        "cumulative_requested_bytes": 6947560,
+        "elapsed_ns": 2010300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 21235700
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 12215500
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 1918200
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 10657872,
+        "peak_requested_bytes": 10657872,
+        "allocation_calls": 29046,
+        "cumulative_requested_bytes": 13047312,
+        "elapsed_ns": 5677400
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6099752,
+        "peak_requested_bytes": 6099752,
+        "allocation_calls": 14481,
+        "cumulative_requested_bytes": 6099752,
+        "elapsed_ns": 2306500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 23484500
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 12468900
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 1937900
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6099752,
+        "peak_requested_bytes": 6099752,
+        "allocation_calls": 14481,
+        "cumulative_requested_bytes": 6099752,
+        "elapsed_ns": 2040800
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 21516000
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11931500
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 2448600
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 2392064,
+      "construction": {
+        "retained_requested_bytes": 4558120,
+        "peak_requested_bytes": 4558120,
+        "allocation_calls": 14565,
+        "cumulative_requested_bytes": 6947560,
+        "elapsed_ns": 2160100
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 22286700
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 13433900
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 2459500
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 10657872,
+        "peak_requested_bytes": 10657872,
+        "allocation_calls": 29046,
+        "cumulative_requested_bytes": 13047312,
+        "elapsed_ns": 4635100
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 2392064,
+      "construction": {
+        "retained_requested_bytes": 4558120,
+        "peak_requested_bytes": 4558120,
+        "allocation_calls": 14565,
+        "cumulative_requested_bytes": 6947560,
+        "elapsed_ns": 2142500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 21581600
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11741500
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 1816500
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 10657872,
+        "peak_requested_bytes": 10657872,
+        "allocation_calls": 29046,
+        "cumulative_requested_bytes": 13047312,
+        "elapsed_ns": 4229500
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6099752,
+        "peak_requested_bytes": 6099752,
+        "allocation_calls": 14481,
+        "cumulative_requested_bytes": 6099752,
+        "elapsed_ns": 2328800
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 17265500
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11538800
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 2272600
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6099752,
+        "peak_requested_bytes": 6099752,
+        "allocation_calls": 14481,
+        "cumulative_requested_bytes": 6099752,
+        "elapsed_ns": 2214500
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 17303100
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11890400
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 1961200
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "rich-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 2392064,
+      "construction": {
+        "retained_requested_bytes": 4558120,
+        "peak_requested_bytes": 4558120,
+        "allocation_calls": 14565,
+        "cumulative_requested_bytes": 6947560,
+        "elapsed_ns": 2329000
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 22005900
+      },
+      "query_checksum": 14392974507138846916,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 11563200
+      },
+      "normalized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "materialization": {
+        "retained_requested_bytes": 5894936,
+        "peak_requested_bytes": 5894936,
+        "allocation_calls": 14480,
+        "cumulative_requested_bytes": 5894936,
+        "elapsed_ns": 2094700
+      },
+      "materialized_sha256": "a0e51fb059c93b2d6ade9b5d86d4f8a2aa133aa86a3a507c9df55900659ee6d4",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 10657872,
+        "peak_requested_bytes": 10657872,
+        "allocation_calls": 29046,
+        "cumulative_requested_bytes": 13047312,
+        "elapsed_ns": 4380800
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6258277,
+        "peak_requested_bytes": 6258277,
+        "allocation_calls": 25875,
+        "cumulative_requested_bytes": 6258277,
+        "elapsed_ns": 2778300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16764600
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 17282400
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2440500
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 5373952,
+      "construction": {
+        "retained_requested_bytes": 7698533,
+        "peak_requested_bytes": 7698533,
+        "allocation_calls": 25971,
+        "cumulative_requested_bytes": 13069861,
+        "elapsed_ns": 3813200
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14128900
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 16760300
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2450200
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 13956810,
+        "peak_requested_bytes": 13956810,
+        "allocation_calls": 51846,
+        "cumulative_requested_bytes": 19328138,
+        "elapsed_ns": 6209500
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 5373952,
+      "construction": {
+        "retained_requested_bytes": 7698533,
+        "peak_requested_bytes": 7698533,
+        "allocation_calls": 25971,
+        "cumulative_requested_bytes": 13069861,
+        "elapsed_ns": 4070200
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16502600
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 17573100
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2277900
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 13956810,
+        "peak_requested_bytes": 13956810,
+        "allocation_calls": 51846,
+        "cumulative_requested_bytes": 19328138,
+        "elapsed_ns": 8179900
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6258277,
+        "peak_requested_bytes": 6258277,
+        "allocation_calls": 25875,
+        "cumulative_requested_bytes": 6258277,
+        "elapsed_ns": 2589300
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 24908500
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 17449300
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2423000
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6258277,
+        "peak_requested_bytes": 6258277,
+        "allocation_calls": 25875,
+        "cumulative_requested_bytes": 6258277,
+        "elapsed_ns": 2674000
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14638100
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 18525300
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2918800
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 5373952,
+      "construction": {
+        "retained_requested_bytes": 7698533,
+        "peak_requested_bytes": 7698533,
+        "allocation_calls": 25971,
+        "cumulative_requested_bytes": 13069861,
+        "elapsed_ns": 3395400
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 14580300
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 16035700
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2255100
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 13956810,
+        "peak_requested_bytes": 13956810,
+        "allocation_calls": 51846,
+        "cumulative_requested_bytes": 19328138,
+        "elapsed_ns": 6652500
+      }
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 5373952,
+      "construction": {
+        "retained_requested_bytes": 7698533,
+        "peak_requested_bytes": 7698533,
+        "allocation_calls": 25971,
+        "cumulative_requested_bytes": 13069861,
+        "elapsed_ns": 3302200
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 15074800
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 15820700
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2218800
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 13956810,
+        "peak_requested_bytes": 13956810,
+        "allocation_calls": 51846,
+        "cumulative_requested_bytes": 19328138,
+        "elapsed_ns": 6208700
+      }
+    },
+    {
+      "variant": "inline",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6258277,
+        "peak_requested_bytes": 6258277,
+        "allocation_calls": 25875,
+        "cumulative_requested_bytes": 6258277,
+        "elapsed_ns": 2885400
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16595700
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 17042000
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2529000
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "inline",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 5144064,
+      "payload_capacity_bytes": 0,
+      "construction": {
+        "retained_requested_bytes": 6258277,
+        "peak_requested_bytes": 6258277,
+        "allocation_calls": 25875,
+        "cumulative_requested_bytes": 6258277,
+        "elapsed_ns": 3634700
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 28898500
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 17407500
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2473700
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": null
+    },
+    {
+      "variant": "sparse",
+      "occupancy": "dense-stress-synthetic",
+      "rows": 6304,
+      "index_capacity": 7168,
+      "row_capacity_bytes": 1210368,
+      "payload_capacity_bytes": 5373952,
+      "construction": {
+        "retained_requested_bytes": 7698533,
+        "peak_requested_bytes": 7698533,
+        "allocation_calls": 25971,
+        "cumulative_requested_bytes": 13069861,
+        "elapsed_ns": 5070900
+      },
+      "query_20": {
+        "retained_requested_bytes": 0,
+        "peak_requested_bytes": 1412096,
+        "allocation_calls": 40,
+        "cumulative_requested_bytes": 28241920,
+        "elapsed_ns": 16484300
+      },
+      "query_checksum": 11744745786874150876,
+      "serialization": {
+        "retained_requested_bytes": 16777216,
+        "peak_requested_bytes": 17483264,
+        "allocation_calls": 19,
+        "cumulative_requested_bytes": 34260352,
+        "elapsed_ns": 19182700
+      },
+      "normalized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "materialization": {
+        "retained_requested_bytes": 6053461,
+        "peak_requested_bytes": 6053461,
+        "allocation_calls": 25874,
+        "cumulative_requested_bytes": 6053461,
+        "elapsed_ns": 2309200
+      },
+      "materialized_sha256": "6bc0c57a6842ef041fa656dbdda9d69682f7fe2bc2ac7bb67198c9a5e7c0d66d",
+      "conversion_coexistence": {
+        "retained_requested_bytes": 13956810,
+        "peak_requested_bytes": 13956810,
+        "allocation_calls": 51846,
+        "cumulative_requested_bytes": 19328138,
+        "elapsed_ns": 6344700
+      }
+    }
+  ]
+}

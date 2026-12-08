@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "scripts/build-browser.mjs",
+    "--sparse-storage",
+    "--offline"
+  ],
+  "source": "c92d4e006027bf7cb6f1480527399250582d2754",
+  "features": [
+    "sparse-storage"
+  ],
+  "wasm_sha256": "f0f6c2f1c84cd3a4f0aa9ccabfc460ab3f01cc9592c5e694a390fc49d738cb99",
+  "matches_measured_sparse_wasm": true,
+  "production_builder_and_verifier_pass": true,
+  "cache_scope": "Warm browser-release artifacts copied from the same source checkout with unchanged Rust/manifests/lock; Cargo revalidates fingerprints. All OS sampling completed before build."
+}

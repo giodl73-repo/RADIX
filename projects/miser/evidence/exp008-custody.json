@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "scope": "native actual catalog semantic parity; not a benchmark",
+  "miser_revision": "936286f109539d023fa3635e289d30e42a08ca60",
+  "miser_clean_before_and_after": true,
+  "consumer_revision": "fdd9f9b9cbc5bafc7d88b53536ed4a7706118d2c",
+  "report": "evidence/exp008-core-catalog-windows-001.json",
+  "report_sha256": "20740cc138e2b54a35491a64d6cda6cbd7ef6e9a42b4cdf3782cfe496a3b3bf1",
+  "executable_sha256": "9c41e6ba1997444f975ef35f48dfeaf69b80f4603556e09565f9956136135ab9",
+  "adapter_lock_sha256": "9620ce3c489b3d76f27d3b9dd4cb618a07da18a98d4297f42fabd941a4635b31",
+  "adapter_manifest_sha256": "3569266d0d316ab490115ee59c9557a097ed3d8e360cc21c2219a21090733a80",
+  "historical_adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "non_consumer_lock_records_unchanged": 100,
+  "build": {
+    "incremental": false,
+    "dev_debug": 0,
+    "test_debug": 0,
+    "jobs": 1,
+    "profile": "debug"
+  },
+  "checks": {
+    "root_tests": 9,
+    "historical_adapter_all_features_tests": 19,
+    "actual_catalog_probe_tests": 20,
+    "root_and_both_adapter_clippy": "passed",
+    "root_and_both_adapter_fmt": "passed",
+    "repository_check": "passed",
+    "negative_replay_checks": 3
+  },
+  "initial_failure": "new synthetic test used games_played instead of gp; corrected before passing tests; initial compiler log retained",
+  "logs": [
+    {
+      "path": "evidence/exp008-validation/core-binding-baseline-clippy.log.gz",
+      "sha256": "8596b6244905bafd77c158d6918c2898242fc2a25509a8732d013f988575c87d",
+      "uncompressed_sha256": "c519e908d42a82da1df7bb6609da375dab73287068bbee618dd0c9c208a782e7"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-baseline-test.log.gz",
+      "sha256": "48ed700606ca04f0ed950c7c0423b676f95e3d76efbf114ef26c25a9ccf258d0",
+      "uncompressed_sha256": "363157cd2ee511db8ff836db9b6a32ccf61ac3478e6cf34122feade9e0143413"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-build-final.log.gz",
+      "sha256": "c296efac3809774ca77fc6631bdc809b92069349a4c3c94cb09915bb4e446aeb",
+      "uncompressed_sha256": "6c439899825ea2899a2631b9f1995f15fd47b5348dbab61921af20b849af295b"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-build.log.gz",
+      "sha256": "f037b465acc5e821f9d9a488d013bd599e2856bebd449344b703fe8a6bd54128",
+      "uncompressed_sha256": "0d63b1991ca559c61e5f4dffad80793ea00fee91da2b4a40a9c3561b66e56cae"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-clippy-final.log.gz",
+      "sha256": "76bccd9783be6b312094ad0b72e3f462f3f9341011aa570c046b81b3f18b64bd",
+      "uncompressed_sha256": "a5442298bfaf1db5bb3e4adfe138ac4f99271d72f08c43e50bd36de284cda34b"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-clippy.log.gz",
+      "sha256": "08078175da5dc685b3331144e54a7c480196279e4d21b1a18e8e7a9c58286c19",
+      "uncompressed_sha256": "4f56ad29d0e731821204538b56f2e9843d1321da4bd586b7c8e139ed21f9f950"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-replay.log.gz",
+      "sha256": "87a5a8cda6e8d50483e5cccee65c688149cf70ce517e2a76c102efe3654e8621",
+      "uncompressed_sha256": "4c84b0e565467095d3e2b28655120351d0bcfc1c06f360985eca38d67b89aa0e"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-root-clippy.log.gz",
+      "sha256": "4343fbcbe0cc5620a53aaf6c03547338a3f978b55ef7157f0c415c233b618c07",
+      "uncompressed_sha256": "f717405267f3fa4e1a3ec16fdc3d9267e0c74d7d116e0d27be1d024d3aba5350"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-root-test.log.gz",
+      "sha256": "c8ce36d2d32693892cc742f0e91fafe4bd012fc5550da35426c1e3e4cc5d0f69",
+      "uncompressed_sha256": "ccb7b3d38cb80ce94aaa81c4f0e9ac101976805da66a88f4a64e32b30f2fff61"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-test-final.log.gz",
+      "sha256": "620b463e7e50b8c952abdddf5b6943e2b466ca5fca451d9c0a355e71cabfc9b6",
+      "uncompressed_sha256": "1db1556ca94da7d80eb84a714a34dbcfee5a4d9fc9dc1c4b6af92a6e1a4b64b8"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-test-recovery.log.gz",
+      "sha256": "563137d7a54c0023ff30f9ee49f6709b5270d91a2f2a59e58c542458001b24fc",
+      "uncompressed_sha256": "1d7ec111718329d8e83b908a70ff316ec62d8625854f3e296576f6412d61c9c0"
+    },
+    {
+      "path": "evidence/exp008-validation/core-binding-test.log.gz",
+      "sha256": "81a82761b4830b97ffa36f218492d5765b961dabfbd270e42d7a14c5b5bc5e93",
+      "uncompressed_sha256": "66fa6bb6775abd5069e5638b81040981782cf1ddcf0cb16cdb89d74cd72ce802"
+    }
+  ],
+  "compiled_manifest_and_lock": [
+    {
+      "source": "adapters/icelines-read/Cargo.toml",
+      "retained_build_bytes": "evidence/exp008-validation/Cargo.toml.build-input.gz",
+      "build_bytes_sha256": "3569266d0d316ab490115ee59c9557a097ed3d8e360cc21c2219a21090733a80",
+      "normalized_commit_blob_sha256": "87163a57bf8144c78f27c94594479e7c013e0de277fb4987c107bde058178df0",
+      "compressed_sha256": "845eb8dc0f980d5777016d46c7c5c5c31d04485c6bc3f4311cb03bc9c856d8cf"
+    },
+    {
+      "source": "adapters/icelines-read/Cargo.lock",
+      "retained_build_bytes": "evidence/exp008-validation/Cargo.lock.build-input.gz",
+      "build_bytes_sha256": "9620ce3c489b3d76f27d3b9dd4cb618a07da18a98d4297f42fabd941a4635b31",
+      "normalized_commit_blob_sha256": "d1912e680373ca99f33ca64d6efb5a7fd58406224878019272a9128e79668fab",
+      "compressed_sha256": "26c68bc2d23bab618c735c99e88a3daf56d488634e29040889e380dd33761eed"
+    }
+  ],
+  "newline_custody": "Measured Windows manifest/lock have CRLF; eol=lf normalizes committed blobs. Compressed exact build inputs retain the measured bytes. This is a newline-only difference, verified against the producer commit."
+}

@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 118839623237,
+      "run_id": 39484014027,
+      "workflow_name": "Rust lab checks",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/giodl73-repo/MISER/actions/runs/39484014027",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVN6qic8AAAAbq2S-RQ",
+      "head_sha": "306ae788c1e9c0dec5889c1bb83c002bd9e28ea5",
+      "url": "https://api.github.com/repos/giodl73-repo/MISER/actions/jobs/118839623237",
+      "html_url": "https://github.com/giodl73-repo/MISER/actions/runs/39484014027/job/118839623237",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-20T19:30:17Z",
+      "started_at": "2026-10-20T19:30:17Z",
+      "completed_at": "2026-10-20T19:30:20Z",
+      "name": "check",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/giodl73-repo/MISER/check-runs/118839623237",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 0,
+      "runner_name": "",
+      "runner_group_id": 0,
+      "runner_group_name": ""
+    }
+  ]
+}

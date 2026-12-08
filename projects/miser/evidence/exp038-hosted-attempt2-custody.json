@@ -1,0 +1,12 @@
+[
+  {
+    "path": "evidence/exp038-preflight-raw/hosted-attempt2.json.gz",
+    "raw_sha256": "8ca26af562b213baa06b4d83a82e67a708fdd58747f186cbfb2232c4fabc7431",
+    "gzip_sha256": "03427c5bc5e9dc6ebc65617b5582dcb495ee88711ed764bb379787d844135a18"
+  },
+  {
+    "path": "evidence/exp038-preflight-raw/hosted-attempt2.log.gz",
+    "raw_sha256": "530ad64b5d6d1196d727272cabad6a0b5ae13ab5146310ea52bcb36a6c6950ee",
+    "gzip_sha256": "60762ec266a6409b61f4b3a409d9824883a9fcbaad86f2620a41682a0e8f2dbd"
+  }
+]

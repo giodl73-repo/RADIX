@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "MISER-001",
+      "title": "Foundation and review guidance",
+      "status": "done",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "README.md",
+      "acceptance": "Rust checks, six review lenses, doctrine, reviewed tracker, and clean published private repository."
+    },
+    {
+      "id": "MISER-002",
+      "title": "Synthetic sparse-payload experiment",
+      "status": "done",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "evidence/README.md",
+      "acceptance": "Field-level parity, requested-byte instrumentation, isolated repeated sparse/dense/empty runs, and honest evidence interpretation."
+    },
+    {
+      "id": "MISER-003",
+      "title": "IceLines full-crate inventory and corpus adapter",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-002.md",
+      "acceptance": "Pinned sources/corpus; layout, ownership, capacity, cardinality and native allocation baseline across the crate."
+    },
+    {
+      "id": "MISER-004",
+      "title": "IceLines native and WASM adoption",
+      "status": "in-progress",
+      "owner_role": ".roles/stakeholders/consumer.md",
+      "artifact": "evidence/EXP-011.md",
+      "acceptance": "Real end-to-end gain with unchanged workload; semantic/API/serialization parity, separate browser metrics, and reversible migration."
+    },
+    {
+      "id": "MISER-005",
+      "title": "Second consumer and reusable guidance",
+      "status": "planned",
+      "owner_role": ".roles/editorial/teach.md",
+      "artifact": "design/PRINCIPLES.md",
+      "acceptance": "Reproduce or refute an experiment in another Rust consumer; publish bounded guidance including density and regressions."
+    },
+    {
+      "id": "MISER-006",
+      "title": "FERRIS and portfolio integration",
+      "status": "planned",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "README.md",
+      "acceptance": "Explicit adapter and portfolio registration using existing conventions, without coupling the lab to a build platform."
+    },
+    {
+      "id": "MISER-007",
+      "title": "Portable WASM learning explorer",
+      "status": "planned",
+      "owner_role": ".roles/stakeholders/consumer.md",
+      "artifact": "CONTEXT.md",
+      "acceptance": "Owner-approved access boundary; same Rust core in a useful browser explorer, separate modeled/native measurements, reproducible WASM build and browser evidence."
+    },
+    {
+      "id": "MISER-008",
+      "title": "Clear account billing blocker and verify hosted Linux CI",
+      "status": "done",
+      "owner_role": ".roles/stakeholders/keeper.md",
+      "artifact": "evidence/PUBLICATION.md",
+      "acceptance": "Account permits GitHub Actions jobs; run current-main CI and retain actual Linux test, parity, checker, and release-smoke results."
+    },
+    {
+      "id": "MISER-009",
+      "title": "Measure right-sized finalized stint vectors",
+      "status": "done",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-003.md",
+      "acceptance": "Direct baseline/candidate construction on pinned real corpus; full row/serialization parity; allocation, load/query and conversion-peak tradeoffs; no cloned-baseline capacity loss."
+    },
+    {
+      "id": "MISER-010",
+      "title": "Prototype typed hot rows and sparse report stores",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-010.md",
+      "acceptance": "Preserve payload widths/missingness and equivalent lookup/index functionality; include rich report densities and borrowed-view seam costs; native/WASM parity before adoption."
+    },
+    {
+      "id": "MISER-011",
+      "title": "Deferred: remaining browser memory attribution",
+      "status": "planned",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "evidence/EXP-036.md",
+      "acceptance": "Separate GPU/compositor, renderer/UI/JS, worker backing-store and allocator high-water costs under unchanged launch and75-package workload; preserve functionality and fixed250MiB gate; retain repeated raw positive/negative outcomes before any default adoption. Parked by owner after EXP036; resume only for a concrete product decision, not another observer-only experiment."
+    },
+    {
+      "id": "MISER-012",
+      "title": "Prototype cold resident repositories from measured owner split",
+      "status": "in-progress",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-026.md",
+      "acceptance": "Exact actual-engine owner split and full pre-release parity; then reversible inactive-repository rebuild prototype preserving8 keys/LRU/input budget, full API/detail/export and failed-selection rollback, with native/WASM retained/load-peak/latency and unchanged whole-browser250MiB evidence before adoption."
+    },
+    {
+      "id": "MISER-013",
+      "title": "Diagnose completed browser query timing boundaries",
+      "status": "done",
+      "owner_role": ".roles/parliament/measure.md",
+      "artifact": "evidence/EXP-027.md",
+      "acceptance": "Two fresh full-workload diagnostic runs with correlated submit/post/reply/DOM stamps, Rust validation and raw evidence; bounded next investigation, retaining original 250MiB/500ms failures."
+    },
+    {
+      "id": "MISER-014",
+      "title": "Measure native inline versus boxed stats map values",
+      "status": "done",
+      "owner_role": ".roles/parliament/layout.md",
+      "artifact": "evidence/EXP-037.md",
+      "acceptance": "Four actual-engine ABBA samples, complete resident/query/detail/export parity, retained/peak/calls/time tradeoffs and review preserved. Native21.34%/10.58% retained reduction qualifies adoption review only; setup budget overrun and failures retained. No WASM/browser/default adoption claim."
+    },
+    {
+      "id": "MISER-015",
+      "title": "Review opt-in native boxed stats adoption",
+      "status": "done",
+      "owner_role": ".roles/stakeholders/consumer.md",
+      "artifact": "evidence/NATIVE-BOXED-ADOPTION.md",
+      "acceptance": "Concrete default-off ICELINES proposal with rich-row mutation/eviction coverage and both native feature configurations checked. Finish EXP038 actual native loader/career occupancy and query timing with complete parity, requested/process memory, all raw outcomes and an explicit adoption decision. WASM/browser work stays parked; no default activation is implied."
+    }
+  ]
+}

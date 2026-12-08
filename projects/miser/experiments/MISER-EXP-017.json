@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-017",
+  "title": "Main-context digest buffer census",
+  "status": "measured",
+  "scope": "Instrumented call/WeakRef observations, not normal resource acceptance",
+  "baseline": "Unchanged verified restored sparse artifact",
+  "candidate": "Same full75 actions with main-context digest observer",
+  "parity": [
+    "75 ordered packages, at most8 residents,905/332 imports,20 queries and restart",
+    "Two fresh runs with nine ordered census checkpoints and no dropped records",
+    "Digest source hash and exact explicit clone shape retained"
+  ],
+  "metrics": [
+    "Main-context digest calls and cumulative input bytes",
+    "Not-yet-collected observed input buffers, not exact liveness",
+    "Separate instrumented OS counters; original250MiB gate unchanged"
+  ],
+  "artifacts": [
+    "experiments/EXP-017-buffer-census.md",
+    "adapters/browser/buffers.mjs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-22.md",
+    "examples/buffer_census.rs",
+    "evidence/EXP-017.md",
+    "evidence/exp017-summary.json",
+    "evidence/exp017-custody.json",
+    "signals/roles/check/buffer-census-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

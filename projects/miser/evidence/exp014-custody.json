@@ -1,0 +1,102 @@
+{
+  "experiment": "MISER-EXP-014",
+  "probe_source": "9d9acef",
+  "consumer_tool_source": "971a5be04449ef3a30dcbfb4c97a0056af2623e9",
+  "artifact_source": "023138e8705d39a41472fcad8e935143506b97c9",
+  "sampling_contract": {
+    "requested_interval_ms": 100,
+    "tree_discovery_interval_ms": 500,
+    "maximum_duration_ms": 180000
+  },
+  "framework": {
+    "package": "playwright-core",
+    "version": "1.63.0",
+    "coreBundle_sha256": "549070af3acabb3efcc4f55bfe6210f9f7c2fcf633cf7eaa59bfe60719969171",
+    "source_observations": "CRBrowser auto-attaches to targets; CRServiceWorker enables Runtime in that existing session. Probe creates no worker-target session. This is not proof of why worker lifetime persists.",
+    "network_inspection_disabled": false,
+    "console_inspection_disabled": false,
+    "protocol_types_sha256": "0410ed82a9ac63269dc1471ed249b280e2d461249a3a331e71cdb54cdf10db33"
+  },
+  "protocol_reference": "https://github.com/ChromeDevTools/devtools-protocol/blob/master/json/browser_protocol.json",
+  "files": [
+    {
+      "path": "evidence/exp014-raw/run-1-report.json.gz",
+      "bytes": 6564,
+      "sha256": "9ee369d062d9a9c81a47293a085c6c293f82534cee65347069ddba0688675dfe",
+      "expanded_sha256": "c4e3b349b20f066028ce34b8d5c0eee957265b78317dfe9e59d61acb30f77371"
+    },
+    {
+      "path": "evidence/exp014-raw/run-1-samples.json.gz",
+      "bytes": 5106,
+      "sha256": "621132301c605721383ad7638bcd1c4ee2ef07d0e619979908ab57d5d0203ccd",
+      "expanded_sha256": "d7f54f4bb4e48d25609481b3dbb14769e685f49db99ec5412a3bf53115f3d3c9"
+    },
+    {
+      "path": "evidence/exp014-raw/run-1-trace.json.gz",
+      "bytes": 478712,
+      "sha256": "536e03125508ff0c2013f1eacae5d03dbc7a6e28a3c57b5598ac397795729fde",
+      "expanded_sha256": "203afd2be9e805baf7af67669b778953258acd6b4fe0323977505a3069bd8d71"
+    },
+    {
+      "path": "evidence/exp014-raw/run-1-targets.json.gz",
+      "bytes": 852,
+      "sha256": "566f73dcf3944c8422fe2d727970470ea51cc301627046322b7fed72d32e8285",
+      "expanded_sha256": "f80f09e501ab735de765b585a7da0aa110cced8a1fe607771b85d5b10bd80494"
+    },
+    {
+      "path": "evidence/exp014-raw/run-1-service-worker-versions.json.gz",
+      "bytes": 505,
+      "sha256": "6cad0f7beaaa3ddfb243975ab027ca984672c99fecd3db7cacafbc291fa5fe12",
+      "expanded_sha256": "7bad5e261077ba577b5917c5c38830511e5044b7af7b3ed10135e2568ee30017"
+    },
+    {
+      "path": "evidence/exp014-raw/run-2-report.json.gz",
+      "bytes": 6511,
+      "sha256": "9ebb0d0e8529f9bc10c80563f66d6523eedcb064a01926a0520de09d9e913367",
+      "expanded_sha256": "a8069b179bfdf1a691f774b54e2180f1d62796180ef51044636ad1f39730067d"
+    },
+    {
+      "path": "evidence/exp014-raw/run-2-samples.json.gz",
+      "bytes": 5324,
+      "sha256": "c60def966135974ab13f9ef56f75c92a187c6214fbf38a11a4c71a647d9bbb75",
+      "expanded_sha256": "bb9babb4574ea0b8bc1e3ef3306ceff0d21794aa777cadf74e9381b5c59589b4"
+    },
+    {
+      "path": "evidence/exp014-raw/run-2-trace.json.gz",
+      "bytes": 476940,
+      "sha256": "ddd2f3b914a41720940a8b1005561b2dc8dd191a90568c964a65ad88f83a1627",
+      "expanded_sha256": "7284c05c017465a5808f974cb991062e7318fe77113017a861872bd45c719dbc"
+    },
+    {
+      "path": "evidence/exp014-raw/run-2-targets.json.gz",
+      "bytes": 853,
+      "sha256": "d1412a064a5be5ae443b0e4e83206dfe339ed25a73bc4dd11f0a2f270648cb83",
+      "expanded_sha256": "fc4f9611a59e6cdfdc2a590b4686fdd4e00c87250c7bd82103b604fdfe0f2e9e"
+    },
+    {
+      "path": "evidence/exp014-raw/run-2-service-worker-versions.json.gz",
+      "bytes": 501,
+      "sha256": "fc8ab5799f35dae788a07ffebc707ae745d3be42eb02709e1cd9db77d6f731a7",
+      "expanded_sha256": "c2a61798583985999c21b8255c14c70c3f18f470fa63a3565599bfb61692426b"
+    },
+    {
+      "path": "evidence/exp014-raw/startup.mjs.raw.gz",
+      "bytes": 3688,
+      "sha256": "3f1f085ddd3a643b17c8f23f5b46156a47608eaddc69fac663c98f77e1dd4aec",
+      "expanded_sha256": "52cb35aff61f47fc713d95a2f24a45594ade067066fe922dc0a9cf766452a67e"
+    },
+    {
+      "path": "evidence/exp014-raw/startup_attribution.rs.raw.gz",
+      "bytes": 4030,
+      "sha256": "c03b0773949f0a01eba26f1e1ff56dda2744d491ab5970273c3eea5ba7bdfd6a",
+      "expanded_sha256": "e12fb7786f0152a5c12655bcd37baf12643955f734c2d53ea29a6d685ac4766e"
+    },
+    {
+      "path": "evidence/exp014-raw/sampler.ps1.raw.gz",
+      "bytes": 851,
+      "sha256": "78a5bf734e9f6d391d063ff8e89aff777856346b1e0f6596c740f6ace18e1719",
+      "expanded_sha256": "17195785c7b1a75aa296ec5cefac1ea11d1a1ae9401c018f94004ccf59ec998f"
+    }
+  ],
+  "scope": "Trace/source/report bytes archived exactly; diagnostic overhead and per-thread attribution limitations retained. No normal budget pass."
+}

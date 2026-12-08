@@ -1,0 +1,650 @@
+{
+  "schema_version": 1,
+  "experiment": "MISER-EXP-003",
+  "scope": "native-normalized-repository-window-harness",
+  "source_revision": "663c4f2909905c9e1d3258e26478d36355d30f4a",
+  "catalog_sha256": "8d18e4e646d40197bde3048a0d1b3c8dffa7258aeb6d921ebd237088f542dab6",
+  "adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "miser_revision": "80605221eb50d97f501f80daf8c5e090fae11dc3",
+  "miser_dirty": false,
+  "platform": "windows-x86_64",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2",
+  "profile": "release",
+  "pointer_bits": 64,
+  "allocator": "std::alloc::System with requested-byte counters",
+  "repetitions": 5,
+  "parity_packages": 75,
+  "parity_rows": 48674,
+  "samples": [
+    {
+      "variant": "baseline",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 16989748,
+          "peak_requested_bytes": 17789060,
+          "allocation_calls": 184960,
+          "cumulative_requested_bytes": 31326528,
+          "elapsed_ns": 20162400
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 5300900
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 10359100
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 2623040,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 9544322,
+          "peak_requested_bytes": 19270372,
+          "allocation_calls": 1404195,
+          "cumulative_requested_bytes": 227526759,
+          "elapsed_ns": 149355700
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2448200
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7663100
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 1858416,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "tight",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 15075556,
+          "peak_requested_bytes": 15910820,
+          "allocation_calls": 190657,
+          "cumulative_requested_bytes": 31964592,
+          "elapsed_ns": 18696900
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4550300
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 11098500
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 708848,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 8185538,
+          "peak_requested_bytes": 17211700,
+          "allocation_calls": 1448579,
+          "cumulative_requested_bytes": 232497767,
+          "elapsed_ns": 143901800
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2294400
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 8295100
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 499632,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "tight",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 15075556,
+          "peak_requested_bytes": 15910820,
+          "allocation_calls": 190657,
+          "cumulative_requested_bytes": 31964592,
+          "elapsed_ns": 17949900
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4096100
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 9749300
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 708848,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 8185538,
+          "peak_requested_bytes": 17211700,
+          "allocation_calls": 1448579,
+          "cumulative_requested_bytes": 232497767,
+          "elapsed_ns": 143283500
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2398000
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7002200
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 499632,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "baseline",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 16989748,
+          "peak_requested_bytes": 17789060,
+          "allocation_calls": 184960,
+          "cumulative_requested_bytes": 31326528,
+          "elapsed_ns": 19707900
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 5173700
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 12220000
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 2623040,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 9544322,
+          "peak_requested_bytes": 19270372,
+          "allocation_calls": 1404195,
+          "cumulative_requested_bytes": 227526759,
+          "elapsed_ns": 144063600
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2444100
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 9597500
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 1858416,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "baseline",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 16989748,
+          "peak_requested_bytes": 17789060,
+          "allocation_calls": 184960,
+          "cumulative_requested_bytes": 31326528,
+          "elapsed_ns": 19608000
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4173100
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 11625500
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 2623040,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 9544322,
+          "peak_requested_bytes": 19270372,
+          "allocation_calls": 1404195,
+          "cumulative_requested_bytes": 227526759,
+          "elapsed_ns": 159224000
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2253800
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7485600
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 1858416,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "tight",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 15075556,
+          "peak_requested_bytes": 15910820,
+          "allocation_calls": 190657,
+          "cumulative_requested_bytes": 31964592,
+          "elapsed_ns": 18810800
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4387900
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 9518100
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 708848,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 8185538,
+          "peak_requested_bytes": 17211700,
+          "allocation_calls": 1448579,
+          "cumulative_requested_bytes": 232497767,
+          "elapsed_ns": 143053900
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2390900
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7381300
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 499632,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "tight",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 15075556,
+          "peak_requested_bytes": 15910820,
+          "allocation_calls": 190657,
+          "cumulative_requested_bytes": 31964592,
+          "elapsed_ns": 20697000
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 5289400
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 10829600
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 708848,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 8185538,
+          "peak_requested_bytes": 17211700,
+          "allocation_calls": 1448579,
+          "cumulative_requested_bytes": 232497767,
+          "elapsed_ns": 140181000
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 3358200
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 8102600
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 499632,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "baseline",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 16989748,
+          "peak_requested_bytes": 17789060,
+          "allocation_calls": 184960,
+          "cumulative_requested_bytes": 31326528,
+          "elapsed_ns": 18798700
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4382700
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 10010800
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 2623040,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 9544322,
+          "peak_requested_bytes": 19270372,
+          "allocation_calls": 1404195,
+          "cumulative_requested_bytes": 227526759,
+          "elapsed_ns": 145276200
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2898400
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7517000
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 1858416,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "baseline",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 16989748,
+          "peak_requested_bytes": 17789060,
+          "allocation_calls": 184960,
+          "cumulative_requested_bytes": 31326528,
+          "elapsed_ns": 18503200
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4271400
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 9768700
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 2623040,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 9544322,
+          "peak_requested_bytes": 19270372,
+          "allocation_calls": 1404195,
+          "cumulative_requested_bytes": 227526759,
+          "elapsed_ns": 152466400
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2268500
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 8510700
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 1858416,
+        "stint_used_bytes": 499632
+      }
+    },
+    {
+      "variant": "tight",
+      "first_eight": {
+        "packages": 8,
+        "resident_windows": 8,
+        "rows": 6304,
+        "construction": {
+          "retained_requested_bytes": 15075556,
+          "peak_requested_bytes": 15910820,
+          "allocation_calls": 190657,
+          "cumulative_requested_bytes": 31964592,
+          "elapsed_ns": 19761400
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 17968,
+          "allocation_calls": 260,
+          "cumulative_requested_bytes": 1843360,
+          "elapsed_ns": 4439200
+        },
+        "query_checksum": 11949891168047663052,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8489856,
+          "allocation_calls": 44,
+          "cumulative_requested_bytes": 16961808,
+          "elapsed_ns": 10177200
+        },
+        "normalized_sha256": "989add466dc900a2e21884c47131648dba9e1cc9c5092313b9a11d9696088c0b",
+        "stint_capacity_bytes": 708848,
+        "stint_used_bytes": 708848
+      },
+      "all_75": {
+        "packages": 75,
+        "resident_windows": 8,
+        "rows": 4443,
+        "construction": {
+          "retained_requested_bytes": 8185538,
+          "peak_requested_bytes": 17211700,
+          "allocation_calls": 1448579,
+          "cumulative_requested_bytes": 232497767,
+          "elapsed_ns": 153546100
+        },
+        "query_20": {
+          "retained_requested_bytes": 0,
+          "peak_requested_bytes": 11744,
+          "allocation_calls": 240,
+          "cumulative_requested_bytes": 1174400,
+          "elapsed_ns": 2158300
+        },
+        "query_checksum": 17937685332249607296,
+        "normalized_serialization": {
+          "retained_requested_bytes": 8388608,
+          "peak_requested_bytes": 8460080,
+          "allocation_calls": 42,
+          "cumulative_requested_bytes": 16894912,
+          "elapsed_ns": 7981100
+        },
+        "normalized_sha256": "fe75e80761adea7717f876a67eecc1ecf46f4d697e64897826c5aa2740cab08b",
+        "stint_capacity_bytes": 499632,
+        "stint_used_bytes": 499632
+      }
+    }
+  ]
+}

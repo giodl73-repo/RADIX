@@ -1,0 +1,390 @@
+{
+  "experiment": "MISER-EXP-037",
+  "scope": "Actual native default engine, exploratory timings; not RSS/WASM/browser/adoption",
+  "pairs": [
+    {
+      "a_run": 1,
+      "b_run": 2,
+      "state": "first_eight",
+      "retained_delta_bytes": -4370944,
+      "retained_reduction_percent": 21.343186775394773,
+      "retained_10_percent": true,
+      "peak_not_higher": true,
+      "construction_time_ratio": 0.9878390306944169
+    },
+    {
+      "a_run": 1,
+      "b_run": 2,
+      "state": "all75",
+      "retained_delta_bytes": -1338864,
+      "retained_reduction_percent": 10.575281059335328,
+      "retained_10_percent": true,
+      "peak_not_higher": true,
+      "construction_time_ratio": 1.0042242580801888
+    },
+    {
+      "a_run": 4,
+      "b_run": 3,
+      "state": "first_eight",
+      "retained_delta_bytes": -4370944,
+      "retained_reduction_percent": 21.343186775394773,
+      "retained_10_percent": true,
+      "peak_not_higher": true,
+      "construction_time_ratio": 0.9619492463706808
+    },
+    {
+      "a_run": 4,
+      "b_run": 3,
+      "state": "all75",
+      "retained_delta_bytes": -1338864,
+      "retained_reduction_percent": 10.575281059335328,
+      "retained_10_percent": true,
+      "peak_not_higher": true,
+      "construction_time_ratio": 0.9173883667003035
+    }
+  ],
+  "memory_screen_pass": true,
+  "repeated_2x_time_stop": false,
+  "runs": [
+    {
+      "all75": {
+        "allocation": {
+          "components": {
+            "active_repository": 809045,
+            "active_source": 256741,
+            "inactive_repositories": 8731821,
+            "inactive_sources": 2857589
+          },
+          "construction_calls": 1857224,
+          "construction_cumulative_requested_bytes": 285175584,
+          "construction_elapsed_ns": 2196551400,
+          "construction_peak_requested_bytes": 23255110,
+          "packages_loaded": 75,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 12660316,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 33924,
+          "complete_semantics_sha256": "88a649253a8911c5f1c88f5edff9179d286d8093bea33491e719156bdf659f67",
+          "full_details": 4443,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+            "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+            "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+            "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+            "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+            "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+            "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+            "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73"
+          ]
+        }
+      },
+      "backend": "default",
+      "catalog_sha256": "77114344188704af8d1752feffdb0d8ae10ab01234869f1e12903f0a5cfbb206",
+      "experiment": "MISER-EXP-037",
+      "first_eight": {
+        "allocation": {
+          "components": {
+            "active_repository": 2960311,
+            "active_source": 546046,
+            "inactive_repositories": 14025981,
+            "inactive_sources": 2941883
+          },
+          "construction_calls": 247274,
+          "construction_cumulative_requested_bytes": 37975009,
+          "construction_elapsed_ns": 282197900,
+          "construction_peak_requested_bytes": 21278653,
+          "packages_loaded": 8,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 20479341,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 44281,
+          "complete_semantics_sha256": "9951a58ba3cec51393d83e540e0178da32a2fdd4d41f74420db2ac6e45dc35c3",
+          "full_details": 6304,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+            "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+            "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+            "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+            "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+            "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+            "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+            "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd"
+          ]
+        }
+      },
+      "scope": "Native requested-byte construction/retention and exploratory elapsed time. Complete semantics checked before destructive releases on separate engine. Not RSS/WASM/browser/Android acceptance.",
+      "source_inputs_excluded_bytes": 41006884
+    },
+    {
+      "all75": {
+        "allocation": {
+          "components": {
+            "active_repository": 718485,
+            "active_source": 256741,
+            "inactive_repositories": 7483517,
+            "inactive_sources": 2857589
+          },
+          "construction_calls": 1905898,
+          "construction_cumulative_requested_bytes": 187788896,
+          "construction_elapsed_ns": 2205830200,
+          "construction_peak_requested_bytes": 17764979,
+          "packages_loaded": 75,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 11321452,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 33924,
+          "complete_semantics_sha256": "88a649253a8911c5f1c88f5edff9179d286d8093bea33491e719156bdf659f67",
+          "full_details": 4443,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+            "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+            "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+            "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+            "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+            "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+            "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+            "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73"
+          ]
+        }
+      },
+      "backend": "default",
+      "catalog_sha256": "77114344188704af8d1752feffdb0d8ae10ab01234869f1e12903f0a5cfbb206",
+      "experiment": "MISER-EXP-037",
+      "first_eight": {
+        "allocation": {
+          "components": {
+            "active_repository": 2221895,
+            "active_source": 546046,
+            "inactive_repositories": 10393453,
+            "inactive_sources": 2941883
+          },
+          "construction_calls": 253578,
+          "construction_cumulative_requested_bytes": 24114913,
+          "construction_elapsed_ns": 278766100,
+          "construction_peak_requested_bytes": 16153549,
+          "packages_loaded": 8,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 16108397,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 44281,
+          "complete_semantics_sha256": "9951a58ba3cec51393d83e540e0178da32a2fdd4d41f74420db2ac6e45dc35c3",
+          "full_details": 6304,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+            "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+            "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+            "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+            "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+            "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+            "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+            "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd"
+          ]
+        }
+      },
+      "scope": "Native requested-byte construction/retention and exploratory elapsed time. Complete semantics checked before destructive releases on separate engine. Not RSS/WASM/browser/Android acceptance.",
+      "source_inputs_excluded_bytes": 41006884
+    },
+    {
+      "all75": {
+        "allocation": {
+          "components": {
+            "active_repository": 718485,
+            "active_source": 256741,
+            "inactive_repositories": 7483517,
+            "inactive_sources": 2857589
+          },
+          "construction_calls": 1905898,
+          "construction_cumulative_requested_bytes": 187788896,
+          "construction_elapsed_ns": 2198770200,
+          "construction_peak_requested_bytes": 17764979,
+          "packages_loaded": 75,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 11321452,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 33924,
+          "complete_semantics_sha256": "88a649253a8911c5f1c88f5edff9179d286d8093bea33491e719156bdf659f67",
+          "full_details": 4443,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+            "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+            "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+            "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+            "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+            "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+            "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+            "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73"
+          ]
+        }
+      },
+      "backend": "default",
+      "catalog_sha256": "77114344188704af8d1752feffdb0d8ae10ab01234869f1e12903f0a5cfbb206",
+      "experiment": "MISER-EXP-037",
+      "first_eight": {
+        "allocation": {
+          "components": {
+            "active_repository": 2221895,
+            "active_source": 546046,
+            "inactive_repositories": 10393453,
+            "inactive_sources": 2941883
+          },
+          "construction_calls": 253578,
+          "construction_cumulative_requested_bytes": 24114913,
+          "construction_elapsed_ns": 279242900,
+          "construction_peak_requested_bytes": 16153549,
+          "packages_loaded": 8,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 16108397,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 44281,
+          "complete_semantics_sha256": "9951a58ba3cec51393d83e540e0178da32a2fdd4d41f74420db2ac6e45dc35c3",
+          "full_details": 6304,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+            "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+            "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+            "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+            "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+            "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+            "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+            "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd"
+          ]
+        }
+      },
+      "scope": "Native requested-byte construction/retention and exploratory elapsed time. Complete semantics checked before destructive releases on separate engine. Not RSS/WASM/browser/Android acceptance.",
+      "source_inputs_excluded_bytes": 41006884
+    },
+    {
+      "all75": {
+        "allocation": {
+          "components": {
+            "active_repository": 809045,
+            "active_source": 256741,
+            "inactive_repositories": 8731821,
+            "inactive_sources": 2857589
+          },
+          "construction_calls": 1857224,
+          "construction_cumulative_requested_bytes": 285175584,
+          "construction_elapsed_ns": 2396771400,
+          "construction_peak_requested_bytes": 23255110,
+          "packages_loaded": 75,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 12660316,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 33924,
+          "complete_semantics_sha256": "88a649253a8911c5f1c88f5edff9179d286d8093bea33491e719156bdf659f67",
+          "full_details": 4443,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "6498bfcd4e98ff2493937bfc000e76baf73fa88857f78e7e60eb3b98a830cdd3",
+            "b55ae582bad9aa16e69306e7daa6779396b181eaa40e75c89b495893b4d6e236",
+            "762ddb947aadc7d4bb6f38a1b9e77298c6b6620aed77f91679f34462c8db4f3c",
+            "13c4f7f785a95c4d28f39efc6f36791a2b2d03bd38f657d0c1a7974050704483",
+            "a8d9a7eb4c717d93d05b7a3dc0a667c5642f64d0328d57bc21d1f99266ae84d3",
+            "bdab941946b3469e8488987bb5abaa261361377b959aab64de39dabb0a837da1",
+            "b898df00ab7902cbc2f2e8526a87eefee5951fe59adac666e347a8a85ba0c06f",
+            "7681f9fe03c06a09c634ab24909c48da6d96a38432898630a4dd2e1112c01b73"
+          ]
+        }
+      },
+      "backend": "default",
+      "catalog_sha256": "77114344188704af8d1752feffdb0d8ae10ab01234869f1e12903f0a5cfbb206",
+      "experiment": "MISER-EXP-037",
+      "first_eight": {
+        "allocation": {
+          "components": {
+            "active_repository": 2960311,
+            "active_source": 546046,
+            "inactive_repositories": 14025981,
+            "inactive_sources": 2941883
+          },
+          "construction_calls": 247274,
+          "construction_cumulative_requested_bytes": 37975009,
+          "construction_elapsed_ns": 290288600,
+          "construction_peak_requested_bytes": 21278653,
+          "packages_loaded": 8,
+          "post_drop_requested_delta": 0,
+          "release_new_calls": 0,
+          "release_new_requested_bytes": 0,
+          "release_order": "repositories-first",
+          "remaining_envelope_bytes": 5120,
+          "resident_ring_buffer_bytes": 4608,
+          "retained_engine_requested_bytes": 20479341,
+          "revision_string_capacity_bytes": 512
+        },
+        "semantics": {
+          "complete_query_rows": 44281,
+          "complete_semantics_sha256": "9951a58ba3cec51393d83e540e0178da32a2fdd4d41f74420db2ac6e45dc35c3",
+          "full_details": 6304,
+          "queries_per_resident": 20,
+          "resident_revisions": [
+            "93b93aac7960ff911766214a88c13eb657bb2bddfa6f0521a83559a05048fd44",
+            "ba4f8b9ab5e8882652099025360d8409b214a917d03ccc3c326a603a7ab86479",
+            "fa8e36ef6f77c7fa6a2c4f67ad4fb0624c764fcb5aee4fdb07d63ebf840d5024",
+            "84adc3c1c4791483adcb2ca9c8758334c56059aa95585ee2880773f9feb03adc",
+            "cc059ed1b4fd0e288a0655301884c369dbbfc20a0dd3f5a2eb9928b68658ceed",
+            "158e8ff69270ed273eaee30b68fd308f4e4eb0ca96cce06fce452c9519c4c33a",
+            "c1a9d2b5a588872d129081c88a405230aeda18e1e8b1f62e1c69b276a22eb056",
+            "32bbcdf0dbfb6567ff6d9d29216aa34823a0bfcb4796dd88d8256772d37f14bd"
+          ]
+        }
+      },
+      "scope": "Native requested-byte construction/retention and exploratory elapsed time. Complete semantics checked before destructive releases on separate engine. Not RSS/WASM/browser/Android acceptance.",
+      "source_inputs_excluded_bytes": 41006884
+    }
+  ]
+}

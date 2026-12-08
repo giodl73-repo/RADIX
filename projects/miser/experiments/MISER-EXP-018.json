@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-018",
+  "title": "View-based digest full-workload trial",
+  "status": "measured",
+  "scope": "Semantic/component checks plus unchanged normal browser ABBA controls",
+  "baseline": "Explicit JS clone digest with standard clean sparse artifact",
+  "candidate": "Exact regular-buffer view with shared-buffer copy fallback",
+  "parity": [
+    "Input offsets/length, snapshot/transfer behavior and error propagation preserved",
+    "75 packages/eight residents/905-and332 imports/20 queries/restart unchanged",
+    "Both normal pairs improve private peak at least10MiB or trial reverted"
+  ],
+  "metrics": [
+    "Component JS input copy behavior, separate from native snapshots",
+    "All82 normal sampled phases, private and working-set counters",
+    "Original250MiB and deferred Android gates preserved"
+  ],
+  "artifacts": [
+    "experiments/EXP-018-digest-view-trial.md",
+    "context/waves/2026-10-17-foundation/pulses/pulse-23.md",
+    "adapters/browser/digest-semantics.mjs",
+    "evidence/EXP-018.md",
+    "evidence/exp018-summary.json",
+    "evidence/exp018-custody.json",
+    "signals/roles/check/digest-view-trial-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

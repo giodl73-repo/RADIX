@@ -1,0 +1,166 @@
+{
+  "observed_at_utc": "2026-10-18T02:34:04.637464+00:00",
+  "consumer_pr": "https://github.com/giodl73-repo/ICELINES/pull/110",
+  "head": "5f943f22a76b17daabc7a714da6ec6732ffa7753",
+  "public_checks": [
+    {
+      "name": "build",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337253/job/117565533233"
+    },
+    {
+      "name": "Quality / fmt",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533499"
+    },
+    {
+      "name": "Quality / clippy",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533514"
+    },
+    {
+      "name": "Quality / audit",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533535"
+    },
+    {
+      "name": "Tests / core-lib",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533642"
+    },
+    {
+      "name": "Tests / core-integration",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533598"
+    },
+    {
+      "name": "Tests / query",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533666"
+    },
+    {
+      "name": "Tests / fetch",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533698"
+    },
+    {
+      "name": "Tests / web",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533659"
+    },
+    {
+      "name": "Tests / site",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533679"
+    },
+    {
+      "name": "Tests / cli-lib",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533674"
+    },
+    {
+      "name": "Tests / cli-tui-bin",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533644"
+    },
+    {
+      "name": "Tests / cli-art-ross",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533545"
+    },
+    {
+      "name": "Tests / cli-lindsay",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533688"
+    },
+    {
+      "name": "Tests / cli-persona",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533667"
+    },
+    {
+      "name": "Tests / cli-system",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533539"
+    },
+    {
+      "name": "Tests / cli-smoke",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533628"
+    },
+    {
+      "name": "Tests / doc-tests",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533672"
+    },
+    {
+      "name": "Build / release CLI",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533347"
+    },
+    {
+      "name": "Window fingerprint / windows-latest",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533624"
+    },
+    {
+      "name": "Window fingerprint / ubuntu-latest",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533464"
+    },
+    {
+      "name": "Window fingerprint / macos-latest",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533557"
+    },
+    {
+      "name": "Package / x86_64-unknown-linux-gnu",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533555"
+    },
+    {
+      "name": "Package / x86_64-apple-darwin",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533553"
+    },
+    {
+      "name": "Package / x86_64-pc-windows-msvc",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533480"
+    },
+    {
+      "name": "Coverage Gate (icelines-core >= 80%)",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/giodl73-repo/ICELINES/actions/runs/39090337284/job/117565533523"
+    }
+  ],
+  "private_lab_run": "https://github.com/giodl73-repo/MISER/actions/runs/39090468391",
+  "private_lab_state": "blocked before steps: recent payments failed or spending limit requires increase",
+  "note": "Public consumer CI is running, not blocked by the private lab billing rejection; no hosted pass is inferred."
+}

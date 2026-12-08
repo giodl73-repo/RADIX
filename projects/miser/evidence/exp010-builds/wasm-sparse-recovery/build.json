@@ -1,0 +1,32 @@
+{
+  "variant": "sparse-recovery",
+  "consumer_revision": "fc0d320be5c10257e676f26eca963c6229a674e9",
+  "source_clean": true,
+  "profile": "browser-release",
+  "features": [
+    "sparse-storage"
+  ],
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "bindgen": "wasm-bindgen 0.2.118",
+  "consumer_lock_sha256": "ca4e4769113f1c3a4d863d9bb1b09b3ab6d9969592b5d5c7da481957c6910198",
+  "raw_wasm_sha256": "3bc14ddc2e351ab720769acc2fd2cdc9f7e022b24a1713898b1a3e1b9202b0f0",
+  "bound_wasm_sha256": "f0f6c2f1c84cd3a4f0aa9ccabfc460ab3f01cc9592c5e694a390fc49d738cb99",
+  "bound_wasm_bytes": 620100,
+  "javascript_sha256": "7680176d0b6e7cc9a692b4e3754435798f197a26151bf5d70308a472efaedac7",
+  "command": [
+    "cargo",
+    "+1.95.0",
+    "build",
+    "-p",
+    "icelines-wasm",
+    "--target",
+    "wasm32-unknown-unknown",
+    "--profile",
+    "browser-release",
+    "--locked",
+    "-j",
+    "1",
+    "--features",
+    "sparse-storage"
+  ]
+}

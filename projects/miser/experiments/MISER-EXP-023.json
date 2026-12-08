@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-023",
+  "title": "Native BrowserEngine owner component split",
+  "status": "measured",
+  "scope": "Isolated source-copy destructive native allocation attribution",
+  "baseline": "Unchanged actual default and sparse BrowserEngine layouts and functional paths",
+  "candidate": "Destructive inactive/active repository/source release hooks only in native diagnostic snapshot",
+  "parity": [
+    "Full20 query/detail/export fingerprints for all8 residents before release",
+    "Two release orders and three fresh repetitions for each default/sparse backend",
+    "Exact requested-byte component conservation, zero release allocations and post-drop delta"
+  ],
+  "metrics": [
+    "Native requested bytes by inactive/active repository/source heap plus envelope",
+    "Order/repetition agreement and semantic parity; no runtime optimization claim",
+    "20 percent inactive repository lead before any cold-rebuild prototype"
+  ],
+  "artifacts": [
+    "experiments/EXP-023-native-owner-components.md",
+    "adapters/native/owner-hooks.rs.inc",
+    "adapters/native/owner_components.rs",
+    "adapters/native/prepare_owner_components.py",
+    "examples/native_components.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-28.md",
+    "adapters/native/run_owner_components.py",
+    "evidence/EXP-023.md",
+    "evidence/exp023-summary.json",
+    "evidence/exp023-custody.json",
+    "docs/research/2026-10-20-cold-resident-repositories.md",
+    "signals/roles/check/native-owner-components-roles-check-2026-10-20.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

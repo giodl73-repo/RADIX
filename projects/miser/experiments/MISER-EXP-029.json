@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-029",
+  "title": "Current viewport synchronous-layout linkage",
+  "status": "measured",
+  "scope": "Two instrumented current retained-artifact full-workload diagnostics",
+  "baseline": "Exact EXP026 sparse-warm artifact and full75 workload",
+  "candidate": "No rewrite; prototype/geometry wrappers, native marks and layout metrics",
+  "parity": [
+    "75 packages/eight residents/905+332 imports/20 queries/restart",
+    "Original application/data/WASM bytes; explicitly diagnostic300s sampler copy"
+  ],
+  "metrics": [
+    "Same-thread native Layout containment within unique draw markers",
+    "At least50% updating draws plus first8/warm-query coverage in both; no memory acceptance"
+  ],
+  "artifacts": [
+    "experiments/EXP-029-viewport-layout.md",
+    "adapters/browser/viewport-timing.py",
+    "adapters/browser/viewport-timing-hooks.mjs",
+    "examples/allocator_children.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-35.md",
+    "examples/support/viewport_layout.rs",
+    "evidence/EXP-029.md",
+    "evidence/exp029-summary.json",
+    "evidence/exp029-custody.json",
+    "signals/roles/check/viewport-layout-roles-check-2026-10-21.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

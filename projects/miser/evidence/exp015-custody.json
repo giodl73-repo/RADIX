@@ -1,0 +1,104 @@
+{
+  "experiment": "MISER-EXP-015",
+  "probe_source": "ed76559e793268c305d4af744228b5fd7129da21",
+  "consumer_artifact_source": "023138e8705d39a41472fcad8e935143506b97c9",
+  "files": [
+    {
+      "path": "evidence/exp015-raw/run-1-report.json.gz",
+      "bytes": 6683,
+      "sha256": "deaf215b233c798b55ecbdb17b8ccd4c5b16f222c3857c8162b87d3d52a10f0c",
+      "expanded_sha256": "f6f69ee6c1e483fb905fdcabb6f3e449de365c6b7c2fb412b553f144e3258c6b"
+    },
+    {
+      "path": "evidence/exp015-raw/run-1-samples.json.gz",
+      "bytes": 5152,
+      "sha256": "178baa62fa6eef700d5a151f0a39894961f751b620ad61118c7b1e3e62673831",
+      "expanded_sha256": "6ee076e6d844dde540dd126e22c292e432f48cc4bd1e03e5d37f2a499b76a1c8"
+    },
+    {
+      "path": "evidence/exp015-raw/run-1-trace.json.gz",
+      "bytes": 1842202,
+      "sha256": "f33489795506bb5fac8ff9b8897c6d4ea29ab81e624920aab70aa1cb2f6fda8f",
+      "expanded_sha256": "0744a0e7dd3fea9bd985726400b954c541efc0faa8857c8c2034ae6c04b0c653"
+    },
+    {
+      "path": "evidence/exp015-raw/run-1-targets.json.gz",
+      "bytes": 856,
+      "sha256": "038e87e3334352fc39357e81059e79c14a33a7eb810268848b1348e8529c6317",
+      "expanded_sha256": "42a55bb34dee78d66f722940e85d1f32125ad1b2b6d5c44b6d275769d013f7b9"
+    },
+    {
+      "path": "evidence/exp015-raw/run-1-service-worker-versions.json.gz",
+      "bytes": 504,
+      "sha256": "f5d6e53b9980fac107170f184ec0a0bdb10a860f5c004b450c50e0ff27ae2bbf",
+      "expanded_sha256": "6ffa39fb02b05d477d29d9b61dff69f33a15ab037842baff305d19cf11627d3c"
+    },
+    {
+      "path": "evidence/exp015-raw/run-2-report.json.gz",
+      "bytes": 6695,
+      "sha256": "953152f06e0d9d5c2e617f730b90c5b742b0582a873c191540fefb6cf4167a69",
+      "expanded_sha256": "bb894e513418ee25af10c21797eb28eb94cd0cfcf6a3ae903a79c4e7bc0901a4"
+    },
+    {
+      "path": "evidence/exp015-raw/run-2-samples.json.gz",
+      "bytes": 5428,
+      "sha256": "2b2be4ce9b361a51a0b39861fa1804e2ae326089a32b7a87612c442fccb64785",
+      "expanded_sha256": "b7a701b9db39d7ee2f0c088c7bcf087adabd006f7d99a902000df0d7628f9edc"
+    },
+    {
+      "path": "evidence/exp015-raw/run-2-trace.json.gz",
+      "bytes": 1876719,
+      "sha256": "e7e400ad2c1f0b3001f743f1617159c82ac6b37a84342bda490e5e767219b32e",
+      "expanded_sha256": "2829777104a5d7612c4b20146a44cf35aff3d6afdcdbdf0bb04c7c4d5d1900e4"
+    },
+    {
+      "path": "evidence/exp015-raw/run-2-targets.json.gz",
+      "bytes": 854,
+      "sha256": "e7f8f330a2525b1a16be7fb48190ceaa3916439e67992e89cccf721e431a934a",
+      "expanded_sha256": "1b0edc001ee6199d802e040b4ac163cf0fcc95307d42bc03b46e771ee6852788"
+    },
+    {
+      "path": "evidence/exp015-raw/run-2-service-worker-versions.json.gz",
+      "bytes": 504,
+      "sha256": "7b5d3eec11994e118e6850dc8afb97d16bb8042ae2c689b62ec940963d239cf4",
+      "expanded_sha256": "257032daf106b1253e5fbc7698b9c6c730642035dc46e1539123330f43bea3bd"
+    },
+    {
+      "path": "evidence/exp015-raw/startup.mjs.raw.gz",
+      "bytes": 3938,
+      "sha256": "3caeedcd77b8f06aeb58b90a5a31d0c1c89680b6850a5befac342a9d9f97337e",
+      "expanded_sha256": "b81678e5bf94e0b70ff4b1ea86777d4dce77869c12dc3b158e041bf8d2187af9"
+    },
+    {
+      "path": "evidence/exp015-raw/startup_attribution.rs.raw.gz",
+      "bytes": 4431,
+      "sha256": "d172753263f3f80be6332d6544367dc4762df845b93514d1625aec3918877965",
+      "expanded_sha256": "bd6e56ac1b234db4005b0de2a86e40b1bbee0b2d3985aa09536d714caa5cad25"
+    },
+    {
+      "path": "evidence/exp015-raw/allocators.rs.raw.gz",
+      "bytes": 3656,
+      "sha256": "56439777a131849db7cd6c063ecc1e6ca1452ade9fa81147fd5b764887340e04",
+      "expanded_sha256": "0d2163687b1c653dca457af8252994dd87c6fee8b69b38436d5a98b091bd5e74"
+    },
+    {
+      "path": "evidence/exp015-raw/sampler.ps1.raw.gz",
+      "bytes": 851,
+      "sha256": "78a5bf734e9f6d391d063ff8e89aff777856346b1e0f6596c740f6ace18e1719",
+      "expanded_sha256": "17195785c7b1a75aa296ec5cefac1ea11d1a1ae9401c018f94004ccf59ec998f"
+    }
+  ],
+  "legacy_replay": {
+    "semantic_equality": true,
+    "byte_equality": true,
+    "original_sha256": "bc3c90e3e2b14a59939f044eb46d9fd05ec8a9b5cdea3ec25fa640430df69b77",
+    "replay_sha256": "bc3c90e3e2b14a59939f044eb46d9fd05ec8a9b5cdea3ec25fa640430df69b77"
+  },
+  "identity_rule": "Original CDP GUID -> native GlobalMemoryDump begin argument -> matching async completion -> unique exported dump ID inside span -> app PID. Request GUID and export ID are distinct Rust types.",
+  "scope": "No sums of roots/children or equivalence with OS private bytes. Detailed deterministic:false requests do not request forced GC; instrumentation/natural collection still affect observations.",
+  "references": [
+    "https://github.com/chromium/chromium/blob/main/docs/memory-infra/README.md",
+    "https://chromium.googlesource.com/chromium/src/+/main/docs/memory-infra/adding_memory_infra_tracing.md",
+    "https://github.com/ChromeDevTools/devtools-protocol/blob/master/json/browser_protocol.json"
+  ]
+}

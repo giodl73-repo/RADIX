@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-030",
+  "title": "Outer render exclusive native-layout linkage",
+  "status": "measured",
+  "scope": "Two fresh retained-artifact full-workload diagnostics, no product rewrite",
+  "baseline": "Original EXP026 sparse-warm artifact plus EXP029 diagnostic methodology",
+  "candidate": "Independent render/draw markers and geometry records with explicit nesting",
+  "parity": [
+    "75 packages/eight residents/905+332 imports/20 queries/restart",
+    "One same-thread matched nested draw per render; immutable182-file artifact"
+  ],
+  "metrics": [
+    "Exclusive render Layout, nested/partial draw overlaps and outside events kept separate",
+    ">=50% renders plus first8/warm coverage in both diagnostics, no memory acceptance"
+  ],
+  "artifacts": [
+    "experiments/EXP-030-outer-render.md",
+    "adapters/browser/viewport-timing.py",
+    "adapters/browser/viewport-timing-hooks.mjs",
+    "examples/allocator_children.rs",
+    "examples/support/viewport_layout.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-36.md",
+    "evidence/EXP-030.md",
+    "evidence/exp030-summary.json",
+    "evidence/exp030-custody.json",
+    "signals/roles/check/outer-render-roles-check-2026-10-21.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}

@@ -1,0 +1,6 @@
+/target/
+/adapters/icelines/target/
+/adapters/icelines-read/target/
+/adapters/icelines-query-read/target/
+*.tmp
+.DS_Store

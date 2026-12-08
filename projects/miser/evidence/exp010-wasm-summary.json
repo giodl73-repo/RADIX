@@ -1,0 +1,27 @@
+{
+  "experiment": "MISER-EXP-010",
+  "scope": "actual browser-release WASM under Node22; linear-memory capacity highwater, not browser RSS/live allocations",
+  "fresh_process_order": [
+    "control001",
+    "sparse001",
+    "sparse002",
+    "control002"
+  ],
+  "complete_semantic_parity": true,
+  "native_wasm_original_package_states_equal": 75,
+  "import_boundary": "Import JSON object ordering differs between Rust Value and JS. Compare original and sparse imports within each platform; import raw revision hashes are not required to match across platforms.",
+  "variants": {
+    "control": {
+      "highwater_bytes": 17891328,
+      "startup_bytes": 1245184,
+      "first_eight_bytes": 16449536,
+      "samples": 2
+    },
+    "sparse": {
+      "highwater_bytes": 16121856,
+      "startup_bytes": 1245184,
+      "first_eight_bytes": 13893632,
+      "samples": 2
+    }
+  }
+}

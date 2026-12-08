@@ -1,0 +1,1508 @@
+{
+  "started_at": "2026-10-18T18:42:33.963Z",
+  "completed": true,
+  "host": {
+    "platform": "win32",
+    "arch": "x64",
+    "os_release": "10.0.26310",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12800HX",
+    "logical_cpus": 24,
+    "ram_bytes": 34042929152
+  },
+  "scope": "Single isolated headless Chromium on this Windows workstation. Includes owned browser/renderer/GPU/utility processes; excludes Node runner, local HTTP server and sampler. Working-set sums may count shared pages more than once. Private-byte sums measure private allocations, not just resident RAM. Sample maxima may miss transient spikes; lifetime working-set peaks are per-process, not concurrent group peaks. No physical-phone or remote-rollback claim.",
+  "sampling": {
+    "requested_interval_ms": 100,
+    "tree_discovery_interval_ms": 500,
+    "actual_median_interval_ms": 184,
+    "actual_max_interval_ms": 928
+  },
+  "packages": [
+    {
+      "id": "20252026-regular",
+      "bytes": 926515,
+      "load_and_render_ms": 170.84159999999974,
+      "rows": 933,
+      "resident_windows": 1
+    },
+    {
+      "id": "20242025-regular",
+      "bytes": 908625,
+      "load_and_render_ms": 87.07170000000042,
+      "rows": 905,
+      "resident_windows": 2
+    },
+    {
+      "id": "20242025-playoff",
+      "bytes": 259978,
+      "load_and_render_ms": 76.31089999999949,
+      "rows": 332,
+      "resident_windows": 3
+    },
+    {
+      "id": "20232024-regular",
+      "bytes": 909591,
+      "load_and_render_ms": 90.6219000000001,
+      "rows": 911,
+      "resident_windows": 4
+    },
+    {
+      "id": "20232024-playoff",
+      "bytes": 264960,
+      "load_and_render_ms": 80.1818000000003,
+      "rows": 339,
+      "resident_windows": 5
+    },
+    {
+      "id": "20222023-regular",
+      "bytes": 936534,
+      "load_and_render_ms": 98.42400000000089,
+      "rows": 939,
+      "resident_windows": 6
+    },
+    {
+      "id": "20222023-playoff",
+      "bytes": 262089,
+      "load_and_render_ms": 78.36549999999988,
+      "rows": 334,
+      "resident_windows": 7
+    },
+    {
+      "id": "20212022-regular",
+      "bytes": 988849,
+      "load_and_render_ms": 133.4372000000003,
+      "rows": 1004,
+      "resident_windows": 8
+    },
+    {
+      "id": "20212022-playoff",
+      "bytes": 263293,
+      "load_and_render_ms": 77.38830000000053,
+      "rows": 335,
+      "resident_windows": 8
+    },
+    {
+      "id": "20202021-regular",
+      "bytes": 892768,
+      "load_and_render_ms": 90.0653000000002,
+      "rows": 904,
+      "resident_windows": 8
+    },
+    {
+      "id": "20202021-playoff",
+      "bytes": 262152,
+      "load_and_render_ms": 80.0744999999988,
+      "rows": 337,
+      "resident_windows": 8
+    },
+    {
+      "id": "20192020-regular",
+      "bytes": 860817,
+      "load_and_render_ms": 86.54440000000068,
+      "rows": 861,
+      "resident_windows": 8
+    },
+    {
+      "id": "20192020-playoff",
+      "bytes": 402760,
+      "load_and_render_ms": 90.04709999999977,
+      "rows": 516,
+      "resident_windows": 8
+    },
+    {
+      "id": "20182019-regular",
+      "bytes": 884461,
+      "load_and_render_ms": 115.2439000000013,
+      "rows": 906,
+      "resident_windows": 8
+    },
+    {
+      "id": "20182019-playoff",
+      "bytes": 258349,
+      "load_and_render_ms": 72.2413000000015,
+      "rows": 333,
+      "resident_windows": 8
+    },
+    {
+      "id": "20172018-regular",
+      "bytes": 869271,
+      "load_and_render_ms": 88.9372000000003,
+      "rows": 871,
+      "resident_windows": 8
+    },
+    {
+      "id": "20172018-playoff",
+      "bytes": 260915,
+      "load_and_render_ms": 70.1237000000001,
+      "rows": 333,
+      "resident_windows": 8
+    },
+    {
+      "id": "20162017-regular",
+      "bytes": 865646,
+      "load_and_render_ms": 138.3784999999989,
+      "rows": 885,
+      "resident_windows": 8
+    },
+    {
+      "id": "20162017-playoff",
+      "bytes": 266101,
+      "load_and_render_ms": 76.16570000000138,
+      "rows": 343,
+      "resident_windows": 8
+    },
+    {
+      "id": "20152016-regular",
+      "bytes": 872850,
+      "load_and_render_ms": 151.41669999999795,
+      "rows": 890,
+      "resident_windows": 8
+    },
+    {
+      "id": "20152016-playoff",
+      "bytes": 265706,
+      "load_and_render_ms": 73.56359999999768,
+      "rows": 340,
+      "resident_windows": 8
+    },
+    {
+      "id": "20142015-regular",
+      "bytes": 857046,
+      "load_and_render_ms": 88.79139999999825,
+      "rows": 859,
+      "resident_windows": 8
+    },
+    {
+      "id": "20142015-playoff",
+      "bytes": 264283,
+      "load_and_render_ms": 73.95679999999993,
+      "rows": 339,
+      "resident_windows": 8
+    },
+    {
+      "id": "20132014-regular",
+      "bytes": 862203,
+      "load_and_render_ms": 88.22589999999764,
+      "rows": 878,
+      "resident_windows": 8
+    },
+    {
+      "id": "20132014-playoff",
+      "bytes": 269000,
+      "load_and_render_ms": 79.76120000000083,
+      "rows": 344,
+      "resident_windows": 8
+    },
+    {
+      "id": "20122013-regular",
+      "bytes": 809752,
+      "load_and_render_ms": 85.27209999999832,
+      "rows": 826,
+      "resident_windows": 8
+    },
+    {
+      "id": "20122013-playoff",
+      "bytes": 270604,
+      "load_and_render_ms": 72.45330000000104,
+      "rows": 349,
+      "resident_windows": 8
+    },
+    {
+      "id": "20112012-regular",
+      "bytes": 865276,
+      "load_and_render_ms": 142.0448000000033,
+      "rows": 877,
+      "resident_windows": 8
+    },
+    {
+      "id": "20112012-playoff",
+      "bytes": 268863,
+      "load_and_render_ms": 73.11959999999817,
+      "rows": 347,
+      "resident_windows": 8
+    },
+    {
+      "id": "20102011-regular",
+      "bytes": 861262,
+      "load_and_render_ms": 104.38609999999971,
+      "rows": 886,
+      "resident_windows": 8
+    },
+    {
+      "id": "20102011-playoff",
+      "bytes": 263962,
+      "load_and_render_ms": 81.80270000000019,
+      "rows": 339,
+      "resident_windows": 8
+    },
+    {
+      "id": "20092010-regular",
+      "bytes": 848598,
+      "load_and_render_ms": 83.47899999999936,
+      "rows": 855,
+      "resident_windows": 8
+    },
+    {
+      "id": "20092010-playoff",
+      "bytes": 267154,
+      "load_and_render_ms": 71.37339999999676,
+      "rows": 342,
+      "resident_windows": 8
+    },
+    {
+      "id": "20082009-regular",
+      "bytes": 856255,
+      "load_and_render_ms": 94.12980000000243,
+      "rows": 870,
+      "resident_windows": 8
+    },
+    {
+      "id": "20082009-playoff",
+      "bytes": 259274,
+      "load_and_render_ms": 73.97239999999874,
+      "rows": 333,
+      "resident_windows": 8
+    },
+    {
+      "id": "20072008-regular",
+      "bytes": 825438,
+      "load_and_render_ms": 85.05840000000171,
+      "rows": 851,
+      "resident_windows": 8
+    },
+    {
+      "id": "20072008-playoff",
+      "bytes": 263177,
+      "load_and_render_ms": 75.35719999999856,
+      "rows": 340,
+      "resident_windows": 8
+    },
+    {
+      "id": "20062007-regular",
+      "bytes": 829179,
+      "load_and_render_ms": 124.80629999999655,
+      "rows": 847,
+      "resident_windows": 8
+    },
+    {
+      "id": "20062007-playoff",
+      "bytes": 256138,
+      "load_and_render_ms": 75.58630000000267,
+      "rows": 331,
+      "resident_windows": 8
+    },
+    {
+      "id": "20052006-regular",
+      "bytes": 843241,
+      "load_and_render_ms": 85.94140000000334,
+      "rows": 853,
+      "resident_windows": 8
+    },
+    {
+      "id": "20052006-playoff",
+      "bytes": 259019,
+      "load_and_render_ms": 76.91930000000139,
+      "rows": 333,
+      "resident_windows": 8
+    },
+    {
+      "id": "20032004-regular",
+      "bytes": 886180,
+      "load_and_render_ms": 88.77930000000197,
+      "rows": 909,
+      "resident_windows": 8
+    },
+    {
+      "id": "20032004-playoff",
+      "bytes": 267212,
+      "load_and_render_ms": 94.93129999999655,
+      "rows": 343,
+      "resident_windows": 8
+    },
+    {
+      "id": "20022003-regular",
+      "bytes": 859084,
+      "load_and_render_ms": 89.99919999999838,
+      "rows": 885,
+      "resident_windows": 8
+    },
+    {
+      "id": "20022003-playoff",
+      "bytes": 262138,
+      "load_and_render_ms": 75.28040000000328,
+      "rows": 337,
+      "resident_windows": 8
+    },
+    {
+      "id": "20012002-regular",
+      "bytes": 845117,
+      "load_and_render_ms": 135.61420000000362,
+      "rows": 871,
+      "resident_windows": 8
+    },
+    {
+      "id": "20012002-playoff",
+      "bytes": 268188,
+      "load_and_render_ms": 71.58940000000439,
+      "rows": 344,
+      "resident_windows": 8
+    },
+    {
+      "id": "20002001-regular",
+      "bytes": 854477,
+      "load_and_render_ms": 88.18850000000384,
+      "rows": 876,
+      "resident_windows": 8
+    },
+    {
+      "id": "20002001-playoff",
+      "bytes": 261769,
+      "load_and_render_ms": 85.3940999999977,
+      "rows": 338,
+      "resident_windows": 8
+    },
+    {
+      "id": "19992000-regular",
+      "bytes": 809404,
+      "load_and_render_ms": 82.09109999999782,
+      "rows": 828,
+      "resident_windows": 8
+    },
+    {
+      "id": "19992000-playoff",
+      "bytes": 257832,
+      "load_and_render_ms": 72.58400000000256,
+      "rows": 334,
+      "resident_windows": 8
+    },
+    {
+      "id": "19981999-regular",
+      "bytes": 787336,
+      "load_and_render_ms": 102.03239999999641,
+      "rows": 804,
+      "resident_windows": 8
+    },
+    {
+      "id": "19981999-playoff",
+      "bytes": 277483,
+      "load_and_render_ms": 75.86520000000019,
+      "rows": 358,
+      "resident_windows": 8
+    },
+    {
+      "id": "19971998-regular",
+      "bytes": 734809,
+      "load_and_render_ms": 87.33469999999943,
+      "rows": 750,
+      "resident_windows": 8
+    },
+    {
+      "id": "19971998-playoff",
+      "bytes": 265265,
+      "load_and_render_ms": 74.15129999999772,
+      "rows": 340,
+      "resident_windows": 8
+    },
+    {
+      "id": "19961997-regular",
+      "bytes": 739627,
+      "load_and_render_ms": 84.77930000000197,
+      "rows": 752,
+      "resident_windows": 8
+    },
+    {
+      "id": "19961997-playoff",
+      "bytes": 264916,
+      "load_and_render_ms": 72.91549999999552,
+      "rows": 343,
+      "resident_windows": 8
+    },
+    {
+      "id": "19951996-regular",
+      "bytes": 747478,
+      "load_and_render_ms": 81.35870000000432,
+      "rows": 767,
+      "resident_windows": 8
+    },
+    {
+      "id": "19951996-playoff",
+      "bytes": 270316,
+      "load_and_render_ms": 79.5818999999974,
+      "rows": 347,
+      "resident_windows": 8
+    },
+    {
+      "id": "19941995-regular",
+      "bytes": 705563,
+      "load_and_render_ms": 146.97239999999874,
+      "rows": 717,
+      "resident_windows": 8
+    },
+    {
+      "id": "19941995-playoff",
+      "bytes": 268354,
+      "load_and_render_ms": 79.87970000000496,
+      "rows": 344,
+      "resident_windows": 8
+    },
+    {
+      "id": "19931994-regular",
+      "bytes": 760939,
+      "load_and_render_ms": 91.01299999999901,
+      "rows": 775,
+      "resident_windows": 8
+    },
+    {
+      "id": "19931994-playoff",
+      "bytes": 265306,
+      "load_and_render_ms": 94.81160000000091,
+      "rows": 342,
+      "resident_windows": 8
+    },
+    {
+      "id": "19921993-regular",
+      "bytes": 687976,
+      "load_and_render_ms": 91.41129999999976,
+      "rows": 696,
+      "resident_windows": 8
+    },
+    {
+      "id": "19921993-playoff",
+      "bytes": 261498,
+      "load_and_render_ms": 75.52300000000105,
+      "rows": 337,
+      "resident_windows": 8
+    },
+    {
+      "id": "19911992-regular",
+      "bytes": 681944,
+      "load_and_render_ms": 85.57830000000104,
+      "rows": 695,
+      "resident_windows": 8
+    },
+    {
+      "id": "19911992-playoff",
+      "bytes": 276696,
+      "load_and_render_ms": 87.48070000000007,
+      "rows": 358,
+      "resident_windows": 8
+    },
+    {
+      "id": "19901991-regular",
+      "bytes": 637269,
+      "load_and_render_ms": 82.60410000001139,
+      "rows": 648,
+      "resident_windows": 8
+    },
+    {
+      "id": "19901991-playoff",
+      "bytes": 275451,
+      "load_and_render_ms": 76.18890000000829,
+      "rows": 354,
+      "resident_windows": 8
+    },
+    {
+      "id": "19891990-regular",
+      "bytes": 631007,
+      "load_and_render_ms": 81.76009999999951,
+      "rows": 652,
+      "resident_windows": 8
+    },
+    {
+      "id": "19891990-playoff",
+      "bytes": 274505,
+      "load_and_render_ms": 74.18159999999625,
+      "rows": 352,
+      "resident_windows": 8
+    },
+    {
+      "id": "19881989-regular",
+      "bytes": 637726,
+      "load_and_render_ms": 84.074099999998,
+      "rows": 648,
+      "resident_windows": 8
+    },
+    {
+      "id": "19881989-playoff",
+      "bytes": 273661,
+      "load_and_render_ms": 113.3179999999993,
+      "rows": 352,
+      "resident_windows": 8
+    },
+    {
+      "id": "19871988-regular",
+      "bytes": 644102,
+      "load_and_render_ms": 114.03710000000137,
+      "rows": 671,
+      "resident_windows": 8
+    },
+    {
+      "id": "19871988-playoff",
+      "bytes": 284302,
+      "load_and_render_ms": 110.5564000000013,
+      "rows": 367,
+      "resident_windows": 8
+    }
+  ],
+  "imports": [
+    {
+      "season_type": "regular",
+      "import_and_render_ms": 179.2346000000107,
+      "rows": 905
+    },
+    {
+      "season_type": "playoff",
+      "import_and_render_ms": 146.61299999999756,
+      "rows": 332
+    }
+  ],
+  "warm_query_ms": [
+    83.64740000000165,
+    53.26170000000275,
+    67.85130000000936,
+    68.57269999998971,
+    61.902900000000955,
+    67.10529999999562,
+    66.63189999999304,
+    68.15690000000177,
+    66.61259999999311,
+    64.65020000000368,
+    66.59339999999793,
+    68.77479999999923,
+    64.45490000001155,
+    72.80590000000666,
+    67.2725999999966,
+    61.375599999999395,
+    73.18529999999737,
+    59.341400000004796,
+    96.3124000000098,
+    86.54189999999653
+  ],
+  "artifact": {
+    "commit": "c92d4e006027bf7cb6f1480527399250582d2754",
+    "shell_build": "f98c2c05a5f13868cc2a329d817e80762297116b489e8674db77b12eb25e73f6",
+    "verified_files": 182,
+    "packages": 75
+  },
+  "archive": {
+    "sha256": "23ab90d4306c18299ac68d35389bc75edea5ce454765c40b6c66c6248b34d8ca",
+    "bytes": 149672
+  },
+  "browser": "153.0.8010.12",
+  "query_completion": "Complete result count (and query summary for viewport rendering), then pending tbody.inert cleared before starting the next query.",
+  "renderer": "Viewport rows; complete engine result retained, at most 44 mounted players at 1280x800.",
+  "memory": [
+    {
+      "phase": "blank_browser",
+      "samples": 6,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 231948288,
+      "last_private_bytes": 236687360,
+      "peak_private_bytes": 236687360,
+      "peak_working_set_bytes": 479092736,
+      "peak_sum_lifetime_working_set_bytes": 490897408
+    },
+    {
+      "phase": "startup",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 287989760,
+      "last_private_bytes": 288063488,
+      "peak_private_bytes": 288063488,
+      "peak_working_set_bytes": 558817280,
+      "peak_sum_lifetime_working_set_bytes": 565174272
+    },
+    {
+      "phase": "package_20252026-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 322244608,
+      "last_private_bytes": 322301952,
+      "peak_private_bytes": 322301952,
+      "peak_working_set_bytes": 600129536,
+      "peak_sum_lifetime_working_set_bytes": 607703040
+    },
+    {
+      "phase": "package_20242025-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 322859008,
+      "last_private_bytes": 333668352,
+      "peak_private_bytes": 333668352,
+      "peak_working_set_bytes": 612679680,
+      "peak_sum_lifetime_working_set_bytes": 619245568
+    },
+    {
+      "phase": "package_20242025-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 333672448,
+      "last_private_bytes": 341041152,
+      "peak_private_bytes": 341041152,
+      "peak_working_set_bytes": 619393024,
+      "peak_sum_lifetime_working_set_bytes": 625754112
+    },
+    {
+      "phase": "package_20232024-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 353984512,
+      "last_private_bytes": 353996800,
+      "peak_private_bytes": 353996800,
+      "peak_working_set_bytes": 632791040,
+      "peak_sum_lifetime_working_set_bytes": 639037440
+    },
+    {
+      "phase": "package_20232024-playoff",
+      "samples": 4,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 354426880,
+      "last_private_bytes": 359280640,
+      "peak_private_bytes": 359280640,
+      "peak_working_set_bytes": 637718528,
+      "peak_sum_lifetime_working_set_bytes": 643944448
+    },
+    {
+      "phase": "package_20222023-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 380952576,
+      "last_private_bytes": 381009920,
+      "peak_private_bytes": 381009920,
+      "peak_working_set_bytes": 659423232,
+      "peak_sum_lifetime_working_set_bytes": 665481216
+    },
+    {
+      "phase": "package_20222023-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 380096512,
+      "last_private_bytes": 382988288,
+      "peak_private_bytes": 382988288,
+      "peak_working_set_bytes": 661934080,
+      "peak_sum_lifetime_working_set_bytes": 671145984
+    },
+    {
+      "phase": "package_20212022-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 383004672,
+      "last_private_bytes": 395763712,
+      "peak_private_bytes": 395763712,
+      "peak_working_set_bytes": 674291712,
+      "peak_sum_lifetime_working_set_bytes": 681881600
+    },
+    {
+      "phase": "package_20212022-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 401719296,
+      "last_private_bytes": 401719296,
+      "peak_private_bytes": 401805312,
+      "peak_working_set_bytes": 681476096,
+      "peak_sum_lifetime_working_set_bytes": 689029120
+    },
+    {
+      "phase": "package_20202021-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 385658880,
+      "last_private_bytes": 385658880,
+      "peak_private_bytes": 402214912,
+      "peak_working_set_bytes": 682086400,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20202021-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 386879488,
+      "last_private_bytes": 387072000,
+      "peak_private_bytes": 387072000,
+      "peak_working_set_bytes": 669622272,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20192020-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 392417280,
+      "last_private_bytes": 392421376,
+      "peak_private_bytes": 392421376,
+      "peak_working_set_bytes": 674914304,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20192020-playoff",
+      "samples": 4,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 386867200,
+      "last_private_bytes": 386867200,
+      "peak_private_bytes": 392458240,
+      "peak_working_set_bytes": 674975744,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20182019-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 401489920,
+      "last_private_bytes": 401756160,
+      "peak_private_bytes": 401756160,
+      "peak_working_set_bytes": 684994560,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20182019-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 391606272,
+      "last_private_bytes": 391606272,
+      "peak_private_bytes": 401756160,
+      "peak_working_set_bytes": 684994560,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20172018-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 391606272,
+      "last_private_bytes": 397930496,
+      "peak_private_bytes": 397930496,
+      "peak_working_set_bytes": 681390080,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20172018-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 393605120,
+      "last_private_bytes": 393609216,
+      "peak_private_bytes": 393609216,
+      "peak_working_set_bytes": 677236736,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20162017-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 393609216,
+      "last_private_bytes": 398163968,
+      "peak_private_bytes": 398163968,
+      "peak_working_set_bytes": 682110976,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20162017-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 398168064,
+      "last_private_bytes": 400257024,
+      "peak_private_bytes": 400257024,
+      "peak_working_set_bytes": 684101632,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20152016-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 400486400,
+      "last_private_bytes": 400486400,
+      "peak_private_bytes": 400486400,
+      "peak_working_set_bytes": 684363776,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20152016-playoff",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 402190336,
+      "last_private_bytes": 402194432,
+      "peak_private_bytes": 402243584,
+      "peak_working_set_bytes": 686174208,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20142015-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 392962048,
+      "last_private_bytes": 392962048,
+      "peak_private_bytes": 392962048,
+      "peak_working_set_bytes": 676945920,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20142015-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 392998912,
+      "last_private_bytes": 394633216,
+      "peak_private_bytes": 394633216,
+      "peak_working_set_bytes": 678555648,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20132014-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 394637312,
+      "last_private_bytes": 397762560,
+      "peak_private_bytes": 397762560,
+      "peak_working_set_bytes": 681787392,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20132014-playoff",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 399622144,
+      "last_private_bytes": 399622144,
+      "peak_private_bytes": 399622144,
+      "peak_working_set_bytes": 683728896,
+      "peak_sum_lifetime_working_set_bytes": 700792832
+    },
+    {
+      "phase": "package_20122013-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 397402112,
+      "last_private_bytes": 397406208,
+      "peak_private_bytes": 397406208,
+      "peak_working_set_bytes": 681463808,
+      "peak_sum_lifetime_working_set_bytes": 704237568
+    },
+    {
+      "phase": "package_20122013-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 396832768,
+      "last_private_bytes": 406462464,
+      "peak_private_bytes": 406462464,
+      "peak_working_set_bytes": 690475008,
+      "peak_sum_lifetime_working_set_bytes": 704237568
+    },
+    {
+      "phase": "package_20112012-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 405590016,
+      "last_private_bytes": 405590016,
+      "peak_private_bytes": 406487040,
+      "peak_working_set_bytes": 693583872,
+      "peak_sum_lifetime_working_set_bytes": 707563520
+    },
+    {
+      "phase": "package_20112012-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 401301504,
+      "last_private_bytes": 401301504,
+      "peak_private_bytes": 402202624,
+      "peak_working_set_bytes": 690053120,
+      "peak_sum_lifetime_working_set_bytes": 707563520
+    },
+    {
+      "phase": "package_20102011-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 402731008,
+      "last_private_bytes": 402731008,
+      "peak_private_bytes": 402731008,
+      "peak_working_set_bytes": 689782784,
+      "peak_sum_lifetime_working_set_bytes": 707641344
+    },
+    {
+      "phase": "package_20102011-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 401428480,
+      "last_private_bytes": 401428480,
+      "peak_private_bytes": 401428480,
+      "peak_working_set_bytes": 688459776,
+      "peak_sum_lifetime_working_set_bytes": 707641344
+    },
+    {
+      "phase": "package_20092010-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 401428480,
+      "last_private_bytes": 404799488,
+      "peak_private_bytes": 404799488,
+      "peak_working_set_bytes": 691826688,
+      "peak_sum_lifetime_working_set_bytes": 707665920
+    },
+    {
+      "phase": "package_20092010-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 403734528,
+      "last_private_bytes": 403734528,
+      "peak_private_bytes": 404799488,
+      "peak_working_set_bytes": 691826688,
+      "peak_sum_lifetime_working_set_bytes": 707698688
+    },
+    {
+      "phase": "package_20082009-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 369762304,
+      "last_private_bytes": 369762304,
+      "peak_private_bytes": 403861504,
+      "peak_working_set_bytes": 691138560,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20082009-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 363905024,
+      "last_private_bytes": 363905024,
+      "peak_private_bytes": 365498368,
+      "peak_working_set_bytes": 655073280,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20072008-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 363905024,
+      "last_private_bytes": 369500160,
+      "peak_private_bytes": 369500160,
+      "peak_working_set_bytes": 658493440,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20072008-playoff",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 366403584,
+      "last_private_bytes": 366403584,
+      "peak_private_bytes": 366403584,
+      "peak_working_set_bytes": 655761408,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20062007-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 365821952,
+      "last_private_bytes": 380743680,
+      "peak_private_bytes": 380743680,
+      "peak_working_set_bytes": 669782016,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20062007-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 380743680,
+      "last_private_bytes": 382230528,
+      "peak_private_bytes": 382230528,
+      "peak_working_set_bytes": 671461376,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20052006-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 382230528,
+      "last_private_bytes": 387682304,
+      "peak_private_bytes": 387682304,
+      "peak_working_set_bytes": 677007360,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20052006-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 379437056,
+      "last_private_bytes": 379437056,
+      "peak_private_bytes": 379437056,
+      "peak_working_set_bytes": 669069312,
+      "peak_sum_lifetime_working_set_bytes": 710651904
+    },
+    {
+      "phase": "package_20032004-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 379412480,
+      "last_private_bytes": 385445888,
+      "peak_private_bytes": 385445888,
+      "peak_working_set_bytes": 675082240,
+      "peak_sum_lifetime_working_set_bytes": 710688768
+    },
+    {
+      "phase": "package_20032004-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 382279680,
+      "last_private_bytes": 382279680,
+      "peak_private_bytes": 385445888,
+      "peak_working_set_bytes": 675082240,
+      "peak_sum_lifetime_working_set_bytes": 710688768
+    },
+    {
+      "phase": "package_20022003-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 380297216,
+      "last_private_bytes": 380297216,
+      "peak_private_bytes": 380297216,
+      "peak_working_set_bytes": 670052352,
+      "peak_sum_lifetime_working_set_bytes": 710692864
+    },
+    {
+      "phase": "package_20022003-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 373485568,
+      "last_private_bytes": 373485568,
+      "peak_private_bytes": 382025728,
+      "peak_working_set_bytes": 671797248,
+      "peak_sum_lifetime_working_set_bytes": 710701056
+    },
+    {
+      "phase": "package_20012002-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 368803840,
+      "last_private_bytes": 368803840,
+      "peak_private_bytes": 373493760,
+      "peak_working_set_bytes": 663273472,
+      "peak_sum_lifetime_working_set_bytes": 710713344
+    },
+    {
+      "phase": "package_20012002-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 368803840,
+      "last_private_bytes": 370704384,
+      "peak_private_bytes": 370704384,
+      "peak_working_set_bytes": 660746240,
+      "peak_sum_lifetime_working_set_bytes": 710725632
+    },
+    {
+      "phase": "package_20002001-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 375033856,
+      "last_private_bytes": 375033856,
+      "peak_private_bytes": 375033856,
+      "peak_working_set_bytes": 664952832,
+      "peak_sum_lifetime_working_set_bytes": 710737920
+    },
+    {
+      "phase": "package_20002001-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 372428800,
+      "last_private_bytes": 372428800,
+      "peak_private_bytes": 372428800,
+      "peak_working_set_bytes": 662183936,
+      "peak_sum_lifetime_working_set_bytes": 710746112
+    },
+    {
+      "phase": "package_19992000-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 372436992,
+      "last_private_bytes": 375488512,
+      "peak_private_bytes": 375488512,
+      "peak_working_set_bytes": 664920064,
+      "peak_sum_lifetime_working_set_bytes": 710754304
+    },
+    {
+      "phase": "package_19992000-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 375492608,
+      "last_private_bytes": 377409536,
+      "peak_private_bytes": 377409536,
+      "peak_working_set_bytes": 666845184,
+      "peak_sum_lifetime_working_set_bytes": 710762496
+    },
+    {
+      "phase": "package_19981999-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 377835520,
+      "last_private_bytes": 377835520,
+      "peak_private_bytes": 377835520,
+      "peak_working_set_bytes": 667258880,
+      "peak_sum_lifetime_working_set_bytes": 710770688
+    },
+    {
+      "phase": "package_19981999-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374382592,
+      "last_private_bytes": 374382592,
+      "peak_private_bytes": 374382592,
+      "peak_working_set_bytes": 663678976,
+      "peak_sum_lifetime_working_set_bytes": 710782976
+    },
+    {
+      "phase": "package_19971998-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374382592,
+      "last_private_bytes": 377667584,
+      "peak_private_bytes": 377667584,
+      "peak_working_set_bytes": 667107328,
+      "peak_sum_lifetime_working_set_bytes": 710791168
+    },
+    {
+      "phase": "package_19971998-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 370495488,
+      "last_private_bytes": 370495488,
+      "peak_private_bytes": 370495488,
+      "peak_working_set_bytes": 660398080,
+      "peak_sum_lifetime_working_set_bytes": 710795264
+    },
+    {
+      "phase": "package_19961997-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 370499584,
+      "last_private_bytes": 374226944,
+      "peak_private_bytes": 374226944,
+      "peak_working_set_bytes": 664154112,
+      "peak_sum_lifetime_working_set_bytes": 710807552
+    },
+    {
+      "phase": "package_19961997-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374226944,
+      "last_private_bytes": 377008128,
+      "peak_private_bytes": 377008128,
+      "peak_working_set_bytes": 666550272,
+      "peak_sum_lifetime_working_set_bytes": 710815744
+    },
+    {
+      "phase": "package_19951996-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374530048,
+      "last_private_bytes": 374530048,
+      "peak_private_bytes": 374530048,
+      "peak_working_set_bytes": 664113152,
+      "peak_sum_lifetime_working_set_bytes": 710823936
+    },
+    {
+      "phase": "package_19951996-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374534144,
+      "last_private_bytes": 375226368,
+      "peak_private_bytes": 375226368,
+      "peak_working_set_bytes": 664899584,
+      "peak_sum_lifetime_working_set_bytes": 710832128
+    },
+    {
+      "phase": "package_19941995-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 379265024,
+      "last_private_bytes": 380096512,
+      "peak_private_bytes": 380096512,
+      "peak_working_set_bytes": 669876224,
+      "peak_sum_lifetime_working_set_bytes": 710852608
+    },
+    {
+      "phase": "package_19941995-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 382636032,
+      "last_private_bytes": 382636032,
+      "peak_private_bytes": 382636032,
+      "peak_working_set_bytes": 672272384,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19931994-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 379285504,
+      "last_private_bytes": 379285504,
+      "peak_private_bytes": 382636032,
+      "peak_working_set_bytes": 672301056,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19931994-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 377442304,
+      "last_private_bytes": 377442304,
+      "peak_private_bytes": 379146240,
+      "peak_working_set_bytes": 669048832,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19921993-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 379031552,
+      "last_private_bytes": 379121664,
+      "peak_private_bytes": 379121664,
+      "peak_working_set_bytes": 669622272,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19921993-playoff",
+      "samples": 4,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 371314688,
+      "last_private_bytes": 371314688,
+      "peak_private_bytes": 376328192,
+      "peak_working_set_bytes": 666632192,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19911992-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 373456896,
+      "last_private_bytes": 373456896,
+      "peak_private_bytes": 383246336,
+      "peak_working_set_bytes": 673550336,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19911992-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 373456896,
+      "last_private_bytes": 374091776,
+      "peak_private_bytes": 374091776,
+      "peak_working_set_bytes": 665067520,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19901991-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 373940224,
+      "last_private_bytes": 378011648,
+      "peak_private_bytes": 378011648,
+      "peak_working_set_bytes": 668897280,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19901991-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 372547584,
+      "last_private_bytes": 372547584,
+      "peak_private_bytes": 372547584,
+      "peak_working_set_bytes": 663805952,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19891990-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 372555776,
+      "last_private_bytes": 374439936,
+      "peak_private_bytes": 374439936,
+      "peak_working_set_bytes": 665411584,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19891990-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374439936,
+      "last_private_bytes": 376594432,
+      "peak_private_bytes": 376594432,
+      "peak_working_set_bytes": 667488256,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19881989-regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 371675136,
+      "last_private_bytes": 371728384,
+      "peak_private_bytes": 371728384,
+      "peak_working_set_bytes": 662650880,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19881989-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 365584384,
+      "last_private_bytes": 365584384,
+      "peak_private_bytes": 371036160,
+      "peak_working_set_bytes": 662048768,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19871988-regular",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 365654016,
+      "last_private_bytes": 372002816,
+      "peak_private_bytes": 372002816,
+      "peak_working_set_bytes": 661696512,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "package_19871988-playoff",
+      "samples": 2,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 370245632,
+      "last_private_bytes": 370245632,
+      "peak_private_bytes": 372289536,
+      "peak_working_set_bytes": 661893120,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "archive_regular",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 370757632,
+      "last_private_bytes": 370757632,
+      "peak_private_bytes": 370872320,
+      "peak_working_set_bytes": 661037056,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "archive_playoff",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 374689792,
+      "last_private_bytes": 374689792,
+      "peak_private_bytes": 374689792,
+      "peak_working_set_bytes": 664895488,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "warm_query",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 377118720,
+      "last_private_bytes": 378081280,
+      "peak_private_bytes": 378081280,
+      "peak_working_set_bytes": 669638656,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "resident_settled",
+      "samples": 3,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 377565184,
+      "last_private_bytes": 377565184,
+      "peak_private_bytes": 378798080,
+      "peak_working_set_bytes": 670167040,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    },
+    {
+      "phase": "engine_restarted",
+      "samples": 7,
+      "min_processes": 8,
+      "max_processes": 8,
+      "minimum_private_bytes": 357982208,
+      "last_private_bytes": 357982208,
+      "peak_private_bytes": 358723584,
+      "peak_working_set_bytes": 650878976,
+      "peak_sum_lifetime_working_set_bytes": 710860800
+    }
+  ],
+  "missing_sampled_phases": [],
+  "target_scope": "All normal workload phases including engine restart.",
+  "sampled_peak_private_bytes": 406487040,
+  "sampled_peak_working_set_bytes": 693583872,
+  "sampled_private_bytes_over_blank_baseline": 169799680,
+  "provisional_250_mib_target": {
+    "sampled_private_bytes_below_target": false,
+    "sampled_sum_working_set_below_target": false,
+    "note": "Observed process-counter comparison only; not an exact concurrent physical-memory peak or a mobile claim. A failed target requires investigation or an evidence-backed budget revision."
+  },
+  "finished_at": "2026-10-18T18:43:54.847Z"
+}

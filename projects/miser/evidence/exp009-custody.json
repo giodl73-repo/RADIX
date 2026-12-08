@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "scope": "native actual mutable Constraint semantic parity; not a benchmark",
+  "miser_revision": "ea5c82598fd143105c51b0b84fabec8c71164136",
+  "miser_clean_before_and_after": true,
+  "consumer_revision": "43629445b8cfa349bac77bd3acf86d940933e5e8",
+  "report": "evidence/exp009-mutable-query-windows-001.json",
+  "report_sha256": "94ccff18728fd221abdb22eaca8534e1f84f29a9817450ce5600f1957ce581da",
+  "executable_sha256": "bf815d09fdc8a4b3e47ded8b5b4676f610b773d2d68617fd4636630097735b8b",
+  "adapter_manifest_sha256": "315db81be96f35bc2375669da1bef75889796fc91b889b95d13dcdaad17748ff",
+  "adapter_lock_sha256": "f934651e16f680422962a6968a6409970591c14ceab65aa7422217b326f6811c",
+  "build_input_bytes_equal_committed_blobs": true,
+  "non_consumer_lock_records_unchanged": 100,
+  "historical_adapter_lock_sha256": "f3aace1148cfc90ae4fd0e96b94c24c9b55ea9af3ffbcdd2c3be7686441f8ace",
+  "core_adapter_lock_sha256": "9620ce3c489b3d76f27d3b9dd4cb618a07da18a98d4297f42fabd941a4635b31",
+  "build": {
+    "incremental": false,
+    "jobs": 1,
+    "dev_debug": 0,
+    "test_debug": 0,
+    "profile": "debug"
+  },
+  "checks": {
+    "root_tests": 9,
+    "historical_adapter_all_features_tests": 19,
+    "core_read_tests": 20,
+    "mutable_query_tests": 22,
+    "root_and_three_probe_clippy_fmt": "passed",
+    "repository_check": "passed",
+    "command_checks": 9
+  },
+  "initial_failure": "Added report_context metadata without its run initializer; compiler failure retained and corrected before final checks/replay",
+  "logs": [
+    {
+      "path": "evidence/exp009-validation/mutable-query-baseline-clippy.log.gz",
+      "sha256": "5cb04077bbcf598ad1c9dcb5169ad5eac61b2741ffc32dbe1515abb32cf1c6f9",
+      "uncompressed_sha256": "a42c856d9d34b6d5f572583a037db9e05fef582df4cf91e6bae6435d9c22c831"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-baseline-test.log.gz",
+      "sha256": "97195b691d1f8eda2cee9573113d522e01b3ae04f5ed416432112f1092c6afa0",
+      "uncompressed_sha256": "b9bca1c2d7b78322e469eb9d24fc28add441da6e1855b711170e3793a295aaec"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-build.log.gz",
+      "sha256": "9dc642a32a0488391b3d8a4d162399b9c15f29fbc5bfef3a332798bec5745c4e",
+      "uncompressed_sha256": "fec35ce19d3a243a18dfe4b1f1c14700c638dbf92e978142580f47a34d7e5a9a"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-clippy-final.log.gz",
+      "sha256": "b066298db18171e6da137a272cb29f3c463868edb25e6c54935602ef15c85335",
+      "uncompressed_sha256": "ca7eaa104883bde85703b83c70ee798ab58887e96c2a2dfa6558fad4c38a1205"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-clippy.log.gz",
+      "sha256": "91fb62de38a67edbfc65bd3f63fae2bceeb183b97f131e23a005d530318928a3",
+      "uncompressed_sha256": "514886677acc6c9067147090156e022fd641ff0864e4916111596e29efacfe51"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-core-clippy.log.gz",
+      "sha256": "33ec997dbaf0c8946181236e663b3fd381310b79ae452c934641b982e6f9e35e",
+      "uncompressed_sha256": "d9e5a4bce19737e8fb7dbd2987ba1c8dc30250b9b40b4d68925118e68b3a48d4"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-core-regression.log.gz",
+      "sha256": "e4bcf42ccc46565e9c6836df8c1f1159fb2cc7256f2ebac3f6dbfd3ae3969237",
+      "uncompressed_sha256": "d52e1ab0bebeb05b7957145a5cfa1b6f0b7526949c085f3a8174d1896ea06dd5"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-replay.log.gz",
+      "sha256": "28a7df221df82eaa1890d9e3791bfd10be2930cad0b118cab2b50d4af7c950ca",
+      "uncompressed_sha256": "21e15587449c4a0a6faf02d632758ddd9b1f7283de5911f8becdf7fcae4adc55"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-root-clippy.log.gz",
+      "sha256": "feb4f1fc41ca9957eb966a1c01cb59e984ce2fe957a333ab06a4988578f5396b",
+      "uncompressed_sha256": "b007fda56dae4c6804913505846bb35a42081cd3115402db7bef8e2272fcd745"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-root-test.log.gz",
+      "sha256": "55ad4294df30275eda9ceef99dcb59adc74f543ee49c0b3aeb1ae3afddefc722",
+      "uncompressed_sha256": "e231b9b2017c019a07a409edee4d7ba27b2d9713380d4474ea39d0448bdb6e0a"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-test-complete.log.gz",
+      "sha256": "0505126ba08ecee5494141c63be0113b772a486d6ba99dacfb5dbf3a56393e05",
+      "uncompressed_sha256": "fa001d52e688442f06a203a85a0819a0f1be32466c6289529d5f40543353b097"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-test-final.log.gz",
+      "sha256": "88ee73b78ed66b1b8340ab32cb085e2d1c57a933875ed9be5f5e6e59bd55088c",
+      "uncompressed_sha256": "21acba74682d680642f6b2d54eb6255e42c0c6cba4555a3d9415343f6ce858fd"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-test-first.log.gz",
+      "sha256": "04ad575112b01588cf3e862db51808899255fc6534f26b6717a713b511199658",
+      "uncompressed_sha256": "5a6f007dc41c030854c184863b0237ade5c89a88d46b67856681a2573cd1ac6e"
+    },
+    {
+      "path": "evidence/exp009-validation/mutable-query-test-recovery.log.gz",
+      "sha256": "d93a4676f3996689fadc555fd6cba43a1eb2b1632bc1bf4918b3597dbdef9aa6",
+      "uncompressed_sha256": "45ce08c1cc5ab15db980d84305cf49051abe3da9964e079d40f05323934ec7f6"
+    }
+  ]
+}

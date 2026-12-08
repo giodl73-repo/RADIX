@@ -1,0 +1,12 @@
+{
+  "variant": "sparse",
+  "consumer_revision": "fc0d320be5c10257e676f26eca963c6229a674e9",
+  "consumer_clean": true,
+  "manifest_sha256": "0ac688384c503a5e8e5b9ddb72609be15949bd824e8c20175b8fa669c61403b6",
+  "lock_sha256": "0a89f19b00215a8ba47252ebec77b1e98adb36afeb5ffc3dd9d2fadea56c23a1",
+  "executable_sha256": "5f2dffc99ce90e191fe759948fddcf896d50191184569bc8fa7f271d9c9231b0",
+  "profile": "debug",
+  "incremental": false,
+  "dev_debug": 0,
+  "jobs": 1
+}

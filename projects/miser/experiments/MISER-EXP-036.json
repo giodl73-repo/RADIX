@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "MISER-EXP-036",
+  "title": "Late idle observer bundle ABBA",
+  "status": "measured",
+  "scope": "Four identical normal prefixes with separate diagnostic tails; late bundle only",
+  "baseline": "EXP026 sparse-warm182 files; original EXP034 idle helper",
+  "candidate": "Browser CDP plus timeline/memory-infra trace and two non-GC detailed dumps only after prefix",
+  "parity": [
+    "All75/eight/905+332/20/restart and original82 normal phase counters",
+    "Identical separate40s helper; ABBA order and immutable artifact/source"
+  ],
+  "metrics": [
+    "Final-five tail minus prefix private medians; working separate",
+    "Bdelta-Adelta>=10MiB in BOTH reversed pairs to qualify late-bundle suppression lead"
+  ],
+  "artifacts": [
+    "experiments/EXP-036-idle-observer.md",
+    "adapters/browser/idle-observer.py",
+    "adapters/browser/idle-observer.mjs",
+    "examples/idle_tail.rs",
+    "examples/support/observer_idle.rs",
+    "context/waves/2026-10-17-foundation/pulses/pulse-42.md",
+    "evidence/EXP-036.md",
+    "evidence/exp036-summary.json",
+    "evidence/exp036-custody.json",
+    "signals/roles/check/idle-observer-roles-check-2026-10-22.md"
+  ],
+  "owner_role": ".roles/parliament/measure.md"
+}
