@@ -1,5 +1,5 @@
 # RADIX agent instructions
 
-Read the [review panel](.roles/ROLE.md), [project contract](contracts/projects.md), and [browser contract](contracts/workbenches.md). Preserve each project's license, standalone build and scenario semantics.
+Read [CONTEXT.md](CONTEXT.md), [README.md](README.md), [PRODUCT_PLAN.md](PRODUCT_PLAN.md), and the [wave index](context/waves/PHASES.md). Use the [review panel](.roles/ROLE.md), [common project contract](PROJECT_INTEGRATION.md), and [scoped licenses](LICENSE.md).
 
-Run the owning project's original checks, record its exact source and result, and run git diff --check before a checkpoint.
+Keep original project contracts and release validation paths intact. Record the exact revision, commands, observed results, and pending evidence in the active wave. Run the owning project's validation and git diff --check before a checkpoint.
