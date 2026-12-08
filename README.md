@@ -1,5 +1,9 @@
 # RADIX
 
+**Project portfolio.** Math, experimental computing, and computational physics. Projects include ROOT, SQUAREBIT, OXIGEN, MISER, CONTOUR. Start with the [project catalog](projects/README.md) for source and workbenches.
+
+[Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE.md)
+
 Mathematics, experimental computing, and computational physics.
 
 Start with the [project catalog](projects/README.md) and [review panel](.roles/ROLE.md).

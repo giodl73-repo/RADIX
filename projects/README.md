@@ -10,4 +10,14 @@
 
 Each workspace preserves its own entry points, license, and evidence. Verify the project's original build, deployment, and downstream consumers before retiring the original repository.
 
-[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=radix) · [Project catalog data](catalog.json)
+[Open the portfolio workbenches](https://giodl73-repo.github.io/NETWORK/?portfolio=radix) Â· [Project catalog data](catalog.json)
+
+## Current project entry points
+
+| Project | Scope | Entry point |
+| --- | --- | --- |
+| [ROOT](../projects/root/) | Radicals and generative geometry | Source |
+| [SQUAREBIT](../projects/squarebit/) | Dimensional bit computing | Source |
+| [OXIGEN](../projects/oxigen/) | Checked semantics for Rust | Source |
+| [MISER](../projects/miser/) | Memory representation experiments | Source |
+| [CONTOUR](../projects/contour/) | Persistent structures in physical systems | Source |
