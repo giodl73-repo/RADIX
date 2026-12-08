@@ -1,0 +1,56 @@
+{
+  "case_count": 1,
+  "cases": [
+    {
+      "case_id": "LAK-GENEVA-KELVIN-V2-2021",
+      "central_body": "Earth",
+      "definitions": {
+        "H": "theoretical V2 profile depth used by the paper; uncertainty proxy is deepest model z-layer thickness",
+        "L": "half of the 44 km effective deep-eastern-basin length at 75 m depth; resolution assigned from released model grid",
+        "U": "maximum observed westward alongshore thermocline velocity at ME; uncertainty is down-looking ADCP manufacturer accuracy only",
+        "wave_speed": "Taylor-Goldstein V2 phase speed; uncertainty spans approximately plus or minus 5 percent agreement with independent offshore-decay fits"
+      },
+      "diagnostics": {
+        "amplitude_memory_pi_tau_over_P": null,
+        "aspect_ratio_H_over_L": 0.013636363636363636,
+        "boundary_proximity_distance_over_L": 0.02727272727272727,
+        "burger_Ld2_over_L2": 0.007496111392215288,
+        "deformation_radius_m": 1904.7619047619048,
+        "equatorial_deformation_radius_m": null,
+        "fractional_topographic_relief": null,
+        "gradient_richardson_N2_over_shear2": null,
+        "mach_U_over_sound_speed": null,
+        "reduced_gravity_froude": null,
+        "reynolds_UL_over_nu": null,
+        "rhines_ratio_L_over_Lbeta": null,
+        "rhines_scale_m": null,
+        "rossby_U_over_fL": 0.0735930735930736,
+        "signed_fractional_topographic_relief": null,
+        "surface_froude_U_over_sqrt_gH": null
+      },
+      "epoch": "2021-06-20/2021-07-20",
+      "f_s_1_used": 0.000105,
+      "f_source": "supplied",
+      "feature": "Lake Geneva vertical mode-two Kelvin wave",
+      "model_family": "Boussinesq primitive equations",
+      "reported_input_uncertainties": {
+        "H_unc_m": 4.8,
+        "L_unc_m": 113.0,
+        "N_unc_s_1": null,
+        "U_unc_m_s": 0.0067,
+        "amplitude_efold_unc_s": null,
+        "beta_unc_m_1_s_1": null,
+        "boundary_distance_unc_m": 113.0,
+        "delta_H_unc_m": null,
+        "f_unc_s_1": 5e-07,
+        "g_prime_unc_m_s2": null,
+        "period_unc_s": 43200.0,
+        "shear_unc_s_1": null,
+        "wave_speed_unc_m_s": 0.01
+      },
+      "setting": "large_lake",
+      "source_id": "Reiss-2025JC022353+ZENODO-16947410"
+    }
+  ],
+  "schema": "fluid-regime-controls/v2"
+}

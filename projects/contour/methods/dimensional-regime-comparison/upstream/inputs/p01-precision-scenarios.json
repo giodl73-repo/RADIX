@@ -1,0 +1,89 @@
+{
+  "schema": "p01-precision-scenarios/v1",
+  "seed": 20260811,
+  "trials": 50000,
+  "strata": [
+    "rotation_turning",
+    "gravity_hydraulic",
+    "boundary_bathymetry"
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scenarios": [
+    {
+      "name": "n12_null",
+      "pairs_per_stratum": [4, 4, 4],
+      "physics_only_rates": [0.1, 0.1, 0.1],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n12_plus10pp",
+      "pairs_per_stratum": [4, 4, 4],
+      "physics_only_rates": [0.2, 0.2, 0.2],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n12_plus20pp",
+      "pairs_per_stratum": [4, 4, 4],
+      "physics_only_rates": [0.3, 0.3, 0.3],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n12_plus30pp",
+      "pairs_per_stratum": [4, 4, 4],
+      "physics_only_rates": [0.4, 0.4, 0.4],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n18_null",
+      "pairs_per_stratum": [6, 6, 6],
+      "physics_only_rates": [0.1, 0.1, 0.1],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n18_plus10pp",
+      "pairs_per_stratum": [6, 6, 6],
+      "physics_only_rates": [0.2, 0.2, 0.2],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n18_plus20pp",
+      "pairs_per_stratum": [6, 6, 6],
+      "physics_only_rates": [0.3, 0.3, 0.3],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n18_plus30pp",
+      "pairs_per_stratum": [6, 6, 6],
+      "physics_only_rates": [0.4, 0.4, 0.4],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n24_null",
+      "pairs_per_stratum": [8, 8, 8],
+      "physics_only_rates": [0.1, 0.1, 0.1],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n24_plus10pp",
+      "pairs_per_stratum": [8, 8, 8],
+      "physics_only_rates": [0.2, 0.2, 0.2],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n24_plus20pp",
+      "pairs_per_stratum": [8, 8, 8],
+      "physics_only_rates": [0.3, 0.3, 0.3],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    },
+    {
+      "name": "n24_plus30pp",
+      "pairs_per_stratum": [8, 8, 8],
+      "physics_only_rates": [0.4, 0.4, 0.4],
+      "morphology_only_rates": [0.1, 0.1, 0.1]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">Observation chain from physical state to displayed product</title>
+  <desc id="desc">Six connected stages show physical state, emitted or reflected signal, sensor response and samples, retrieval, gridding and merging, and final display. A lower panel lists what each stage can change and gives the Gaussian blur sensitivity result.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#435866"/></marker>
+    <style>
+      .title { font: 700 38px Arial, sans-serif; fill: #152b3a; }
+      .sub { font: 19px Arial, sans-serif; fill: #435866; }
+      .head { font: 700 19px Arial, sans-serif; fill: #152b3a; }
+      .body { font: 15px Arial, sans-serif; fill: #435866; }
+      .tag { font: 700 13px Arial, sans-serif; letter-spacing: 1px; }
+      .eq { font: 700 20px Georgia, serif; fill: #152b3a; }
+    </style>
+  </defs>
+  <rect width="1400" height="850" fill="#f7f5ef"/>
+  <text x="55" y="60" class="title">A picture is the end of an observation chain</text>
+  <text x="55" y="94" class="sub">Each stage can alter position, width, amplitude, topology, coverage, and uncertainty.</text>
+
+  <!-- arrows behind cards -->
+  <g stroke="#435866" stroke-width="4" marker-end="url(#arrow)">
+    <line x1="250" y1="255" x2="275" y2="255"/><line x1="465" y1="255" x2="490" y2="255"/>
+    <line x1="680" y1="255" x2="705" y2="255"/><line x1="895" y1="255" x2="920" y2="255"/>
+    <line x1="1110" y1="255" x2="1135" y2="255"/>
+  </g>
+
+  <!-- six stages -->
+  <g>
+    <rect x="55" y="135" width="195" height="245" rx="16" fill="#dceef2" stroke="#226a78" stroke-width="2"/>
+    <text x="75" y="170" class="head">1 · Physical state</text>
+    <text x="75" y="198" class="body">temperature · velocity</text><text x="75" y="220" class="body">density · composition</text>
+    <path d="M78 330 C102 328 110 318 123 274 C136 230 156 222 168 274 C180 326 202 330 228 330" fill="none" stroke="#226a78" stroke-width="5"/>
+    <text x="75" y="360" class="tag" fill="#226a78">x</text>
+
+    <rect x="275" y="135" width="190" height="245" rx="16" fill="#d7eadf" stroke="#31724e" stroke-width="2"/>
+    <text x="295" y="170" class="head">2 · Signal physics</text>
+    <text x="295" y="198" class="body">radiance · pressure</text><text x="295" y="220" class="body">travel time · counts</text>
+    <path d="M300 330 C324 326 337 307 350 270 C365 230 385 231 397 270 C410 307 425 326 442 330" fill="none" stroke="#31724e" stroke-width="5"/>
+    <text x="295" y="360" class="tag" fill="#31724e">r = R(x)</text>
+
+    <rect x="490" y="135" width="190" height="245" rx="16" fill="#f3e8bd" stroke="#8a6814" stroke-width="2"/>
+    <text x="510" y="170" class="head">3 · Sensor + sample</text>
+    <text x="510" y="198" class="body">PSF · bandpass · view</text><text x="510" y="220" class="body">cadence · noise · gaps</text>
+    <path d="M515 330 C544 326 553 300 571 274 C588 250 607 250 625 274 C644 300 651 326 660 330" fill="none" stroke="#8a6814" stroke-width="5"/>
+    <g fill="#8a6814"><circle cx="525" cy="326" r="5"/><circle cx="555" cy="295" r="5"/><circle cx="585" cy="255" r="5"/><circle cx="615" cy="267" r="5"/><circle cx="645" cy="317" r="5"/></g>
+    <text x="510" y="360" class="tag" fill="#8a6814">s = S(r), d = C(s)</text>
+
+    <rect x="705" y="135" width="190" height="245" rx="16" fill="#f0ddc9" stroke="#996038" stroke-width="2"/>
+    <text x="725" y="170" class="head">4 · Retrieval</text>
+    <text x="725" y="198" class="body">forward model · prior</text><text x="725" y="220" class="body">regularization · QC</text>
+    <path d="M730 330 C758 328 770 306 785 276 C801 243 822 243 838 276 C853 306 866 328 875 330" fill="none" stroke="#996038" stroke-width="5"/>
+    <path d="M748 315 C777 304 819 267 857 315" fill="none" stroke="#996038" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="725" y="360" class="tag" fill="#996038">q̂ = G(d; prior)</text>
+
+    <rect x="920" y="135" width="190" height="245" rx="16" fill="#d8d6ed" stroke="#544b91" stroke-width="2"/>
+    <text x="940" y="170" class="head">5 · Grid + merge</text>
+    <text x="940" y="198" class="body">bin · interpolate · map</text><text x="940" y="220" class="body">composite · assimilate</text>
+    <g stroke="#aaa5c9" stroke-width="1"><line x1="940" y1="250" x2="1090" y2="250"/><line x1="940" y1="280" x2="1090" y2="280"/><line x1="940" y1="310" x2="1090" y2="310"/><line x1="970" y1="235" x2="970" y2="335"/><line x1="1000" y1="235" x2="1000" y2="335"/><line x1="1030" y1="235" x2="1030" y2="335"/><line x1="1060" y1="235" x2="1060" y2="335"/></g>
+    <path d="M940 329 C970 326 980 307 995 276 C1010 246 1035 246 1050 276 C1066 307 1078 326 1090 329" fill="none" stroke="#544b91" stroke-width="5"/>
+    <text x="940" y="360" class="tag" fill="#544b91">g = B(q̂)</text>
+
+    <rect x="1135" y="135" width="210" height="245" rx="16" fill="#ead8d6" stroke="#9a4d47" stroke-width="2"/>
+    <text x="1155" y="170" class="head">6 · Derived display</text>
+    <text x="1155" y="198" class="body">contour · color · clip</text><text x="1155" y="220" class="body">feature label · catalog</text>
+    <rect x="1158" y="242" width="164" height="90" rx="8" fill="#7db8c4"/>
+    <path d="M1165 321 C1192 315 1198 293 1215 275 C1230 258 1250 260 1264 278 C1280 298 1290 314 1315 321" fill="none" stroke="#f5d07d" stroke-width="22" opacity="0.8"/>
+    <path d="M1165 321 C1192 315 1198 293 1215 275 C1230 258 1250 260 1264 278 C1280 298 1290 314 1315 321" fill="none" stroke="#9a4d47" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="1155" y="360" class="tag" fill="#9a4d47">v = P(g)</text>
+  </g>
+
+  <rect x="55" y="420" width="1290" height="155" rx="18" fill="#ffffff" stroke="#cbc5b9" stroke-width="2"/>
+  <text x="80" y="458" class="head">What can change without changing the physical state?</text>
+  <g class="body">
+    <text x="80" y="493" font-weight="700">SIGNAL + SENSOR</text>
+    <text x="80" y="519">illumination · geometry · PSF · bandpass</text>
+    <text x="80" y="545">detectable scale · cadence · noise · gaps</text>
+    <text x="500" y="493" font-weight="700">RETRIEVAL + PROCESS</text>
+    <text x="500" y="519">prior · null space · bias · vertical sensitivity</text>
+    <text x="500" y="545">coverage · continuity · topology · covariance</text>
+    <text x="970" y="493" font-weight="700">DISPLAY + SELECTION</text>
+    <text x="970" y="519">contrast · boundary · visibility · label</text>
+    <text x="970" y="545">which records or objects exist</text>
+  </g>
+
+  <rect x="55" y="610" width="820" height="180" rx="18" fill="#e8f1f2" stroke="#226a78" stroke-width="2"/>
+  <text x="80" y="650" class="head">Controlled sensitivity example: Gaussian feature + Gaussian PSF</text>
+  <text x="80" y="694" class="eq">σᵧ = √(σₓ² + σₕ²)</text>
+  <text x="390" y="694" class="eq">aᵧ = a σₓ / √(σₓ² + σₕ²)</text>
+  <text x="80" y="733" class="body">Increasing sensor width σₕ broadens the observed feature and lowers its peak.</text>
+  <text x="80" y="762" class="body">The state is unchanged; the visible contour is not.</text>
+
+  <rect x="905" y="610" width="440" height="180" rx="18" fill="#ffffff" stroke="#cbc5b9" stroke-width="2"/>
+  <text x="930" y="650" class="head">Operator contract</text>
+  <text x="930" y="686" class="body">What signal is sensed?</text><text x="930" y="714" class="body">Over what spatial, temporal, spectral support?</text>
+  <text x="930" y="742" class="body">What was inferred, merged, selected, or hidden?</text><text x="930" y="770" class="body">Which alternatives move or erase the feature?</text>
+
+  <text x="55" y="828" class="sub">Comparable pictures require compatible kernels—or explicit forward models—not merely a common grid.</text>
+</svg>

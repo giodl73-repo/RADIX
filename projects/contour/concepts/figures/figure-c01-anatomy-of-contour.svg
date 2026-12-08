@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">Anatomy of a contour</title>
+  <desc id="desc">A scalar field is divided by a selected level into lower and higher regions. A contour requires a domain, scalar variable, level, time, observation operator, and uncertainty. Four cautions distinguish contours from fronts, vector fields, stable topology, and exact natural boundaries.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#24577a"/>
+      <stop offset="0.48" stop-color="#72b7c6"/>
+      <stop offset="0.52" stop-color="#f2cf7d"/>
+      <stop offset="1" stop-color="#c95b55"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#172a3a"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="850" fill="#f7f5ef"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="58" font-size="38" font-weight="700" fill="#172a3a">Anatomy of a contour</text>
+    <text x="55" y="92" font-size="19" fill="#425466">The line is simple. Its scientific meaning depends on everything around it.</text>
+
+    <rect x="55" y="130" width="750" height="455" rx="18" fill="url(#field)" stroke="#172a3a" stroke-width="3"/>
+    <path d="M92 507 C165 455 192 488 250 424 C310 357 350 402 417 337 C480 276 536 319 600 253 C660 191 716 235 768 169" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <path d="M92 507 C165 455 192 488 250 424 C310 357 350 402 417 337 C480 276 536 319 600 253 C660 191 716 235 768 169" fill="none" stroke="#172a3a" stroke-width="3" stroke-dasharray="12 8"/>
+    <text x="115" y="205" font-size="26" font-weight="700" fill="#ffffff">q &lt; c</text>
+    <text x="665" y="500" font-size="26" font-weight="700" fill="#5f211e">q &gt; c</text>
+    <rect x="280" y="285" width="178" height="48" rx="10" fill="#ffffff" fill-opacity="0.93"/>
+    <text x="302" y="317" font-size="21" font-weight="700" fill="#172a3a">contour: q = c</text>
+
+    <line x1="242" y1="392" x2="292" y2="342" stroke="#172a3a" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="105" y="382" font-size="18" font-weight="700" fill="#172a3a">gradient direction</text>
+    <text x="105" y="408" font-size="16" fill="#172a3a">normal to the contour</text>
+
+    <text x="76" y="620" font-size="17" font-weight="700" fill="#172a3a">ONE FIELD</text>
+    <text x="205" y="620" font-size="17" fill="#425466">The colors represent values of a named scalar q over a named domain D.</text>
+    <text x="76" y="651" font-size="17" font-weight="700" fill="#172a3a">ONE LEVEL</text>
+    <text x="205" y="651" font-size="17" fill="#425466">The selected value c partitions the field into lower, equal, and higher sets.</text>
+    <text x="76" y="682" font-size="17" font-weight="700" fill="#172a3a">NOT YET</text>
+    <text x="205" y="682" font-size="17" fill="#425466">A wall, material boundary, coherent object, or mechanism.</text>
+
+    <rect x="845" y="130" width="500" height="455" rx="18" fill="#ffffff" stroke="#c8c3b8" stroke-width="2"/>
+    <text x="880" y="173" font-size="24" font-weight="700" fill="#172a3a">A contour needs six declarations</text>
+
+    <g font-size="18">
+      <circle cx="892" cy="222" r="18" fill="#dceef2" stroke="#176b78" stroke-width="3"/><text x="886" y="229" font-weight="700" fill="#176b78">1</text>
+      <text x="925" y="218" font-weight="700" fill="#172a3a">Domain D</text><text x="925" y="244" fill="#425466">Where does the field live?</text>
+      <circle cx="892" cy="286" r="18" fill="#d7eadf" stroke="#28734c" stroke-width="3"/><text x="886" y="293" font-weight="700" fill="#28734c">2</text>
+      <text x="925" y="282" font-weight="700" fill="#172a3a">Scalar q and units</text><text x="925" y="308" fill="#425466">What is equal along the line?</text>
+      <circle cx="892" cy="350" r="18" fill="#f3e8bd" stroke="#8a6814" stroke-width="3"/><text x="886" y="357" font-weight="700" fill="#8a6814">3</text>
+      <text x="925" y="346" font-weight="700" fill="#172a3a">Level c</text><text x="925" y="372" fill="#425466">Why this threshold?</text>
+      <circle cx="892" cy="414" r="18" fill="#ead8d6" stroke="#9b4b46" stroke-width="3"/><text x="886" y="421" font-weight="700" fill="#9b4b46">4</text>
+      <text x="925" y="410" font-weight="700" fill="#172a3a">Time and frame</text><text x="925" y="436" fill="#425466">Snapshot, evolution, or material motion?</text>
+      <circle cx="892" cy="478" r="18" fill="#d8d6ed" stroke="#514993" stroke-width="3"/><text x="886" y="485" font-weight="700" fill="#514993">5</text>
+      <text x="925" y="474" font-weight="700" fill="#172a3a">Observation operator H</text><text x="925" y="500" fill="#425466">How did state become data?</text>
+      <circle cx="892" cy="542" r="18" fill="#e8e2d6" stroke="#6f5945" stroke-width="3"/><text x="886" y="549" font-weight="700" fill="#6f5945">6</text>
+      <text x="925" y="538" font-weight="700" fill="#172a3a">Uncertainty and stability</text><text x="925" y="564" fill="#425466">Would nearby choices move or erase it?</text>
+    </g>
+
+    <text x="55" y="735" font-size="22" font-weight="700" fill="#172a3a">Four immediate cautions</text>
+    <rect x="55" y="755" width="305" height="67" rx="12" fill="#dceef2"/><text x="75" y="784" font-size="17" font-weight="700" fill="#176b78">FRONT ≠ ONE LINE</text><text x="75" y="807" font-size="15" fill="#425466">Physical transitions have width.</text>
+    <rect x="380" y="755" width="305" height="67" rx="12" fill="#d7eadf"/><text x="400" y="784" font-size="17" font-weight="700" fill="#28734c">VECTOR ≠ SCALAR</text><text x="400" y="807" font-size="15" fill="#425466">Choose and name the diagnostic.</text>
+    <rect x="705" y="755" width="305" height="67" rx="12" fill="#f3e8bd"/><text x="725" y="784" font-size="17" font-weight="700" fill="#8a6814">LEVEL CHANGES SHAPE</text><text x="725" y="807" font-size="15" fill="#425466">Components can merge or split.</text>
+    <rect x="1030" y="755" width="315" height="67" rx="12" fill="#ead8d6"/><text x="1050" y="784" font-size="17" font-weight="700" fill="#9b4b46">DRAWN ≠ EXACT</text><text x="1050" y="807" font-size="15" fill="#425466">Sampling and interpolation matter.</text>
+  </g>
+</svg>
