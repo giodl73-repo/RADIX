@@ -27,8 +27,9 @@ Source or derived data, third-party assets, vendored software, dependencies, and
 generated artifacts incorporating them retain their own terms. The workspace's
 license does not cover their copyright, permission, provenance, or access scope.
 
-SQUAREBIT's imported source does not carry an explicit license grant. Its public
-availability does not grant reuse under this workspace notice.
+The [SQUAREBIT project notice](projects/squarebit/LICENSE) licenses the
+project's own software and technical documentation under MIT and preserves
+separate terms for datasets, model checkpoints, and imported material.
 
 ## MIT license text
 

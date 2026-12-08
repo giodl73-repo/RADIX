@@ -330,3 +330,9 @@ cargo run --release --bin llm_kernel_bakeoff_report -- `
 `Shapebit` is broader but hides the independent-axis requirement. `Spacebit`
 suggests physical space or aerospace. Squarebit plus Dimensional Bit Computing
 keeps both the memorable object and the extensible theory.
+
+## License
+
+SQUAREBIT-owned software and ordinary technical documentation use MIT.
+Datasets, model checkpoints, and third-party material retain their own terms.
+See [LICENSE](LICENSE).

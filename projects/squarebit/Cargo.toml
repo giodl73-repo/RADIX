@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "A reference model for dimensional-bit and Quadrant computing"
 readme = "README.md"
+license = "MIT"
 repository = "https://github.com/giodl73-repo/squarebit"
 keywords = ["logic", "boolean", "hypercube", "multivalued", "research"]
 categories = ["science", "data-structures"]
