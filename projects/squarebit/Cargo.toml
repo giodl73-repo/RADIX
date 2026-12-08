@@ -1,0 +1,32 @@
+[package]
+name = "squarebit"
+version = "0.1.0"
+edition = "2021"
+description = "A reference model for dimensional-bit and Quadrant computing"
+readme = "README.md"
+repository = "https://github.com/giodl73-repo/squarebit"
+keywords = ["logic", "boolean", "hypercube", "multivalued", "research"]
+categories = ["science", "data-structures"]
+publish = false
+
+[dependencies]
+bytes = "=1.12.1"
+candle = { package = "candle-core", version = "=0.11.0" }
+candle-nn = "=0.11.0"
+candle-transformers = "=0.11.0"
+core_affinity = "=0.8.3"
+half = "=2.7.1"
+parquet = "=59.2.0"
+pulp = "=0.22.3"
+safetensors = "=0.8.0"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+tokenizers = "=0.23.1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "deny"
+pedantic = "deny"
