@@ -27,6 +27,26 @@ The current investigation focuses on state across items:
 one state plane across a population. Numeric lanes, complex values, `GF(4)`,
 tagged quantities, and spatial models remain parallel research tracks.
 
+## Reproduce the row and plane comparison
+
+From this directory, run:
+
+    cargo test --locked --test state_bakeoff retained_fixtures_show_row_and_plane_access_tradeoff
+
+The [fixture](tests/state_bakeoff.rs) fixes two inputs: an eight-item workflow
+with four state dimensions and one selected item, and an eight-item path graph
+with three state dimensions. Both layouts must produce the same output state
+for each input.
+
+| Operation | Packed rows | Bit planes |
+| --- | --- | --- |
+| Update the selected workflow item | 1 row read | 4 plane-word reads |
+| Run one graph state round | 16 row reads, 8 row writes | 3 plane-word reads, 2 plane-word writes |
+
+The counters describe logical accesses in this implementation. They establish
+an access-pattern tradeoff on the retained inputs. Wall-clock performance and
+physical storage costs require separate measurements.
+
 ## Why investigate it?
 
 A Squarebit contains exactly two bits of information; it does not evade
