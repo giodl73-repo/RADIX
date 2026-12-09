@@ -21,3 +21,5 @@ Each workspace preserves its own entry points, license, and evidence. Verify the
 | [OXIGEN](../projects/oxigen/) | Checked semantics for Rust | Source |
 | [MISER](../projects/miser/) | Memory representation experiments | Source |
 | [CONTOUR](../projects/contour/) | Persistent structures in physical systems | Source |
+
+[Open the RADIX workflow](https://giodl73-repo.github.io/NETWORK/journeys.html#radix). Run one SQUAREBIT fixture and compare two representations on the same workload.
