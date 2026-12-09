@@ -1,3 +1,9 @@
+---
+name: Portfolio Boundary Editor
+slug: portfolio-boundary-editor
+tier: panel
+---
+
 # R-6 Portfolio Boundary Editor
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a

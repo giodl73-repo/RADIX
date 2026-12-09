@@ -1,3 +1,9 @@
+---
+name: Source Custodian
+slug: source-custodian
+tier: panel
+---
+
 # R-3 Source Custodian
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a
