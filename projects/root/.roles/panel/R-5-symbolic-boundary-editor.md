@@ -1,3 +1,9 @@
+---
+name: Symbolic Boundary Editor
+slug: symbolic-boundary-editor
+tier: panel
+---
+
 # R-5 Symbolic Boundary Editor
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a

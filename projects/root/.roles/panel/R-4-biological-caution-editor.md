@@ -1,3 +1,9 @@
+---
+name: Biological Caution Editor
+slug: biological-caution-editor
+tier: panel
+---
+
 # R-4 Biological Caution Editor
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a

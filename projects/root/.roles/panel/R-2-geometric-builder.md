@@ -1,3 +1,9 @@
+---
+name: Geometric Builder
+slug: geometric-builder
+tier: panel
+---
+
 # R-2 Geometric Builder
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a

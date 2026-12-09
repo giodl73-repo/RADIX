@@ -1,3 +1,9 @@
+---
+name: Mathematical Custodian
+slug: mathematical-custodian
+tier: panel
+---
+
 # R-1 Mathematical Custodian
 
 > AI-simulation disclaimer: this role is a review lens for an AI workflow, not a
