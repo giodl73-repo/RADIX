@@ -32,3 +32,13 @@ Onboarding inspection: same agent followed README -> product plan -> design ->
 current wave and AGENTS -> context -> roles/doctrine -> validation instructions.
 The route identifies foundation status, MIT scope, next baseline task, and the
 absence of product guarantees. This is not an independent contributor trial.
+
+## Foundation rerun
+
+The Windows rerun on December 9, 2026 used RADIX revision 9497d70ebbd5754ac3cf1a006381d2d05bb84161
+and covered OX-REQ-009 only. Commands ran from the OXIGEN project root.
+
+| Evidence ID | Type | Source / Command | Expected Result | Actual Result | Status |
+| --- | --- | --- | --- | --- | --- |
+| EVID-001 | command | `pwsh -NoProfile -File tools/check-foundation.ps1` | Required files and local links resolve | 52 required files and 46 Markdown files checked | passed |
+| EVID-002 | command | `pwsh -NoProfile -File tools/test-foundation.ps1` | Valid input passes and malformed inputs are rejected | All nine isolated cases passed | passed |

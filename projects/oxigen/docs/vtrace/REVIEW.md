@@ -21,3 +21,10 @@ is WP-001 research preparation. Compiler implementation, consumer migration,
 public publication, performance claims, and syntax promotion are not approved.
 Child remote reachability and TRACKER snapshot custody are recorded by TRACKER
 after the validated child commit, avoiding a self-referential commit hash here.
+
+## Review lanes
+
+| Lane | Required | Decision | Evidence |
+| --- | --- | --- | --- |
+| Contributor foundation | yes | pass_with_risk | Existing same-agent foundation review and [rerun](EVIDENCE.md#foundation-rerun) |
+| Independent product verification | no | deferred | Required before product promotion. No product trial has run. |
