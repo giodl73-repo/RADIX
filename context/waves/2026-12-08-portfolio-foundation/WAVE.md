@@ -24,3 +24,13 @@ members, including project review ownership and acceptance record paths.
 Initial host-owned records link the project entry points and record the
 expected task and recovery checks. Runtime evidence and owner readiness
 remain governed by the project records.
+
+## Reader entry points
+
+At base `365abd86766263cebb756d51c78f306022ae45ed`, the root README uses the
+existing CONTOUR illustration and presents the MISER report-validation task.
+Ran `pwsh -NoProfile -File tools/validate-repo.ps1` in CONTOUR. It passed 48
+required paths, 12 role documents, and 87 Markdown files. Ran
+`cargo run --locked --manifest-path projects/miser/Cargo.toml -- validate-report projects/miser/evidence/exp001-sparse-windows-001.json`.
+MISER accepted the report structure and semantic parity. The retained
+SQUAREBIT test could not resolve the yanked serde 1.0.229 pin on a fresh build.
