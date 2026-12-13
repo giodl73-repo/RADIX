@@ -47,3 +47,5 @@ update changes only Serde, serde_core, and serde_derive relative to the
 retained replay lock. A clean detached checkout used its committed
 lockfile and passed all six `state_bakeoff` tests. The Windows linker
 emitted the previously observed LNK4098 warning.
+The full `cargo test --locked --all-targets` suite also passed from the
+clean checkout.
