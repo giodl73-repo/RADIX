@@ -38,6 +38,14 @@ row read or four plane-word reads. The graph round used 16 row reads and
 eight row writes, or three plane-word reads and two plane-word writes.
 These are logical access counts on the retained fixtures.
 
-Reviewed by the automated portfolio check on 2026-12-13. Fresh-checkout
-reproducibility remains open until a supported dependency resolution is
-reviewed and made available to new checkouts.
+Reviewed by the automated portfolio check on 2026-12-13.
+
+## Locked quickstart repair
+
+The follow-up pins Serde 1.0.228 and tracks the Cargo lockfile. The lock
+update changes only Serde, serde_core, and serde_derive relative to the
+retained replay lock. A clean detached checkout used its committed
+lockfile and passed all six `state_bakeoff` tests. The Windows linker
+emitted the previously observed LNK4098 warning.
+The full `cargo test --locked --all-targets` suite also passed from the
+clean checkout.
