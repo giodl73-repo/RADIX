@@ -45,3 +45,10 @@ Serde blocker remains visible in its quickstart. [MISER](../../../projects/accep
 passed its repository check and corrected-path report validation. All five
 projects passed CHARTER membership, catalog parity, and mobile launcher
 source-entry checks.
+
+## Repository acceptance evidence
+
+The [RADIX acceptance record](../../../ACCEPTANCE.md) records the MISER
+missing-path recovery and the locked SQUAREBIT state fixture replay at base
+`fafb92bc`. The checks preserve the project-specific bounds on experimental
+and measurement claims.
