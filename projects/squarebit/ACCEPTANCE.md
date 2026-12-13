@@ -22,3 +22,22 @@ Tested revision: 0cd20596908f9ed590eb476c43269cef2eb6c3ca
 Environment and tool versions: Windows, locked Cargo dependencies.
 Reviewer and review date: Automated verification run by Codex, December 9, 2026.
 Decision and open evidence: The listed fixtures passed. This record applies to the named workflow and tested revision.
+
+## RADIX source-first acceptance replay
+
+At RADIX `f6db1386d443b2b5321614cf3882b20e83fa2`, a fresh checkout
+failed dependency resolution for the yanked `serde = "=1.0.229"` pin.
+SQUAREBIT's lockfile is ignored by Git. Retrying with the retained local
+lockfile and matching manifest passed all six `state_bakeoff` tests, with
+the existing Windows LNK4098 linker warning. The retained lockfile's SHA-256
+was `3cea5f711936e13667c5174f043121f90f7e426e0f64b7cb73a6fe9eed021cd8`.
+
+The invalid frontier returned `FrontierNotVisited`. On the valid fixtures,
+packed rows and bit planes produced equal states. The workflow used one
+row read or four plane-word reads. The graph round used 16 row reads and
+eight row writes, or three plane-word reads and two plane-word writes.
+These are logical access counts on the retained fixtures.
+
+Reviewed by the automated portfolio check on 2026-12-13. Fresh-checkout
+reproducibility remains open until a supported dependency resolution is
+reviewed and made available to new checkouts.

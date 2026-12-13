@@ -33,6 +33,10 @@ From this directory, run:
 
     cargo test --locked --test state_bakeoff retained_fixtures_show_row_and_plane_access_tradeoff
 
+Fresh-checkout status: Cargo cannot resolve the yanked Serde 1.0.229 pin
+without a retained compatible lockfile. See the [acceptance record](ACCEPTANCE.md)
+for the run conditions and remaining reproducibility work.
+
 The [fixture](tests/state_bakeoff.rs) fixes two inputs: an eight-item workflow
 with four state dimensions and one selected item, and an eight-item path graph
 with three state dimensions. Both layouts must produce the same output state

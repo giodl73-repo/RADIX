@@ -34,3 +34,14 @@ required paths, 12 role documents, and 87 Markdown files. Ran
 `cargo run --locked --manifest-path projects/miser/Cargo.toml -- validate-report projects/miser/evidence/exp001-sparse-windows-001.json`.
 MISER accepted the report structure and semantic parity. The retained
 SQUAREBIT test could not resolve the yanked serde 1.0.229 pin on a fresh build.
+
+## CHARTER source-first acceptance pilot
+
+On RADIX base `f6db138`, the [integration contract](../../../PROJECT_INTEGRATION.md#source-first-experiment-acceptance)
+establishes command, fixture, observation, recovery, and interpretation
+requirements for source projects. [SQUAREBIT](../../../projects/squarebit/ACCEPTANCE.md)
+passed the six fixed-state tests with a retained lockfile. The fresh-checkout
+Serde blocker remains visible in its quickstart. [MISER](../../../projects/acceptance/miser.md)
+passed its repository check and corrected-path report validation. All five
+projects passed CHARTER membership, catalog parity, and mobile launcher
+source-entry checks.

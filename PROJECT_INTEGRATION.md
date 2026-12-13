@@ -17,3 +17,24 @@ For a cutover, pin the source tree, exercise the original project checks from th
 ## Shared operating rules
 
 Follow the [portfolio project-hosting standard](https://github.com/giodl73-repo/giodl73-repo/blob/main/docs/project-hosting-standard.md). Keep the [project index](projects/README.md), [catalog data](projects/catalog.json), and [review roles](.roles/ROLE.md) in sync. Record the validation command, source revision, result, and outstanding evidence for changed public contracts.
+
+## Source-first experiment acceptance
+
+Use [CHARTER's deliverable-specific checks](https://github.com/giodl73-repo/CHARTER/blob/main/contracts/repo-setup.md#pick-the-check-that-fits-the-deliverable)
+for research, libraries, and command-line tools. Keep a project quickstart
+with its command, prerequisite toolchain, fixture, expected observation, and
+applicable license.
+
+- Run the representative task with a pinned source tree and input. Record
+  the claimed observation, the unit or tolerance, and the actual result.
+- Exercise a missing or invalid input through the owning entry point.
+  Confirm the diagnostic, then recover with the original fixture or run
+  the paired valid case. Record what happened to any prior artifact.
+- Distinguish fixture equality, logical operation counts, measured runtime,
+  and physical observations. Keep the interpretation at the level the
+  experiment actually measured.
+
+[SQUAREBIT](projects/squarebit/ACCEPTANCE.md) records a fixed-state
+comparison. [MISER](projects/acceptance/miser.md) records validation of a
+retained experiment report. A public browser release also uses
+[CHARTER's workbench contract](https://github.com/giodl73-repo/CHARTER/blob/main/contracts/workbenches.md).
