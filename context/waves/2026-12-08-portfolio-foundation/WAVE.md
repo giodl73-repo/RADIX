@@ -52,3 +52,19 @@ The [RADIX acceptance record](../../../ACCEPTANCE.md) records the MISER
 missing-path recovery and the locked SQUAREBIT state fixture replay at base
 `fafb92bc`. The checks preserve the project-specific bounds on experimental
 and measurement claims.
+
+## SQUAREBIT Windows linker runtime
+
+The Windows replay of public base `3a24154d` reproduced LNK4098.
+The `tokenizers` default feature `esaxx_fast` enabled the `esaxx-rs`
+C++ suffix-array trainer. Its build script selected the static Visual C++
+runtime while the Rust test binaries selected the dynamic runtime.
+SQUAREBIT loads existing tokenizers, so its dependency now enables
+`onig` and `progressbar` explicitly. The lockfile loses only the
+optional `cc` edge from `esaxx-rs`.
+
+On Windows with Rust 1.98.0, the locked all-target suite passed 331 tests
+without LNK4098. The clean build used CARGO_PROFILE_DEV_DEBUG=0 and
+CARGO_INCREMENTAL=0 to fit the local build volume.
+
+    cargo test --locked --manifest-path projects/squarebit/Cargo.toml --all-targets
