@@ -71,7 +71,7 @@ briefs come later after stronger technical source custody.
 
 Minimum buyer-call readiness is tracked in
 [`SELLABLE_READINESS.md`](SELLABLE_READINESS.md). The current rendered sample
-packet is `output/pdf/root-visual-geometry-sample-packet.pdf`.
+packet is the [visual geometry sample PDF](output/pdf/root-visual-geometry-sample-packet.pdf).
 
 ## Validation
 

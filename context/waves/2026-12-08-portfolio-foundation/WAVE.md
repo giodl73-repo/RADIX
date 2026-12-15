@@ -68,3 +68,9 @@ without LNK4098. The clean build used CARGO_PROFILE_DEV_DEBUG=0 and
 CARGO_INCREMENTAL=0 to fit the local build volume.
 
     cargo test --locked --manifest-path projects/squarebit/Cargo.toml --all-targets
+
+## ROOT sample packet replay
+
+At `03cdf944`, the [ROOT acceptance record](../../../projects/acceptance/root.md)
+verified the 404 recovery path and the exact three-page sample PDF.
+The project README links directly to the same tracked packet.
