@@ -1,3 +1,9 @@
+---
+name: Observation Operator Steward
+slug: observation-operator-steward
+tier: parliament
+---
+
 # Observation Operator Steward
 
 ## Mandate

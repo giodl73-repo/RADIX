@@ -1,3 +1,9 @@
+---
+name: Dynamical Systems Physicist
+slug: dynamical-systems-physicist
+tier: parliament
+---
+
 # Dynamical Systems Physicist
 
 ## Mandate

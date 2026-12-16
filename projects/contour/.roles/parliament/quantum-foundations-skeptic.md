@@ -1,3 +1,9 @@
+---
+name: Quantum Foundations Skeptic
+slug: quantum-foundations-skeptic
+tier: parliament
+---
+
 # Quantum Foundations Skeptic
 
 ## Mandate

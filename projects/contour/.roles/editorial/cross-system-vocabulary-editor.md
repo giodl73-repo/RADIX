@@ -1,3 +1,9 @@
+---
+name: Cross-System Vocabulary Editor
+slug: cross-system-vocabulary-editor
+tier: editorial
+---
+
 # Cross-System Vocabulary Editor
 
 Require operational meanings for shell, state, resonance, quantized, tunnelling,

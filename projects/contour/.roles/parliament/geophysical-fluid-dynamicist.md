@@ -1,3 +1,9 @@
+---
+name: Geophysical Fluid Dynamicist
+slug: geophysical-fluid-dynamicist
+tier: parliament
+---
+
 # Geophysical Fluid Dynamicist
 
 ## Mandate

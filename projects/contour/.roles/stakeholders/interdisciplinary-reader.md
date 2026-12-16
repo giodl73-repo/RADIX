@@ -1,3 +1,9 @@
+---
+name: Interdisciplinary Reader
+slug: interdisciplinary-reader
+tier: stakeholders
+---
+
 # Interdisciplinary Reader
 
 Ask whether a scientifically literate reader outside either source field can

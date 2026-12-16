@@ -1,3 +1,9 @@
+---
+name: Source & Provenance Custodian
+slug: source-provenance-custodian
+tier: parliament
+---
+
 # Source & Provenance Custodian
 
 ## Mandate

@@ -1,3 +1,9 @@
+---
+name: Dimensional & Numeracy Editor
+slug: dimensional-numeracy-editor
+tier: editorial
+---
+
 # Dimensional & Numeracy Editor
 
 Check that equations are dimensionally coherent; logarithm and exponential
