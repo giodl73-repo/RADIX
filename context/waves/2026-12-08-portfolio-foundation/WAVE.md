@@ -84,3 +84,15 @@ river and gas-giant comparison to its L2 ceiling and the explicit
 failure of the rotation-only analogy. The CONTOUR structural validator
 passed. The host records retain the open runtime and empirical gates.
 CHARTER cleared six missing items, and all five membership checks passed.
+
+## MISER pitfall evidence
+
+Against `0a4ab677`, the [MISER pitfall register](../../../projects/miser/design/PITFALLS.md)
+now points to retained experiments or defines the verification still needed.
+All 13 dispositions remain open. The two new test fields describe future
+compression and interning checks. CHARTER cleared 12 MISER advisories.
+
+From `projects/miser`, formatting, locked strict Clippy, locked all-target
+tests, and `cargo run --locked -- check .` passed. The
+`validate-report evidence/exp001-sparse-windows-001.json` command confirmed
+the retained synthetic report structure and semantic parity.
