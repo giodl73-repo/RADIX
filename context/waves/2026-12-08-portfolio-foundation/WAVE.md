@@ -74,3 +74,13 @@ CARGO_INCREMENTAL=0 to fit the local build volume.
 At `03cdf944`, the [ROOT acceptance record](../../../projects/acceptance/root.md)
 verified the 404 recovery path and the exact three-page sample PDF.
 The project README links directly to the same tracked packet.
+
+## OXIGEN and CONTOUR source acceptance
+
+At `89b21e5a`, OXIGEN's source walkthrough distinguished enforceable
+checked-value design from a predicate annotation. Its foundation check
+and nine self-test cases passed. The CONTOUR atlas walkthrough traced a
+river and gas-giant comparison to its L2 ceiling and the explicit
+failure of the rotation-only analogy. The CONTOUR structural validator
+passed. The host records retain the open runtime and empirical gates.
+CHARTER cleared six missing items, and all five membership checks passed.
