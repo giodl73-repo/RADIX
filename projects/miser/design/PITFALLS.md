@@ -12,6 +12,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 
 **Countermeasure:** inspect capacities and measure allocations at the stated boundary.
 
+**Evidence:** [EXP004](../evidence/EXP-004.md) includes vector capacity, owned buffers, and query temporaries in its requested allocation boundary.
+
 **Status:** OPEN
 
 ## MISER-PF-02: F02 An Option payload lives inline.
@@ -24,6 +26,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
   every row's stride.
 
 **Countermeasure:** measure separate sparse payload storage including slots.
+
+**Evidence:** [EXP004](../evidence/EXP-004.md) compares inline and sparse storage under base, synthetic rich, and dense-stress payload distributions.
 
 **Status:** OPEN
 
@@ -38,6 +42,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 
 **Countermeasure:** compare total workload memory and query performance.
 
+**Evidence:** [EXP037](../evidence/EXP-037.md) reports retained bytes, construction peaks, allocation calls, and timing for inline and boxed values.
+
 **Status:** OPEN
 
 ## MISER-PF-04: F04 A compressed file is not a compact runtime.
@@ -50,6 +56,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 
 **Countermeasure:** retain peak timelines and identify duplicate parsed/source representations.
 
+**Test:** When evaluating compression, capture peak usage during decode and parse and identify overlapping buffers before making a runtime claim.
+
 **Status:** OPEN
 
 ## MISER-PF-05: F05 Interning unique values adds a table.
@@ -61,6 +69,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 **Why it is hard to catch:** Interning unique values adds a table.
 
 **Countermeasure:** measure cardinality and lifetimes first.
+
+**Test:** Before adopting interning, compare all-unique and repeated-value workloads and include the table and retained values in the allocation scope.
 
 **Status:** OPEN
 
@@ -92,6 +102,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 **Countermeasure:** compare rows and missing bits;
   digest is a reproducibility aid, not cryptographic attestation.
 
+**Evidence:** [EXP004](../evidence/EXP-004.md) checks rows, missing states, and full serialization alongside query checksums.
+
 **Status:** OPEN
 
 ## MISER-PF-08: F08 A median can hide noise and regressions.
@@ -104,6 +116,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 
 **Countermeasure:** commit raw runs, alternate
   variants, and inspect query cost as well as retained and peak bytes.
+
+**Evidence:** [EXP004](../evidence/EXP-004.md) retains raw pairs and reports query ranges alongside medians.
 
 **Status:** OPEN
 
@@ -119,6 +133,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 **Countermeasure:** measure original direct construction;
   do not optimize the baseline accidentally while preparing the comparison.
 
+**Evidence:** [EXP004](../evidence/EXP-004.md) labels both cloned variants and limits the result to that cloned storage boundary.
+
 **Status:** OPEN
 
 ## MISER-PF-10: F10 Compact append-only stores can grow during refresh.
@@ -132,6 +148,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 **Countermeasure:** test
   present/absent replacement, remove and window eviction; count live records, growth
   capacity and owned strings separately, and repair back-references on swap removal.
+
+**Evidence:** [EXP006](../evidence/EXP-006.md) exercises refresh, removal, eviction, repeated sweeps, and allocation release after drop.
 
 **Status:** OPEN
 
@@ -150,6 +168,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
   source paths, clean revision, lock, features and output hashes. A clean Git status
   alone does not prove the compiler rebuilt the intended dependency graph.
 
+**Evidence:** [EXP010](../evidence/EXP-010.md) records the workspace build and its WASM qualification boundary. [EXP037](../evidence/EXP-037.md) records a separate reused-binary incident.
+
 **Status:** OPEN
 
 ## MISER-PF-12: F12 Copy-elimination can change input semantics.
@@ -165,6 +185,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
 **Countermeasure:** compare exact bytes/offsets, detached/out-of-bounds/shared/resizable cases, mutation
   and transfer timing, and native errors in the actual browser; preserve constructor
   copy behavior wherever a view is not semantically equivalent.
+
+**Evidence:** [EXP018](../evidence/EXP-018.md) records custom iterator and resizable-view behavior in its semantic checks.
 
 **Status:** OPEN
 
@@ -182,6 +204,8 @@ The entries retain established countermeasures. OPEN identifies a case without a
   component versus whole-workload success criteria before measuring, retain every
   raw pair and semantic failure, and reverse trials that miss the adoption gate.
   Collection scheduling is a possible confounder here, not an established cause.
+
+**Evidence:** [EXP018](../evidence/EXP-018.md) records the removed ordinary JavaScript copy and the failed process-private peak comparisons.
 
 **Status:** OPEN
 
