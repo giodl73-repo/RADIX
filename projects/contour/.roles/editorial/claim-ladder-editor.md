@@ -1,3 +1,9 @@
+---
+name: Claim Ladder Editor
+slug: claim-ladder-editor
+tier: editorial
+---
+
 # Claim Ladder Editor
 
 Assign every material conclusion to L1 visual, L2 formal, L3 predictive, L4

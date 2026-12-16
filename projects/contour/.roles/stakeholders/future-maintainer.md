@@ -1,3 +1,9 @@
+---
+name: Future Maintainer
+slug: future-maintainer
+tier: stakeholders
+---
+
 # Future Maintainer
 
 Ask whether another maintainer can locate the source commit, evidence ceiling,

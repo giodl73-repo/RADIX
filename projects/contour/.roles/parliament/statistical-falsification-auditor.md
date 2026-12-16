@@ -1,3 +1,9 @@
+---
+name: Statistical Falsification Auditor
+slug: statistical-falsification-auditor
+tier: parliament
+---
+
 # Statistical Falsification Auditor
 
 ## Mandate

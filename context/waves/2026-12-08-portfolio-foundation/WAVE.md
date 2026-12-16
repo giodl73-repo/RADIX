@@ -102,3 +102,13 @@ the retained synthetic report structure and semantic parity.
 OXIGEN keeps its existing nine requirement-to-spec mappings and places each ID
 in a dedicated column. The standalone foundation check and nine self-test cases
 passed from projects/oxigen. Product evidence dispositions are unchanged.
+
+## CONTOUR role metadata
+
+Against `884790d2`, all 11 CONTOUR role cards received names and stable
+slugs and tiers matching their paths. A local check compared the
+metadata with the role index and verified that each card body matched
+its original text. The scientific review criteria and claim ceiling are
+unchanged. CONTOUR's validator passed with 48 required paths, 12 role docs,
+and 87 Markdown files. CHARTER's checker reported zero RADIX findings
+with the OXIGEN and CONTOUR changes applied.
