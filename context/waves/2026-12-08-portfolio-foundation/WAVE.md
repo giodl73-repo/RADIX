@@ -96,3 +96,9 @@ From `projects/miser`, formatting, locked strict Clippy, locked all-target
 tests, and `cargo run --locked -- check .` passed. The
 `validate-report evidence/exp001-sparse-windows-001.json` command confirmed
 the retained synthetic report structure and semantic parity.
+
+## OXIGEN requirement trace
+
+OXIGEN keeps its existing nine requirement-to-spec mappings and places each ID
+in a dedicated column. The standalone foundation check and nine self-test cases
+passed from projects/oxigen. Product evidence dispositions are unchanged.
