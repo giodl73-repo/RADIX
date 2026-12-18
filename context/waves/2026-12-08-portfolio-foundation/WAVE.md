@@ -126,3 +126,5 @@ separate research adapters retain their existing entry points.
 
 MISER passed formatting, strict Clippy, locked all-target tests, and the
 experiment repository check on Windows.
+
+SQUAREBIT passed its locked all-target tests on Windows with Rust 1.95.0.
