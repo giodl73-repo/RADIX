@@ -128,3 +128,13 @@ MISER passed formatting, strict Clippy, locked all-target tests, and the
 experiment repository check on Windows.
 
 SQUAREBIT passed its locked all-target tests on Windows with Rust 1.95.0.
+
+### MISER standalone adapter roles
+
+Declare binary roles for the three standalone IceLines adapters using
+workspace-local BICK role files. The adapter manifests and lockfiles remain
+byte-identical to RADIX main, preserving the manifest inputs that retained
+MISER reports hash.
+
+All three workspaces passed locked offline Cargo metadata and BICK
+enforcement with CHARTER's workspace role file support.
