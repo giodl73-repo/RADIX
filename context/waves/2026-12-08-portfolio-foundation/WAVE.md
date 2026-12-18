@@ -112,3 +112,17 @@ its original text. The scientific review criteria and claim ceiling are
 unchanged. CONTOUR's validator passed with 48 required paths, 12 role docs,
 and 87 Markdown files. CHARTER's checker reported zero RADIX findings
 with the OXIGEN and CONTOUR changes applied.
+
+## MISER and SQUAREBIT crate roles
+
+At RADIX 7e0ef0b, MISER owns synthetic storage implementations and
+SQUAREBIT owns executable reference models. Their native report and
+experiment commands use the colocated libraries. Declare implementation
+roles in both parent manifests. The two workspaces pass BICK enforcement.
+
+MISER's Store trait serves its own storage implementations. The
+mixed-target advisories remain visible while the current commands and
+separate research adapters retain their existing entry points.
+
+MISER passed formatting, strict Clippy, locked all-target tests, and the
+experiment repository check on Windows.
