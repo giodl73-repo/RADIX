@@ -32,3 +32,6 @@ unsafe_code = "forbid"
 [lints.clippy]
 all = "deny"
 pedantic = "deny"
+
+[package.metadata.bick]
+role = "implementation"
