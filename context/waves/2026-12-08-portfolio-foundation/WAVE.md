@@ -138,3 +138,13 @@ MISER reports hash.
 
 All three workspaces passed locked offline Cargo metadata and BICK
 enforcement with CHARTER's workspace role file support.
+
+### Maintained workspace discovery
+
+At RADIX d326e431 and CHARTER 62d6a1d3, the documented BICK discovery
+command passed all five maintained workspaces with no blocking findings
+or discovery errors. Its manifest exclusion names only
+`projects/miser/evidence/exp010-builds`, which contains five retained
+experiment manifests with recorded dependencies from the original builds.
+Unscoped discovery returned five errors from that directory. The archived
+manifests and lockfiles remain byte-identical.
