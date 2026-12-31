@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>One pair of zeros as a wave · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.23rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:44rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#8da395}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.guide{fill:none;stroke:#a34425;stroke-width:2;stroke-dasharray:5 4}.point{fill:#a34425;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}textarea{box-sizing:border-box;width:100%;font:inherit;padding:.6rem;border:1px solid #81998a;border-radius:.4rem}textarea:focus{outline:2px solid #075e51}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav><h1>One pair of zeros as a wave</h1><p>Take one term out of the explicit formula and see exactly what its zero controls.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Read one wave before you add many</h2><p>In <a href="complex-powers.html">Complex Powers</a> you found the frequency in x<sup>ρ</sup>. Here you’ll pair a zero with its conjugate to get the real contribution in the explicit formula. Then you can say which part of the wave comes from the frequency, the amplitude, and the phase. Bring that explanation to <a href="zeta-waves.html">Waves in the Primes</a> and the <a href="primes-workshop.html">unit workshop</a>.</p><p><strong>Predict first.</strong> The second zero has larger imaginary part than the first. On the same stretch of log x, which contribution goes through more cycles?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#complex-exponential">Complex exponential</a> · <a href="concepts/primes-zeta-and-oscillation.html#explicit-formula">Explicit formula</a> · <a href="critical-line.html">Critical line</a></p></aside>
+<section><h2>Combine the conjugates</h2>
+<p>Write a <a href="concepts/primes-zeta-and-oscillation.html#nontrivial-zeta-zero">zero</a> as ρ=β+iγ. Its conjugate keeps β and reverses the sign of γ. The pair has a real contribution, and |γ| gives its angular <a href="concepts/primes-zeta-and-oscillation.html#logarithmic-frequency">frequency in log x</a>.</p><p>Take ρ = β+iγ, with γ positive. For positive x, the term for the conjugate zero is the complex conjugate of the first term. So their sum is twice the real part. Include the minus sign from the explicit formula, then write t = log x:</p>
+<p class="math" data-tex-display="\begin{gathered}-2\operatorname{Re}\left(\frac{x^\rho}{\rho}\right)\\{}=-\frac{2e^{\beta t}}{\beta^2+\gamma^2}\\{}\times\left(\beta\cos(\gamma t)+\gamma\sin(\gamma t)\right).\end{gathered}">The pair contributes −2e^(βt)(β cos(γt)+γ sin(γt))/(β²+γ²).</p>
+<p>The reciprocal of ρ changes the amplitude and phase. In polar form, ρ has magnitude √(β²+γ²) and angle θ = arg ρ. Dividing by it scales the result by its reciprocal magnitude and subtracts θ from the phase angle.</p>
+<p class="math" data-tex-display="\begin{gathered}-\frac{2e^{\beta t}}{\sqrt{\beta^2+\gamma^2}}\cos(\gamma t-\theta),\\\theta=\arg(\rho).\end{gathered}">The same term is −2e^(βt) cos(γt−θ)/√(β²+γ²), where θ is the angle of ρ.</p></section>
+<section class="worked"><h2>Switch between two known pairs</h2><p>These two pairs both have β = ½. Choosing between them changes γ and hence both the period and the envelope. The dashed lines show the envelope: bounds on the wave’s height, not extra terms in the formula.</p>
+<label for="pair">Conjugate pair</label> <select id="pair"><option value="0">First pair</option><option value="1">Second pair</option></select>
+<output id="pair-summary" for="pair" aria-live="polite">γ ≈ 14.1347 · Period in log x ≈ 0.445 · Same phase after multiplying x by ≈ 1.560</output>
+<figure><svg viewBox="0 0 620 260" role="img" aria-labelledby="pair-title pair-desc">
+<title id="pair-title">One conjugate zeta-zero pair and its envelope</title><desc id="pair-desc">A wave and two dashed envelope curves plotted against log x.</desc>
+<path class="axis" d="M56 111H594 M56 25V197"/><path id="upper" class="guide"/><path id="lower" class="guide"/><path id="pair-wave" class="trace"/>
+<text x="21" y="31">1.2</text><text x="35" y="115">0</text><text x="15" y="201">−1.2</text>
+<text x="49" y="224">4</text><text x="182" y="224">8</text><text x="312" y="224">16</text><text x="446" y="224">32</text><text x="577" y="224">64</text><text x="270" y="247">x on a log scale</text>
+</svg><figcaption>The vertical scale stays fixed. A larger γ puts more cycles on the same horizontal interval and reduces the envelope for these pairs.</figcaption></figure>
+</section>
+<section><h2>Put the term back in the formula</h2><p>The first pair repeats phase after about 0.445 units in log x, or a multiplication of x by about 1.56. This does not mean the values of the whole contribution repeat, since e^(βt) grows. The full explicit formula combines contributions from all nontrivial zeros with other terms and a specified summation convention. A single pair helps explain a pattern in the graph without recovering every jump.</p></section>
+<section class="worked"><h2>Try a different ordinate</h2><p>Suppose a pair had γ = 2π/log 2. By what factor would x have to change to repeat its phase? If β = ½, by what factor would the envelope change over that step?</p><details><summary>Worked answer</summary><p>A turn adds log 2 to t, so x doubles. The envelope is proportional to √x when β = ½, so its height grows by √2. The phase repeats even though the height changes.</p></details></section>
+<p><a href="zeta-waves.html">Compare the sum of several pairs</a> · <a href="primes-workshop.html">Take the primes workshop</a> · <a href="https://www.lmfdb.org/zeros/zeta/">LMFDB zeta zeros</a></p>
+<script>
+const gammas=[14.1347251417,21.0220396388];
+const choice=document.querySelector("#pair");
+const sampleCount=560;
+function plotPath(values){
+ return values.map((value,i)=>(i?"L":"M")+(56+538*i/sampleCount)+","+(111-86*value/1.2)).join(" ");
+}
+function update(){
+ const gamma=gammas[Number(choice.value)], beta=.5;
+ const magnitude=Math.hypot(beta,gamma), theta=Math.atan2(gamma,beta);
+ const envelope=[], values=[];
+ for(let i=0;i<=sampleCount;i++){
+   const t=Math.log(4)+Math.log(16)*i/sampleCount;
+   const amplitude=2*Math.exp(beta*t)/magnitude;
+   envelope.push(amplitude);
+   values.push(-amplitude*Math.cos(gamma*t-theta));
+ }
+ document.querySelector("#upper").setAttribute("d",plotPath(envelope));
+ document.querySelector("#lower").setAttribute("d",plotPath(envelope.map(y=>-y)));
+ document.querySelector("#pair-wave").setAttribute("d",plotPath(values));
+ const period=2*Math.PI/gamma;
+ document.querySelector("#pair-summary").textContent="γ ≈ "+gamma.toFixed(4)+" · Period in log x ≈ "+period.toFixed(3)+" · Same phase after multiplying x by ≈ "+Math.exp(period).toFixed(3);
+}
+choice.addEventListener("change",update);
+update();
+</script></main></body></html>

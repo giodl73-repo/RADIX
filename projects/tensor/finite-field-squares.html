@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Count squares and nonsquares · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:30rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.cell{fill:#fffdf6;stroke:#b9c8ba}.square .cell{fill:#c6ddce}.active .cell{stroke:#a94b27;stroke-width:3}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Count squares and nonsquares</h1><p>Make a lookup grid that turns a curve equation into a count.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>What changes when a field gains a square root?</h2><p>For a fixed x on a curve such as y²=x³−x, the right side tells you how many y values to look for. Build the square grid for the nine-element field, then use it to explain where the extra curve points come from. This gives you a count you can later predict using Frobenius.</p></section>
+<aside class="refresh"><p><a href="quadratic-finite-field.html">Build the field with i²=2</a> · <a href="geometry-workshop.html">Count curve points by columns</a></p></aside>
+<section><h2>Pair the roots before counting</h2>
+<p>A <a href="concepts/local-arithmetic-and-frobenius.html#quadratic-residue">nonzero square</a> is an element you can write as r². For each x, use the right side as the target: a zero target gives one y, a nonzero square gives two in odd <a href="concepts/fields-curves-and-geometry.html#characteristic">characteristic</a>, and a nonsquare gives none.</p><p>Zero has one square root. For any nonzero square, if r is one root then −r is another. They are distinct in odd characteristic. The identity (s−r)(s+r)=s²−r² shows that there can’t be a third root in a field. So the eight nonzero elements of 𝔽₉ come in four opposite pairs, which produce four distinct nonzero squares.</p>
+<p data-tex-display="(a+bi)^2=(a^2+2b^2)+(2ab)i.">The square of a+bi has constant term a²+2b² and i coefficient 2ab.</p>
+<p>Try 1+i. Its constant term is 1+2=0 and its i coefficient is 2, so its square is 2i. The opposite root is 2+2i.</p></section>
+<section class="worked"><h2>Read the squares on the grid</h2><p>Green cells have square roots. Which roots would you expect for i? Choose a target to check.</p>
+<label for="target">Target square</label> <select id="target"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">i</option><option value="4">1+i</option><option value="5">2+i</option><option value="6" selected>2i</option><option value="7">1+2i</option><option value="8">2+2i</option></select>
+<figure><svg viewBox="0 0 315 190" role="img" aria-label="The squares are 0, 1, 2, i, and 2i. The other four elements are nonsquares.">
+<g text-anchor="middle">
+<g id="target-0" class="square"><rect class="cell" x="12" y="12" width="91" height="48" rx="6"/><text x="57" y="42">0</text></g>
+<g id="target-1" class="square"><rect class="cell" x="112" y="12" width="91" height="48" rx="6"/><text x="157" y="42">1</text></g>
+<g id="target-2" class="square"><rect class="cell" x="212" y="12" width="91" height="48" rx="6"/><text x="257" y="42">2</text></g>
+<g id="target-3" class="square"><rect class="cell" x="12" y="70" width="91" height="48" rx="6"/><text x="57" y="100">i</text></g>
+<g id="target-4"><rect class="cell" x="112" y="70" width="91" height="48" rx="6"/><text x="157" y="100">1+i</text></g>
+<g id="target-5"><rect class="cell" x="212" y="70" width="91" height="48" rx="6"/><text x="257" y="100">2+i</text></g>
+<g id="target-6" class="square active"><rect class="cell" x="12" y="128" width="91" height="48" rx="6"/><text x="57" y="158">2i</text></g>
+<g id="target-7"><rect class="cell" x="112" y="128" width="91" height="48" rx="6"/><text x="157" y="158">1+2i</text></g>
+<g id="target-8"><rect class="cell" x="212" y="128" width="91" height="48" rx="6"/><text x="257" y="158">2+2i</text></g>
+</g></svg><figcaption>The nonzero squares are 1, 2, i, and 2i. The outlined example starts at 2i.</figcaption></figure>
+<output id="roots" for="target" aria-live="polite">Square roots of 2i: 1+i and 2+2i.</output></section>
+<section class="worked"><h2>Transfer the grid to a curve</h2><p>Count the completed curve y²=x³−x over both 𝔽₃ and 𝔽₉. Save a calculation by showing that for x=a+bi, the right side is bi. How many columns give each of the three possible remainders?</p>
+<details><summary>Worked count</summary><p>In characteristic 3, (a+bi)³=a−bi, since a³=a, b³=b and i³=−i. Subtracting a+bi gives −2bi=bi. Each b occurs for three choices of a. For b=0 each column has one point, and for b=1 or 2 each column has two. That gives 3+6+6=15 affine points and one at infinity, for 16. Over 𝔽₃ all three columns have right side zero, giving three affine points and one at infinity, for 4.</p></details></section>
+<p><a href="frobenius.html">Next · Explain extension counts with Frobenius</a></p>
+<script>
+const target = document.querySelector("#target");
+target.addEventListener("change", () => {
+  const index = Number(target.value);
+  const roots = Array.from(target.options).filter(option => {
+    const value = Number(option.value);
+    const a = value % 3;
+    const b = Math.floor(value / 3);
+    return (a * a + 2 * b * b) % 3 + 3 * ((2 * a * b) % 3) === index;
+  }).map(option => option.text);
+  document.querySelector(".active").classList.remove("active");
+  document.querySelector("#target-" + index).classList.add("active");
+  const text = target.selectedOptions[0].text;
+  document.querySelector("#roots").textContent = roots.length ? "Square roots of " + text + ": " + roots.join(" and ") + "." : text + " has no square roots.";
+});
+</script></main></body></html>

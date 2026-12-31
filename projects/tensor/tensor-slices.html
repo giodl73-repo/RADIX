@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From matrices to tensor slices · TENSOR</title><link rel="stylesheet" href="course.css"><style>.math{font:1.25rem/1.6 Georgia,serif}button{font:inherit;padding:.35rem .65rem;margin:.2rem;border:1px solid #71897a;border-radius:.4rem;background:#fffdf6;color:#12352e}button[aria-pressed=true]{background:#075e51;color:white}.diagram{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.diagram span{background:#e3eee0;border-radius:.45rem;padding:.35rem .65rem}.lit{background:#d3ead4;font-weight:700}output{font-weight:650}</style><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script></head>
+<body><header><div class="shell"><nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-1">Tensor path · 2 of 28</a><a href="linear-maps-basics.html#tensor-track" aria-label="Previous on the path · 8 · Vector spaces and linear maps">Previous · 8</a><a href="expand-two-inputs.html#tensor-track" aria-label="Next on the path · 111 · How four numbers predict a whole table">Next · 111</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html">Curriculum</a></nav><h1>From matrices to tensor slices</h1><p>Learn to read three indices by starting with a table you already know.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>What the extra index buys you</h2>
+<p>In a chosen <a href="concepts/linear-algebra-and-tensors.html#basis">basis</a>, a <a href="concepts/linear-algebra-and-tensors.html#tensor-product">tensor product</a> of three spaces has a coefficient array with three indices, one per factor. Fix one index to read the other two as a matrix slice.</p><p>A matrix has a row and a column index. A three-factor tensor adds a third index. You’ll learn to read it as a stack of matrices and spot when one label is shared across all three slots. That is the exact table you will move around in <a href="shared-bit.html">Where Does a Shared Bit Live?</a></p><p><strong>Predict first.</strong> If a row, column, and slice must all use the same label, which entries can be nonzero when the only labels are 0 and 1?</p></section>
+<section><h2>Start with two slots</h2><p>Give each of two vector spaces basis vectors e₀ and e₁. In the tensor e₀⊗e₀ + e₁⊗e₁, the term e₀⊗e₀ puts a 1 at row 0, column 0. The other term puts a 1 at row 1, column 1. The resulting matrix is the 2×2 identity.</p><p>We chose the identity because you can see the rule right away: the row and column labels must match. A single pure tensor v⊗w has entries <span data-tex="v_iw_j">vᵢwⱼ</span> and matrix rank at most one. The identity has two independent columns, so it has rank two and needs both terms.</p></section>
+<section class="worked"><h2>Add the slice index</h2><p class="math" data-tex-display="\begin{gathered}T=e_0\otimes e_0\otimes e_0\\{}+e_1\otimes e_1\otimes e_1.\end{gathered}">T = e₀⊗e₀⊗e₀ + e₁⊗e₁⊗e₁.</p><p>Use the third index to choose a slice. In slice 0, the only term whose third index is 0 is e₀⊗e₀⊗e₀. So its matrix has a 1 at (0,0) and zeros elsewhere. Switch to slice 1 to check your prediction.</p>
+<div><button type="button" data-slice="0" aria-pressed="true">Slice 0</button><button type="button" data-slice="1" aria-pressed="false">Slice 1</button></div>
+<table class="reference"><caption id="slice-caption">Coefficients with third index 0</caption><thead><tr><th scope="col">Row / column</th><th scope="col">0</th><th scope="col">1</th></tr></thead><tbody><tr><th scope="row">0</th><td class="lit">1</td><td>0</td></tr><tr><th scope="row">1</th><td>0</td><td>0</td></tr></tbody></table>
+<output id="slice-result" aria-live="polite">The coefficient at (0,0,0) is 1.</output>
+<noscript><p>In slice 1, the only nonzero entry is at row 1, column 1.</p></noscript>
+</section>
+<section><h2>Why “shared” matters</h2><p>Expanding (e₀+e₁)⊗(e₀+e₁)⊗(e₀+e₁) would give all eight index triples, including (0,1,0). In T only (0,0,0) and (1,1,1) appear. One binary choice supplies all three labels. That is a shared index.</p><p>In the <a href="shared-bit.html">next lesson</a>, the three slots get locations A, B, and C. The table you just read stays the same while the placement changes. You’ll use the hull of those locations to calculate the geometric cost of that shared choice.</p></section>
+<section class="worked"><h2>Try a tensor with a different rule</h2><p>Read S = e₀⊗e₁⊗e₀ + e₁⊗e₀⊗e₁. Where is the 1 in each slice? Which slots still share a label?</p><details><summary>Worked answer</summary><p>Slice 0 has its 1 at row 0, column 1. Slice 1 has its 1 at row 1, column 0. The first and third labels agree; the second is the opposite label in each nonzero entry.</p></details></section>
+<p><a href="concepts/linear-algebra-and-tensors.html#tensor-product">Tensor product</a> · <a href="concepts/tensor-methods-and-reading-research.html#shared-index">Shared index</a> · <a href="tensor-maps.html">Next: Tensor Products of Linear Maps</a> · <a href="shared-bit.html">Apply the shared-index idea to a placement</a></p>
+<script>
+const options = document.querySelectorAll("button[data-slice]");
+const entries = document.querySelectorAll("tbody td");
+for (const option of options) option.addEventListener("click", () => {
+  const k = Number(option.dataset.slice);
+  for (const item of options) item.setAttribute("aria-pressed", item === option);
+  entries.forEach((entry, index) => {
+    const active = index === 3*k;
+    entry.textContent = active ? "1" : "0";
+    entry.classList.toggle("lit", active);
+  });
+  document.querySelector("#slice-caption").textContent = "Coefficients with third index " + k;
+  document.querySelector("#slice-result").textContent = "The coefficient at (" + [k,k,k].join(",") + ") is 1.";
+});
+</script></main></body></html>

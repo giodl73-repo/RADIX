@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dirichlet series and convergence · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.25rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:46rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.gridline{stroke:#aebeb0}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.pick{background:#e3eee0}.without{color:#8a3c24}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav>
+<h1>Dirichlet series and convergence</h1><p>A partial sum is easy to compute. How can you tell what’s left out?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Know when an infinite sum is usable</h2>
+<p>A <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a> adds terms of the form aₙ/nˢ. The <a href="concepts/primes-zeta-and-oscillation.html#riemann-zeta-function">zeta series</a> uses aₙ=1. A tail is what remains after your cutoff; its size tells you how accurately a finite sum approximates the whole series.</p><p>In <a href="complex-powers.html">Complex Powers</a> you separated size from rotation. Here you’ll use size to bound the tail of the zeta series, even for a complex input. That bound is what you’ll need when the next lesson changes the order in which the Euler product supplies terms.</p><p><strong>Predict first.</strong> At N = 10, would you trust the same error bound for Σ1/n² and Σ1/n?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a> · <a href="concepts/primes-zeta-and-oscillation.html#riemann-zeta-function">Riemann zeta function</a></p></aside>
+<section><h2>Use the real part to control size</h2><p>A Dirichlet series has terms aₙn⁻ˢ. For ζ, each coefficient is 1. If s = σ+iτ, the rotating factor has absolute value 1, so the absolute value of n⁻ˢ is n⁻σ. This means you can control the complex tail using a real sum of positive terms.</p>
+<p class="math" data-tex-display="\begin{gathered}\left|\sum_{n&gt;N}n^{-s}\right|\le\sum_{n&gt;N}n^{-\sigma}\\{}\le\int_N^\infty t^{-\sigma}\,dt\\{}=\frac{N^{1-\sigma}}{\sigma-1},\quad \sigma&gt;1.\end{gathered}">For σ&gt;1, the absolute tail is at most N^(1−σ)/(σ−1).</p>
+<p>For the second inequality, place a rectangle of height n⁻σ over [n−1,n]. The decreasing curve stays above that rectangle. Summing the areas gives the stated upper bound.</p></section>
+<section class="worked"><h2>Compare two tails</h2><p>We use σ = 2 first because the bound simplifies to 1/N. Then try σ = 3/2 to see how a smaller real part slows the guarantee. At σ = 1 the harmonic series diverges and this bound is unavailable.</p>
+<label for="sigma">Real part σ</label> <select id="sigma"><option value="2">2</option><option value="1.5">3/2</option><option value="1">1</option></select>
+<label for="terms">Terms kept</label> <select id="terms"><option>10</option><option>20</option><option>100</option></select>
+<table class="reference"><caption>Real series values for the chosen σ</caption><thead><tr><th scope="col">Quantity</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><th scope="row">Partial sum</th><td id="partial">1.549768</td></tr><tr><th scope="row">Guaranteed upper bound on the omitted tail</th><td id="tail">0.100000</td></tr>
+</tbody></table>
+<output id="verdict" for="sigma terms" aria-live="polite">At σ = 2 and N = 10, the tail is at most 0.100000.</output>
+</section>
+<section><h2>What the test establishes</h2><p>The bound tends to zero for every σ &gt; 1, so the zeta series converges absolutely there. The same argument works for any Dirichlet series with coefficients bounded in absolute value, after multiplying by that coefficient bound. The zeta function also has an analytic continuation, but this calculation only justifies its original series on the stated half-plane.</p><p>At σ = 1, group the terms of the harmonic series from 2ᵏ through 2ᵏ⁺¹−1. Each block has 2ᵏ terms, each greater than 1/2ᵏ⁺¹. Each block contributes more than 1/2, so no finite bound can contain their sum.</p></section>
+<section class="worked"><h2>Make a numerical promise</h2><p>At s = 2+7i, how many terms guarantee an error of at most 0.01 using this bound? Why doesn’t the imaginary part affect the promise?</p><details><summary>Worked answer</summary><p>Use N = 100 because 1/N = 0.01. The factor n raised to −7i can rotate a term, but its absolute value is 1. The absolute tail estimate already accounts for every possible phase.</p></details></section>
+<p><a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series refresher</a> · <a href="infinite-euler-product.html">Next: justify the infinite Euler product</a></p>
+<script>
+const sigma=document.querySelector("#sigma"), terms=document.querySelector("#terms");
+function refresh(){
+  const power=Number(sigma.value), n=Number(terms.value);
+  let sum=0;
+  for(let i=1;i<=n;i++) sum+=i**(-power);
+  document.querySelector("#partial").textContent=sum.toFixed(6);
+  const bound=power>1 ? (n**(1-power)/(power-1)).toFixed(6) : null;
+  document.querySelector("#tail").textContent=bound ?? "No finite tail";
+  document.querySelector("#verdict").textContent=bound ? "At σ = "+power+" and N = "+n+", the tail is at most "+bound+"." : "At σ = 1 the harmonic series diverges.";
+}
+sigma.addEventListener("change",refresh);
+terms.addEventListener("change",refresh);
+refresh();
+</script></main></body></html>

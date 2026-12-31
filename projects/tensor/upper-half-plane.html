@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Symmetry on the upper half-plane · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90;fill:none}.point{fill:#075e51;stroke:white;stroke-width:2}.image{fill:#9b4827;stroke:white;stroke-width:2}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Symmetry on the upper half-plane</h1><p>Move a complex input by a matrix and see why the result stays above the real axis.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>What sort of symmetry can a modular form have?</h2><p>In <a href="euler-factor.html">Two Routes to One Euler Factor</a> you read a coefficient from a printed series. Now look at the function behind it. A <a href="concepts/modular-forms-and-l-functions.html#modular-form">modular form</a> is a complex function with a rule that relates its values at certain transformed inputs. This lesson teaches you how to move the inputs. The next lesson explains how to compare the values.</p></section>
+<section><h2>Draw the place where the input lives</h2><p>The <a href="concepts/modular-forms-and-l-functions.html#upper-half-plane">upper half-plane</a> consists of the complex numbers z=x+iy with y&gt;0. On the graph, x is horizontal and y is vertical. Start with z=1+2i. Adding 1 moves it a unit right. Taking −1/z changes both coordinates.</p>
+<label for="move">Choose a transformation</label> <select id="move"><option value="shift">Add 1</option><option value="invert">Take −1/z</option></select>
+<figure><svg viewBox="0 0 380 228" role="img" aria-label="A complex input and its transformed point above the real axis">
+<path class="axis" d="M28 188H352 M150 26V188 M210 184v8 M270 184v8 M146 138h8 M146 88h8"/>
+<text x="345" y="210">Re</text><text x="156" y="30">Im</text>
+<text x="205" y="210">1</text><text x="265" y="210">2</text><text x="129" y="142">1</text><text x="129" y="92">2</text>
+<path id="move-path" class="axis" stroke-dasharray="4 4" d="M210 88L270 88"/>
+<circle class="point" cx="210" cy="88" r="7"/><text x="202" y="68">z</text>
+<circle id="image" class="image" cx="270" cy="88" r="7"/><text id="image-label" x="270" y="68">image</text>
+</svg><figcaption>Green marks the starting input. Orange marks the transformed input. Predict which side of the imaginary axis the orange point will land on after inversion.</figcaption></figure>
+<output id="move-result" for="move" aria-live="polite">Adding 1 gives 2+2i. The imaginary part stays 2.</output>
+<p>For inversion, multiply numerator and denominator by the conjugate of 1+2i, which is 1−2i. Then −1/(1+2i)=(−1+2i)/5. The real part changes sign and the imaginary part is still positive.</p></section>
+<section class="worked"><h2>Use the same rule for a matrix</h2><p>Take four integers a,b,c,d with <a href="concepts/linear-algebra-and-tensors.html#determinant">determinant</a> ad−bc=1. Read the top row as the numerator az+b and the bottom row as the denominator cz+d. For z in the upper half-plane the denominator is nonzero. Multiplying the quotient by the conjugate of its denominator gives the identity below.</p>
+<p data-tex-display="\begin{gathered}\gamma z=\frac{az+b}{cz+d},\\\operatorname{Im}(\gamma z)=\frac{\operatorname{Im}(z)}{|cz+d|^2}.\end{gathered}">The transformed input is (az+b)/(cz+d). Its imaginary part is Im(z) divided by |cz+d|².</p>
+<p>The numerator of the imaginary part before using the determinant is (ad−bc)y. Since ad−bc=1 and the denominator is positive, the image stays above the real axis. Adding 1 uses the rows (1,1) and (0,1). Inversion uses (0,−1) and (1,0).</p></section>
+<section class="worked"><h2>Try a third matrix</h2><p>Use rows (1,0) and (1,1). Check its determinant, apply it to z=i, and compare its new height with the original height.</p>
+<details><summary>Worked answer</summary><p>The determinant is 1. The image is i/(1+i)=(1+i)/2. The height is 1/2, matching Im(i)/|1+i|²=1/2.</p></details></section>
+<p><a href="modular-weight-level.html">Next · Decide which transformations a form obeys</a></p>
+<script>
+const choice = document.querySelector("#move");
+choice.addEventListener("change", () => {
+  const invert = choice.value === "invert";
+  const x = invert ? 138 : 270;
+  const y = invert ? 168 : 88;
+  document.querySelector("#image").setAttribute("cx",x);
+  document.querySelector("#image").setAttribute("cy",y);
+  document.querySelector("#image-label").setAttribute("x",x + (invert ? -48 : 0));
+  document.querySelector("#image-label").setAttribute("y",y - 14);
+  document.querySelector("#move-path").setAttribute("d","M210 88L" + x + " " + y);
+  document.querySelector("#move-result").textContent = invert ?
+    "Inversion gives (−1+2i)/5. The imaginary part is 2/5." :
+    "Adding 1 gives 2+2i. The imaginary part stays 2.";
+});
+</script></main></body></html>

@@ -148,3 +148,70 @@ or discovery errors. Its manifest exclusion names only
 experiment manifests with recorded dependencies from the original builds.
 Unscoped discovery returned five errors from that directory. The archived
 manifests and lockfiles remain byte-identical.
+
+## TENSOR chapter and replay
+
+On base `cb6f98b`, TENSOR joined the source catalog. The [acceptance record](../../../projects/acceptance/tensor.md) records the point-counting replay, invalid-input recovery, and pending preprint and Lean review.
+
+### TENSOR three-volume teaching and reading review · 2026-12-31 UTC
+
+Local bases were RADIX `cb6f98befcb150b4ae94f54240eb1e13a516e146`,
+OCTAVO `f082e70f343b84e9c3e1979bc5f086f1f0eece4a`, FOLIO
+`a478972b7331df21e62869e2b3646e54d9085efc` and gln
+`9924a353b78b2920c20fdf585ae0e302d6206451`. See the
+[acceptance record](../../../projects/acceptance/tensor.md) for the exact
+export commands, file fingerprints and release boundaries.
+
+From `projects/tensor`, `py -3.12 check_lessons.py`, `py -3.12 check_study.py`,
+`py -3.12 verify_examples.py` and `py -3.12 package_course.py` passed. All
+300 lesson scorecards and 300 worked checks passed. The guides cover 300
+concepts, 30 units and a 28-lesson tensor sequence. The offline package
+repeated byte-for-byte and opened in an offline browser.
+
+`node check_tensor_labs.cjs C:/src/FOLIO "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"`
+checked 258 states, reset and script-free diagrams.
+`py -3.12 check_publication.py --drive-folder C:/src/OCTAVO/.local/tensor-drive/TENSOR --catalog C:/src/OCTAVO/catalog/tensor/reading.json`
+verified 632 works and 2,476 asset bindings. All 32 routes and 1,896 portable
+reading views passed the local browser review. FOLIO passed `npm.cmd test`
+(119), `py -3.12 -m unittest test_drive_markdown` (6) and two portable
+reader regression tests. `git diff --check` passed in all three edited
+repositories.
+
+Classroom outcomes, specialist theorem review, Lean compilation and axiom
+inspection, physical Android testing and mounted Drive verification remain
+open. This is a local edition. No remote publication was performed.
+
+### TENSOR Volume IV and the proof path · 2026-12-31 UTC
+
+Local bases were RADIX `cb6f98befcb150b4ae94f54240eb1e13a516e146`,
+OCTAVO `f082e70f343b84e9c3e1979bc5f086f1f0eece4a`, FOLIO
+`a478972b7331df21e62869e2b3646e54d9085efc` and gln
+`9924a353b78b2920c20fdf585ae0e302d6206451`. The
+[acceptance record](../../../projects/acceptance/tensor.md)
+includes the capture, export, print and preview commands plus exact file digests.
+
+From `projects/tensor`, `py -3.12 check_lessons.py`, `py -3.12 check_study.py`,
+`py -3.12 verify_examples.py` and `py -3.12 package_course.py` passed.
+All 400 lessons and worked examples cleared the checks. The new volume
+contains 100 lessons, 100 worked refreshers, 15 experiments and a 16-step
+proof path. The new editorial scores averaged 29.01/32. The 456-file
+offline ZIP repeated byte for byte at SHA-256
+`eea4724cc9a9ed86558704c7ffedd5942aca28412cbd7b6aad2ac82fd57b3406`.
+
+```powershell
+node check_tensor_labs.cjs C:/src/FOLIO "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"
+node check_study_browser.cjs C:/src/FOLIO "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"
+py -3.12 proof_handout.py --fonts C:/Windows/Fonts
+py -3.12 check_publication.py --drive-folder C:/src/OCTAVO/.local/tensor-drive/TENSOR --catalog C:/src/OCTAVO/catalog/tensor/reading.json
+node check_folio_browser.cjs C:/src/FOLIO "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" C:/src/OCTAVO/.local/tensor-drive/TENSOR C:/src/OCTAVO/catalog/tensor/reading.json
+```
+
+Checked 1,586 lab states, both paths with scripts enabled and disabled,
+the printed student page and key at 47, 843 works and 3,335 asset bindings.
+The local browser review covered three modes and all 43 route checklists.
+All earlier IDs and route orders were preserved. `git diff --check` passed
+in RADIX, OCTAVO and FOLIO.
+
+Classroom trials, independent theorem and preprint review, the Lean build
+and axiom report, physical Android testing and a mounted Drive readback
+remain pending. No remote publication was performed.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reduction of an integral model · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.23rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:41rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#84998b}.gridline{stroke:#bccdbc}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}.ahead{fill:#075e51;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Reduction of an integral model</h1><p>Use remainders to turn a curve equation into a finite arithmetic problem.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Why can we send an integer equation into a finite field?</h2>
+<p>An integral model here means an equation with integer coefficients. Taking <a href="concepts/integers-and-algebra.html#congruence">remainders modulo p</a> gives an equation over a <a href="concepts/fields-curves-and-geometry.html#finite-field">finite field</a>. <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">Good reduction</a> also requires the completed curve to stay smooth.</p><p><a href="extension-of-scalars.html">Extension of Scalars</a> added real numbers to the coefficient field. Here you’ll start from an integer model and send each integer to its remainder. You’ll carry that operation into <a href="one-curve.html">One Curve</a>, and later use it to get the prime-by-prime counts that enter the curve’s L-function.</p><p><strong>Predict first.</strong> Can you represent 1/2 modulo 5? What about 1/5 modulo 5?</p></section>
+<aside class="refresh"><p><a href="concepts/integers-and-algebra.html#congruence">Congruence</a> · <a href="concepts/integers-and-algebra.html#field">Field</a> · <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">Good reduction</a></p></aside>
+<section><h2>Start where reducing is defined</h2><p>Sending an integer to its remainder modulo p preserves addition and multiplication. For example, modulo 5, 8 becomes 3 and 4 stays 4. Their product 32 lands at 2, just as 3·4 does. A rule that preserves operations lets us reduce the coefficients of a polynomial and still evaluate it consistently.</p>
+<p>For fractions a/b whose denominator stays nonzero modulo p, first reduce a and then multiply by the inverse of b. Modulo 5, 1/2 becomes 3 because 2·3 ≡ 1. But 1/5 would require dividing by zero. This is why we cannot reduce arbitrary rational coefficients directly.</p>
+<p>Use an equation with integer coefficients, such as y²=x³−x. Its integral coordinate ring records the same relation with integer coefficients. Quotient it by multiples of p to reduce its coefficients:</p>
+<p class="math" data-tex-display="\begin{gathered}\bigl(\mathbb Z[x,y]/(y^2-x^3+x)\bigr)/p\\{}\cong\mathbb F_p[x,y]/(y^2-x^3+x).\end{gathered}">Reducing the integer coordinate ring modulo p gives a coordinate ring over the field with p elements.</p></section>
+<section class="worked"><h2>Try the same substitution modulo two primes</h2><p>We choose x=2 because x³−x=6 leaves different remainders at 5 and 7. Compare the right-hand side with the squares of every allowable y. At 5 you get two solutions in this column. At 7 there are none.</p>
+<label for="prime">Prime modulus</label> <select id="prime"><option>5</option><option>7</option></select>
+<table class="reference"><caption>Test every y for the column x = 2</caption><thead><tr><th scope="col">y</th><th scope="col">y² mod p</th><th scope="col">Matches x³−x?</th></tr></thead><tbody id="square-table">
+<tr><th scope="row">0</th><td>0</td><td>No</td></tr><tr><th scope="row">1</th><td>1</td><td>Yes</td></tr><tr><th scope="row">2</th><td>4</td><td>No</td></tr><tr><th scope="row">3</th><td>4</td><td>No</td></tr><tr><th scope="row">4</th><td>1</td><td>Yes</td></tr>
+</tbody></table>
+<output id="mod-result" for="prime" aria-live="polite">Modulo 5, the right side is 1 and the roots are 1 and 4.</output></section>
+<section><h2>Reduction and good reduction</h2><p>Getting an equation modulo p is always possible for this integer model. Keeping a smooth elliptic curve is another question. For example, at p=2, both partial derivatives of y²−x³+x vanish at (1,0), a point on the reduced curve. It is singular. At 5 and 7 this model stays smooth. The <a href="curriculum.html#unit-3">discriminant lesson</a> will give a systematic way to check the good primes.</p>
+<p>For now, use the smooth reductions at 5 and 7. You have counted points in one x-column. <a href="one-curve.html">One Curve</a> repeats the test across the grid, then adds the point at infinity.</p></section>
+<section class="worked"><h2>Check a different column</h2><p>At x=3, what is x³−x modulo 5 and modulo 7? Which of the two fields gives roots in this column?</p><details><summary>Worked answer</summary><p>The integer 24 becomes 4 modulo 5 and 3 modulo 7. The roots modulo 5 are 2 and 3. The nonzero squares modulo 7 are 1, 2 and 4, so there is no root of 3 there.</p></details></section>
+<p><a href="projective-coordinates.html">Next: where the point at infinity comes from</a></p>
+<script>
+const choice=document.querySelector("#prime");
+const table=document.querySelector("#square-table");
+function update(){
+ const p=Number(choice.value), target=6%p, roots=[];
+ table.replaceChildren();
+ for(let y=0;y<p;y++){
+   const square=y*y%p, match=square===target;
+   const row=document.createElement("tr");
+   const label=document.createElement("th"); label.scope="row"; label.textContent=y;
+   row.append(label);
+   for(const value of [square,match?"Yes":"No"]){const cell=document.createElement("td"); cell.textContent=value; row.append(cell);}
+   if(match) roots.push(y);
+   table.append(row);
+ }
+ document.querySelector("#mod-result").textContent="Modulo "+p+", the right side is "+target+" and "+(roots.length?"the roots are "+roots.join(" and "):"there are no roots")+".";
+}
+choice.addEventListener("change",update);
+update();
+</script></main></body></html>

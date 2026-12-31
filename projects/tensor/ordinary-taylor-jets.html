@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ordinary jets by truncated Taylor expansion · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}[data-kept=true] .box{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>Ordinary jets by truncated Taylor expansion</h1><p>Keep a function’s value, slope, and higher coefficients one layer at a time.</p></div></header><main class="shell">
+<section class="worked"><h2>What does a function remember near one point?</h2><p>In the integer lessons, reducing modulo a power of 3 keeps a finite part of a residue tower. Here you’ll keep finitely many powers of a variable that measures displacement from a point. This gives an ordinary Taylor jet. Comparing the two helps explain why both theories talk about layers of precision.</p></section>
+<section><h2>Use displacement as the new coordinate</h2><p>Let f(x)=x³ and look near x=1. Set t=x−1, so t is a <a href="concepts/function-fields-and-shtukas.html#local-parameter">local parameter</a> that vanishes at the point. Expand f(1+t) as a <a href="concepts/function-fields-and-shtukas.html#power-series-ring">power series</a> in t. This example ends after the cubic term:</p>
+<p data-tex-display="f(1+t)=1+3t+3t^2+t^3.">The Taylor expansion in the displacement t is 1+3t+3t²+t³.</p>
+<p>The order-m jet means keeping degrees zero through m and discarding multiples of tᵐ⁺¹. The 0-jet gives just the value. The 1-jet gives the value and slope. The 2-jet adds the quadratic coefficient.</p></section>
+<section class="worked"><h2>Choose how many terms to keep</h2><p>Predict the polynomial modulo t³, then use the control to check which boxes are kept. Modulo t³ means discard degree three and higher.</p>
+<label for="jet-order">Jet order m</label> <select id="jet-order"><option>0</option><option selected>1</option><option>2</option><option>3</option></select>
+<figure><svg viewBox="0 0 418 121" role="img" aria-label="The four Taylor terms with the retained terms highlighted">
+<g data-degree="0" data-kept="true"><rect class="box" x="8" y="15" width="91" height="83" rx="8"/><text x="53" y="44" text-anchor="middle">Degree 0</text><text x="53" y="77" text-anchor="middle">1</text></g>
+<g data-degree="1" data-kept="true"><rect class="box" x="111" y="15" width="91" height="83" rx="8"/><text x="156" y="44" text-anchor="middle">Degree 1</text><text x="156" y="77" text-anchor="middle">3t</text></g>
+<g data-degree="2" data-kept="false"><rect class="box" x="214" y="15" width="91" height="83" rx="8"/><text x="259" y="44" text-anchor="middle">Degree 2</text><text x="259" y="77" text-anchor="middle">3t²</text></g>
+<g data-degree="3" data-kept="false"><rect class="box" x="317" y="15" width="91" height="83" rx="8"/><text x="362" y="44" text-anchor="middle">Degree 3</text><text x="362" y="77" text-anchor="middle">t³</text></g>
+</svg><figcaption>Green keeps the coefficients through the selected order. The starting example is the 1-jet.</figcaption></figure>
+<output id="jet-result" for="jet-order" aria-live="polite">The order-1 jet is 1 + 3t, taken modulo t².</output></section>
+<section><h2>Compare the two kinds of precision</h2><p>In both examples, you can use a <a href="concepts/integers-and-algebra.html#quotient-ring">quotient ring</a> to identify expressions that agree to your chosen precision. An integer residue modulo 3³ discards multiples of 27. The Taylor jet modulo t³ discards terms with a factor t³. Ordinary Taylor coefficients live in the coefficient field, so adding a coefficient in one degree does not produce a carry to the next degree.</p>
+<p>Over the reals, the linear coefficient is f′(1) and the quadratic one is f″(1)/2. The same expansion idea made the higher terms disappear in the root-lifting test: substituting a displacement divisible by pᵏ makes its square divisible by p²ᵏ.</p></section>
+<section class="worked"><h2>Move the base point</h2><p>For the same function, take t=x−2. Find the 2-jet at x=2. Which retained term comes from the first derivative?</p>
+<details><summary>Worked answer</summary><p>Expand (2+t)³=8+12t+6t²+t³. The 2-jet modulo t³ is 8+12t+6t². The coefficient 12 of t is f′(2).</p></details></section>
+<p><a href="integer-jets.html">Compare with integer jets</a> · <a href="curriculum.html#unit-6">See the path to p-derivations</a></p>
+<script>
+const order = document.querySelector("#jet-order");
+const terms = ["1","3t","3t²","t³"];
+const cutoffs = ["t","t²","t³","t⁴"];
+order.addEventListener("change", () => {
+  const m = Number(order.value);
+  for (const term of document.querySelectorAll("[data-degree]")) term.dataset.kept = Number(term.dataset.degree) <= m;
+  document.querySelector("#jet-result").textContent =
+    "The order-" + m + " jet is " + terms.slice(0,m+1).join(" + ") + ", taken modulo " + cutoffs[m] + ".";
+});
+</script></main></body></html>

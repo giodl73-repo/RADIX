@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lift a simple root one digit · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}.active{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>Lift a simple root one digit</h1><p>Preserve the old residue and solve a linear equation for the next digit.</p></div></header><main class="shell">
+<section class="worked"><h2>Can one digit turn 3 into a better square root of 2?</h2><p>Modulo 7, the integer 3 is a square root of 2. Modulo 49 it falls short: 3²−2=7 is divisible by 7 but leaves a remainder modulo 49. You’ll find the one correction digit that fixes it, then repeat the process at 343. This is one way compatible remainders are actually built.</p></section>
+<section><h2>Keep the old digit and solve for the new one</h2><p>A <a href="concepts/integers-and-algebra.html#congruence">congruence</a> modulo 7 fixes the old digit. Every candidate modulo 49 that preserves it is 3+7t, where t is one of 0 through 6. Put f(x)=x²−2. Expanding at 3 gives:</p>
+<p data-tex-display="\begin{gathered}f(3+7t)=7+42t+49t^2\\{}\equiv7(1+6t)\pmod{49}.\end{gathered}">Expanding gives 7+42t+49t². Modulo 49 this is 7(1+6t).</p>
+<p>To make the result divisible by 49, ask that 1+6t be zero modulo 7. The coefficient 6 is the derivative f′(3). It is nonzero in the <a href="concepts/fields-curves-and-geometry.html#finite-field">field of remainders</a>, so the linear equation has one solution. The old root is called simple modulo 7 because its derivative is nonzero there.</p></section>
+<section class="worked"><h2>Test candidate correction digits</h2><p>Solve 1+6t=0 modulo 7 before using the selector. The last box shows the remainder of f(x), so a zero there is the success condition.</p>
+<label for="digit">Correction digit t</label> <select id="digit"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<figure><svg viewBox="0 0 430 125" role="img" aria-label="The candidate correction digit determines the new root remainder">
+<rect class="box" x="8" y="14" width="119" height="86" rx="8"/><rect class="box" x="148" y="14" width="119" height="86" rx="8"/><rect class="active" x="288" y="14" width="134" height="86" rx="8"/>
+<g text-anchor="middle"><text x="67" y="43">Candidate x</text><text x="207" y="43">1 + 6t mod 7</text><text x="355" y="43">f(x) mod 49</text>
+<text id="candidate" x="67" y="78">3</text><text id="linear-residue" x="207" y="78">1</text><text id="full-residue" x="355" y="78">7</text></g>
+</svg><figcaption>The candidate always keeps the old residue 3 modulo 7. Only digit 1 makes the new remainder zero.</figcaption></figure>
+<output id="lift-result" for="digit" aria-live="polite">At digit 0 the candidate is 3. Its remainder modulo 49 is 7.</output>
+<p>At t=1 you get x=10, with f(10)=98=2·49. You have gained one layer of <a href="concepts/number-fields-and-representations.html#p-adic-valuation">divisibility</a>.</p></section>
+<section><h2>Read the reusable rule</h2><p>Suppose r solves f(r)=0 modulo pᵏ, with k at least one. Replace r by r+pᵏt. In the polynomial expansion, terms beyond the linear term contain p²ᵏ, which is divisible by pᵏ⁺¹. Divide out the pᵏ you already know is present. The condition on the new digit is:</p>
+<p data-tex-display="f(r)/p^k+f'(r)t\equiv0\pmod p.">Solve for t modulo p by adding f(r)/pᵏ and f′(r)t and requiring zero.</p>
+<p>If f′(r) is nonzero modulo p, the correction is unique. This is the one-digit step of simple-root lifting. The next lesson will examine what happens when that derivative is zero.</p></section>
+<section class="worked"><h2>Lift 10 one step further</h2><p>Find the digit u such that 10+49u is a root modulo 343. Which part of the linear equation has changed?</p>
+<details><summary>Worked answer</summary><p>Now f(10)/49=2. The derivative is 20, still congruent to 6 modulo 7. Solve 2+6u≡0 mod 7 to get u=2. The new representative is 108 and 108²−2=34·343.</p></details></section>
+<p><a href="graded-layers.html">Review what one layer records</a> · <a href="integer-jets.html">Compare with the 3-adic lift in Integer Jets</a></p>
+<script>
+const digit = document.querySelector("#digit");
+digit.addEventListener("change", () => {
+  const t = Number(digit.value);
+  const x = 3 + 7 * t;
+  const linear = (1 + 6 * t) % 7;
+  const remainder = (x * x - 2) % 49;
+  document.querySelector("#candidate").textContent = x;
+  document.querySelector("#linear-residue").textContent = linear;
+  document.querySelector("#full-residue").textContent = remainder;
+  document.querySelector("#lift-result").textContent = "At digit " + t + " the candidate is " + x +
+    ". Its remainder modulo 49 is " + remainder + "." + (remainder === 0 ? " The lift works." : "");
+});
+</script></main></body></html>

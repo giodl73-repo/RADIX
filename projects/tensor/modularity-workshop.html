@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Modularity workshop · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}[data-active=true] .box{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Modularity workshop</h1><p>Count points, expand a product, and match the Euler factor at 17.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Can you make the two routes agree on your own?</h2><p>In <a href="euler-factor.html">Two Routes</a> you compared results at 5, 7, and 13. Now take 17. Find the <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-trace">Frobenius trace</a> by counting curve points and find the <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">Fourier coefficient</a> by expanding a product. Keep the calculations separate until you compare their results. Allow 30 minutes and use the checkpoints after trying the tasks.</p></section>
+<section><h2>Four tasks</h2><ol>
+<li><strong>Count points modulo 17.</strong> List the square remainders, compute x³−x for x=0 through 16, then count the y values. Add the point at infinity and subtract the completed count from 18. The model y²=x³−x is smooth at 17. (3 points)</li>
+<li><strong>Read the coefficient at q¹⁷.</strong> Use the <a href="modular-q-series.html">product for the level-32 form</a>. After taking out its leading q, write t=q⁴. Find the coefficient of t⁴ in the truncated product below. (3 points)</li>
+<li><strong>Build the Euler factor.</strong> Use the shared number and prime 17 to write the polynomial in T and then the <a href="concepts/modular-forms-and-l-functions.html#local-euler-factor">Euler factor</a> in s. (2 points)</li>
+<li><strong>State what the comparison establishes.</strong> What have you checked at 17? What does the <a href="concepts/modular-forms-and-l-functions.html#modularity-theorem">modularity theorem</a> supply beyond your calculation? (2 points)</li>
+</ol>
+<p data-tex-display="\begin{gathered}f=q\prod_{m\ge1}(1-q^{4m})^2(1-q^{8m})^2,\\\frac f q\equiv(1-t)^2(1-t^2)^4\\{}\times(1-t^3)^2(1-t^4)^4\pmod{t^5}.\end{gathered}">Take out the leading q and set t=q⁴. Through degree four, use (1−t)²(1−t²)⁴(1−t³)²(1−t⁴)⁴.</p>
+<p>“Modulo t⁵” means terms of degree five and higher can be dropped here. None can affect the coefficient you need.</p></section>
+<section class="worked"><h2>Check one stage</h2>
+<label for="stage">Checkpoint</label> <select id="stage"><option value="curve">Curve count</option><option value="form">Form coefficient</option><option value="match">Shared factor</option></select>
+<figure><svg viewBox="0 0 432 155" role="img" aria-label="The curve-count and modular-form routes meet at a local factor">
+<path d="M135 42H177L285 77 M135 110H177L285 77" fill="none" stroke="#567768" stroke-width="2"/>
+<g id="stage-curve" data-active="true"><rect class="box" x="10" y="15" width="125" height="54" rx="8"/><text x="72" y="48" text-anchor="middle">Curve count</text></g>
+<g id="stage-form" data-active="false"><rect class="box" x="10" y="83" width="125" height="54" rx="8"/><text x="72" y="116" text-anchor="middle">Form coefficient</text></g>
+<g id="stage-match" data-active="false"><rect class="box" x="285" y="50" width="137" height="54" rx="8"/><text x="353" y="83" text-anchor="middle">Shared factor</text></g>
+</svg><figcaption>Each branch gives one number. Agreeing at the same prime makes the polynomials agree.</figcaption></figure>
+<output id="stage-result" for="stage" aria-live="polite">Curve hint: the columns at x=0, 1, and 16 each have one solution, since the right side is zero.</output></section>
+<section class="worked"><h2>Score your work</h2><p>A useful checkpoint is 8 out of 10, including both calculations of the number at 17.</p>
+<details><summary>Open the ten-point worked key</summary><ol>
+<li><strong>Curve (3 points).</strong> The nonzero squares are 1, 2, 4, 8, 9, 13, 15, and 16 (1 point). Columns 0, 1, and 16 give one y each. Columns 4, 5, 7, 10, 12, and 13 give two each. All others are empty, giving 15 affine points (1 point). Add infinity for 16. The trace is 18−16=2 (1 point).</li>
+<li><strong>Form (3 points).</strong> Remove the leading q and target t⁴ (1 point). The four contributions are: take t⁴ from (1−t²)⁴ for 6, take t² from each of the first two factors for −4, take t and t³ for 4, or take t⁴ from the last factor for −4 (1 point). Thus the coefficient is 6−4+4−4=2 (1 point).</li>
+<li><strong>Factor (2 points).</strong> The polynomial is 1−2T+17T² (1 point). Put T=17⁻ˢ and invert to get 1/(1−2·17⁻ˢ+17¹⁻²ˢ) (1 point).</li>
+<li><strong>Scope (2 points).</strong> The two computations agree at the one good prime 17 (1 point). The modularity theorem gives an associated newform and matching local factors at all primes, with the appropriate rules at bad primes. That is the global identification (1 point).</li>
+</ol></details></section>
+<p><a href="euler-product-l-function.html">Review how matching local factors gives the same global L-function</a> · <a href="curriculum.html#unit-6">Next unit · Local arithmetic and jets</a></p>
+<script>
+const stage = document.querySelector("#stage");
+const hints = {
+  curve:"Curve hint: the columns at x=0, 1, and 16 each have one solution, since the right side is zero.",
+  form:"Form hint: degree four can come from 4, 2+2, or 1+3. Read the signs before adding.",
+  match:"Factor hint: the shared number enters with a minus sign. The prime supplies the coefficient of T²."
+};
+stage.addEventListener("change", () => {
+  document.querySelector('[data-active="true"]').dataset.active = false;
+  document.querySelector("#stage-" + stage.value).dataset.active = true;
+  document.querySelector("#stage-result").textContent = hints[stage.value];
+});
+</script></main></body></html>

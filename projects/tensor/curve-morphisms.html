@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Morphisms and changes of coordinates · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.22rem/1.62 Georgia,serif}figure{margin:.8rem 0}svg{display:block;width:100%;max-width:39rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#899f90}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.dot{fill:#9b4827;stroke:white;stroke-width:1.5}select{font:inherit;padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}input{accent-color:#075e51}label{font-weight:650}output{font-weight:650;margin:.4rem 0}summary{cursor:pointer;font-weight:700}.layers{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.layers span{border:1px solid #b9c8ba;border-radius:.45rem;padding:.45rem .6rem}.layers [data-kept=true]{background:#075e51;color:white}.layers [data-kept=false]{background:#eee9db;color:#435951}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Morphisms and changes of coordinates</h1><p>Follow the points one way and the coordinate functions the other.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Did we change the curve, or just its coordinates?</h2>
+<p>A morphism here is a map given by regular functions, such as (x,y) ↦ x. The reverse operation on <a href="concepts/fields-curves-and-geometry.html#coordinate-ring">coordinate rings</a> is called pullback: evaluate a destination function after sending the <a href="concepts/fields-curves-and-geometry.html#rational-point">source point</a> through the map.</p><p>Two different equations can describe the same curve in different coordinates. You’ll check that by moving a point and pulling a function back. This gives you a precise way to say when a point count survives a change of model. It also prepares you to read the maps that move local data in later <a href="curriculum.html#unit-8">function-field geometry</a>.</p><p><strong>Predict first.</strong> If you rename u=x−1 and v=y, where does the point (1,0) move?</p></section>
+<aside class="refresh"><p><a href="coordinate-rings.html">Coordinate rings</a> · <a href="evaluation-maps.html">Evaluation maps</a> · <a href="local-rings.html">Local rings</a></p></aside>
+<section><h2>Follow a projection</h2><p>Project the elliptic curve to the line by sending (x,y) to x. This is a morphism given by a polynomial. A function on the destination line, such as t², becomes a function on the source curve when you compose it with the projection. The function t² pulls back to x².</p>
+<p>So points travel from the curve to the line, while functions travel from the coordinate ring of the line back to the coordinate ring of the curve.</p>
+<p class="math" data-tex-display="\begin{gathered}(x,y)\longmapsto x,\\k[t]\longrightarrow k[x,y]/(y^2-x^3+x),\\t\longmapsto x.\end{gathered}">Points go from curve to line. Functions go from k[t] into the coordinate ring of the curve.</p></section>
+<section class="worked"><h2>Move the origin by one unit</h2><p>Now set u=x−1 and v=y. We chose a translation because its inverse is explicit: x=u+1 and y=v. Substitute that inverse into y²=x³−x to get v²=(u+1)³−(u+1). The translated equation looks different, but translation gives a bijection of points over every field.</p>
+<p class="math" data-tex-display="\begin{gathered}(x,y)\mapsto(x-1,y),\\(u,v)\mapsto(u+1,v).\end{gathered}">The coordinate maps are (x,y) ↦ (x−1,y) and (u,v) ↦ (u+1,v).</p>
+<label for="point">Choose a point of the original curve</label> <select id="point"><option value="-1">(-1,0)</option><option value="0">(0,0)</option><option value="1" selected>(1,0)</option></select>
+<table class="reference"><thead><tr><th scope="col">View</th><th scope="col">Coordinates</th><th scope="col">Value of the selected function</th></tr></thead><tbody>
+<tr><th scope="row">Original</th><td id="original-point">(1, 0)</td><td id="original-value">(x−1)² = 0</td></tr>
+<tr><th scope="row">Translated</th><td id="translated-point">(0, 0)</td><td id="translated-value">u² = 0</td></tr>
+</tbody></table>
+<output id="translated-result" for="point" aria-live="polite">Pulling back u² gives (x−1)².</output></section>
+<section><h2>Why point counts survive here</h2><p>Every point moves by the translation, and its inverse brings it back. Both formulas use integer coefficients, so they reduce modulo p and remain inverse there. That is what guarantees the same number of affine points. A formula containing 1/x is different: it is regular where x≠0 and cannot use that expression at points with x=0.</p></section>
+<section class="worked"><h2>Check a new coordinate change</h2><p>Use u=x+2 and v=y. What is the new equation? How do you pull back u², and where does (1,0) land modulo 5?</p><details><summary>Worked answer</summary><p>The inverse is x=u−2, so v²=(u−2)³−(u−2). The function u² pulls back to (x+2)². Modulo 5, the point lands at (3,0), and its u² value is 9≡4.</p></details></section>
+<p><a href="one-curve.html">Revisit One Curve with the maps in mind</a> · <a href="frobenius.html">See a map that fixes some curve points and swaps others</a></p>
+<script>
+const point=document.querySelector("#point");
+function update(){
+ const x=Number(point.value),u=x-1;
+ document.querySelector("#original-point").textContent="("+x+", 0)";
+ document.querySelector("#translated-point").textContent="("+u+", 0)";
+ document.querySelector("#original-value").textContent="(x−1)² = "+u*u;
+ document.querySelector("#translated-value").textContent="u² = "+u*u;
+}
+point.addEventListener("change",update);
+update();
+</script></main></body></html>

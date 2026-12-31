@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>333 · How does tensoring enforce a common measurement? · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-34">Volume IV</a><a href="curriculum.html#unit-34">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Lesson 333 · How to build a fiber from equations</p><h1>How does tensoring enforce a common measurement?</h1>
+<p>Two instruments report temperatures in different variables. A shared calibration requires their reports to describe the same reading. How can one ring encode every compatible test of the two instruments?</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-scheme-fibers.html#algebra-pushout">Tensor product of commutative algebras</a></p>
+<p>Let R=ℚ[t] map to A=ℚ[x] by t↦x² and to B=ℚ[y] by t↦y+1. A rational algebra is a ring in which we can use rational scalars. Take a commutative one D. Maps f from A and g from B into D amount to choosing a=f(x) and b=g(y). They agree on R exactly when a²=b+1. With a=2 and b=3 both send t to 4. If b alone changes to 4 the readings disagree. In the <a href="concepts/linear-algebra-and-tensors.html#tensor-product">tensor product</a> over R, the two copies of the calibration have to agree.</p>
+<figure><svg viewBox="0 0 400 265" role="img" aria-label="The top and left arrows specify the two calibrations. The arrows into D choose readings. Both paths from R must send the same t to the same element."><rect x="33" y="26" width="118" height="44" rx="4" fill="#d4e8d6"/><text x="92" y="55" fill="#163d34" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">R</text><rect x="249" y="26" width="118" height="44" rx="4" fill="#d4e8d6"/><text x="308" y="55" fill="#163d34" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">A</text><rect x="33" y="191" width="118" height="44" rx="4" fill="#d4e8d6"/><text x="92" y="220" fill="#163d34" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">B</text><rect x="249" y="191" width="118" height="44" rx="4" fill="#d4e8d6"/><text x="308" y="220" fill="#163d34" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">D</text><line x1="156" y1="48" x2="242" y2="48" stroke="#086552" stroke-width="3"/><line x1="242" y1="48" x2="234.102" y2="52.3148" stroke="#086552" stroke-width="3"/><line x1="242" y1="48" x2="234.102" y2="43.6852" stroke="#086552" stroke-width="3"/><text x="199" y="35" fill="#163d34" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">x²</text><line x1="156" y1="213" x2="242" y2="213" stroke="#086552" stroke-width="3"/><line x1="242" y1="213" x2="234.102" y2="217.315" stroke="#086552" stroke-width="3"/><line x1="242" y1="213" x2="234.102" y2="208.685" stroke="#086552" stroke-width="3"/><text x="199" y="200" fill="#163d34" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">b</text><line x1="92" y1="78" x2="92" y2="185" stroke="#ac4723" stroke-width="3"/><line x1="92" y1="185" x2="87.6852" y2="177.102" stroke="#ac4723" stroke-width="3"/><line x1="92" y1="185" x2="96.3148" y2="177.102" stroke="#ac4723" stroke-width="3"/><text x="108" y="137" fill="#ac4723" text-anchor="start" font-size="17" font-family="system-ui,sans-serif">y+1</text><line x1="308" y1="78" x2="308" y2="185" stroke="#ac4723" stroke-width="3"/><line x1="308" y1="185" x2="303.685" y2="177.102" stroke="#ac4723" stroke-width="3"/><line x1="308" y1="185" x2="312.315" y2="177.102" stroke="#ac4723" stroke-width="3"/><text x="292" y="137" fill="#ac4723" text-anchor="end" font-size="17" font-family="system-ui,sans-serif">a</text></svg><figcaption>The top and left arrows specify the two calibrations. The arrows into D choose readings. Both paths from R must send the same t to the same element.</figcaption></figure>
+<h2>Why does multiplication produce the required map?</h2>
+<p class="math" data-tex-display="u\otimes v\longmapsto f(u)g(v)" style="--fit:11.7cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>⊗</mo><mi>v</mi><mo>⟼</mo><mi>f</mi><mo stretchy="false">(</mo><mi>u</mi><mo stretchy="false">)</mo><mi>g</mi><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u\otimes v\longmapsto f(u)g(v)</annotation></semantics></math></span></p>
+<p>Here f and g are the chosen maps to D. Their product rule is additive in each variable. Moving r in R from the first slot to the second gives the same answer precisely because the maps agree on R. Why is the induced additive map also a ring map?</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>On two pure tensors multiplication gives f(uu′)g(vv′), the product of the two images because D is commutative. The unit maps to the unit. Distributivity extends this to sums. Uniqueness follows since u⊗v is the product of u⊗1 and 1⊗v. This is the algebra pushout.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="Take D=ℚ. Each column is a compatible choice of x above and y below. The lower value is always the square of the upper one minus one."><rect x="49" y="25.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="78" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−2</text><rect x="110" y="25.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="139" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="171" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="200" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="232" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="261" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="293" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="322" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="49" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="78" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">3</text><rect x="110" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="139" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="171" y="86.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="200" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="232" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="261" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="293" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="322" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">3</text><line x1="43.5" y1="24" x2="43.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="43.5" y1="24" x2="50.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="43.5" y1="146" x2="50.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="24" x2="356.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="24" x2="349.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="146" x2="349.5" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>Take D=ℚ. Each column is a compatible choice of x above and y below. The lower value is always the square of the upper one minus one.</figcaption></figure>
+
+<div class="lab"><h3>Which readings pass both calibration rules?</h3>
+<p>Choose the rule for the second instrument and test an integer pair (a,b). The dots show all compatible integer pairs in the window. Predict where the two branches will meet if both instruments square their input.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Second reading<select><option value="1">b + 1</option><option value="2">b²</option></select></label><label>Input a<select><option value="2">2</option><option value="-2">-2</option><option value="-1">-1</option><option value="0">0</option><option value="1">1</option></select></label><label>Input b<select><option value="3">3</option><option value="-2">-2</option><option value="-1">-1</option><option value="0">0</option><option value="1">1</option><option value="2">2</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">First reading 4. Second reading 4. The maps agree on t. The difference is 0.</p>
+<figure><svg viewBox="0 0 400 290" role="img" aria-label="First reading 4. Second reading 4. The maps agree on t. The difference is 0."><line x1="80" y1="25" x2="80" y2="240" stroke="#b0c3b5" stroke-width="1.5"/><text x="80" y="259" fill="#153b32" font-size="16" text-anchor="middle">−2</text><line x1="143" y1="25" x2="143" y2="240" stroke="#b0c3b5" stroke-width="1.5"/><text x="143" y="259" fill="#153b32" font-size="16" text-anchor="middle">−1</text><line x1="206" y1="25" x2="206" y2="240" stroke="#b0c3b5" stroke-width="1.5"/><text x="206" y="259" fill="#153b32" font-size="16" text-anchor="middle">0</text><line x1="269" y1="25" x2="269" y2="240" stroke="#b0c3b5" stroke-width="1.5"/><text x="269" y="259" fill="#153b32" font-size="16" text-anchor="middle">1</text><line x1="332" y1="25" x2="332" y2="240" stroke="#b0c3b5" stroke-width="1.5"/><text x="332" y="259" fill="#153b32" font-size="16" text-anchor="middle">2</text><line x1="63" y1="229" x2="349" y2="229" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="234" fill="#153b32" font-size="16" text-anchor="middle">−2</text><line x1="63" y1="191" x2="349" y2="191" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="196" fill="#153b32" font-size="16" text-anchor="middle">−1</text><line x1="63" y1="153" x2="349" y2="153" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="158" fill="#153b32" font-size="16" text-anchor="middle">0</text><line x1="63" y1="115" x2="349" y2="115" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="120" fill="#153b32" font-size="16" text-anchor="middle">1</text><line x1="63" y1="77" x2="349" y2="77" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="82" fill="#153b32" font-size="16" text-anchor="middle">2</text><line x1="63" y1="39" x2="349" y2="39" stroke="#b0c3b5" stroke-width="1.5"/><text x="43" y="44" fill="#153b32" font-size="16" text-anchor="middle">3</text><text x="205" y="283" fill="#153b32" font-size="17" text-anchor="middle">a</text><text x="43" y="18" fill="#153b32" font-size="17" text-anchor="middle">b</text><circle cx="332" cy="39" r="14" fill="none" stroke="#9c411d" stroke-width="3"/><circle cx="80" cy="39" fill="#076656" r="7"/><circle cx="143" cy="153" fill="#076656" r="7"/><circle cx="206" cy="191" fill="#076656" r="7"/><circle cx="269" cy="153" fill="#076656" r="7"/><circle cx="332" cy="39" fill="#076656" r="7"/></svg>
+<figcaption>Read a horizontally and b vertically. A solid green point satisfies the shared equation. The rust ring marks your proposed pair. A ring around a green point means the two maps agree on t. The finite window samples a rational curve.</figcaption></figure></div></details>
+<p class="reason">We can therefore present the combined ring as ℚ[x,y]/(x²−y−1). It has the very same maps to every rational algebra, with the prescribed images of x and y. The corresponding space represents matching pairs.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Over the same base, let the second calibration be t↦y². Do the pairs (2,−2) and (2,3) give compatible rational maps? Write the combined equation.</p>
+<details class="hint"><summary>One hint</summary><p>Compare the two images of t in each case.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The first pair gives 4 both ways and the second gives 4 and 9. The equation is x²−y²=0. Over ℚ it splits into x=y and x=−y.</p><p class="answer-note">Compatibility needs to hold on the whole base ring. Here checking t works because the rational coefficients are already fixed and t generates the algebra.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://stacks.math.columbia.edu/tag/01JO">The Stacks Project · Fiber products of schemes</a></p>
+<div class="book-links"><a href="matching-pairs.html">Review · 326 · How do we impose agreement on a pair?</a>
+<a href="a-point-needs-a-field.html">Previous · 332 · Can one point have two coordinates?</a>
+<a href="specialize-a-parameter.html">Next · 334 · What remains when a parameter is fixed?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+
+  function line(x,y,u,v,c=grey,w=1.5){
+    return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  }
+  function dot(x,y,c=rust,r=6){
+    return '<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(k,a,b){
+    const X=i=>206+i*63,Y=j=>153-j*38, second=x=>k===1?x+1:x*x;
+    let shapes="";
+    for(let i=-2;i<=2;i++){
+      shapes+=line(X(i),25,X(i),240,grey)+text(X(i),259,signed(i),dark,16);
+    }
+    for(let j=-2;j<=3;j++){
+      shapes+=line(63,Y(j),349,Y(j),grey)+text(43,Y(j)+5,signed(j),dark,16);
+    }
+    shapes+=text(205,283,"a")+text(43,18,"b");
+    shapes+='<circle cx="'+X(a)+'" cy="'+Y(b)+'" r="14" fill="none" stroke="'+rust+'" stroke-width="3"/>';
+    for(let i=-2;i<=2;i++)for(let j=-2;j<=3;j++)if(i*i===second(j))shapes+=dot(X(i),Y(j),green,7);
+    const a2=a*a,b2=second(b);
+    return {shapes,message:"First reading "+a2+". Second reading "+signed(b2)+". "+(a2===b2?"The maps agree on t.":"The maps disagree on t.")+" The difference is "+signed(a2-b2)+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

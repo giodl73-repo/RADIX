@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>232 · Save work by changing parentheses · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}</style><style>.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="tensor-methods.html#unit-24">Volume III</a><a href="curriculum.html#unit-24">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume III · Lesson 232 · How to read a tensor network</p>
+<h1>Save work by changing parentheses</h1><p>A product of three tables has two natural evaluation orders. They give the same answer, but one uses far fewer scalar products. Predict the cheaper path from the dimensions.</p></div></header>
+<main class="shell casebook">
+<section><h2>Track the temporary table</h2>
+<p>Let A,B,C have sizes 2×8, 8×3 and 3×6. The two inner dimensions 8 and 3 are <a href="concepts/book-network-lab.html#tensor-network">network labels</a> to eliminate. A <a href="concepts/book-network-lab.html#contraction-order">contraction order</a> chooses which sum to perform first. Count multiplications using the ordinary three-loop rule. Does a smaller starting matrix guarantee the better choice?</p><p>First compute AB. Its 2×3 entries each cost eight products, totaling 48. Then (AB)C costs 2·3·6=36, for 84 altogether. Starting with BC creates an 8×6 intermediate using 144 products. Multiplying A into that costs 96 more, or 240 altogether.</p>
+<p class="math" data-tex-display="(AB)C=A(BC)" style="--fit:13.8cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mi>A</mi><mi>B</mi><mo stretchy="false">)</mo><mi>C</mi><mo>=</mo><mi>A</mi><mo stretchy="false">(</mo><mi>B</mi><mi>C</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(AB)C=A(BC)</annotation></semantics></math></span></p>
+<figure><svg viewBox="0 0 400 184" role="img" aria-label="The middle matrix has no free leg. Contracting the left bond first keeps only dimensions 2 and 3 in the temporary table."><line x1="45" y1="79" x2="45" y2="136" stroke="#086552" stroke-width="3"/><circle cx="45" cy="137" r="4" fill="#086552"/><text x="45" y="163" fill="#086552" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">2</text><line x1="63" y1="76" x2="182" y2="76" stroke="#ac4723" stroke-width="4"/><text x="122.5" y="55" fill="#ac4723" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">8</text><rect x="22" y="53" width="46" height="46" rx="4" fill="#163d34"/><text x="45" y="82" fill="white" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">A</text><line x1="218" y1="76" x2="337" y2="76" stroke="#ac4723" stroke-width="4"/><text x="277.5" y="55" fill="#ac4723" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">3</text><rect x="177" y="53" width="46" height="46" rx="4" fill="#163d34"/><text x="200" y="82" fill="white" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">B</text><line x1="355" y1="79" x2="355" y2="136" stroke="#086552" stroke-width="3"/><circle cx="355" cy="137" r="4" fill="#086552"/><text x="355" y="163" fill="#086552" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">6</text><rect x="332" y="53" width="46" height="46" rx="4" fill="#163d34"/><text x="355" y="82" fill="white" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">C</text></svg><figcaption>The middle matrix has no free leg. Contracting the left bond first keeps only dimensions 2 and 3 in the temporary table.</figcaption></figure>
+<p><strong>Predict first.</strong> Which path spends more on its first multiplication than the other spends in total?</p>
+<details class="compare"><summary>Compare the cases and try another input</summary>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="The first BC step alone costs 144. Associativity follows by reordering finite sums of the same products. The two operation counts describe this direct algorithm and do not predict exact runtime."><line x1="15" y1="168" x2="385" y2="168" stroke="#647b72" stroke-width="1"/><rect x="33.48" y="124" width="57.04" height="44" rx="4" fill="#086552"/><text x="62" y="115" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">48</text><text x="62" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">AB</text><rect x="125.48" y="135" width="57.04" height="33" rx="4" fill="#086552"/><text x="154" y="126" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">36</text><text x="154" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">finish L</text><rect x="217.48" y="36" width="57.04" height="132" rx="4" fill="#086552"/><text x="246" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">144</text><text x="246" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">BC</text><rect x="309.48" y="80" width="57.04" height="88" rx="4" fill="#086552"/><text x="338" y="71" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">96</text><text x="338" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">finish R</text></svg><figcaption>The first BC step alone costs 144. Associativity follows by reordering finite sums of the same products. The two operation counts describe this direct algorithm and do not predict exact runtime.</figcaption></figure>
+<div class="lab"><h3>When should the other product go first?</h3>
+<p>Keep the outside sizes fixed at 2 and 6. Choose the two inner sizes. Predict a winner by drawing the temporary matrix. The lighter part of each bar pays for the second multiplication.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>First inner size<select><option value="8">8</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option><option value="10">10</option><option value="12">12</option></select></label><label>Second inner size<select><option value="3">3</option><option value="1">1</option><option value="2">2</option><option value="4">4</option><option value="6">6</option><option value="8">8</option><option value="10">10</option><option value="12">12</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<figure><svg viewBox="0 0 400 256" role="img" aria-label="AB makes a 2 by 3 table. BC makes a 8 by 6 table. AB first saves 156 multiplications."><text x="200" y="25" fill="#153b32" font-size="18" text-anchor="middle">(2 × 8)  ·  (8 × 3)  ·  (3 × 6)</text><text x="20" y="60" fill="#153b32" font-size="17" text-anchor="start">(AB)C</text><text x="380" y="60" fill="#153b32" font-size="17" text-anchor="end">48 + 36 = 84</text><rect x="20" y="71" width="72" height="32" fill="#076656" rx="4"/><rect x="92" y="71" width="54" height="32" fill="#83b7a0" rx="4"/><text x="20" y="144" fill="#153b32" font-size="17" text-anchor="start">A(BC)</text><text x="380" y="144" fill="#153b32" font-size="17" text-anchor="end">144 + 96 = 240</text><rect x="20" y="155" width="216" height="32" fill="#9c411d" rx="4"/><rect x="236" y="155" width="144" height="32" fill="#e3ac8a" rx="4"/><text x="200" y="229" fill="#153b32" font-size="18" text-anchor="middle">AB first saves 156 products</text></svg>
+<figcaption>Inner sizes 8 and 3 give 84 versus 240. With sizes 2 and 8, the left order needs 128 products and the right order needs 120. The output is always 2 by 6.</figcaption></figure></div>
+</details>
+
+<p class="reason">A representation can expose a useful intermediate calculation. Network optimization asks which temporary arrays to create, with memory as a second consideration alongside arithmetic.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Try sizes 6×2, 2×8 and 8×3. Which order is cheaper and how large is its intermediate table?</p>
+<details class="hint"><summary>One hint</summary><p>Write the two dimensions that remain after removing the first shared label.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The left path costs 6·2·8+6·8·3=240. The right path costs 2·8·3+6·2·3=84 and uses a 2×3 intermediate. The preferred order reverses.</p><p class="reason">Choosing the same side every time ignores the dimensions. The smallest intermediate here also wins on multiplications, but those are separate objectives.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://arxiv.org/abs/1306.2164">Román Orús, A practical introduction to tensor networks, on graphical notation and matrix product states</a></p>
+<div class="book-links"><a href="sum-a-repeated-index.html">Review · 206 · Which index is being summed?</a>
+<a href="read-a-network.html">Previous · 231 · Read a tensor network without guessing</a>
+<a href="factor-through-a-bond.html">Next · 233 · How narrow can a shared label be?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+
+  function draw(j,k){
+    const stages=[[2*j*k,2*k*6],[j*k*6,2*j*6]];
+    const totals=stages.map(([a,b])=>a+b), cap=Math.max(...totals);
+    let shapes=text(200,25,"(2 × "+j+")  ·  ("+j+" × "+k+")  ·  ("+k+" × 6)",dark,18);
+    for(let i=0;i<2;i++){
+      const [a,b]=stages[i], y=55+84*i;
+      const first=i?"A(BC)":"(AB)C";
+      shapes+=text(20,y+5,first,dark,17,"start")+text(380,y+5,a+" + "+b+" = "+totals[i],dark,17,"end");
+      shapes+=box(20,y+16,360*a/cap,32,i?rust:green);
+      shapes+=box(20+360*a/cap,y+16,360*b/cap,32,i?"#e3ac8a":"#83b7a0");
+    }
+    const gap=Math.abs(totals[0]-totals[1]);
+    const winner=totals[0]<totals[1]?"AB":"BC";
+    shapes+=text(200,229,gap?winner+" first saves "+gap+" products":"Equal multiplication counts",dark,18);
+    return {shapes,message:"AB makes a 2 by "+k+" table. BC makes a "+j+" by 6 table. "+(gap?winner+" first saves "+gap+" multiplications.":"The two orders cost the same.")};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  update();
+})();
+</script>
+</body></html>

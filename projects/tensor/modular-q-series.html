@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>q-series and Fourier coefficients · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90;fill:none}.dot{fill:#075e51;stroke:white;stroke-width:2}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>q-series and Fourier coefficients</h1><p>Compute the numbers the modular form contributes to the Euler factor.</p></div></header><main class="shell">
+<section class="worked"><h2>Where did the −2 at q⁵ come from?</h2><p>In <a href="euler-factor.html">Two Routes</a> you read −2 from a printed series. Here you’ll compute it from a product for the same form. A <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">Fourier coefficient</a> aₙ is the number multiplying qⁿ. When n is your chosen prime, that’s the number the form supplies for the Euler factor.</p></section>
+<section><h2>Turn a periodic input into a disk coordinate</h2><p>Translation gives f(z+1)=f(z). Put q=exp(2πiz). If z=x+iy is in the <a href="concepts/modular-forms-and-l-functions.html#upper-half-plane">upper half-plane</a>, x sets the angle of q and y sets its radius. Adding one to x makes a full turn, so the same q describes both inputs.</p>
+<p data-tex-display="\begin{gathered}q=e^{2\pi iz}=e^{-2\pi y}e^{2\pi ix},\\|q|=e^{-2\pi y}.\end{gathered}">q = exp(−2πy) times exp(2πix), with radius exp(−2πy).</p>
+<p>The upper half-plane modulo integer shifts becomes the disk with its center removed. When the function extends holomorphically to the center, its Taylor series there is its q-series. The next lesson explains why the center matters.</p></section>
+<section class="worked"><h2>Find a coefficient without multiplying the whole product</h2><p>The weight-two form in Two Routes is <a href="concepts/modular-forms-and-l-functions.html#newform">newform</a> 32.2.a.a. Its first coefficient is normalized to 1. Take the following product formula from LMFDB as input.</p>
+<p data-tex-display="f=q\prod_{m\ge1}(1-q^{4m})^2(1-q^{8m})^2.">Multiply the leading q by (1−q^(4m))²(1−q^(8m))² for every m≥1.</p>
+<p>The leading q supplies one power, so for q⁵ you need degree four from the remaining product. Only (1−q⁴)² can supply it. Its degree-four term is −2q⁴. Every other factor supplies 1 to this contribution.</p>
+<label for="power">Look for a power of q</label> <select id="power"><option>5</option><option>7</option><option>9</option></select>
+<figure><svg viewBox="0 0 410 126" role="img" aria-label="The leading q leaves a remaining degree to find in the product">
+<rect class="box" x="8" y="12" width="120" height="89" rx="8"/><rect class="box" x="145" y="12" width="120" height="89" rx="8"/><rect class="box" x="282" y="12" width="120" height="89" rx="8"/>
+<g text-anchor="middle"><text x="68" y="43">Target</text><text x="205" y="43">After leading q</text><text x="342" y="43">Coefficient</text><text id="target" x="68" y="78">q⁵</text><text id="remaining" x="205" y="78">Degree 4</text><text id="coefficient" x="342" y="78">−2</text></g>
+</svg><figcaption>Subtract one from the target exponent, then look for that degree in the remaining product.</figcaption></figure>
+<output id="product-result" for="power" aria-live="polite">Degree 4 comes from −2q⁴ in (1−q⁴)².</output>
+<p>Every nonconstant term in the remaining product has degree divisible by four. Degree six cannot occur, so a₇=0. For q⁹ you need remaining degree eight. The factor (1−q⁴)² contributes +q⁸. The two copies of (1−q⁸)², coming from m=1 and m=2 in different parts of the product, each contribute −2q⁸. The coefficients add to −3.</p>
+<p><a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/32/2/a/a/">Product formula and coefficients in LMFDB</a></p></section>
+<section class="worked"><h2>Predict a missing coefficient</h2><p>Can this product have a q¹¹ term? What would that tell you about the curve trace at 11 before counting points?</p>
+<details><summary>Worked answer</summary><p>After the leading q, a q¹¹ term would need degree ten. Only multiples of four occur, so a₁₁=0. At the good prime 11, the modularity relation then gives curve trace zero.</p></details></section>
+<p><a href="modular-cusps.html">Next · See what happens at q=0</a></p>
+<script>
+const power = document.querySelector("#power");
+const examples = {
+  5:["q⁵","−2","Degree 4 comes from −2q⁴ in (1−q⁴)²."],
+  7:["q⁷","0","Degree 6 cannot occur: all degrees in the remaining product are multiples of 4."],
+  9:["q⁹","−3","Degree 8 gets coefficients 1, −2, and −2, giving −3."]
+};
+power.addEventListener("change", () => {
+  const [term,coefficient,note] = examples[power.value];
+  document.querySelector("#target").textContent = term;
+  document.querySelector("#remaining").textContent = "Degree " + (Number(power.value)-1);
+  document.querySelector("#coefficient").textContent = coefficient;
+  document.querySelector("#product-result").textContent = note;
+});
+</script></main></body></html>

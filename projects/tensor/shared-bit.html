@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where does a shared bit live? · TENSOR</title>
+<style>
+:root{color-scheme:light;--ink:#192b29;--paper:#f8f4e8;--green:#075e51;--muted:#435951;--line:#b9c8ba;--white:#fffdf6;--rust:#8a3c24}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.6 system-ui,sans-serif}
+main,header>div,footer{max-width:67rem;margin:auto;padding:1.6rem clamp(1rem,4vw,3rem)}
+header{background:#12352e;color:#fff9e7;padding:2rem 0}header p{max-width:42rem}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(2.6rem,7vw,5.4rem);max-width:12ch;margin:.4rem 0 1rem}h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:.2rem 0 1rem}h3{line-height:1.25}section{padding:2rem 0;border-bottom:1px solid var(--line)}p{max-width:68ch}a{color:var(--green)}header a{color:#fff9e7}figure{margin:0}figcaption,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}.card{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.3rem}.formula{font:1.35rem/1.6 Georgia,serif;color:var(--green)}.arrays{display:flex;flex-wrap:wrap;gap:1rem}.array{border-collapse:collapse;min-width:7rem;text-align:center;font-variant-numeric:tabular-nums}.array caption{font-weight:650}.array td,.array th{padding:.3rem .55rem;border:1px solid var(--line)}.on{background:#075e51;color:white;font-weight:700}.diagram{width:100%;display:block;background:#edf3e8;border-radius:.7rem}.diagram text{font:600 16px system-ui;fill:var(--ink);paint-order:stroke;stroke:#edf3e8;stroke-width:4px;stroke-linejoin:round}.diagram circle{fill:var(--green);stroke:white;stroke-width:2}.diagram polyline{stroke:var(--green);stroke-width:3;fill:#b9dbbc;fill-opacity:.65}.diagram .base{stroke:var(--rust);stroke-width:3}.diagram .altitude{stroke:#435951;stroke-dasharray:4 4}.controls{margin:.9rem 0}.controls label{display:block;font-weight:650}.controls input{width:100%;accent-color:var(--green)}output{display:block;font-variant-numeric:tabular-nums;font-weight:650}.note{border-left:4px solid var(--green);padding:.15rem 1rem;background:#edf3e8}summary{cursor:pointer;font-weight:650}.terms dt{font-weight:700}.terms dd{margin:0 0 .8rem}footer{font-size:.95rem}
+@media print{body,header{background:white;color:black;font-size:10pt}header{padding:0}header a{color:black}main,header>div,footer{padding:.2rem 0}h1{font-size:32pt}h2{font-size:20pt}section{padding:.7rem 0}.card,figure,table{break-inside:avoid}.controls input{display:none}details::details-content{content-visibility:visible}*{print-color-adjust:exact}}
+</style>
+<link rel="stylesheet" href="course.css"><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script></head>
+<body>
+<header><div>
+<nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-3">Tensor path · 9 of 28</a><a href="covector-in-a-new-frame.html#tensor-track" aria-label="Previous on the path · 202 · Why a measuring row changes the other way">Previous · 202</a><a href="tensor-maps.html#tensor-track" aria-label="Next on the path · 93 · Tensor products of linear maps">Next · 93</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="index.html#lessons">Lessons</a><a href="index.html#unifying-theory">How it fits together</a></nav>
+<h1>Where does a shared bit live?</h1>
+<p>Read a tensor as a table, then move one factor and watch the geometry change. An illustrated lesson for readers who know vectors, bases, and the Pythagorean theorem.</p>
+</div></header>
+<main><aside class="refresh"><p><strong>Refresh first:</strong> <a href="tensor-slices.html">From matrices to tensor slices</a> · <a href="tensor-maps.html">Tensor products of linear maps</a> · <a href="concepts/linear-algebra-and-tensors.html#basis">Basis</a> · <a href="concepts/linear-algebra-and-tensors.html#tensor-product">Tensor product</a> · <a href="concepts/linear-algebra-and-tensors.html#pure-tensor">Pure tensor</a> · <a href="concepts/tensor-methods-and-reading-research.html#shared-index">Shared index</a> · <a href="concepts/tensor-methods-and-reading-research.html#convex-hull">Convex hull</a> · <a href="concepts/tensor-methods-and-reading-research.html#geometric-cost">Geometric cost</a> · <a href="concepts/tensor-methods-and-reading-research.html#wire">Wire</a> · <a href="concepts/tensor-methods-and-reading-research.html#tensor-power">Tensor power</a></p></aside>
+<section class="worked" id="learning-path"><h2>Can the same tensor have a different geometric cost?</h2>
+<p>A <a href="concepts/tensor-methods-and-reading-research.html#shared-index">shared index</a> ties several factor labels to the same choice. A <a href="concepts/tensor-methods-and-reading-research.html#placed-tensor">placed tensor</a> also gives each factor a location. The model’s <a href="concepts/tensor-methods-and-reading-research.html#geometric-cost">cost</a> can change when a factor moves, even with the same coefficients.</p><p>You’ll keep the coefficient table fixed and change where the factors sit. That separates the algebraic data in a tensor from the geometric data introduced by the placement.</p><p><strong>Try this as you read:</strong> Look at the two slices and predict whether moving C can create a new nonzero entry. Then predict what happens to the cost when C moves onto the segment AB.</p><p><strong>Where this takes you:</strong> In the <a href="curriculum.html#unit-10">arithmetic tensor geometry unit</a>, you’ll use this cost to compare wires and products of wires. The papers then ask how such geometric measurements interact with arithmetic conditions at different places. This lesson teaches the object being measured, so the later comparison has a concrete starting point.</p></section>
+
+<section aria-labelledby="table-heading">
+<h2 id="table-heading">One index, three factors</h2><p><strong>Why choose this tensor?</strong> A shared binary index leaves only two nonzero entries, one in each slice. That makes it easy to track what stays fixed while the triangle changes.</p>
+<div class="grid">
+<div><p>Take three two-dimensional vector spaces, one at each of A, B, and C. Give each space basis vectors <i>e</i><sub>0</sub> and <i>e</i><sub>1</sub>. Write a tensor with just two nonzero coordinates.</p>
+<p class="formula" data-tex-display="\begin{gathered}T=e_0\otimes e_0\otimes e_0\\{}+e_1\otimes e_1\otimes e_1\end{gathered}">T = e₀ ⊗ e₀ ⊗ e₀ + e₁ ⊗ e₁ ⊗ e₁</p>
+<p>The same label appears in all three slots. In coordinates, T<sub>ijk</sub> is 1 when i = j = k, and 0 otherwise. One binary choice selects the three labels together.</p></div>
+<figure class="card"><div class="arrays">
+<table class="array"><caption>C = 0</caption><tr><th scope="col">A \ B</th><th scope="col">0</th><th scope="col">1</th></tr><tr><th scope="row">0</th><td class="on">1</td><td>0</td></tr><tr><th scope="row">1</th><td>0</td><td>0</td></tr></table>
+<table class="array"><caption>C = 1</caption><tr><th scope="col">A \ B</th><th scope="col">0</th><th scope="col">1</th></tr><tr><th scope="row">0</th><td>0</td><td>0</td></tr><tr><th scope="row">1</th><td>0</td><td class="on">1</td></tr></table>
+</div><figcaption>The eight coefficients shown as two slices. Rows index A, columns index B, and the slice selects C.</figcaption></figure>
+</div>
+</section>
+<section aria-labelledby="move-heading">
+<h2 id="move-heading">Move C. Keep the table.</h2>
+<div class="grid">
+<figure class="card">
+<svg class="diagram" viewBox="0 0 400 248" role="img" aria-labelledby="diagram-title diagram-description">
+<title id="diagram-title">A shared index at three locations</title>
+<desc id="diagram-description">A and B are one unit apart. C starts at the tip of a unit equilateral triangle and moves vertically with the height slider.</desc>
+<polyline id="hull" points="115,193 285,193 200,45.78 115,193"/>
+<line class="altitude" id="altitude" x1="200" y1="45.78" x2="200" y2="193"/>
+<line class="base" x1="115" y1="193" x2="285" y2="193"/>
+<circle cx="115" cy="193" r="7"/><circle cx="285" cy="193" r="7"/><circle id="point-c" cx="200" cy="45.78" r="7"/>
+<text x="91" y="218">A</text><text x="290" y="218">B</text><text id="label-c" x="212" y="40">C</text><text x="191" y="219">1</text>
+</svg>
+<div class="controls"><label for="height">C’s height above the midpoint (% of equilateral height)</label><input id="height" type="range" min="0" max="100" value="100" step="1"><output id="reading" for="height" aria-live="polite">Height 0.866 · shared-bit cost 1.500</output></div>
+<figcaption>The filled region is the convex hull. At zero height it collapses to the segment AB.</figcaption>
+</figure>
+<div>
+<p>For one shared bit, the preprint assigns a cost equal to half the perimeter of the convex hull of the locations. A segment counts by its length, and a single point has cost zero.</p>
+<p>Here AB = 1. When C is at height <i>h</i> above the midpoint, each sloping edge has length √(¼ + <i>h</i>²). The cost is</p>
+<p class="formula" data-tex-display="\frac{1}{2}+\sqrt{\frac{1}{4}+h^2}.">½ + √(¼ + <i>h</i>²).</p>
+<p>At height √3/2 the cost is 1½. At height zero the cost is 1. Both placements have the same coefficient table.</p>
+<p class="note">This formula is the assigned cost of a shared index in the paper’s model. The lower bound on building tensors out of wires is a theorem with additional hypotheses.</p>
+</div>
+</div>
+</section>
+<section class="worked"><h2>Work the geometry before moving the slider</h2><p>First put C above the midpoint of AB at height h = ½. The horizontal run to each endpoint is ½, so each sloping edge has length √(¼+¼) = √½. Add the base and both sloping edges, then divide by two. The cost is about 1.207. With the slider in whole percentages, the closest position is 58% of the equilateral height.</p><p>Why does C at height zero still cost 1? At zero the hull is the segment AB. The model assigns a segment its length, agreeing with the limit of the triangle formula. If C moved outside the segment, the hull would instead span the two outermost locations.</p><details><summary>Check the distinction between shared and independent labels</summary><p>Three independently chosen bits have eight possible index triples. The shared bit has only 000 and 111. Taking two independent copies of the shared-bit tensor produces four shared labels. In each copy all three locations still agree.</p></details></section><section aria-labelledby="copies-heading">
+<h2 id="copies-heading">Two independent bits</h2>
+<div class="grid">
+<div class="card"><h3>One bit</h3><p>Each location uses the same label, 0 or 1. At the equilateral placement the cost is 1½.</p><p class="formula">0, 1</p></div>
+<div class="card"><h3>Two bits</h3><p>Take T ⊗ T and group the two factors at each location. The shared label now has four possibilities. Its cost is 1½ × log₂ 4 = 3.</p><p class="formula">00, 01, 10, 11</p></div>
+</div>
+<p>The tensor product combines independent choices. The logarithm turns multiplication of the number of choices into addition of their bit counts.</p>
+</section>
+<section aria-labelledby="teach-heading">
+<h2 id="teach-heading">Teach it in 20 minutes</h2>
+<ol>
+<li><strong>5 min.</strong> Ask students to fill the two slices before looking at the table. Have them explain why the coordinate indexed by (0, 1, 0) is zero.</li>
+<li><strong>8 min.</strong> Predict what moving C will do to the coefficients and the cost. Derive the sloping edge lengths by drawing the altitude, then test both endpoints with the slider.</li>
+<li><strong>5 min.</strong> Ask pairs to list the four labels for two copies and calculate the cost without expanding all the coefficients.</li>
+<li><strong>2 min.</strong> Exit ticket. If AB is doubled and the triangle stays equilateral, what are the costs for one bit and two bits?</li>
+</ol>
+<details><summary>Answer and discussion</summary><p>One bit costs 3 and two bits cost 6. Doubling every distance doubles the half-perimeter. Combining two independent bits then doubles the cost again. The coefficient table for one bit stays the same throughout.</p></details>
+</section>
+<section aria-labelledby="next-heading">
+<h2 id="next-heading">Where the arithmetic enters</h2>
+<p>Earlier we changed the coefficient field of a curve and counted its points. The paper compares local data in a different setting. Its opening example gives one tensor a geometric cost. The arithmetic question is how simultaneous approximations at different places of a number field constrain the tensor at a chosen embedding. The toy example teaches the cost being compared. The arithmetic and approximation estimates require further argument.</p>
+<p>Read §1.1 of the <a href="https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026">December preprint</a> alongside this lesson. For the earlier example, see <a href="one-curve.html">One curve over several fields</a>.</p>
+</section>
+</main>
+<footer>RADIX / TENSOR · Original guide under <a href="https://github.com/giodl73-repo/RADIX/blob/main/LICENSE.md">RADIX’s content license</a>.</footer>
+<script>
+const slider = document.querySelector("#height");
+const reading = document.querySelector("#reading");
+const hull = document.querySelector("#hull");
+const point = document.querySelector("#point-c");
+const altitude = document.querySelector("#altitude");
+const label = document.querySelector("#label-c");
+
+function updatePlacement() {
+  const height = Number(slider.value) / 100 * Math.sqrt(3) / 2;
+  const pointY = 193 - 170 * height;
+  const cost = 0.5 + Math.hypot(0.5, height);
+  hull.setAttribute("points", "115,193 285,193 200," + pointY + " 115,193");
+  point.setAttribute("cy", pointY);
+  altitude.setAttribute("y1", pointY);
+  label.setAttribute("y", pointY - 7);
+  reading.textContent = "Height " + height.toFixed(3) + " · shared-bit cost " + cost.toFixed(3);
+}
+slider.addEventListener("input", updatePlacement);
+updatePlacement();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Completions and p-adic distance · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}[data-included=true] .box{fill:#c6ddce;stroke:#075e51}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>Completions and p-adic distance</h1><p>Compare shared residues, then see what it means to keep them all.</p></div></header><main class="shell">
+<section class="worked"><h2>Why is 31 closer to 4 than 7 is?</h2><p>On the usual number line, 7 is closer. When measuring agreement modulo powers of 3, compare the differences: 31−4=27 and 7−4=3. The first pair agrees through more levels of precision. You’ll turn that observation into a distance and use it to explain how an infinite tower of residues represents one number.</p></section>
+<section><h2>Measure the difference by its valuation</h2><p>Use the <a href="concepts/number-fields-and-representations.html#p-adic-valuation">valuation</a> of x−y. The distance is p raised to minus that valuation. Matching more powers of p gives a smaller distance. Equal numbers have distance zero.</p>
+<p data-tex-display="\begin{gathered}d_p(x,y)=|x-y|_p=p^{-v_p(x-y)}\\(x\ne y),\qquad d_p(x,x)=0.\end{gathered}">For distinct x and y, the p-adic distance is p raised to minus the valuation of their difference.</p>
+<label for="compare">Compare this integer with 4</label> <select id="compare"><option>31</option><option>13</option><option>7</option><option>32</option></select>
+<figure><svg viewBox="0 0 405 126" role="img" aria-label="The boxes show the powers of three for which the two residues agree">
+<g data-modulus="3" data-included="true"><rect class="box" x="9" y="16" width="119" height="83" rx="8"/><text x="68" y="47" text-anchor="middle">Modulo 3</text><text id="mod-3" x="68" y="76" text-anchor="middle">Agree</text></g>
+<g data-modulus="9" data-included="true"><rect class="box" x="143" y="16" width="119" height="83" rx="8"/><text x="202" y="47" text-anchor="middle">Modulo 9</text><text id="mod-9" x="202" y="76" text-anchor="middle">Agree</text></g>
+<g data-modulus="27" data-included="true"><rect class="box" x="277" y="16" width="119" height="83" rx="8"/><text x="336" y="47" text-anchor="middle">Modulo 27</text><text id="mod-27" x="336" y="76" text-anchor="middle">Agree</text></g>
+</svg><figcaption>Each box checks a <a href="concepts/integers-and-algebra.html#congruence">congruence</a>. Once a level disagrees, no finer level can agree.</figcaption></figure>
+<output id="distance-result" for="compare" aria-live="polite">31 − 4 = 27. The 3-adic distance is 1/27.</output>
+<p>If x agrees with y modulo 3ᵏ, and y agrees with z modulo 3ᵏ, then x agrees with z modulo 3ᵏ. That is why the distance from x to z cannot exceed the larger of the two distances through y.</p></section>
+<section class="worked"><h2>Build a limit out of compatible residues</h2><p>A sequence of integers is Cauchy in the 3-adic distance if, for each fixed power of 3, all sufficiently late terms agree modulo that power. A <a href="concepts/number-fields-and-representations.html#completion">completion</a> gives such sequences a limit, identifying sequences whose difference tends to zero. Completing the integers gives the 3-adic integers ℤ₃. Completing the rationals with the same distance gives the field ℚ₃.</p>
+<p>Try to make 1/2 from integers. The remainders 2, 5, 14, and 41 are inverses of 2 modulo 3, 9, 27, and 81, respectively. Each reduces to the previous one. After n levels the integer representative is (3ⁿ+1)/2, because doubling it gives 1+3ⁿ. The first n digits of precision are correct, and the distance from 1/2 is 3⁻ⁿ. These integers approach 1/2 in the 3-adic distance even as their usual size grows.</p>
+<p>One compatible residue at every level specifies a 3-adic integer. The next lesson calls attention to the finite pieces of that tower and asks what one extra layer remembers.</p></section>
+<section class="worked"><h2>Find one more digit of precision</h2><p>Which of 41, 122, and 203 is the inverse of 2 modulo 243? Why did all three candidates reduce to the same inverse modulo 81?</p>
+<details><summary>Worked answer</summary><p>The three candidates differ by multiples of 81, so they all reduce to 41. Doubling gives 82, 244, and 406. Only 244 is congruent to 1 modulo 243, so the next representative is 122.</p></details></section>
+<p><a href="integer-jets.html">Next · Read the finite layers as integer jets</a></p>
+<script>
+const compare = document.querySelector("#compare");
+compare.addEventListener("change", () => {
+  const value = Number(compare.value);
+  const difference = value - 4;
+  let denominator = 1;
+  for (const layer of document.querySelectorAll("[data-modulus]")) {
+    const modulus = Number(layer.dataset.modulus);
+    const agrees = difference % modulus === 0;
+    layer.dataset.included = agrees;
+    document.querySelector("#mod-" + modulus).textContent = agrees ? "Agree" : "Differ";
+    if (agrees) denominator = modulus;
+  }
+  document.querySelector("#distance-result").textContent = value + " − 4 = " + difference +
+    ". The 3-adic distance is " + (denominator === 1 ? "1" : "1/" + denominator) + ".";
+});
+</script></main></body></html>

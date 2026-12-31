@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Package counts into a curve zeta function · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90}.box{fill:#fffdf6;stroke:#9db3a6}.dot{fill:#075e51;stroke:white;stroke-width:1.5}.pole{fill:none;stroke:#9b4827;stroke-width:3}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}[hidden]{display:none}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Package counts into a curve zeta function</h1><p>Turn an infinite list of point counts into a rational function.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>What could remember every extension count?</h2>
+<p>The <a href="concepts/local-arithmetic-and-frobenius.html#zeta-function-of-a-curve">curve zeta function</a> stores the extension counts in its logarithm. The <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-polynomial">Frobenius polynomial</a> appears in the numerator, while the baseline accounts for two factors in the denominator.</p><p>Our curve y²=x³−x over the field of five elements has counts 8, 32, and 104 over extensions of degrees one, two, and three. We could store them in a list. The curve zeta function stores them in a form where the projective-line baseline and the two Frobenius eigenvalues appear as separate factors. You’ll build the function and learn how to recover a count from it.</p></section>
+<aside class="refresh"><p><a href="extension-count-recurrence.html">Extension counts</a> · <a href="frobenius-orbits.html">Orbit lengths</a> · <a href="frobenius-trace.html">The local polynomial</a></p></aside>
+<section><h2>Put the counts in the logarithm</h2><p>Write Nₙ for the completed count over the degree-n extension of the field with p elements. Define Z by putting Nₙ/n next to Tⁿ in its logarithm. You can work with these expressions as formal power series, comparing coefficients.</p>
+<p data-tex-display="\begin{gathered}Z(T)=\exp\left(\sum_{n\ge 1}N_n\frac{T^n}{n}\right),\\T\frac{Z&#x27;(T)}{Z(T)}=\sum_{n\ge 1}N_n T^n.\end{gathered}">Set log Z equal to the sum of NₙTⁿ/n. Multiply the derivative of log Z by T to read off the counts.</p>
+<p>Why divide by n? An orbit of length d contributes d points whenever n=dk. Its terms in the logarithm have coefficients d/(dk)=1/k. They sum to −log(1−Tᵈ), so exponentiating gives one factor 1/(1−Tᵈ) for that orbit. This is how the definition converts a sum of orbit contributions into a product.</p></section>
+<section class="worked"><h2>Follow one count into the logarithm</h2>
+<label for="zeta-degree">Extension degree</label> <select id="zeta-degree"><option>1</option><option>2</option><option selected>3</option></select>
+<figure><svg viewBox="0 0 430 132" role="img" aria-label="A point count goes into a coefficient of the logarithm">
+<rect class="box" x="10" y="16" width="160" height="88" rx="8"/><rect class="box" x="260" y="16" width="160" height="88" rx="8"/>
+<text x="90" y="46" text-anchor="middle">Completed count</text><text x="340" y="46" text-anchor="middle">In log Z</text>
+<text id="point-count" x="90" y="81" text-anchor="middle">104</text><text id="log-term" x="340" y="81" text-anchor="middle">(104/3)T³</text><text id="divide" x="215" y="67" text-anchor="middle">÷ 3 →</text>
+</svg><figcaption>Choose a degree to see the term read by differentiating back. The starting term is in degree three.</figcaption></figure>
+<output id="zeta-result" for="zeta-degree" aria-live="polite">In degree 3, multiply the coefficient 104/3 in log Z by 3 to recover 104 points.</output></section>
+<section><h2>Separate the baseline from the two eigenvalues</h2><p>Substitute Nₙ=1+pⁿ−αⁿ−βⁿ. The identity −log(1−u)=u+u²/2+u³/3+⋯ turns each of these four contributions into one factor. The terms 1 and pⁿ give the denominator. The subtracted powers of α and β give the numerator.</p>
+<p data-tex-display="\begin{gathered}Z(T)=\frac{(1-\alpha T)(1-\beta T)}{(1-T)(1-pT)}\\{}=\frac{1-a_pT+pT^2}{(1-T)(1-pT)}.\end{gathered}">Z(T) has numerator 1−aₚT+pT² and denominator (1−T)(1−pT).</p>
+<p>At p=5 the trace is −2, so the numerator is 1+2T+5T². It’s the same polynomial that appears in the denominator of the local Euler factor for the elliptic curve’s L-function. The curve zeta function here counts points over extensions of one finite field. The global L-function assembles local factors over primes.</p></section>
+<section class="worked"><h2>Recover a count at another prime</h2><p>At p=7 the numerator is 1+7T². Write down Z(T), then recover N₁ by finding the coefficient of T in log Z. Which factor contributes zero in degree one?</p>
+<details><summary>Worked answer</summary><p>Z(T)=(1+7T²)/((1−T)(1−7T)). The numerator has no linear term, so its logarithm has no linear term either. The two negative denominator logarithms contribute 1 and 7, giving N₁=8.</p></details></section>
+<p><a href="curve-zeta-roots.html">Next · Locate the zeros and poles</a></p>
+<script>
+const selector = document.querySelector("#zeta-degree");
+const counts = [8,32,104];
+const terms = ["8T","16T²","(104/3)T³"];
+const coefficients = ["8","16","104/3"];
+selector.addEventListener("change", () => {
+  const n = Number(selector.value);
+  const count = counts[n-1];
+  document.querySelector("#point-count").textContent = count;
+  document.querySelector("#log-term").textContent = terms[n-1];
+  document.querySelector("#divide").textContent = "÷ " + n + " →";
+  document.querySelector("#zeta-result").textContent = "In degree " + n +
+    ", multiply the coefficient " + coefficients[n-1] + " in log Z by " + n + " to recover " + count + " points.";
+});
+</script></main></body></html>

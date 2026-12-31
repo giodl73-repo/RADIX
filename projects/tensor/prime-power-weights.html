@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why prime powers get a weight · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>label{font-weight:650}input,select{font:inherit;margin:.2rem .5rem .6rem 0}svg{display:block;width:100%;background:#edf3e8;border-radius:.6rem}svg text{font:14px system-ui;fill:#192b29}svg path{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}svg line{stroke:#9baea0}svg circle{fill:#9b4827}.math{font:1.22rem/1.6 Georgia,serif}output{font-weight:650}</style>
+</head><body>
+<header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a><a href="instructor.html">Instructor guide</a></nav>
+<h1>Why prime powers get a weight</h1><p>How a logarithmic derivative turns an Euler product into a staircase.</p></div></header>
+<main class="shell">
+<aside class="refresh"><p><strong>Refresh first:</strong> <a href="euler-product.html">Factorization and the Euler Product</a> · <a href="concepts/integers-and-algebra.html#prime-power">Prime powers</a> · <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a></p></aside>
+<section class="worked" id="learning-path"><h2>Why does 8 count but 12 doesn’t?</h2>
+<p>A <a href="concepts/integers-and-algebra.html#prime-power">prime power</a> uses one prime: 8=2³ qualifies, while 12=2²·3 uses two. The <a href="concepts/primes-zeta-and-oscillation.html#chebyshev-psi-function">weighted staircase ψ</a> jumps by log p at each positive power of p. You’ll see why jumps from the same prime have the same height.</p><p>Both numbers appear in the Euler product for ζ. Only 8 is a power of a single prime. The calculation here explains how a derivative changes which numbers carry weight, and why the size of a jump is log p.</p><p><strong>Try this as you read:</strong> Work out the prime-2 factor first. Predict the weights at 2, 4, and 8, then use the graph to check that the jump sizes agree.</p><p><strong>Where this takes you:</strong> In <a href="zeta-waves.html">Waves in the Primes</a>, you’ll subtract the smooth trend from this staircase and compare the remainder with oscillations from zeta zeros. Carry forward the rule for which integers cause jumps and how tall those jumps are.</p></section>
+
+<section><h2>Predict the jumps at 8, 9, and 12</h2>
+<p>All three integers occur in the Dirichlet series for ζ. Which cause a jump in the weighted prime-power staircase, and which produces the tallest one? Make a prediction before using the graph.</p></section>
+<section><h2>Take the logarithmic derivative of one factor</h2><p><strong>Why begin with one factor?</strong> With only the prime p in view, you can see where the factor log p comes from. The logarithmic derivative then lets you combine primes by addition, so the one-factor calculation supplies the full staircase.</p>
+<p>Write u = p⁻ˢ and Fₚ(s) = 1/(1−u). Start with real s &gt; 1 so that taking the logarithm is straightforward. A logarithmic derivative means Fₚ′/Fₚ. For two positive factors F and G, the product rule gives (FG)′/(FG) = F′/F + G′/G. This lets us calculate each prime’s contribution separately.</p>
+<table class="reference"><caption>One Euler factor</caption><thead><tr><th scope="col">Operation</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><th scope="row">Take the logarithm</th><td>log Fₚ = −log(1−u)</td></tr>
+<tr><th scope="row">Differentiate</th><td>Fₚ′/Fₚ = u′/(1−u), where u′ = −(log p)u</td></tr>
+<tr><th scope="row">Negate and expand</th><td>−Fₚ′/Fₚ = (log p)u/(1−u) = (log p)(p⁻ˢ + p⁻²ˢ + p⁻³ˢ + ⋯)</td></tr>
+</tbody></table>
+<p>The derivative supplies one factor of log p. The geometric series supplies the prime powers. For p = 2, the coefficients at 2, 4, and 8 are all log 2. The coefficient does not increase with the exponent.</p>
+</section>
+<section><h2>Reassemble the prime contributions</h2>
+<p>The von Mangoldt function Λ(n) is log p when n = pᵏ for a prime p and k ≥ 1, and is zero otherwise. In particular, Λ(1) = 0. The result of adding the prime contributions is</p>
+<p class="math" data-tex-display="\begin{gathered}-\frac{\zeta&#x27;(s)}{\zeta(s)}=\sum_{n\ge1}\Lambda(n)n^{-s},\\\operatorname{Re}(s)&gt;1.\end{gathered}">−ζ′(s)/ζ(s) = Σ Λ(n)n⁻ˢ, &nbsp; Re(s) &gt; 1.</p>
+<p>The differentiated series converges absolutely there, since Λ(n) ≤ log n. More precisely, on any closed sub-half-plane Re(s) ≥ 1+ε with ε &gt; 0, the series of derivatives of the prime logarithms is dominated by Σ (log n)n<sup>−1−ε</sup>. This justifies taking the derivative term by term.</p>
+<p>Summing the coefficients up to x gives the staircase <span data-tex="\psi(x)=\sum_{n\le x}\Lambda(n)">ψ(x) = Σ<sub>n≤x</sub> Λ(n)</span>. So 8 contributes log 2, 9 contributes log 3, and 12 contributes zero. In ζ itself, 12 comes from multiplying a power of 2 by a power of 3. The logarithmic derivative adds the prime contributions instead.</p></section>
+<section class="worked"><h2>Inspect the staircase</h2>
+<label for="filter">Show</label> <select id="filter"><option value="0">All prime contributions</option><option>2</option><option>3</option><option>5</option></select>
+<label for="number">Inspect an integer from 1 to 30</label> <input id="number" type="number" min="1" max="30" value="8">
+<svg viewBox="0 0 600 256" role="img" aria-labelledby="plot-title plot-desc"><title id="plot-title">Cumulative prime-power weights</title><desc id="plot-desc">The staircase jumps at prime powers.</desc><g id="axes"></g><path id="stairs"/><circle id="indicator" r="5"/></svg>
+<output id="result" for="filter number" aria-live="polite"></output>
+<p>The horizontal axis shows n. The vertical axis shows cumulative natural-log weight. Isolating a prime keeps the vertical scale fixed.</p>
+<noscript><p>In the full staircase ψ(7) ≈ 6.040 and ψ(8) ≈ 6.733. The difference is log 2.</p></noscript>
+</section>
+<section><h2>Teach it in 20 minutes</h2><ol>
+<li><strong>4 min.</strong> Predict what happens at 8, 9, and 12.</li><li><strong>8 min.</strong> Derive the contribution from one factor. Ask why 4 and 8 get the same weight.</li><li><strong>5 min.</strong> Isolate the powers of 2. Ask for the next jump after 8 before inspecting it.</li><li><strong>3 min.</strong> Use the exit ticket.</li></ol>
+<details><summary>Exit ticket and worked answer</summary><p>Compare 16, 18, and 25. Where does ψ jump and by how much? Which terms occur in the original ζ series?</p><p>At 16 = 2⁴ the jump is log 2. At 25 = 5² the jump is log 5. At 18 = 2·3² there is no jump. All three occur in the original ζ series.</p></details>
+<p><a href="zeta-waves.html">Next: subtract x and add waves from zeta zeros</a> · <a href="https://maths-people.anu.edu.au/brent/pd/Brent-CARMA21.pdf#page=29">Reference for the explicit formula</a></p></section>
+</main>
+<script>
+const limit = 30;
+const weights = new Map();
+for (let p = 2; p <= limit; p++) {
+  let prime = true;
+  for (let d = 2; d * d <= p; d++) {
+    if (p % d === 0) { prime = false; break; }
+  }
+  if (!prime) continue;
+  for (let power = p; power <= limit; power *= p) weights.set(power,p);
+}
+const max = 5 * Math.ceil([...weights.values()].reduce((s,p) => s + Math.log(p),0) / 5);
+const x = (n) => 45 + (n-1)*534/(limit-1);
+const y = (weight) => 210 - weight * 195/max;
+const axes = document.querySelector("#axes");
+function draw(tag, attrs, label = "") {
+  const node = document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for (const [key,value] of Object.entries(attrs)) node.setAttribute(key,value);
+  node.textContent = label;
+  axes.append(node);
+}
+for (let i = 0; i <= max; i += 5) {
+  draw("line",{x1:45,x2:579,y1:y(i),y2:y(i)});
+  draw("text",{x:34,y:y(i)+4,"text-anchor":"end"},i);
+}
+for (const i of [1,5,10,15,20,25,30]) draw("text",{x:x(i),y:234,"text-anchor":"middle"},i);
+const filter = document.querySelector("#filter");
+const number = document.querySelector("#number");
+const result = document.querySelector("#result");
+function render() {
+  const n = Number(number.value);
+  if (!number.value || !number.validity.valid) {
+    result.textContent = "Enter a whole number from 1 to 30.";
+    return;
+  }
+  const chosen = Number(filter.value);
+  let total = 0;
+  let selected = 0;
+  let selectedPrime = 0;
+  const path = ["M"+x(1)+","+y(0)];
+  for (let i = 2; i <= limit; i++) {
+    path.push("H"+x(i));
+    const p = weights.get(i);
+    if (p && (!chosen || p === chosen)) {
+      total += Math.log(p);
+      path.push("V"+y(total));
+      if (i === n) selectedPrime = p;
+    }
+    if (i === n) selected = total;
+  }
+  document.querySelector("#stairs").setAttribute("d",path.join(" "));
+  const indicator = document.querySelector("#indicator");
+  indicator.setAttribute("cx",x(n));
+  indicator.setAttribute("cy",y(selected));
+  const jump = selectedPrime ? "jump log " + selectedPrime + " ≈ " + Math.log(selectedPrime).toFixed(3) : "no jump in this view";
+  result.textContent = n + ": " + jump + ". Cumulative weight " + selected.toFixed(3) + ".";
+  document.querySelector("#plot-desc").textContent = "Cumulative weights for " + (chosen ? "powers of " + chosen : "all primes") + ". " + result.textContent;
+}
+filter.addEventListener("change",render);
+number.addEventListener("input",render);
+render();
+</script></body></html>

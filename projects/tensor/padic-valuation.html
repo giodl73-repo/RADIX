@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valuations and divisibility depth · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}[data-included=true] .box{fill:#c6ddce;stroke:#075e51}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>Valuations and divisibility depth</h1><p>Count the factors of one prime and turn divisibility into a measure of precision.</p></div></header><main class="shell">
+<section class="worked"><h2>How many powers of 3 does an integer contain?</h2><p>In the modular forms unit each prime supplied its own factor. Here you’ll focus on one prime and measure how deeply it divides an integer. That measurement tells you how many digits two numbers share in the next lesson and how much precision you have when lifting a root.</p></section>
+<section><h2>Count divisions that leave an integer</h2><p>For a nonzero integer n, the <a href="concepts/number-fields-and-representations.html#p-adic-valuation">valuation</a> vₚ(n) is the largest exponent k for which pᵏ divides n. Here p is a prime. Start at p=3: dividing 54 by 3 three times leaves 2, so v₃(54)=3. A fourth division would not give an integer. Set vₚ(0)=∞ because every prime power divides zero.</p>
+<p data-tex-display="\begin{gathered}n=p^k u,\quad p\nmid u\\\Longrightarrow v_p(n)=k.\end{gathered}">Write n as pᵏ times an integer u that p does not divide. Then vₚ(n)=k.</p>
+<label for="integer">Integer to test at 3</label> <select id="integer"><option>54</option><option>18</option><option>81</option><option>10</option></select>
+<figure><svg viewBox="0 0 425 115" role="img" aria-label="The nested powers of three that divide the chosen integer">
+<g data-depth="1" data-included="true"><rect class="box" x="10" y="19" width="90" height="70" rx="8"/><text x="55" y="62" text-anchor="middle">3</text></g>
+<g data-depth="2" data-included="true"><rect class="box" x="115" y="19" width="90" height="70" rx="8"/><text x="160" y="62" text-anchor="middle">9</text></g>
+<g data-depth="3" data-included="true"><rect class="box" x="220" y="19" width="90" height="70" rx="8"/><text x="265" y="62" text-anchor="middle">27</text></g>
+<g data-depth="4" data-included="false"><rect class="box" x="325" y="19" width="90" height="70" rx="8"/><text x="370" y="62" text-anchor="middle">81</text></g>
+</svg><figcaption>Green boxes are powers that divide the selected integer. Predict which of 18 and 81 reaches farther before switching.</figcaption></figure>
+<output id="valuation-result" for="integer" aria-live="polite">54 = 3³ × 2. The valuation is 3.</output></section>
+<section class="worked"><h2>See what multiplication and addition preserve</h2><p><a href="concepts/integers-and-algebra.html#unique-factorization">Unique factorization</a> tells you that multiplying adds the exponents of p. In a sum you can always factor out the smaller power. If both terms start at the same power, their remaining coefficients can cancel modulo p and make the valuation larger.</p>
+<p data-tex-display="\begin{gathered}v_p(ab)=v_p(a)+v_p(b),\\v_p(a+b)\\{}\ge\min(v_p(a),v_p(b)).\end{gathered}">Valuations add under multiplication. A sum has valuation at least the smaller valuation of its terms.</p>
+<p>For example, 3 and 6 both have valuation 1, but their sum 9 has valuation 2. For a rational number, subtract the denominator’s valuation from the numerator’s. Thus v₃(2/9)=−2. That rule is unchanged if you multiply numerator and denominator by the same nonzero integer.</p></section>
+<section class="worked"><h2>Use valuation to test agreement</h2><p>A <a href="concepts/integers-and-algebra.html#congruence">congruence</a> modulo 3ᵏ means your difference is divisible by 3ᵏ. Do 4 and 31 agree modulo 9, 27, or 81? What is the valuation of their difference?</p>
+<details><summary>Worked answer</summary><p>The difference is 27=3³. Its valuation is 3, so 4 and 31 agree modulo 9 and 27. They have different residues modulo 81.</p></details></section>
+<p><a href="padic-distance.html">Next · Turn shared precision into a distance</a></p>
+<script>
+const integer = document.querySelector("#integer");
+const powers = ["","¹","²","³","⁴"];
+integer.addEventListener("change", () => {
+  const value = Number(integer.value);
+  let unit = value;
+  let depth = 0;
+  while (unit % 3 === 0) {
+    unit /= 3;
+    depth++;
+  }
+  for (const layer of document.querySelectorAll("[data-depth]")) {
+    layer.dataset.included = Number(layer.dataset.depth) <= depth;
+  }
+  document.querySelector("#valuation-result").textContent =
+    (depth ? value + " = 3" + powers[depth] + " × " + unit + ". " : "3 does not divide " + value + ". ") +
+    "The valuation is " + depth + ".";
+});
+</script></main></body></html>

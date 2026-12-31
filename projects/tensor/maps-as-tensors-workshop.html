@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>330 · Workshop · Reconstruct a map from a tensor · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-33">Volume IV</a><a href="curriculum.html#unit-33">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Workshop 330 · Why a universal property determines an object</p><h1>Workshop · Reconstruct a map from a tensor</h1>
+<p>A matrix needs bases, yet a linear map exists before anyone chooses coordinates. Recover the map from a tensor with a measurement in one slot and an output vector in the other.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-universal-maps.html#hom-as-tensor">Linear maps as tensors</a></p>
+<p>Let V be a real plane and W a second real plane. For a <a href="concepts/book-tensor-rank-lab.html#dual-basis">dual basis</a> e¹,e², the rule eⁱ reads coordinate i. Pair e¹ with the column (2,1) and e² with (−1,3). Evaluating their sum on (4,2) gives 4(2,1)+2(−1,3)=(6,10).</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The two columns are possible output directions. The input tells you how much of each direction to take. The first calculation reconstructs matrix multiplication."><rect x="40.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="69.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="101.5" y="25.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="130.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="40.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="69.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="101.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="130.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">3</text><line x1="35" y1="24" x2="35" y2="146" stroke="#163d34" stroke-width="2"/><line x1="35" y1="24" x2="42" y2="24" stroke="#163d34" stroke-width="2"/><line x1="35" y1="146" x2="42" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="165" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="158" y2="24" stroke="#163d34" stroke-width="2"/><line x1="165" y1="146" x2="158" y2="146" stroke="#163d34" stroke-width="2"/><rect x="271" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="300" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">4</text><rect x="271" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="300" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><line x1="265.5" y1="24" x2="265.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="265.5" y1="24" x2="272.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="265.5" y1="146" x2="272.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="24" x2="334.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="24" x2="327.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="146" x2="327.5" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The two columns are possible output directions. The input tells you how much of each direction to take. The first calculation reconstructs matrix multiplication.</figcaption></figure>
+<h2>Can this procedure recover every linear map uniquely?</h2>
+<p class="math" data-tex-display="L\longmapsto\sum_i e^i\otimes L(e_i)" style="--fit:11.6cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>L</mi><mo>⟼</mo><munder><mo>∑</mo><mi>i</mi></munder><msup><mi>e</mi><mi>i</mi></msup><mo>⊗</mo><mi>L</mi><mo stretchy="false">(</mo><msub><mi>e</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">L\longmapsto\sum_i e^i\otimes L(e_i)</annotation></semantics></math></span></p>
+<p>The rule on a <a href="concepts/linear-algebra-and-tensors.html#pure-tensor">pure tensor</a> is linear in each slot, so it defines a linear map Φ from V*⊗W to Hom(V,W). For finite-dimensional V propose the displayed inverse. Evaluating the sum at v gives L of the basis expansion of v. What happens if you start instead with a pure tensor?</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>For λ⊗w the proposed reverse map gives the sum of eⁱ⊗λ(eᵢ)w. Move each scalar across the tensor sign. The sum of λ(eᵢ)eⁱ is λ, so the original tensor returns. Pure tensors span. We have proved the identification of maps with tensors in both directions.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The left rows list the two output vectors separately. Weighting them by 4 and 2 gives the result on the right. Reading columns or listing vectors changes the layout only."><rect x="40.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="69.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="101.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="130.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="40.5" y="86.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="69.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="101.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="130.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">3</text><line x1="35" y1="24" x2="35" y2="146" stroke="#163d34" stroke-width="2"/><line x1="35" y1="24" x2="42" y2="24" stroke="#163d34" stroke-width="2"/><line x1="35" y1="146" x2="42" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="165" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="158" y2="24" stroke="#163d34" stroke-width="2"/><line x1="165" y1="146" x2="158" y2="146" stroke="#163d34" stroke-width="2"/><rect x="271" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="300" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">6</text><rect x="271" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="300" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">10</text><line x1="265.5" y1="24" x2="265.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="265.5" y1="24" x2="272.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="265.5" y1="146" x2="272.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="24" x2="334.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="24" x2="327.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="334.5" y1="146" x2="327.5" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The left rows list the two output vectors separately. Weighting them by 4 and 2 gives the result on the right. Reading columns or listing vectors changes the layout only.</figcaption></figure>
+
+<div class="lab"><h3>Can a new basis change the answer?</h3>
+<p>Stretch the first basis vector by a factor k. Recompute the coordinate and the first output column. Which pair of changes leaves their product fixed?</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Stretch k<select><option value="1">1</option><option value="2">2</option><option value="4">4</option><option value="8">8</option></select></label><label>First input<select><option value="4">4</option><option value="2">2</option><option value="0">0</option><option value="-2">-2</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">Coordinate 4 times (2, 1) gives (8, 4). The output is (6, 10).</p>
+<figure><svg viewBox="0 0 400 245" role="img" aria-label="Coordinate 4 times (2, 1) gives (8, 4). The output is (6, 10)."><text x="61" y="30" fill="#153b32" font-size="16" text-anchor="middle">Input</text><text x="191" y="30" fill="#153b32" font-size="16" text-anchor="middle">Column</text><text x="321" y="30" fill="#153b32" font-size="16" text-anchor="middle">Contribution</text><rect x="5" y="46" width="112" height="52" fill="#d3e7d9" rx="4"/><text x="61" y="78" fill="#153b32" font-size="18" text-anchor="middle">4</text><rect x="135" y="46" width="112" height="52" fill="#d3e7d9" rx="4"/><text x="191" y="78" fill="#153b32" font-size="18" text-anchor="middle">(2, 1)</text><rect x="265" y="46" width="112" height="52" fill="#d3e7d9" rx="4"/><text x="321" y="78" fill="#153b32" font-size="18" text-anchor="middle">(8, 4)</text><rect x="5" y="109" width="112" height="52" fill="#e5e9dd" rx="4"/><text x="61" y="141" fill="#153b32" font-size="18" text-anchor="middle">2</text><rect x="135" y="109" width="112" height="52" fill="#e5e9dd" rx="4"/><text x="191" y="141" fill="#153b32" font-size="18" text-anchor="middle">(−1, 3)</text><rect x="265" y="109" width="112" height="52" fill="#e5e9dd" rx="4"/><text x="321" y="141" fill="#153b32" font-size="18" text-anchor="middle">(−2, 6)</text><line x1="27" y1="180" x2="373" y2="180" stroke="#b0c3b5" stroke-width="1.5"/><text x="200" y="218" fill="#076656" font-size="21" text-anchor="middle">Sum   (6, 10)</text></svg>
+<figcaption>The table uses two rows of output vectors. Multiply each by the coordinate on its left, then add the two results. Watch how the first coordinate compensates for a stretched basis. The second input is fixed at 2.</figcaption></figure></div></details>
+<p class="reason">The inverse was written in one basis. It is independent of that choice because a fixed bijection has just one inverse. The finite sum is where finite dimension entered the construction.</p></section>
+<section class="worked case-try"><h2>Check your work · 8 points</h2>
+<p>For a map L with columns (1,2) and (3,1), write its tensor in the standard basis. Replace the first basis vector by twice itself. Reconstruct the tensor in that basis and check its value at the vector with old coordinates (2,−1).</p><p><strong>Scoring.</strong> 2 points for the original expression, 2 for the new dual basis, 2 for tensor equality and 2 for the independent evaluation.</p>
+<details class="hint"><summary>One hint</summary><p>The new first measuring rule must return one on 2e₁. Work out the new coordinates of the input too.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The tensor is e¹⊗(1,2)+e²⊗(3,1). The new formula is (e¹/2)⊗(2,4)+e²⊗(3,1). Sliding the scalar across proves equality. The new coordinates are (1,−1) and the output is (2,4)−(3,1)=(−1,3) in both calculations.</p><p class="answer-note">Doubling the basis vector doubles its output column and halves the corresponding measuring rule. Doubling both factors would change the map.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://stacks.math.columbia.edu/tag/00CV">The Stacks Project · Tensor products and Hom</a></p>
+<div class="book-links"><a href="map-or-form.html">Review · 204 · One table, two transformation laws</a>
+<a href="curry-a-bilinear-map.html">Previous · 329 · How can one input become a whole rule?</a>
+<a href="pull-a-prime-back.html">Next · 331 · Why do arrows between rings run backward?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function line(x,y,u,v,c=grey,w=1.5){
+    return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  }
+
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(k,u){
+    const vec=(a,b)=>"("+signed(a)+", "+signed(b)+")";
+    const cells=[[signed(u/k),vec(2*k,k),vec(2*u,u)],["2",vec(-1,3),vec(-2,6)]];
+    let shapes="";
+    ["Input","Column","Contribution"].forEach((s,j)=>shapes+=text(61+130*j,30,s,dark,16));
+    for(let i=0;i<2;i++)for(let j=0;j<3;j++){
+      const x=61+j*130,y=72+i*63;
+      shapes+=box(x-56,y-26,112,52,i?"#e5e9dd":"#d3e7d9")+text(x,y+6,cells[i][j],dark,18);
+    }
+    const out=vec(2*u-2,u+6);
+    shapes+=line(27,180,373,180)+text(200,218,"Sum   "+out,green,21);
+    return {shapes,message:"Coordinate "+signed(u/k)+" times "+vec(2*k,k)+" gives "+vec(2*u,u)+". The output is "+out+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

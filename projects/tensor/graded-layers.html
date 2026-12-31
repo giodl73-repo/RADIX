@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Associated graded layers and carries · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}.active{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>Associated graded layers and carries</h1><p>Separate what a single layer records from what the next layer receives.</p></div></header><main class="shell">
+<section class="worked"><h2>Where does the carry go when you look at only one digit?</h2><p>In <a href="integer-jets.html">Jet Filtrations for Integers</a>, you kept a tower of remainders. Here you’ll isolate one layer and see exactly what information it stores. That makes it easier to understand a later lifting step: a correction can change the next layer while preserving all the layers you already checked.</p></section>
+<section><h2>Define a layer by what it forgets</h2><p>The powers of 3 give a filtration, a nested chain of <a href="concepts/integers-and-algebra.html#ideal">ideals</a> of multiples: all integers, then multiples of 3, then multiples of 9, and so on. Layer k starts with multiples of 3ᵏ and identifies two when their difference is already a multiple of 3ᵏ⁺¹. This is the same idea as a <a href="concepts/integers-and-algebra.html#congruence">congruence</a>, restricted to the integers in that layer.</p>
+<p data-tex-display="\begin{gathered}\text{layer }k=3^k\mathbb Z/3^{k+1}\mathbb Z,\\{}[3^ku]\longmapsto u\bmod 3.\end{gathered}">The kth layer keeps the class of 3ᵏu by recording u modulo 3.</p>
+<p>For layer 1, take multiples of 3 modulo 9. The representatives 0, 3, and 6 give digits 0, 1, and 2 in that layer. The associated graded object puts these individual layers side by side. Each layer adds its digits modulo 3.</p></section>
+<section class="worked"><h2>Add two 2s in a chosen layer</h2><p>At layer 1, adding 6 and 6 gives 12. The digit in layer 1 is 1 because 12 and 3 agree modulo 9. The difference 12−3=9 is a carry into layer 2. Predict what the full sum and carry will be at layer 2 instead.</p>
+<label for="layer">Layer k</label> <select id="layer"><option>0</option><option selected>1</option><option>2</option></select>
+<figure><svg viewBox="0 0 428 126" role="img" aria-label="The full sum breaks into a digit in the chosen layer and a carry into the next layer">
+<rect class="box" x="9" y="14" width="123" height="88" rx="8"/><rect class="active" x="151" y="14" width="123" height="88" rx="8"/><rect class="box" x="293" y="14" width="125" height="88" rx="8"/>
+<g text-anchor="middle"><text x="70" y="45">Full sum</text><text x="212" y="45">This layer</text><text x="355" y="45">Carry</text>
+<text id="full-sum" x="70" y="79">6 + 6 = 12</text><text id="layer-digit" x="212" y="79">1 × 3</text><text id="carry" x="355" y="79">1 × 9</text></g>
+</svg><figcaption>Each input is twice the unit of the selected layer. The full sum keeps both contributions.</figcaption></figure>
+<output id="layer-result" for="layer" aria-live="polite">In layer 1 keep digit 1. The carry of 9 lives in layer 2.</output></section>
+<section><h2>Multiply layers by adding their indices</h2><p>Multiplying 3ⁱu by 3ʲv gives 3ⁱ⁺ʲuv, so the product goes to layer i+j with digit uv modulo 3. That is the same rule that <a href="concepts/function-fields-and-shtukas.html#power-series-ring">power series</a> use for individual powers. If t stands for the degree-one class of 3, the graded ring is the polynomial ring over the field with three elements, with t in degree one. The original integer sum can carry into higher layers.</p></section>
+<section class="worked"><h2>Check a layer that vanishes</h2><p>Add 9 and 18. What does layer 2 record? What does the full sum tell you about layer 3?</p>
+<details><summary>Worked answer</summary><p>At layer 2 the digits are 1 and 2. They add to 0 modulo 3, so layer 2 vanishes. The actual sum is 27, which has digit 1 in layer 3.</p></details></section>
+<p><a href="hensel-simple-root.html">Next · Use a layer as a correction digit</a></p>
+<script>
+const layer = document.querySelector("#layer");
+layer.addEventListener("change", () => {
+  const k = Number(layer.value);
+  const unit = 3 ** k;
+  const input = 2 * unit;
+  document.querySelector("#full-sum").textContent = input + " + " + input + " = " + (2 * input);
+  document.querySelector("#layer-digit").textContent = "1 × " + unit;
+  document.querySelector("#carry").textContent = "1 × " + (3 * unit);
+  document.querySelector("#layer-result").textContent =
+    "In layer " + k + " keep digit 1. The carry of " + (3 * unit) + " lives in layer " + (k + 1) + ".";
+});
+</script></main></body></html>

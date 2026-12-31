@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two routes to one Euler factor · TENSOR</title>
+<style>
+:root{--paper:#f8f4e8;--card:#fffdf6;--ink:#192b29;--green:#075e51;--rust:#8a3c24;--line:#b9c8ba}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.55 system-ui,sans-serif}
+header{background:#12352e;color:#fff9e7}header a{color:inherit}.wrap{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(2.6rem,6vw,4.7rem);max-width:15ch;margin:.35rem 0 1rem}h2{font-size:clamp(1.55rem,3.6vw,2.2rem);margin:0 0 .65rem}p{max-width:67ch}a{color:var(--green)}
+fieldset{border:0;padding:0;margin:0 0 1.4rem}legend{font-weight:700;margin-bottom:.5rem}.choices{display:flex;gap:.6rem;flex-wrap:wrap}.choices label{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.4rem .8rem}.choices label:has(:checked){background:#d9eadc;border-color:var(--green)}input{accent-color:var(--green)}
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,3vw,1.5rem);min-width:0}
+figure{margin:.6rem 0}figcaption{font-size:.92rem;margin-top:.5rem}svg{display:block;width:100%;background:#edf3e8;border-radius:.6rem}svg text{font:11px system-ui;fill:var(--ink)}.grid{stroke:#b9c8ba;stroke-width:1}.point{fill:var(--green);stroke:white;stroke-width:1.5}
+.series{font:1.2rem/1.8 Georgia,serif}.series mark{background:#f4dac7;color:var(--ink);padding:.1em .2em;border-radius:.2em}.result{font-weight:700}.merge{text-align:center;margin:.75rem 0;color:var(--green);font-size:1.7rem}.meeting{background:#12352e;color:#fff9e7;text-align:center}.meeting p{margin:.4rem auto}.meeting a{color:#fff9e7}.polynomial{font:clamp(1.65rem,5vw,2.75rem)/1.4 Georgia,serif}.factors{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0}.factors li{border:1px solid var(--line);border-radius:.55rem;background:var(--card);padding:.5rem .8rem}.factors li.current{outline:2px solid var(--green)}section,.teach{margin-top:2rem}summary{cursor:pointer;font-weight:700}
+@media(max-width:42rem){.routes{grid-template-columns:1fr}}
+@media print{header,.meeting{background:white;color:black}.wrap{padding:.4rem}body{background:white;font-size:10pt}.routes{grid-template-columns:1fr 1fr}.card,figure{break-inside:avoid}h1{font-size:30pt}*{print-color-adjust:exact}}
+</style>
+<link rel="stylesheet" href="course.css"></head>
+<body>
+<header><div class="wrap"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="index.html#lessons">Lessons</a><a href="index.html#unifying-theory">How it fits together</a></nav>
+<h1>Two routes to one Euler factor</h1>
+<p>Count solutions on an elliptic curve. Read a modular form’s coefficients. Watch the two answers meet at a polynomial.</p></div></header>
+<main class="wrap">
+<section class="worked" id="learning-path"><h2>How can a curve and a series give the same number?</h2>
+<p>In <a href="one-curve.html">One Curve</a> you counted eight points when you worked modulo 5. Here you’ll turn that count into a signed number, then find the same number in a series attached to the curve. By the end you’ll be able to explain what each route does and why their agreement gives a shared factor.</p>
+<p><strong>Start with one prediction.</strong> The curve has eight points modulo both 5 and 7. Will the two primes give the same signed number? Work through 5 first, then switch to 7.</p></section>
+<section aria-labelledby="notation-heading">
+<h2 id="notation-heading">What does aₚ mean?</h2>
+<p>Read aₚ as “a sub p.” The subscript names the prime you chose. In this lesson a₅ is the number at 5 and a₇ is the number at 7.</p>
+<p><strong>On the curve side,</strong> call the completed point count Nₚ. Compare it with the baseline p+1, the number of points on a projective line over the field of remainders modulo p. Subtract the curve count from the baseline. This difference is called the <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-trace">Frobenius trace</a>.</p>
+<p data-tex-display="\begin{gathered}a_p=(p+1)-N_p,\\a_5=6-8=-2.\end{gathered}">aₚ = (p+1) − Nₚ. At 5, a₅ = 6 − 8 = −2.</p>
+<p>A negative trace means the curve has more points than the baseline. At 7 the baseline is 8, so the same count gives a₇=0. The right-hand panel will show where those two numbers live in the series.</p>
+</section>
+<fieldset><legend>Choose an odd prime</legend><div class="choices">
+<label><input type="radio" name="prime" value="5" checked> p = 5</label>
+<label><input type="radio" name="prime" value="7"> p = 7</label>
+<label><input type="radio" name="prime" value="13"> p = 13</label>
+</div></fieldset>
+<noscript><p>This lesson uses JavaScript to draw the point grid and switch primes. The hand calculation is available in <a href="one-curve.html">One curve over several fields</a>.</p></noscript>
+<div class="routes">
+<article class="card">
+<h2>Count solutions</h2>
+<p>Each dot is a solution with ordinary coordinates (x,y), also called an affine point. All coordinates are remainders modulo the chosen prime. The equation is <strong><span data-tex="y^2\equiv x^3-x\pmod p">y² = x³ − x mod p</span></strong>. Add the <a href="concepts/fields-curves-and-geometry.html#projective-point">point at infinity</a> to get the completed count.</p>
+<figure><svg id="point-grid" viewBox="0 0 310 270" role="img" aria-labelledby="grid-title grid-description">
+<title id="grid-title">Affine solutions over a prime field</title><desc id="grid-description"></desc><g id="grid-lines"></g><g id="grid-labels"></g><g id="grid-points"></g>
+</svg><figcaption id="point-caption"></figcaption></figure>
+<p id="curve-result" class="result">Curve trace at 5 · a₅ = 6 − 8 = −2.</p>
+</article>
+<article class="card">
+<h2>Read a coefficient</h2>
+<p>A <a href="concepts/modular-forms-and-l-functions.html#modular-form">modular form</a> is a function of a complex variable with a precise symmetry rule. Near one end of its domain, it can be written as a power series in q. Here q is the series variable. We’ll use the printed series for the form attached to this curve.</p>
+<p>A <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">Fourier coefficient</a> is the number multiplying a power of q in that series. Look for the term whose exponent is your prime. The term −2q⁵ gives coefficient −2 at 5. A missing q⁷ term means its coefficient is zero.</p>
+<p class="series" id="series">q <span data-prime="5">− 2q<sup>5</sup></span> − 3q<sup>9</sup> <span data-prime="13">+ 6q<sup>13</sup></span> + 2q<sup>17</sup> + …</p>
+<p id="coefficient-note"></p>
+<p id="form-result" class="result">Coefficient of q⁵ = −2.</p>
+<p><a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/32/2/a/a/">View the newform in LMFDB</a>.</p>
+</article>
+</div>
+<section aria-labelledby="frobenius-heading"><h2 id="frobenius-heading">Where does Frobenius come in?</h2>
+<p>The <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-map">Frobenius map</a> raises each coordinate to the pth power. Over a larger field this can move points. The points that stay put are precisely the ones defined over the field of remainders modulo p. That’s the link to the count you just made.</p>
+<p>A theorem packages this action into a two-dimensional linear map. Its <a href="concepts/linear-algebra-and-tensors.html#trace">trace</a> is the aₚ you computed, and its <a href="concepts/linear-algebra-and-tensors.html#determinant">determinant</a> is p. So the count supplies one number and the prime supplies the other. The next <a href="frobenius.html">Frobenius lesson</a> shows what they can predict.</p></section>
+<div class="merge" aria-hidden="true">↘ &nbsp; ↙</div>
+<section class="card meeting" aria-labelledby="meeting-heading" aria-live="polite">
+<h2 id="meeting-heading">The routes meet</h2><p><strong>Why compare a polynomial rather than just a number?</strong> The <a href="concepts/modular-forms-and-l-functions.html#modularity-theorem">modularity theorem</a> says the coefficient read from the form equals the trace computed from the curve at each good prime. Both routes therefore give the same polynomial when you use that number and the same prime.</p>
+<p>A <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">good prime</a> is one where the reduced curve stays smooth. At such a prime, insert the shared coefficient into <span data-tex="1-a_pT+pT^2">1 − aₚT + pT²</span>.</p>
+<p id="polynomial" class="polynomial">1 + 2T + 5T²</p>
+<p>A <a href="concepts/modular-forms-and-l-functions.html#local-euler-factor">local Euler factor</a> is the contribution from one prime to the larger product. Substitute T=p⁻ˢ and take the reciprocal. The variable s is the input to the resulting function.</p>
+<p id="euler-factor">At 5 the Euler factor is 1 / (1 + 2T + 5T²), with T = 5⁻ˢ.</p>
+</section>
+<section class="worked"><h2>Follow the signs at p = 5</h2><ol><li>There are seven affine points. Including infinity gives eight.</li><li>The trace uses the baseline p+1. Subtract eight from six to get a₅ = −2.</li><li>The q⁵ coefficient is −2. A coefficient means the number multiplying that power of q.</li><li>Substituting a₅ = −2 into 1−a₅T+5T² changes the linear term to +2T. Take the reciprocal after setting T = 5⁻ˢ.</li></ol><p>Why the quadratic term? The Frobenius roots α and β have product 5, hence (1−αT)(1−βT) = <span data-tex="1-(\alpha+\beta)T+5T^2">1−(α+β)T+5T²</span>. <a href="frobenius.html">Follow those roots in the Frobenius lesson</a>.</p></section><section aria-labelledby="assemble-heading">
+<h2 id="assemble-heading">Zoom out to the L-function</h2>
+<p>Multiply the prime-by-prime factors to build the <a href="concepts/modular-forms-and-l-functions.html#l-function">L-function</a>. If you remember the <a href="euler-product.html">Euler product for zeta</a>, this is the same idea of multiplying one contribution per prime. Here the contribution uses a quadratic polynomial. The three below are a sample. The full product includes the factors at the other good primes and follows the appropriate rule at bad primes.</p>
+<ul class="factors" aria-label="Three good-prime factors">
+<li data-factor="5">p = 5 · 1 / (1 + 2·5<sup>−s</sup> + 5<sup>1−2s</sup>)</li>
+<li data-factor="7">p = 7 · 1 / (1 + 7<sup>1−2s</sup>)</li>
+<li data-factor="13">p = 13 · 1 / (1 − 6·13<sup>−s</sup> + 13<sup>1−2s</sup>)</li>
+</ul>
+<p>You’ve seen what it means for two different mathematical objects to supply the same local data. The <a href="concepts/the-langlands-landscape.html#langlands-correspondence">Langlands program</a> asks for other correspondences of this kind. <a href="index.html#unifying-theory">See the course roadmap</a>.</p>
+</section>
+<aside class="card teach">
+<h2>Teach it in 15 minutes</h2>
+<ol>
+<li><strong>5 min.</strong> Cover the right panel and count the dots for p = 5. Include the point at infinity and calculate a₅.</li>
+<li><strong>5 min.</strong> Reveal the coefficient, then switch to p = 7. Both curves have eight points over their respective fields. Ask why a₇ differs from a₅.</li>
+<li><strong>5 min.</strong> Use p = 13 as an exit ticket. Ask for the curve’s a₁₃, the matching coefficient, and the sign of the linear term in the Euler polynomial.</li>
+</ol>
+<details><summary>Answers</summary><p>At 7 the baseline is 8, so the coefficient vanishes. At 13 the baseline is 14 and the count is 8, so a₁₃ = 6. The polynomial has linear term −6T.</p></details>
+</aside>
+<p>Background and hand calculations are in <a href="one-curve.html">One curve over several fields</a>. The <a href="https://www.lmfdb.org/EllipticCurve/Q/32/a/3">LMFDB curve record</a> links this model to newform 32.2.a.a.</p>
+</main>
+<script>
+const coefficients = new Map([[5, -2], [7, 0], [13, 6]]);
+const svgNamespace = "http://www.w3.org/2000/svg";
+const gridLines = document.querySelector("#grid-lines");
+const gridLabels = document.querySelector("#grid-labels");
+const gridPoints = document.querySelector("#grid-points");
+
+function appendSvg(parent, tag, attributes, label = "") {
+  const element = document.createElementNS(svgNamespace, tag);
+  for (const [key, value] of Object.entries(attributes)) {
+    element.setAttribute(key, value);
+  }
+  element.textContent = label;
+  parent.append(element);
+}
+
+function renderGrid(prime) {
+  for (const layer of [gridLines, gridLabels, gridPoints]) {
+    layer.replaceChildren();
+  }
+  const step = 217 / (prime - 1);
+  const left = 48;
+  const top = 20;
+  const right = left + 217;
+  const bottom = top + 217;
+  let affinePoints = 0;
+  for (let i = 0; i < prime; i++) {
+    const x = left + i * step;
+    const y = bottom - i * step;
+    appendSvg(gridLines, "line", {class: "grid", x1: x, y1: top, x2: x, y2: bottom});
+    appendSvg(gridLines, "line", {class: "grid", x1: left, y1: y, x2: right, y2: y});
+    appendSvg(gridLabels, "text", {x, y: 256, "text-anchor": "middle"}, i);
+    appendSvg(gridLabels, "text", {x: 37, y: y + 4, "text-anchor": "end"}, i);
+    for (let j = 0; j < prime; j++) {
+      if ((j * j - i ** 3 + i) % prime === 0) {
+        appendSvg(gridPoints, "circle", {class: "point", cx: x, cy: bottom - j * step, r: 5});
+        affinePoints++;
+      }
+    }
+  }
+  appendSvg(gridLabels, "text", {x: 285, y: 256}, "x");
+  appendSvg(gridLabels, "text", {x: 16, y: 15}, "y");
+  return affinePoints;
+}
+
+function render(prime) {
+  const affine = renderGrid(prime);
+  const total = affine + 1;
+  const trace = prime + 1 - total;
+  const coefficient = coefficients.get(prime);
+  const signedTerm = coefficient === 0 ? "" :
+    " " + (coefficient < 0 ? "+" : "−") + " " + Math.abs(coefficient) + "T";
+  const polynomial = "1" + signedTerm + " + " + prime + "T²";
+
+  document.querySelector("#point-caption").textContent =
+    affine + " affine points + 1 point at infinity = " + total + " points.";
+  document.querySelector("#grid-description").textContent =
+    "Grid of residues modulo " + prime + " with " + affine + " affine solutions marked.";
+  document.querySelector("#curve-result").textContent =
+    "Curve trace at " + prime + " · aₚ = " + prime + " + 1 − " + total + " = " + trace + ".";
+  const power = document.createElement("sup");
+  power.textContent = prime;
+  document.querySelector("#form-result").replaceChildren(
+    "Coefficient of q", power, " = " + coefficient + "."
+  );
+  document.querySelector("#coefficient-note").textContent = coefficient === 0 ?
+    "There is no q⁷ term. Its coefficient is zero." :
+    "The highlighted term supplies the coefficient.";
+  document.querySelector("#series").querySelectorAll("[data-prime]").forEach((term) => {
+    const oldMark = term.querySelector("mark");
+    if (oldMark) oldMark.replaceWith(...oldMark.childNodes);
+    if (Number(term.dataset.prime) === prime) {
+      const mark = document.createElement("mark");
+      mark.append(...term.childNodes);
+      term.append(mark);
+    }
+  });
+  document.querySelector("#polynomial").textContent = polynomial;
+  document.querySelector("#euler-factor").textContent =
+    "Euler factor at " + prime + ": 1 / (" + polynomial + "), with T = p to the power −s.";
+  document.querySelectorAll("[data-factor]").forEach((factor) => {
+    factor.classList.toggle("current", Number(factor.dataset.factor) === prime);
+  });
+}
+
+document.querySelectorAll("input[name=prime]").forEach((choice) => {
+  choice.addEventListener("change", () => render(Number(choice.value)));
+});
+render(Number(document.querySelector("input[name=prime]:checked").value));
+</script>
+</body>
+</html>

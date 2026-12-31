@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Local factors at good and bad primes · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}.active{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Local factors at good and bad primes</h1><p>Decide which polynomial a prime supplies before you invert it.</p></div></header><main class="shell">
+<section class="worked"><h2>Two coefficients are zero. Why are the factors different?</h2><p>In <a href="euler-factor.html">Two Routes</a>, the coefficient at 7 was zero and the polynomial was 1+7T². At 2 the coefficient is also zero, but the polynomial is 1. You’ll see where the quadratic term goes by first asking what happens to the curve modulo the prime.</p></section>
+<section><h2>Start from the reduction</h2><p>A prime has <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">good reduction</a> if a suitable integral equation still gives a smooth elliptic curve modulo that prime. Use the minimal model here, y²=x³−x. Its discriminant is 64, so every odd prime is good. At 2 the equation becomes singular. Put u=x−1 and v=y+u modulo 2. Substitution rewrites it as v²=u³, with a cusp at (0,0). This is additive reduction.</p>
+<p>The <a href="concepts/modular-forms-and-l-functions.html#local-euler-factor">Euler factor</a> is one prime’s contribution to the L-function. First choose the polynomial for the reduction type. Then substitute T=p⁻ˢ and take the reciprocal.</p></section>
+<section class="worked"><h2>Choose the degree before using the coefficient</h2>
+<p>At a good prime the polynomial is quadratic. At a nodal singularity, called multiplicative reduction, there are two tangent directions at the node. If they are individually defined over the prime field the reduction is split, otherwise it is nonsplit. Both multiplicative polynomials are linear. Additive reduction gives the constant polynomial 1.</p>
+<label for="reduction">Reduction type</label> <select id="reduction"><option value="good">Good, at p=7</option><option value="split">Split multiplicative</option><option value="nonsplit">Nonsplit multiplicative</option><option value="additive">Additive, at p=2</option></select>
+<figure><svg viewBox="0 0 420 125" role="img" aria-label="Compare the degree and the polynomial for each reduction type">
+<rect class="box" x="9" y="14" width="140" height="87" rx="8"/><rect class="active" x="162" y="14" width="249" height="87" rx="8"/>
+<text x="79" y="45" text-anchor="middle">Degree</text><text x="286" y="45" text-anchor="middle">Polynomial before inversion</text>
+<text id="degree" x="79" y="79" text-anchor="middle">2</text><text id="local-polynomial" x="286" y="79" text-anchor="middle">1 + 7T²</text>
+</svg><figcaption>Only the smooth case contributes a quadratic term. The two nodal cases give opposite signs in the linear term.</figcaption></figure>
+<output id="reduction-result" for="reduction" aria-live="polite">At 7 the trace is zero, so the quadratic term survives on its own.</output>
+<p>For good reduction, use 1−aₚT+pT² with the <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-trace">trace</a> aₚ from the smooth count. For split multiplicative reduction use 1−T, for nonsplit use 1+T, and for additive use 1. The coefficient notation aₚ extends to these three bad cases as 1, −1, and 0 respectively.</p>
+<p><a href="https://www.lmfdb.org/EllipticCurve/Q/32/a/3">Minimal equation and reduction data for this curve</a> · <a href="https://math.mit.edu/classes/18.783/2021/LectureNotes24.pdf#page=10">MIT notes on the local factors</a></p></section>
+<section class="worked"><h2>Test the rule at two different primes</h2><p>What is the actual Euler factor at 2 for our curve? For another curve with nonsplit multiplicative reduction at 11, what would the Euler factor be?</p>
+<details><summary>Worked answer</summary><p>At 2 the polynomial is 1, so its reciprocal is 1. At 11 with nonsplit multiplicative reduction the polynomial is 1+T, so the factor is 1/(1+11⁻ˢ).</p></details></section>
+<p><a href="euler-product-l-function.html">Next · Multiply the Euler factors</a></p>
+<script>
+const reduction = document.querySelector("#reduction");
+const cases = {
+  good:[2,"1 + 7T²","At 7 the trace is zero, so the quadratic term survives on its own."],
+  split:[1,"1 − T","Two tangent directions over the prime field give the split case."],
+  nonsplit:[1,"1 + T","The tangent directions are exchanged over the quadratic field."],
+  additive:[0,"1","At 2 the polynomial is 1, so the Euler factor is also 1."]
+};
+reduction.addEventListener("change", () => {
+  const [degree,polynomial,note] = cases[reduction.value];
+  document.querySelector("#degree").textContent = degree;
+  document.querySelector("#local-polynomial").textContent = polynomial;
+  document.querySelector("#reduction-result").textContent = note;
+});
+</script></main></body></html>

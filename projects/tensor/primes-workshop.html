@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Workshop: read a prime-count residual plot · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.23rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:44rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#8da395}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.guide{fill:none;stroke:#a34425;stroke-width:2;stroke-dasharray:5 4}.point{fill:#a34425;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}textarea{box-sizing:border-box;width:100%;font:inherit;padding:.6rem;border:1px solid #81998a;border-radius:.4rem}textarea:focus{outline:2px solid #075e51}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav><h1>Workshop: read a prime-count residual plot</h1><p>Use the primes unit to explain an unfamiliar graph from arithmetic to waves.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Take the argument out of the examples</h2>
+<p>The plot compares <a href="concepts/primes-zeta-and-oscillation.html#chebyshev-psi-function">ψ(x) − x</a> with terms from <a href="concepts/primes-zeta-and-oscillation.html#nontrivial-zeta-zero">pairs of zeros</a>. Use prime-power jump locations to explain the staircase, and <a href="concepts/primes-zeta-and-oscillation.html#logarithmic-frequency">frequency in log x</a> to explain the smooth sum.</p><p>This workshop checks whether you can put the primes unit together independently. Start with an Euler-product choice, derive a jump weight, then explain what a wave approximation can and cannot tell you. After this, <a href="frobenius.html">Frobenius</a> gives you another counting problem and another kind of spectral data to compare.</p><p>Allow about 25 minutes. Work the four questions before opening the answer key. Give one point for each correct calculation or identification and one for its explanation, for a total of eight.</p></section>
+<section><h2>An unfamiliar window</h2><p>The solid line shows <span data-tex="\psi(x)-x">ψ(x)−x</span> from x = 7.5 through 12.5. The dashed line comes from a truncated explicit formula with ten conjugate pairs and the two smooth correction terms. This plot uses an ordinary x-axis so nearby prime powers are easier to inspect.</p>
+<figure class="card"><svg viewBox="0 0 620 265" role="img" aria-labelledby="workshop-title">
+<title id="workshop-title">A weighted prime-count residual and a smooth approximation between 7.5 and 12.5</title>
+<g id="axes"></g><path id="weighted" class="trace"/><path id="truncated" class="guide"/>
+</svg><figcaption>Solid green shows the weighted residual. Dashed rust shows the ten-pair approximation. Vertical green segments represent jumps.</figcaption></figure>
+</section>
+<section><h2>Four questions</h2>
+<ol>
+<li><p><strong>Build an integer.</strong> With an Euler product cutoff at 5 and unrestricted exponents, is 12 present? Is 11 present? Give the prime-exponent choices for 12 and explain the difference.</p></li>
+<li><p><strong>Read the staircase.</strong> Name the jumps visible in the window and give their weights. Which jump is larger, the one at 8 or the one at 9? Explain why subtracting x leaves the jump sizes intact.</p></li>
+<li><p><strong>Read a single zero.</strong> A hypothetical zero has positive ordinate <span data-tex="\gamma=2\pi/\log 2">γ = 2π/log 2</span>. Give the period in log x and the multiplier in x for the same phase. Say why amplitude may still change.</p></li>
+<li><p><strong>Check the scope.</strong> Explain why a finite dashed curve is smooth at a jump. What value does the complete explicit formula use at the jump? Can this plot establish that every nontrivial zero lies on the critical line?</p></li>
+</ol>
+<label for="notes">Optional working space</label><textarea id="notes" rows="5" placeholder="Write your calculations or keep them on paper. These notes are not saved."></textarea>
+</section>
+<section class="worked"><h2>Worked answers and scoring</h2>
+<details><summary>Open the eight-point answer key</summary><ol>
+<li><p><strong>Answer point.</strong> 12 appears and 11 does not. <strong>Explanation point.</strong> 12=2²·3¹·5⁰, which uses allowed primes. The factor for prime 11 is absent. A prime cutoff restricts factors, not the sizes of the resulting integers.</p></li>
+<li><p><strong>Answer point.</strong> There are jumps at 8, 9, and 11, of heights log 2, log 3, and log 11. The jump at 9 exceeds the jump at 8. <strong>Explanation point.</strong> These are powers of one prime each. The function x is continuous, so subtracting it does not change the difference between the one-sided limits at any jump.</p></li>
+<li><p><strong>Answer point.</strong> The period in log x is log 2, so double x to repeat phase. <strong>Explanation point.</strong> The phase increases by 2π, while the envelope contains x raised to the real part of the zero and may change.</p></li>
+<li><p><strong>Answer point.</strong> A finite sum of these waves and corrections is continuous for x&gt;1. The full explicit formula uses the midpoint between the left and right limits at the jump. <strong>Explanation point.</strong> This shows only ten known pairs. It supplies no conclusion about the positions of all the remaining zeros.</p></li>
+</ol></details>
+<p><strong>If you scored 6–8:</strong> Explain the argument to a partner using just the graph and an empty page. <strong>If you scored below 6:</strong> Revisit the lesson tied to the missed step, then redo the question with the answer closed.</p></section>
+<section><h2>Where the methods go next</h2><p>Use <a href="infinite-euler-product.html">Infinite Euler Products</a> for question 1, <a href="prime-power-weights.html">Prime-Power Weights</a> for question 2, and <a href="one-zero-pair.html">One Pair of Zeros</a> and <a href="zeta-waves.html">Waves in the Primes</a> for questions 3 and 4. Then compare this counting problem with the <a href="frobenius.html">Frobenius</a> lesson: there, two eigenvalues encode point counts over larger finite fields.</p></section>
+<script>
+const ordinates=[14.1347251417,21.0220396388,25.0108575801,30.4248761259,32.9350615877,37.5861781588,40.9187190121,43.3270732809,48.0051508812,49.7738324777];
+const weights=new Map([[2,2],[3,3],[4,2],[5,5],[7,7],[8,2],[9,3],[11,11]]);
+const low=7.5, high=12.5;
+const xcoord=x=>57+(x-low)*535/(high-low);
+const solid=[];
+let count=[...weights].filter(([n])=>n<=low).reduce((sum,[,p])=>sum+Math.log(p),0);
+solid.push([low,count-low]);
+for(const [n,p] of weights){
+ if(n<=low) continue;
+ solid.push([n,count-n]);
+ count+=Math.log(p);
+ solid.push([n,count-n]);
+}
+solid.push([high,count-high]);
+function truncated(x){
+ let value=-Math.log(2*Math.PI)-.5*Math.log1p(-1/(x*x));
+ for(const gamma of ordinates){
+   const a=gamma*Math.log(x);
+   value-=2*Math.sqrt(x)*(.5*Math.cos(a)+gamma*Math.sin(a))/(.25+gamma*gamma);
+ }
+ return value;
+}
+const dashed=Array.from({length:501},(_,i)=>{
+ const x=low+(high-low)*i/500;
+ return [x,truncated(x)];
+});
+const ys=[...solid,...dashed].map(point=>point[1]);
+const ymin=Math.floor(Math.min(...ys)),ymax=Math.ceil(Math.max(...ys));
+const ycoord=y=>205-(y-ymin)*183/(ymax-ymin);
+const axes=document.querySelector("#axes");
+function axis(tag,attrs,text=""){
+ const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+ for(const [name,value] of Object.entries(attrs)) el.setAttribute(name,value);
+ el.textContent=text;
+ axes.append(el);
+}
+for(let y=ymin;y<=ymax;y++){
+ axis("line",{x1:57,x2:592,y1:ycoord(y),y2:ycoord(y),class:"axis"});
+ axis("text",{x:23,y:ycoord(y)+4},y);
+}
+for(let x=8;x<=12;x++) axis("text",{x:xcoord(x)-7,y:230},x);
+axis("text",{x:280,y:252},"x");
+function path(points){
+ return points.map(([x,y],i)=>(i?"L":"M")+xcoord(x)+","+ycoord(y)).join(" ");
+}
+document.querySelector("#weighted").setAttribute("d",path(solid));
+document.querySelector("#truncated").setAttribute("d",path(dashed));
+</script></main></body></html>

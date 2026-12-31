@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>326 · How do we impose agreement on a pair? · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-33">Volume IV</a><a href="curriculum.html#unit-33">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Lesson 326 · Why a universal property determines an object</p><h1>How do we impose agreement on a pair?</h1>
+<p>Two observation lists record different things about the same day. All pairs of entries are possible as a product. Only some refer to the same day. How can a construction remember the matching condition?</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-universal-maps.html#fiber-product">Fiber product</a></p>
+<p>Let list A have entries a,b,c tagged 1,1,2. Let B have entries u,v,w tagged 1,2,2. The <a href="concepts/book-universal-maps.html#category">maps of sets</a> f and g read the tags. A <a href="concepts/book-universal-maps.html#categorical-product">product</a> gives nine possible pairs. The fiber product keeps the ones whose two tags agree.</p>
+<figure><svg viewBox="0 0 400 246" role="img" aria-label="Rows come from A, columns from B. A full product remembers both readings but imposes no compatibility requirement."><text x="151" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">u</text><text x="213" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">v</text><text x="275" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">w</text><text x="100" y="77" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">a</text><rect x="122" y="42" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="151" cy="71" r="8" fill="#086552"/><rect x="184" y="42" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="213" cy="71" r="8" fill="#086552"/><rect x="246" y="42" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="275" cy="71" r="8" fill="#086552"/><text x="100" y="139" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">b</text><rect x="122" y="104" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="151" cy="133" r="8" fill="#086552"/><rect x="184" y="104" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="213" cy="133" r="8" fill="#086552"/><rect x="246" y="104" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="275" cy="133" r="8" fill="#086552"/><text x="100" y="201" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">c</text><rect x="122" y="166" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="151" cy="195" r="8" fill="#086552"/><rect x="184" y="166" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="213" cy="195" r="8" fill="#086552"/><rect x="246" y="166" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="275" cy="195" r="8" fill="#086552"/></svg><figcaption>Rows come from A, columns from B. A full product remembers both readings but imposes no compatibility requirement.</figcaption></figure>
+<h2>What exactly does a map into the matching set supply?</h2>
+<p class="math" data-tex-display="A\times_C B=\{(a,b):f(a)=g(b)\}" style="--fit:7.38cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><msub><mo>×</mo><mi>C</mi></msub><mi>B</mi><mo>=</mo><mo stretchy="false">{</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo><mo>:</mo><mi>f</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>=</mo><mi>g</mi><mo stretchy="false">(</mo><mi>b</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">A\times_C B=\{(a,b):f(a)=g(b)\}</annotation></semantics></math></span></p>
+<p>Take functions r from X to A and s from X to B. If f(r(x))=g(s(x)) for every x, send x to (r(x),s(x)). Check why it lands in the smaller set, why it is forced and what would happen if just one input failed the condition.</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>Compatibility gives membership. The two coordinate projections force the pair, proving uniqueness. Conversely, every function to the smaller set gives compatible composites, by its definition. A mismatched input therefore prevents any such map. Our table retains (a,u),(b,u),(c,v),(c,w).</p>
+<figure><svg viewBox="0 0 400 246" role="img" aria-label="Four marks remain. The two tag-1 rows meet the one tag-1 column. The single tag-2 row meets two columns. The count is 2×1+1×2."><text x="151" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">u</text><text x="213" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">v</text><text x="275" y="31" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">w</text><text x="100" y="77" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">a</text><rect x="122" y="42" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="151" cy="71" r="8" fill="#086552"/><rect x="184" y="42" width="58" height="58" rx="4" fill="#e6e7df"/><rect x="246" y="42" width="58" height="58" rx="4" fill="#e6e7df"/><text x="100" y="139" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">b</text><rect x="122" y="104" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="151" cy="133" r="8" fill="#086552"/><rect x="184" y="104" width="58" height="58" rx="4" fill="#e6e7df"/><rect x="246" y="104" width="58" height="58" rx="4" fill="#e6e7df"/><text x="100" y="201" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">c</text><rect x="122" y="166" width="58" height="58" rx="4" fill="#e6e7df"/><rect x="184" y="166" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="213" cy="195" r="8" fill="#086552"/><rect x="246" y="166" width="58" height="58" rx="4" fill="#d4e8d6"/><circle cx="275" cy="195" r="8" fill="#086552"/></svg><figcaption>Four marks remain. The two tag-1 rows meet the one tag-1 column. The single tag-2 row meets two columns. The count is 2×1+1×2.</figcaption></figure>
+
+<div class="lab"><h3>Move a label and rebuild the pairs</h3>
+<p>Keep the first two labels in each list fixed. Change the day attached to c or w. Predict whether one row, one column or both will change.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Day for c<select><option value="2">2</option><option value="1">1</option><option value="3">3</option></select></label><label>Day for w<select><option value="2">2</option><option value="1">1</option><option value="3">3</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">4 compatible pairs. (a, u), (b, u), (c, v), (c, w).</p>
+<figure><svg viewBox="0 0 400 260" role="img" aria-label="4 compatible pairs. (a, u), (b, u), (c, v), (c, w)."><text x="133" y="31" fill="#153b32" font-size="18" text-anchor="middle">u · 1</text><text x="226" y="31" fill="#153b32" font-size="18" text-anchor="middle">v · 2</text><text x="319" y="31" fill="#153b32" font-size="18" text-anchor="middle">w · 2</text><text x="50" y="83" fill="#153b32" font-size="18" text-anchor="middle">a · 1</text><rect x="91" y="47" width="84" height="60" fill="#c7e5d2" rx="4"/><circle cx="133" cy="77" fill="#076656" r="9"/><rect x="184" y="47" width="84" height="60" fill="#e9ebe3" rx="4"/><rect x="277" y="47" width="84" height="60" fill="#e9ebe3" rx="4"/><text x="50" y="151" fill="#153b32" font-size="18" text-anchor="middle">b · 1</text><rect x="91" y="115" width="84" height="60" fill="#c7e5d2" rx="4"/><circle cx="133" cy="145" fill="#076656" r="9"/><rect x="184" y="115" width="84" height="60" fill="#e9ebe3" rx="4"/><rect x="277" y="115" width="84" height="60" fill="#e9ebe3" rx="4"/><text x="50" y="219" fill="#153b32" font-size="18" text-anchor="middle">c · 2</text><rect x="91" y="183" width="84" height="60" fill="#e9ebe3" rx="4"/><rect x="184" y="183" width="84" height="60" fill="#c7e5d2" rx="4"/><circle cx="226" cy="213" fill="#076656" r="9"/><rect x="277" y="183" width="84" height="60" fill="#c7e5d2" rx="4"/><circle cx="319" cy="213" fill="#076656" r="9"/></svg>
+<figcaption>Every dark point marks equal day labels. The row and column headings carry the actual tags. The two lists always have three entries each, so there are nine candidate pairs.</figcaption></figure></div></details>
+<p class="reason">If B consists of one object with a prescribed tag, this construction selects the ordinary fiber of f. For affine schemes its algebraic counterpart will be a tensor product of rings.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Add a fourth entry to A with tag 3. Does the matching set grow? Then add two entries to B with tag 3. Count again and give a general counting formula.</p>
+<details class="hint"><summary>One hint</summary><p>Partition both lists by the common tag before multiplying any counts.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>At first the new row meets no column, so the total stays four. The two new columns then add two pairs, bringing the total to six. In general, sum the product of the two fiber sizes over all common tags.</p><p class="answer-note">Multiplying the two full list sizes counts mismatched tags. Adding the two fiber sizes misses the independent pair choices within a tag.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://stacks.math.columbia.edu/tag/001U">The Stacks Project · Fiber products</a></p>
+<div class="book-links"><a href="pair-of-projections.html">Review · 324 · What defines a product without coordinates?</a>
+<a href="maps-out-of-a-sum.html">Previous · 325 · Why maps out of a sum are easy</a>
+<a href="build-the-relations.html">Next · 327 · How can a quotient create bilinearity?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+
+  function dot(x,y,c=rust,r=6){
+    return '<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>';
+  }
+
+  function draw(c,w){
+    const rows=[1,1,c],cols=[1,2,w];
+    let shapes="",pairs=[];
+    for(let j=0;j<3;j++)shapes+=text(133+j*93,31,"uvw"[j]+" · "+cols[j],dark,18);
+    for(let i=0;i<3;i++){
+      const y=77+68*i;
+      shapes+=text(50,y+6,"abc"[i]+" · "+rows[i],dark,18);
+      for(let j=0;j<3;j++){
+        const x=133+j*93, yes=rows[i]===cols[j];
+        shapes+=box(x-42,y-30,84,60,yes?"#c7e5d2":"#e9ebe3");
+        if(yes){
+          shapes+=dot(x,y,green,9);
+          pairs.push("("+"abc"[i]+", "+"uvw"[j]+")");
+        }
+      }
+    }
+    return {shapes,message:pairs.length+" compatible pairs. "+pairs.join(", ")+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

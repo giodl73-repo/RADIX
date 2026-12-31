@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the points of a ring see · TENSOR</title><link rel="stylesheet" href="../course.css"><link rel="stylesheet" href="../study.css"></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="../index.html">Course home</a><a href="../curriculum.html">All 400 lessons</a><a href="../problem-book.html">Problem book</a><a href="../tensor-methods.html">Tensor methods</a><a href="../proof-book.html">Proof book</a><a href="../tensor-path.html">Tensor path</a><a href="../proof-path.html">Proof path</a><a href="../index.html#concepts">Concepts</a><a href="../instructor.html">Teach</a></nav>
+<p class="kicker">Concepts · Volume IV · Unit 32</p><h1>What the points of a ring see</h1><p>Commutative algebra lets us describe a geometric neighborhood by saying which elements are invertible there. This explains how schemes can remember both prime ideals and infinitesimal information that field-valued points miss.</p></div></header>
+<main class="shell">
+<p class="volume-links"><a href="../proof-book.html#unit-32">View the ten lessons</a><a href="../index.html#concepts">Search all concepts</a></p><div class="cards">
+<article class="card" id="prime-ideal"><h3>Prime ideal</h3>
+<p>A prime ideal P in a commutative ring is a proper ideal such that ab in P forces a in P or b in P. Equivalently, the quotient is a nonzero ring with no zero divisors. This test works even in rings that contain many zero divisors themselves.</p><p class="illustration">In the integers, 6 divides 2·3 without dividing either factor. This one calculation rules out the ideal of multiples of 6 as a prime ideal.</p>
+<p><a href="../prime-ideal-test.html">Apply it · 311 · Can a product vanish without a factor vanishing?</a></p></article>
+<article class="card" id="maximal-ideal"><h3>Maximal ideal</h3>
+<p>An ideal M is maximal if it is proper and no proper ideal lies strictly between M and the whole ring. For a commutative ring with identity this says that R/M is a field. A prime ideal only requires a domain.</p><p class="illustration">Setting t equal to 2 gives a surjective evaluation map from ℚ[t] onto ℚ. Its kernel (t−2) is maximal because the quotient is a field.</p>
+<p><a href="../prime-versus-maximal.html">Apply it · 312 · Why a prime point need not be closed</a></p></article>
+<article class="card" id="ring-spectrum"><h3>Spectrum of a ring</h3>
+<p>Spec R is the set of prime ideals of R with closed sets V(I) consisting of primes containing the ideal I. A prime describes the functions declared zero at that point. A finite ring may have far fewer prime ideals than elements.</p><p class="illustration">The ring of integers has a point (0) as well as one point (p) for each prime number p. The extra point comes from the absence of zero divisors.</p>
+<p><a href="../build-a-spectrum.html">Apply it · 313 · How many points does a ring with six elements have?</a></p></article>
+<article class="card" id="generic-point"><h3>Generic point</h3>
+<p>A point is generic for a closed set if its closure equals that set. In Spec R the closure of a prime P consists of the primes containing P. In a domain the zero ideal is a point whose closure is the whole spectrum.</p><p class="illustration">Every prime of ℚ[t] contains (0). The closure of that one point is therefore the entire affine line.</p>
+<p><a href="../generic-point-closure.html">Apply it · 314 · How can one point be dense in a line?</a></p></article>
+<article class="card" id="irreducible-component"><h3>Irreducible component</h3>
+<p>An irreducible closed set cannot be written as the union of two smaller closed subsets. An irreducible component is a maximal such set. In a spectrum the closures of minimal primes give the components.</p><p class="illustration">On xy=0 the two axes meet at one point. Neither axis contains the other. Each is an irreducible component.</p>
+<p><a href="../two-branches.html">Apply it · 315 · Where do two components meet?</a></p></article>
+<article class="card" id="principal-open"><h3>Principal open set</h3>
+<p>The principal open D(f) in a spectrum consists of primes that do not contain f. It is the complement of V(f). A product is outside a prime exactly when both factors are outside, so D(fg) is the intersection of D(f) and D(g).</p><p class="illustration">The open D(t) contains the point (t−3) since the value of t there is 3. It excludes (t), where t must vanish.</p>
+<p><a href="../basic-open-windows.html">Apply it · 316 · How does one function select a neighborhood?</a></p></article>
+<article class="card" id="localization-kernel"><h3>Kernel of a localization</h3>
+<p>In the map from R to R with f inverted, an element a becomes zero exactly when f to some nonnegative power kills a. If f is a zero divisor, making it invertible can discard information.</p><p class="illustration">In ℤ/12ℤ, multiplying 3 by 4 gives zero. After 2 is invertible, so is 4, making the class of 3 itself zero.</p>
+<p><a href="../invert-a-branch.html">Apply it · 317 · How can a nonzero element become zero?</a></p></article>
+<article class="card" id="local-unit"><h3>Units of a local ring</h3>
+<p>A local ring has a unique maximal ideal. Its units are exactly the elements outside that ideal. For a polynomial line localized at a rational point, a fraction with permitted denominator is a unit precisely when its numerator is nonzero at the point.</p><p class="illustration">At t=1 the factor t+1 evaluates to 2. Locally it has an inverse, so t²−1 and t−1 generate the same ideal there.</p>
+<p><a href="../units-near-a-point.html">Apply it · 318 · Which measurements are reversible nearby?</a></p></article>
+<article class="card" id="idempotent"><h3>Idempotent element</h3>
+<p>An element e is idempotent when e²=e. The elements e and 1−e have product zero and sum to one. They split a commutative ring into the product of the two rings eR and (1−e)R, with identities e and 1−e.</p><p class="illustration">The class 4 modulo 6 satisfies 4²=4. Its values modulo 2 and 3 are 0 and 1, so it selects just one component.</p>
+<p><a href="../split-an-idempotent.html">Apply it · 319 · Can a single function separate two pieces?</a></p></article>
+<article class="card" id="reduced-ring"><h3>Reduced ring and reduction</h3>
+<p>A reduced ring has no nonzero nilpotent elements. Dividing a ring by its ideal of nilpotent elements gives its reduction. Every prime ideal contains all nilpotents, so prime points alone cannot recover what was removed.</p><p class="illustration">In ℚ[u]/(u³) the class u² is nonzero but its square vanishes. Passing to the reduction kills u and u².</p>
+<p><a href="../spectrum-workshop.html">Apply it · 320 · Workshop · Same points, different functions</a></p></article>
+</div></main></body></html>

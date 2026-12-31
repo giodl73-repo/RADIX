@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frobenius · TENSOR</title>
+<style>
+:root{--ink:#192b29;--muted:#435951;--green:#075e51;--paper:#f8f4e8;--card:#fffdf6;--line:#b9c8ba}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.58 system-ui}header{background:#12352e;color:#fff9e7}header a{color:inherit}main,header>div{max-width:65rem;margin:auto;padding:clamp(1rem,4vw,2.75rem)}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(2.6rem,7vw,5.1rem);max-width:14ch;margin:.35rem 0 1rem}h2{font-size:clamp(1.6rem,4vw,2.45rem)}p{max-width:67ch}a{color:var(--green)}section{margin:1.5rem 0 2.5rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{margin:0;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,3vw,1.4rem)}.card h2{margin:.1rem 0 .7rem}.controls{border:0;padding:0;margin:0 0 1rem}.controls label{display:inline-block;border:1px solid var(--line);padding:.3rem .65rem;border-radius:.55rem;background:var(--card);margin-right:.5rem}.controls label:has(:checked){background:#d8eadb;border-color:var(--green)}legend{font-weight:700;margin-bottom:.5rem}input{accent-color:var(--green)}.formula{font:1.25rem/1.6 Georgia,serif}.note{background:#edf3e8;border-left:4px solid var(--green);padding:.55rem .8rem}.counts{display:flex;flex-wrap:wrap;gap:1rem}.counts span{padding:.35rem .7rem;border:1px solid var(--line);border-radius:.5rem}.counts strong{display:block;font-size:1.4rem}.diagram{width:100%;display:block}.diagram text{font:13px system-ui;fill:var(--ink)}.diagram .fixed{fill:#075e51}.diagram .paired{fill:#b96438}.diagram .axis{stroke:#677e72}.diagram .disc{fill:none;stroke:#879d90;stroke-dasharray:4 3}.diagram .root{fill:#075e51;stroke:white;stroke-width:2}figcaption{color:var(--muted);font-size:.92rem}summary{cursor:pointer;font-weight:700}
+@media(max-width:42rem){.grid{grid-template-columns:1fr}}@media print{header{background:white;color:black}.card{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<link rel="stylesheet" href="course.css"></head>
+<body>
+<header><div><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="index.html#lessons">Lessons</a><a href="index.html#unifying-theory">How it fits together</a></nav>
+<h1>Frobenius counts by fixing points</h1><p>Watch one map act on an elliptic curve, then use two eigenvalues to count its points over larger fields.</p></div></header>
+<main><aside class="refresh"><p><strong>Refresh first:</strong> <a href="concepts/fields-curves-and-geometry.html#finite-field">Finite field</a> · <a href="concepts/fields-curves-and-geometry.html#polynomial-quotient">Polynomial quotient</a> · <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-map">Frobenius map</a> · <a href="concepts/local-arithmetic-and-frobenius.html#fixed-point">Fixed point</a> · <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-orbit">Frobenius orbit</a> · <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-polynomial">Frobenius polynomial</a> · <a href="concepts/local-arithmetic-and-frobenius.html#zeta-function-of-a-curve">Zeta function of a curve</a></p></aside>
+<section class="worked" id="learning-path"><h2>Can eight points tell you how many points live over a larger field?</h2>
+<p>The <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-map">Frobenius map</a> raises coordinates to the pth power. A <a href="concepts/local-arithmetic-and-frobenius.html#fixed-point">fixed point</a> stays put. An <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-orbit">orbit</a> follows repeated applications: two points that swap in one step return after two.</p><p>In <a href="one-curve.html">One Curve</a> you counted eight points modulo both 5 and 7. The same starting count leads to different counts over the two quadratic extensions. You’ll explain that difference by tracking points under a map and then using two roots.</p><p><strong>Try this as you read:</strong> Start at p = 5. Predict whether the seven affine dots and the point at infinity are fixed. Then look for the remaining points, which occur as swapped pairs.</p><p><strong>Where this takes you:</strong> In <a href="euler-factor.html">Two Routes to One Euler Factor</a>, the same Frobenius roots produce the polynomial shared with a modular form. That gives the polynomial two jobs: predicting counts over extensions and providing a local quantity to compare across the two sides.</p></section>
+
+<section>
+<h2>Raise coordinates to the pth power</h2>
+<p>Work with the same curve, y² = x³ − x. Over a field of characteristic p the Frobenius map sends a point (x, y) to (x<sup>p</sup>, y<sup>p</sup>) and fixes the point at infinity. On the quadratic extension of the prime field, write an element as a + bu with u² = d, where d is a nonsquare modulo p. Frobenius sends u to −u and therefore sends a + bu to a − bu.</p>
+<p>The points fixed by one application have both coordinates in the prime field. Everyone in the quadratic extension is fixed after two applications. The remaining points therefore come in pairs that Frobenius swaps.</p>
+</section>
+<fieldset class="controls"><legend>Choose a prime</legend><label><input type="radio" name="prime" value="5" checked> p = 5</label><label><input type="radio" name="prime" value="7"> p = 7</label></fieldset>
+<noscript><p>Enable JavaScript to see the fixed points, orbit pairs, and eigenvalues for each prime.</p></noscript>
+<div class="grid">
+<figure class="card">
+<h2>Count the orbits</h2>
+<p id="field"></p>
+<svg class="diagram" viewBox="0 0 390 165" role="img" aria-labelledby="orbit-title orbit-desc">
+<title id="orbit-title">Frobenius orbit diagram</title><desc id="orbit-desc"></desc>
+<text x="12" y="19">Fixed points</text><text x="12" y="84">Swapped pairs · one capsule per pair</text>
+<g id="fixed"></g><g id="paired"></g>
+</svg>
+<figcaption id="example"></figcaption>
+</figure>
+<figure class="card">
+<h2>Find the eigenvalues</h2>
+<p class="formula" id="polynomial"></p>
+<svg class="diagram" viewBox="0 0 250 198" role="img" aria-labelledby="spectrum-title spectrum-desc">
+<title id="spectrum-title">The two complex roots of the Frobenius polynomial</title><desc id="spectrum-desc"></desc>
+<line class="axis" x1="33" x2="218" y1="98" y2="98"/><line class="axis" x1="125" x2="125" y1="10" y2="187"/>
+<circle class="disc" cx="125" cy="98" r="68"/><text x="202" y="115">Re</text><text x="131" y="16">Im</text>
+<g id="roots"></g>
+</svg>
+<figcaption id="root-label"></figcaption>
+</figure>
+</div>
+<section class="worked"><h2>Check a swapped pair by hand</h2><p>At p = 7, use u² = 3. At x = 2 the curve’s right-hand side is 2³ − 2 = 6. The coordinate y = 3u works because (3u)² = 27 ≡ 6 mod 7. Frobenius sends (2, 3u) to (2, −3u) = (2, 4u). The second step returns to (2, 3u).</p><p>Why does u go to −u? Its pth power is also a root of U²−d because d lies in the base field. The only two roots are u and −u, and u is outside the base field. The fixed points of the pth-power map are precisely the p roots of Uᵖ−U in the base field.</p><p>In the orbit diagram, a dot counts one point and a capsule counts two. For p = 7, eight dots plus 28 capsules give 64 points. This is a second way to read the enumeration without adding entries in a long table.</p></section><section class="card" aria-live="polite">
+<h2>Check that the counts agree</h2><p><strong>Why use the quadratic extension first?</strong> Frobenius can only fix a point or swap it with one partner there. This lets a diagram check the count. It also reduces the eigenvalue calculation to α²+β², which you can find from the sum and product without solving for either root.</p>
+<p>Let aₚ = p + 1 − #E(𝔽ₚ). The two roots α and β of U² − aₚU + p have sum aₚ and product p. For the quadratic extension, the trace becomes <span data-tex="\alpha^2+\beta^2=a_p^2-2p">α² + β² = aₚ² − 2p</span>.</p>
+<p class="formula" id="prediction"></p>
+<div class="counts"><span>Over the prime field<strong id="prime-count"></strong></span><span>Predicted over the extension<strong id="predicted-count"></strong></span><span>Enumerated over the extension<strong id="enumerated-count"></strong></span></div>
+</section>
+<section>
+<h2>All extension counts in one function</h2>
+<p>In general, the Frobenius point-count formula for this elliptic curve reads <span data-tex="N_n=p^n+1-\alpha^n-\beta^n">Nₙ = pⁿ + 1 − αⁿ − βⁿ</span>. Package the entire sequence as Z(T) = exp(Σ<sub>n≥1</sub> NₙTⁿ/n). Using −log(1 − z) = Σ<sub>n≥1</sub> zⁿ/n turns the four terms of Nₙ into four factors:</p>
+<p class="formula" data-tex-display="Z(T)=\frac{(1-\alpha T)(1-\beta T)}{(1-T)(1-pT)}.">Z(T) = (1 − αT)(1 − βT) / ((1 − T)(1 − pT)).</p>
+<p class="note">The two plotted eigenvalues are α and β. The zeros of this curve zeta function in the variable T are their reciprocals. The numerator is the same local polynomial that appears in the <a href="euler-factor.html">elliptic-curve Euler factor lesson</a>. For the L-function, that polynomial appears in the denominator of the local factor.</p>
+</section>
+<section class="card">
+<h2>Teach it in 20 minutes</h2>
+<ol><li>Conjugate the coordinates of the displayed pair by hand. Explain why both points return after two steps.</li><li>Use the eight fixed points at p = 5 to calculate a₅. Square the two roots using their sum and product and predict the extension count.</li><li>Try p = 7. Explain why the equal prime-field counts lead to unequal extension-field counts.</li></ol>
+<details><summary>Answers</summary><p>Conjugation changes b to −b, then back to b. At 5 the trace is −2, giving α² + β² = −6 and an extension count of 32. At 7 the trace is 0, giving α² + β² = −14 and an extension count of 64. Even with the same prime-field count, the baselines p + 1 and p² + 1 differ.</p></details>
+</section>
+<p><a href="https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec07.pdf">MIT point-counting notes</a> · <a href="index.html#lessons">Teaching roadmap</a></p>
+</main>
+<script>
+const nonsquares = new Map([[5, 2], [7, 3]]);
+const svgNamespace = "http://www.w3.org/2000/svg";
+
+function multiply([a, b], [c, e], p, d) {
+  return [(a * c + b * e * d) % p, (a * e + b * c) % p];
+}
+
+function enumerate(p, d) {
+  const elements = [];
+  for (let a = 0; a < p; a++) {
+    for (let b = 0; b < p; b++) elements.push([a, b]);
+  }
+  const solutions = [];
+  for (const x of elements) {
+    const cube = multiply(multiply(x, x, p, d), x, p, d);
+    const rhs = cube.map((value, index) => (value - x[index] + p) % p);
+    for (const y of elements) {
+      const [constant, linear] = multiply(y, y, p, d);
+      if (constant === rhs[0] && linear === rhs[1]) solutions.push([x, y]);
+    }
+  }
+  return solutions;
+}
+
+function draw(group, tag, attributes, text = "") {
+  const node = document.createElementNS(svgNamespace, tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  node.textContent = text;
+  group.append(node);
+}
+
+function show(id, text) { document.querySelector("#" + id).textContent = text; }
+function formatElement([a,b]) {
+  const radical = b === 1 ? "u" : b + "u";
+  if (b === 0) return String(a);
+  return a === 0 ? radical : a + " + " + radical;
+}
+function formatPoint([x,y]) { return "(" + formatElement(x) + ", " + formatElement(y) + ")"; }
+
+function render(p) {
+  const d = nonsquares.get(p);
+  const solutions = enumerate(p, d);
+  const fixed = solutions.filter(([x,y]) => x[1] === 0 && y[1] === 0).length + 1;
+  const total = solutions.length + 1;
+  const pairs = (total - fixed) / 2;
+  const trace = p + 1 - fixed;
+  const squareTrace = trace * trace - 2 * p;
+  const predicted = p * p + 1 - squareTrace;
+
+  const fixedGroup = document.querySelector("#fixed");
+  const pairedGroup = document.querySelector("#paired");
+  const roots = document.querySelector("#roots");
+  for (const group of [fixedGroup, pairedGroup, roots]) group.replaceChildren();
+  for (let i = 0; i < fixed; i++) {
+    draw(fixedGroup,"circle",{cx:21 + i*22, cy:42, r:6, class:"fixed"});
+  }
+  for (let i = 0; i < pairs; i++) {
+    const x = 12 + (i % 12) * 30;
+    const y = 97 + Math.floor(i / 12) * 21;
+    draw(pairedGroup,"rect",{x,y,width:24,height:15,rx:7,fill:"#f4ddca"});
+    for (const offset of [7,17]) {
+      draw(pairedGroup,"circle",{cx:x+offset,cy:y+7.5,r:3,class:"paired"});
+    }
+  }
+  const sample = solutions.find(([x,y]) => x[1] !== 0 || y[1] !== 0);
+  const conjugate = sample.map(([a,b]) => [a,(p-b)%p]);
+  const real = trace / 2;
+  const imaginary = Math.sqrt(p - real * real);
+  const scale = 68 / Math.sqrt(p);
+  for (const [label, sign] of [["α", 1], ["β", -1]]) {
+    const x = 125 + scale * real;
+    const y = 98 - sign * scale * imaginary;
+    draw(roots,"circle",{cx:x,cy:y,r:6,class:"root"});
+    draw(roots,"text",{x:x+10,y:y+4},label);
+  }
+  show("field","Use u² = " + d + " over the field with " + p + " elements.");
+  show("orbit-desc",fixed + " fixed points, including infinity, and " + pairs + " swapped pairs.");
+  show("example","Example: " + formatPoint(sample) + " ↔ " + formatPoint(conjugate) + ".");
+  show("polynomial","U²" + (trace ? " + " + Math.abs(trace) + "U" : "") + " + " + p);
+  const rootText = real + " ± " + imaginary.toFixed(3) + "i";
+  show("spectrum-desc","Conjugate roots " + rootText + " on a circle of radius square root of " + p + ".");
+  show("root-label","Roots ≈ " + rootText + ". The dashed circle has radius √" + p + ".");
+  show("prediction","α² + β² = " + squareTrace + ", so " + p + "² + 1 − (" + squareTrace + ") = " + predicted + ".");
+  show("prime-count",fixed);
+  show("predicted-count",predicted);
+  show("enumerated-count",total);
+}
+
+document.querySelectorAll("input[name=prime]").forEach((choice) => {
+  choice.addEventListener("change", () => render(Number(choice.value)));
+});
+render(Number(document.querySelector("input[name=prime]:checked").value));
+</script>
+</body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Trace and determinant at a good prime · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:32rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.card-box{fill:#fffdf6;stroke:#9db3a6}.active-box{fill:#c6ddce;stroke:#075e51}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Trace and determinant at a good prime</h1><p>Two numbers turn a completed point count into a polynomial.</p></div></header>
+<main class="shell">
+
+<section class="worked"><h2>Can equal counts give different Frobenius polynomials?</h2>
+<p>The <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-trace">trace aₚ</a> is p+1 minus the completed count. The <a href="concepts/linear-algebra-and-tensors.html#determinant">determinant</a> is the product of the two eigenvalues; here it equals p. Both numbers appear in the <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-polynomial">Frobenius polynomial</a>.</p><p>For y²=x³−x, both the fields with five and seven elements give eight completed points. Would you predict the same number of new points in both quadratic extensions? Today you’ll turn each count into a polynomial. Next you’ll use those polynomials to test that prediction.</p></section>
+<aside class="refresh"><p><a href="one-curve.html">Count eight points</a> · <a href="smoothness.html">Check good reduction</a> · <a href="frobenius-orbits.html">Read a Frobenius orbit</a></p></aside>
+<section><h2>Measure against the projective line</h2><p>The projective line over the field of p elements has p affine points and one at infinity. Use p+1 as a baseline and subtract the curve’s completed count N₁. The signed difference is aₚ. If the curve has more points than the baseline, the trace is negative.</p>
+<label for="prime">Choose a good prime</label> <select id="prime"><option>5</option><option>7</option></select>
+<figure><svg viewBox="0 0 400 155" role="img" aria-label="Two bars compare the projective-line baseline with the completed curve count">
+<text x="16" y="38">Baseline</text><rect id="baseline-bar" x="112" y="18" width="150" height="28" rx="4" fill="#9db3a6"/><text id="baseline" x="276" y="38">6</text>
+<text x="16" y="91">Curve</text><rect x="112" y="71" width="200" height="28" rx="4" fill="#075e51"/><text x="326" y="91">8</text>
+<text id="trace" x="16" y="132">Trace: 6 − 8 = −2</text></svg><figcaption>Bar lengths use the same scale. At 5 the curve exceeds its baseline by two.</figcaption></figure>
+<output id="factor" for="prime" aria-live="polite">At 5, trace −2 and determinant 5 give P₅(T) = 1 + 2T + 5T².</output></section>
+<section class="worked"><h2>Package the trace with the determinant</h2><p>Here is the arithmetic geometry result to use: for an elliptic curve with good reduction at p, the two-dimensional Frobenius action that controls these point counts has trace aₚ and determinant p. The determinant statement is part of the theorem. You supply it from the prime, and you supply the trace from the count.</p>
+<p>For a two-by-two matrix M, expanding the determinant of I−TM gives constant term 1, linear coefficient minus the trace, and quadratic coefficient the determinant. This explains the sign and places each number in the polynomial.</p>
+<p data-tex-display="\begin{gathered}a_p=p+1-N_1,\\P_p(T)=\det(I-TM)\\{}=1-a_p T+pT^2.\end{gathered}">Subtract N₁ from p+1 to get the trace. Then Pₚ(T)=1−aₚT+pT².</p>
+<p>The characteristic polynomial in a variable X is X²−aₚX+p. If α and β are its roots, then α+β=aₚ and αβ=p. The same data give Pₚ(T)=(1−αT)(1−βT). Keep the two variable conventions in view when the next lesson uses α and β to count points.</p></section>
+<section class="worked"><h2>Try a count with a positive trace</h2><p>The geometry workshop found 12 completed points at p=7 for y²=x³+1. That gives a negative trace. Instead, suppose a good reduction at p=7 has just 5 completed points. Find both polynomials and explain the sign of the coefficient of T.</p>
+<details><summary>Worked answer</summary><p>The trace is 8−5=3 and the determinant is 7. The characteristic polynomial is X²−3X+7 and P₇(T)=1−3T+7T². The curve has three fewer points than the baseline, so the trace is positive and the linear coefficient in P₇ is negative.</p></details></section>
+<p><a href="extension-count-recurrence.html">Next · Predict counts from the two coefficients</a></p>
+<script>
+const prime = document.querySelector("#prime");
+prime.addEventListener("change", () => {
+  const p = Number(prime.value);
+  const base = p + 1;
+  document.querySelector("#baseline-bar").setAttribute("width",25 * base);
+  document.querySelector("#baseline").setAttribute("x",126 + 25 * base);
+  document.querySelector("#baseline").textContent = base;
+  document.querySelector("#trace").textContent = "Trace: " + base + " − 8 = " + (p === 5 ? "−2" : "0");
+  document.querySelector("#factor").textContent = p === 5 ?
+    "At 5, trace −2 and determinant 5 give P₅(T) = 1 + 2T + 5T²." :
+    "At 7, trace 0 and determinant 7 give P₇(T) = 1 + 7T².";
+});
+</script>
+</main></body></html>

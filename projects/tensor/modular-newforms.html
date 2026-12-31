@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eigenforms and newforms · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Eigenforms and newforms</h1><p>See why normalization turns a Fourier coefficient into a Hecke eigenvalue.</p></div></header><main class="shell">
+<section class="worked"><h2>Why can the coefficient of q tell you how a whole form scales?</h2><p>In the <a href="modular-hecke.html">Hecke lesson</a>, T₅ turned the level-32 form into −2 times itself. An <a href="concepts/linear-algebra-and-tensors.html#eigenvalue">eigenvalue</a> is the scalar by which an operator multiplies an eigenvector. Here the vector is the entire form. You’ll use one coefficient to read off that scalar, then learn what “new” adds to the name newform.</p></section>
+<section><h2>Compare the coefficient at q on both sides</h2><p>A Hecke eigenform is a nonzero form that is an eigenvector for the Hecke operators. Write Tₚf=λₚf. At a prime away from the level, the <a href="concepts/modular-forms-and-l-functions.html#hecke-operator">Hecke rule</a> says the coefficient of q on the left is aₚ. On the right it is λₚa₁.</p>
+<p data-tex-display="T_p f=\lambda_p f\quad\Longrightarrow\quad a_p=\lambda_p a_1.">If Tₚf=λₚf, then comparing q coefficients gives aₚ=λₚa₁.</p>
+<p>To normalize a form with a₁≠0, divide it by a₁ so the new coefficient of q is 1. That makes the <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">coefficient</a> aₚ equal the eigenvalue λₚ. The eigenvalue itself stays the same under rescaling.</p></section>
+<section class="worked"><h2>Rescale the example</h2><p>Start with f=q−2q⁵+⋯. If you double f, the coefficient of q⁵ changes to −4. Predict what happens to the eigenvalue of T₅ before changing the scale.</p>
+<label for="scale">Multiply f by</label> <select id="scale"><option>1</option><option>2</option><option>−3</option></select>
+<figure><svg viewBox="0 0 424 128" role="img" aria-label="A ratio of Fourier coefficients stays constant under rescaling">
+<rect class="box" x="10" y="14" width="120" height="89" rx="8"/><rect class="box" x="152" y="14" width="120" height="89" rx="8"/><rect class="box" x="294" y="14" width="120" height="89" rx="8"/>
+<g text-anchor="middle"><text x="70" y="42">Coefficient at q⁵</text><text x="212" y="42">Coefficient at q</text><text x="354" y="42">Eigenvalue</text>
+<text id="scaled-fifth" x="70" y="78">−2</text><text id="scaled-first" x="212" y="78">1</text><text x="354" y="78">−2</text><text x="141" y="78">÷</text><text x="283" y="78">=</text></g></svg>
+<figcaption>Both coefficients change by the same nonzero scale. Their ratio is the eigenvalue.</figcaption></figure>
+<output id="scale-result" for="scale" aria-live="polite">The ratio −2 / 1 is −2. This form is normalized.</output></section>
+<section><h2>What does “new at this level” mean?</h2><p>Some cusp forms at a given level are inherited from lower levels. For example, a cusp form g at level M gives forms at level 2M via g(z) and g(2z). In q-coordinates, g(2z) places the original coefficients at twice their old exponents. The forms inherited in these ways from proper divisors of the level span the old subspace. The new subspace is the orthogonal complement of the old subspace for the standard inner product on cusp forms.</p>
+<p>A <a href="concepts/modular-forms-and-l-functions.html#newform">newform</a> is a normalized Hecke eigenform in the new subspace of cusp forms. Normalization fixes the scale, the eigenform property lets us read the prime data, and the new subspace specifies where the form belongs. The example in Two Routes is the newform labeled 32.2.a.a.</p>
+<p><a href="https://www.wstein.org/books/modform/modform/newforms.html">Stein’s description of newforms and their Hecke eigenvalues</a> · <a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/32/2/a/a/">The level-32 newform in LMFDB</a></p></section>
+<section class="worked"><h2>Read the eigenvalue at a missing term</h2><p>The level-32 form has no q⁷ term. What is λ₇? What would the coefficient and eigenvalue become if you doubled the form?</p>
+<details><summary>Worked answer</summary><p>At 7 the normalized coefficient is zero, so λ₇=0. Doubling leaves that coefficient zero and leaves the eigenvalue zero. The eigenform property then gives T₇f=0 as an identity of forms.</p></details></section>
+<p><a href="euler-factor.html">Next · Match the modular and curve data at one prime</a></p>
+<script>
+const scale = document.querySelector("#scale");
+scale.addEventListener("change", () => {
+  const first = scale.value;
+  const fifth = first === "−3" ? "6" : first === "2" ? "−4" : "−2";
+  document.querySelector("#scaled-first").textContent = first;
+  document.querySelector("#scaled-fifth").textContent = fifth;
+  document.querySelector("#scale-result").textContent =
+    "The ratio " + fifth + " / " + first + " is −2." + (first === "1" ? " This form is normalized." : "");
+});
+</script></main></body></html>

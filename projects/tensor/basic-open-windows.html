@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>316 · How does one function select a neighborhood? · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-32">Volume IV</a><a href="curriculum.html#unit-32">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Lesson 316 · What the points of a ring see</p><h1>How does one function select a neighborhood?</h1>
+<p>To use a fraction you need to know precisely where its denominator can be inverted. On a spectrum the instruction to exclude its zeros becomes a set operation.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-prime-spectra.html#principal-open">Principal open set</a></p>
+<p>In the <a href="concepts/book-prime-spectra.html#ring-spectrum">spectrum</a> of ℤ/6ℤ name the two points P=(2) and Q=(3). To test a candidate denominator at P, reduce it modulo 2. At Q reduce it modulo 3. At P, 2 vanishes and 3 does not. At Q the roles reverse. The two readings of 5 are 1 and 2, so 5 can be inverted at both points. The principal open D(f) includes a point exactly when f avoids its <a href="concepts/book-prime-spectra.html#prime-ideal">prime ideal</a>.</p>
+<figure><svg viewBox="0 0 400 231" role="img" aria-label="Columns are P and Q. The rows indicate D(2), D(3) and D(5), respectively. A 1 means the denominator is permitted there."><rect x="140.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="230.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="140.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="169.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="201.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="140.5" y="147.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="169.5" y="182.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="201.5" y="147.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="230.5" y="182.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><line x1="135" y1="24" x2="135" y2="207" stroke="#163d34" stroke-width="2"/><line x1="135" y1="24" x2="142" y2="24" stroke="#163d34" stroke-width="2"/><line x1="135" y1="207" x2="142" y2="207" stroke="#163d34" stroke-width="2"/><line x1="265" y1="24" x2="265" y2="207" stroke="#163d34" stroke-width="2"/><line x1="265" y1="24" x2="258" y2="24" stroke="#163d34" stroke-width="2"/><line x1="265" y1="207" x2="258" y2="207" stroke="#163d34" stroke-width="2"/></svg><figcaption>Columns are P and Q. The rows indicate D(2), D(3) and D(5), respectively. A 1 means the denominator is permitted there.</figcaption></figure>
+<h2>Can a product be inverted on a larger set?</h2>
+<p class="math" data-tex-display="D(fg)=D(f)\cap D(g)" style="--fit:10.19cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo stretchy="false">(</mo><mi>f</mi><mi>g</mi><mo stretchy="false">)</mo><mo>=</mo><mi>D</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo><mo>∩</mo><mi>D</mi><mo stretchy="false">(</mo><mi>g</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">D(fg)=D(f)\cap D(g)</annotation></semantics></math></span></p>
+<p>If either factor belongs to a prime ideal then so does the product by the ideal property. If the product belongs, primality gives one factor in the prime. Negate this statement carefully. Which connective replaces “or”?</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>Avoiding the product means avoiding both factors. Here D(2) and D(3) cover the two points but have empty intersection, since D(6)=D(0) is empty. For comparison D(2) and D(5) overlap exactly at Q.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The first row shows D(2×3). The second shows D(2×5). Multiplication acts like taking the common allowed columns."><rect x="140.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="140.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="230.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><line x1="135" y1="24" x2="135" y2="146" stroke="#163d34" stroke-width="2"/><line x1="135" y1="24" x2="142" y2="24" stroke="#163d34" stroke-width="2"/><line x1="135" y1="146" x2="142" y2="146" stroke="#163d34" stroke-width="2"/><line x1="265" y1="24" x2="265" y2="146" stroke="#163d34" stroke-width="2"/><line x1="265" y1="24" x2="258" y2="24" stroke="#163d34" stroke-width="2"/><line x1="265" y1="146" x2="258" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The first row shows D(2×3). The second shows D(2×5). Multiplication acts like taking the common allowed columns.</figcaption></figure>
+
+<div class="lab"><h3>Can both denominators be used here?</h3>
+<p>Choose two residues f and g. At each point reduce the denominators and their product in the indicated field. Predict whether the two opens cover the space and whether they overlap.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>First denominator f<select><option value="2">2</option><option value="0">0</option><option value="1">1</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label><label>Second denominator g<select><option value="3">3</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="4">4</option><option value="5">5</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">Union size 2. Intersection size 0. The opens cover both points. There is no common point.</p>
+<figure><svg viewBox="0 0 400 269" role="img" aria-label="Union size 2. Intersection size 0. The opens cover both points. There is no common point."><text x="141" y="29" fill="#153b32" font-size="18" text-anchor="middle">P · mod 2</text><text x="36" y="76" fill="#153b32" font-size="17" text-anchor="middle">f</text><rect x="73" y="47" width="136" height="46" fill="#f5dfce" rx="4"/><text x="141" y="76" fill="#9c411d" font-size="17" text-anchor="middle">0   excluded</text><text x="36" y="132" fill="#153b32" font-size="17" text-anchor="middle">g</text><rect x="73" y="103" width="136" height="46" fill="#c8e4d0" rx="4"/><text x="141" y="132" fill="#076656" font-size="17" text-anchor="middle">1   allowed</text><text x="36" y="188" fill="#153b32" font-size="17" text-anchor="middle">fg</text><rect x="73" y="159" width="136" height="46" fill="#f5dfce" rx="4"/><text x="141" y="188" fill="#9c411d" font-size="17" text-anchor="middle">0   excluded</text><text x="295" y="29" fill="#153b32" font-size="18" text-anchor="middle">Q · mod 3</text><rect x="227" y="47" width="136" height="46" fill="#c8e4d0" rx="4"/><text x="295" y="76" fill="#076656" font-size="17" text-anchor="middle">2   allowed</text><rect x="227" y="103" width="136" height="46" fill="#f5dfce" rx="4"/><text x="295" y="132" fill="#9c411d" font-size="17" text-anchor="middle">0   excluded</text><rect x="227" y="159" width="136" height="46" fill="#f5dfce" rx="4"/><text x="295" y="188" fill="#9c411d" font-size="17" text-anchor="middle">0   excluded</text><text x="200" y="246" fill="#153b32" font-size="17" text-anchor="middle">Product modulo 6 = 0</text></svg>
+<figcaption>Columns are the two prime points. Each cell gives the residue after reduction. Green means nonzero and therefore invertible in that field. The last row is the common domain. For a cover, inspect whether every column has at least one nonzero denominator.</figcaption></figure></div></details>
+<p class="reason">This identity allows two local formulas to be compared in one ring where their two denominators are simultaneously invertible.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>On Spec ℚ[t], do D(t) and D(t−1) cover? Is their intersection empty? Give a point in the intersection if possible.</p>
+<details class="hint"><summary>One hint</summary><p>A missed prime contains both polynomials. To find a common point, try t=2.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>They cover because a missed prime would contain t−(t−1)=1. Their intersection contains (t−2), since at t=2 both denominators are nonzero. It also contains the generic point.</p><p class="answer-note">A cover asks that at least one denominator work at every point. An intersection asks that all the stated denominators work at the particular point.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://stacks.math.columbia.edu/tag/00DY">The Stacks Project · The spectrum of a ring</a></p>
+<div class="book-links"><a href="build-a-spectrum.html">Review · 313 · How many points does a ring with six elements have?</a>
+<a href="two-branches.html">Previous · 315 · Where do two components meet?</a>
+<a href="invert-a-branch.html">Next · 317 · How can a nonzero element become zero?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+
+  function draw(f,g){
+    const places=[2,3],values=[f,g,(f*g)%6], names=["f","g","fg"];
+    let shapes="",union=0,intersection=0;
+    for(const [j,p] of places.entries()){
+      const x=141+154*j;
+      shapes+=text(x,29,(j?"Q":"P")+" · mod "+p,dark,18);
+      if(f%p||g%p)union++;
+      if(f%p&&g%p)intersection++;
+      values.forEach((a,i)=>{
+        const y=70+56*i, v=a%p;
+        if(!j)shapes+=text(36,y+6,names[i],dark,17);
+        shapes+=box(x-68,y-23,136,46,v?"#c8e4d0":"#f5dfce");
+        shapes+=text(x,y+6,v?v+"   allowed":"0   excluded",v?green:rust,17);
+      });
+    }
+    shapes+=text(200,246,"Product modulo 6 = "+values[2],dark,17);
+    return {shapes,message:"Union size "+union+". Intersection size "+intersection+". "+(union===2?"The opens cover both points.":"The opens miss at least one point.")+" "+(intersection?"A common chart survives.":"There is no common point.")};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

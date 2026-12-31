@@ -1,0 +1,542 @@
+{
+  "units": [
+    {
+      "unit": 11,
+      "id": "trace-lab",
+      "title": "What a local factor remembers",
+      "base": "finite-fields",
+      "art": "orbits",
+      "intro": "Start here for Volume II. Rebuild a local polynomial from seven dots and the point at infinity, use it twice and catch an incorrect prediction over a larger field.",
+      "field": "Arithmetic geometry and linear algebra meet at the trace. Two constructions can share a polynomial without sharing a preferred matrix. The Langlands comparison makes sense because it specifies which data should agree.",
+      "first": "Draw the five columns at 5. Add infinity, write the baseline and compute the trace. Construct a matrix with that trace and determinant. Reverse its characteristic polynomial.",
+      "middle": "Obtain the series coefficient and the trace of the square separately. Test a predicted extension count by sorting the new points into cycles.",
+      "last": "Change bases, compare an identity with a shear and mark the exact information that a matching polynomial leaves out. Finish with an audit at 13.",
+      "checkpoint": "Explain why the coefficient at p² and the trace over the quadratic extension differ by p. Repair a faulty count in two independent ways."
+    },
+    {
+      "unit": 12,
+      "id": "tensor-rank-lab",
+      "title": "What does a tensor need?",
+      "base": "tensor",
+      "art": "tensor",
+      "intro": "Learn to certify a claim about a small tensor. Start with two inputs and finish by explaining why exact rank and approximation can disagree.",
+      "field": "Multilinear algebra organizes measurements with several inputs. An invariant that survives all allowed changes can give a lower bound. Arithmetic tensor geometry adds placement and restrictions on approximation to this question.",
+      "first": "Use a price table to discover bilinearity and the tensor product. Choose a measuring rule in a tilted basis before applying it to one tensor slot.",
+      "middle": "Rearrange a cube into a matrix. Test its rank across several cuts, assemble blocks and examine what local linear maps can destroy.",
+      "last": "Find a rank-three array whose ordinary flattenings have rank two. Approach it by two simple terms. Finish by proving both bounds for a fresh array.",
+      "checkpoint": "Give a decomposition and an independent lower bound. Say whether that lower bound survives a real limit."
+    },
+    {
+      "unit": 13,
+      "id": "fibers-lab",
+      "title": "What survives a collision?",
+      "base": "geometry",
+      "art": "curve",
+      "intro": "Follow two roots until they meet. Build the ring that remembers the collision and find a first-order path that cannot be extended another step.",
+      "field": "Algebraic geometry attaches rings of functions to spaces. Those rings remember how equations vanish. This extra information connects the local geometry of a curve to jets and to branching in a spectral cover.",
+      "first": "Take slices of x²=t. Recover a linear function from two evaluations and see why the two readings become dependent at t=0.",
+      "middle": "Evaluate a polynomial over the dual numbers. Compare a smooth point with a crossing and keep the quadratic term that obstructs a lift.",
+      "last": "Divide near a point, then change the ground field. In the workshop reconstruct the missing measurement of a double point using a derivative.",
+      "checkpoint": "Distinguish an absent rational root from a double root. Test a direction modulo t² and decide whether it lifts modulo t³."
+    },
+    {
+      "unit": 14,
+      "id": "lift-lab",
+      "title": "What one more digit can tell you",
+      "base": "precision",
+      "art": "precision",
+      "intro": "Build a residue tower, diagnose a failed lift and compare three ways of recording the next digit. A worked problem connects ordinary jets with arithmetic correction terms.",
+      "field": "Local arithmetic studies a number through the powers of a chosen prime. It supplies one notion of approximation for the later arithmetic tensor questions. The analogy with polynomial jets has a boundary at carrying.",
+      "first": "Separate a shrinking ideal, a growing quotient and a single graded piece. Add two pairs of digits in different rings to expose a carry.",
+      "middle": "Recognize −1 in an endless ternary expansion. Refine an inverse by squaring its error. Compare a simple root with a branch of roots that eventually stops.",
+      "last": "Decode a p-derivation and then multiply Witt pairs through ghost readings. The workshop asks which measurement actually picks the next lift.",
+      "checkpoint": "Lift a root in two stages. Explain why a zero derivative leaves two outcomes possible, and recover a digit from a corrected reading."
+    },
+    {
+      "unit": 15,
+      "id": "wave-lab",
+      "title": "What can a wave explain?",
+      "base": "primes",
+      "art": "wave",
+      "intro": "Make a pulse out of four rotations. Remove one frequency, find the resulting error, then use that experience to read a prime-count plot critically.",
+      "field": "Finite harmonic analysis converts shifts into multiplication by complex numbers. Analytic number theory uses oscillations on a logarithmic axis in a different setting. Keep the exact finite calculation beside the limiting arithmetic formula.",
+      "first": "Build clock characters, test their orthogonality and reconstruct a pulse. Put the averaging factor in the coefficient formula.",
+      "middle": "Shift the pulse, smooth it and remove a frequency. Compare a five-turn wave with a one-turn wave to see how a sampling grid can hide motion.",
+      "last": "Calculate real prime-power jumps and mark a logarithmic period. In the workshop explain why a prime power, a zero and a wave contribution play three distinct roles.",
+      "checkpoint": "Reconstruct a signal by hand and catch a misleading interpretation of a finite plot. Give the correct midpoint at a jump."
+    },
+    {
+      "unit": 16,
+      "id": "symmetry-lab",
+      "title": "What does symmetry preserve?",
+      "base": "representations",
+      "art": "orbits",
+      "intro": "Use the six moves of a triangle to construct a representation, split it into pieces and predict the trace of a new operator. Find out which numbers survive a relabeling.",
+      "field": "Finite group representation theory turns symmetry into linear maps. Its characters measure traces. A filter that respects the action can be studied one invariant piece at a time, an elementary way into the language of operators on forms.",
+      "first": "Multiply two permutation matrices in both orders. Count fixed vertices, average the six moves and recover the fixed line.",
+      "middle": "Find the zero-sum plane and prove it has no common invariant line. Weigh character values by class size and split the tensor square into irreducible pieces.",
+      "last": "Classify all filters compatible with relabeling. Count closed walks in a triangle, then distinguish a symmetry from an operator that respects the symmetries.",
+      "checkpoint": "Decompose a four-dimensional action and read a filter trace from its blocks. Explain which hypotheses permit a character calculation."
+    },
+    {
+      "unit": 17,
+      "id": "zeta-lab",
+      "title": "What does an Euler product count?",
+      "base": "modular-forms",
+      "art": "prime",
+      "intro": "Start from one irreducible quadratic, count divisors, recover point counts and compare the result with a modular coefficient. Learn to label every variable in a local factor.",
+      "field": "Arithmetic geometry and modular forms meet at a common local polynomial. A place of a curve over a finite field and a prime of the rational numbers supply different product indices. Distinguishing them is essential to reading the Langlands dictionary.",
+      "first": "Use squaring to follow two conjugate roots. Recover counts of closed points from counts over larger fields and list all divisors of degree two.",
+      "middle": "Add infinity and take a logarithmic derivative. Interpret the numerator of the elliptic curve zeta function and the denominator of a local L-factor.",
+      "last": "Apply a Hecke relation, twist a curve and compare three series. Demand a modular input independent of the point count before claiming an observed match.",
+      "checkpoint": "Compute a Fourier coefficient, a power trace and an extension count from one polynomial. Use the correct orbit count as a check."
+    },
+    {
+      "unit": 18,
+      "id": "legs-lab",
+      "title": "Build a shtuka on one line",
+      "base": "shtukas",
+      "art": "curve",
+      "intro": "Work on two charts of the projective line. Compute a divisor, count sections, remove one local coefficient and close a rank-one shtuka with explicit legs.",
+      "field": "The geometry of bundles over a function field supplies examples for the Langlands correspondence. A modification controls local changes. The closing condition adds arithmetic to this picture by using Frobenius in the parameter direction.",
+      "first": "Change coordinates at infinity and account for every order in a principal divisor. Write a frame change for a line bundle and test whether a section extends.",
+      "middle": "Count independent sections and compute an obstruction on the overlap. Impose one vanishing condition, then choose a direction inside a two-dimensional fiber.",
+      "last": "Separate coefficient Frobenius from powering the curve variable. Give a modification off two legs and a global closing map. Audit a second diagram for a missing pole.",
+      "checkpoint": "Write down a complete rank-one example on the projective line and identify the domain of every arrow. Explain which step would change over an extension of the base field."
+    },
+    {
+      "unit": 19,
+      "id": "spectral-lab",
+      "title": "From a matrix to a spectral cover",
+      "base": "geometric-langlands",
+      "art": "roots",
+      "intro": "Build a two-sheeted cover, follow a root around a loop and reconstruct a matrix from its spectral algebra. Diagnose the difference between branching and a singularity.",
+      "field": "In complex algebraic geometry the Hitchin map packages characteristic coefficients of a Higgs field. Spectral data help explain its fibers. This geometry provides background for geometric Langlands while the correspondence itself asks for different objects.",
+      "first": "Change coordinates and frames. Track how a one-form and a quadratic differential turn a local matrix polynomial into a geometric equation.",
+      "middle": "Compare two repeated eigenvalues, distinguish smooth ramification from a crossing and compute the permutation of sheets around a loop.",
+      "last": "Reconstruct the operator by multiplication and distinguish two actions with the same polynomial. Check the symplectic meaning of Lagrangian and the role of a line bundle upstairs.",
+      "checkpoint": "Inspect the discriminant, both partial derivatives and the lifted loop of a fresh cover. State the extra data needed before making a global claim."
+    },
+    {
+      "unit": 20,
+      "id": "comparison-lab",
+      "title": "How to defend a tensor bound",
+      "base": "tensor",
+      "art": "tensor",
+      "intro": "End Volume II by comparing two arrays with identical cut ranks. Read the two-error assumptions and give a short, conditional argument about the weight of a wire product.",
+      "field": "Arithmetic tensor geometry asks what remains possible when tensor factors have locations and approximations have arithmetic constraints. The preprints supply claims to read critically. The classroom calculations test examples and the use of hypotheses.",
+      "first": "Compute a half-perimeter weight and the capacities of wire cuts. Build two tensors that tie in all three cuts. Evaluate the paper’s separate geometric estimate.",
+      "middle": "Check the decomposition entry by entry and test the sign of the finite stability prefactor. Divide a deficit and a logarithmic summand count by n to read the asymptotic assumptions.",
+      "last": "Read the companion theorem on a scalar and a diagonal matrix. Return to the planar theorem and defend one precise lower bound aloud.",
+      "checkpoint": "Give the arithmetic, the conditional inference, the source and a case where the inference no longer follows. Name exactly what you checked yourself."
+    },
+    {
+      "unit": 21,
+      "id": "tensor-frames",
+      "title": "Which way do the indices move?",
+      "base": "tensor-rank-lab",
+      "art": "convergence",
+      "intro": "Start Volume III with the difference between a physical vector and its coordinates. Use one tilted basis to check covectors, metrics and partial traces.",
+      "field": "Multilinear algebra distinguishes a factor from its dual. This makes contractions meaningful when coordinates change. The same distinction will decide which wires can be joined in a tensor network.",
+      "first": "Rewrite one vector in a new frame and recover the same reading with a transformed row. Label the slots of a mixed tensor.",
+      "middle": "Test two transformation rules on one matrix. Introduce a metric only when a vector must become a measuring rule, then sum a repeated index.",
+      "last": "Move a sensor backward, trace out one slot of a two-label operator and find a numerical counterexample to an incorrect basis change.",
+      "checkpoint": "Given the intended inputs of a table, transform it correctly and recover an invariant scalar. Explain why a metric was or was not needed."
+    },
+    {
+      "unit": 22,
+      "id": "tensor-rings",
+      "title": "What changes with the ground ring?",
+      "base": "geometry",
+      "art": "precision",
+      "intro": "Resolve the notation A ⊗ℚ ℝ, then compute examples where tensoring loses a generator or destroys an injection. Use these calculations to compare rational and finite fibers.",
+      "field": "Commutative algebra explains how tensor products transport equations and modules. Arithmetic geometry uses those changes to pass between models over the integers and fibers over fields.",
+      "first": "Turn a finite clock into an integer module. Move a scalar legally across a tensor product and test how changing the ground field alters that move.",
+      "middle": "Extend a polynomial quotient to the reals. Check why reduction requires an integral starting model. Prove the quotient rule using two inverse maps.",
+      "last": "Calculate common torsion, rationalize a module and exhibit a failed injection. Complete a comparison of three coefficient fields.",
+      "checkpoint": "Starting with generators and relations, predict the dimension and identify the surviving generators in each fiber. Explain the required coefficient map."
+    },
+    {
+      "unit": 23,
+      "id": "tensor-powers",
+      "title": "Symmetry, area and tensor powers",
+      "base": "tensor-frames",
+      "art": "roots",
+      "intro": "Split a tensor square into symmetric and alternating parts. Recover signed area, determinants and the mixed term that distinguishes a modular coefficient from an extension count.",
+      "field": "Multilinear algebra studies what is kept when tensor slots can be permuted. The resulting representations supply new traces from old ones, a model for transforming parameters in the Langlands program.",
+      "first": "Flip a table and separate its two symmetries. Count monomials of a cube and account for every mixed coefficient.",
+      "middle": "Build the wedge product from a repeated-direction rule. Interpret a determinant as a one-dimensional action, then transport a tilted area using minors.",
+      "last": "Split the tensor square and check what fails in characteristic two. Return to the Frobenius example and assign each trace to a different space.",
+      "checkpoint": "Given only a trace and determinant, compute traces on four actions. Explain why the symmetric square contains one mixed monomial."
+    },
+    {
+      "unit": 24,
+      "id": "network-lab",
+      "title": "How to read a tensor network",
+      "base": "tensor-frames",
+      "art": "tensor",
+      "intro": "Read free legs, choose a contraction order and construct a chain that recognizes a pattern in a string. Use a matrix cut to certify the necessary internal dimension.",
+      "field": "Tensor networks organize repeated multilinear contractions. They provide a useful language for global constraints produced by local rules. The weighted wire products in the planar research papers have additional geometric and arithmetic conditions.",
+      "first": "Predict an output shape from a diagram. Compare two evaluation orders, then find the minimal bond for a matrix factorization.",
+      "middle": "Change hidden coordinates without changing the output. Build parity and equality chains and derive a rank bound by freezing the crossing labels.",
+      "last": "Compare open and closed boundaries. Add chains by keeping their states in separate blocks. Finish with an optimal network for an exact-count constraint.",
+      "checkpoint": "Give all local matrices and boundaries, prove an invariant on prefixes and supply a lower bound from a flattening. Distinguish existence from optimality."
+    },
+    {
+      "unit": 25,
+      "id": "approximation-lab",
+      "title": "What does a small error mean?",
+      "base": "network-lab",
+      "art": "curve",
+      "intro": "Turn a unit circle into an ellipse. Derive a best rank-one matrix approximation and test why the conclusion can fail for tensors with three slots.",
+      "field": "Numerical linear algebra and tensor approximation share a need to specify a measure of error. Arithmetic tensor geometry adds further conditions. Start by separating size of a residual, amplification of an input and attainable rank.",
+      "first": "Compare scattered and concentrated residuals. Derive the largest stretch and use column inner products to find principal directions.",
+      "middle": "Split a matrix into singular terms. Prove a sharp rank-one error bound and convert a relative tolerance into a rank choice.",
+      "last": "Change units and compare measurements. Find a sequence of two-term tensors with no nearest limiting approximation of that rank. Track error through a second map.",
+      "checkpoint": "Give two different relative error decisions on the same matrix and explain the limits of carrying an SVD result to a higher-order tensor."
+    },
+    {
+      "unit": 26,
+      "id": "tensor-varieties",
+      "title": "Geometry of simple tensors",
+      "base": "geometry",
+      "art": "curve",
+      "intro": "See a rank-one table as a point on a surface. Draw lines through pure tensors, follow a collision into a tangent and test a rank claim by factoring a quadratic.",
+      "field": "Projective algebraic geometry studies equations unchanged by overall scaling. The Segre and Veronese maps turn a choice of tensor building blocks into geometric objects whose spans record decomposition problems.",
+      "first": "Find a rank-one surface in one chart. Recover two projective directions and classify the lines obtained by fixing one factor.",
+      "middle": "Restrict to repeated directions, then follow a secant toward a tangent. Differentiate a moving pure tensor to connect border rank with jets.",
+      "last": "Compare allowed fields and weights, test plane coordinates with a Plücker relation and use two matrix slices to detect exact rank.",
+      "checkpoint": "For a pencil of two independent slices, locate the rank-one directions and explain how the choice of real or complex coefficients affects the answer."
+    },
+    {
+      "unit": 27,
+      "id": "exactness-lab",
+      "title": "Kernels, quotients and homology",
+      "base": "tensor-rings",
+      "art": "convergence",
+      "intro": "Find a missing direction in a sequence of maps. Fill a loop, compute its homology and apply the same test to a relation that disappears when you change fields.",
+      "field": "Homological algebra measures what survives after allowed identifications and where exactness fails. Derived language in geometry builds on this distinction between generators and relations.",
+      "first": "Compare image and kernel. Count dimensions in a short exact sequence and test whether representatives can be chosen additively.",
+      "middle": "Write both boundary matrices for a triangle. Fill a face and count connected components, loops and alternating sums.",
+      "last": "Use a free resolution to compute a tensor product and its first Tor group. Diagnose a change of coefficients on two independent relations.",
+      "checkpoint": "Produce explicit witnesses for kernel and quotient classes after reduction. Use an Euler characteristic as a consistency test and say what it misses."
+    },
+    {
+      "unit": 28,
+      "id": "gluing-lab",
+      "title": "Can the local data live together?",
+      "base": "exactness-lab",
+      "art": "orbits",
+      "intro": "Convert two local scales, solve a graph of comparisons and detect a mismatch around a loop. Use cohomology to distinguish repairable differences from a global obstruction.",
+      "field": "This introduction to cellular sheaves and linear algebra on graphs uses finite spaces and maps. It provides a concrete model of compatibility before returning to local systems, cohomology and arithmetic trace functions.",
+      "first": "Convert different units into a shared edge space. Build a coboundary matrix and describe the sections by its kernel.",
+      "middle": "Test an edge list against the cycle condition. Use the graph Laplacian to measure disagreements and repair a loop in least squares.",
+      "last": "Change the transport on one edge and intersect the fixed spaces of two loop actions. Compare pointwise trace readings with the richer family of matrices.",
+      "checkpoint": "Solve a multiplicative transport problem and an additive discrepancy problem. Identify which part of each calculation requires agreement around the whole loop."
+    },
+    {
+      "unit": 29,
+      "id": "reciprocity-lab",
+      "title": "One sign at every prime",
+      "base": "representations",
+      "art": "prime",
+      "intro": "Compare an automorphism of the Gaussian field with a character on integers. Prove their matching rule at every odd prime, handle the exception and count sums of squares.",
+      "field": "Algebraic number theory and harmonic analysis meet in an explicit rank-one reciprocity example. The two-dimensional curve case will demand richer techniques, but the demand for identical local factors is already visible here.",
+      "first": "Factor a Gaussian integer and reduce its defining polynomial. Classify odd primes by watching Frobenius act on a fourth root of unity.",
+      "middle": "Split the permutation action into a fixed line and a sign line. Multiply their local polynomials and account separately for the ramified prime.",
+      "last": "Assemble the Gaussian zeta function. Recover a sum-of-two-squares count and distinguish a proof for every odd prime from a table of examples.",
+      "checkpoint": "Predict the Euler factors for two new primes and an ideal count for their product. Identify the general step that proves the sign match."
+    },
+    {
+      "unit": 30,
+      "id": "langlands-capstone",
+      "title": "Teach the local Langlands dictionary",
+      "base": "reciprocity-lab",
+      "art": "convergence",
+      "intro": "Carry a verified prime through a curve, a modular expansion and a tensor construction. Close this volume by teaching the comparison and naming the limits of your evidence.",
+      "field": "The unramified arithmetic and automorphic descriptions of a modular elliptic curve give matching local data in consistent normalizations. Functoriality asks about transforming these data while retaining a global interpretation. A research source needs a separate check of scope.",
+      "first": "Produce the trace at 13 from two independent calculations. Convert between arithmetic and unitary normalizations and recover the unordered pair of eigenvalues.",
+      "middle": "Twist the pair, compute its symmetric square, take its tensor product with another pair and dualize it. Track the signs, multiplicities and determinant.",
+      "last": "Distinguish a local recipe from a global transfer. Audit the range in a pinned formal declaration. Present the curve and the modular expansion at 17, then repeat the argument at 29.",
+      "checkpoint": "Explain a common Euler polynomial, derive two distinct second-degree numbers and use each correctly. Identify the external theorem and the evidence that a finite calculation cannot supply."
+    },
+    {
+      "unit": 31,
+      "id": "proof-tools",
+      "title": "How to turn a pattern into a proof",
+      "base": "langlands-capstone",
+      "art": "curve",
+      "intro": "Begin at the curve with seven columns. A cancellation looks convincing until you try five columns. Identify the assumption that would make the cancellation work for every prime in a whole class.",
+      "field": "Proof writing is the common skill behind algebra, counting and analysis. A pair of opposite inputs can explain a zero trace. A different argument about permitted exponents can explain a zero Fourier coefficient. Identifying the mechanism on each side makes the comparison meaningful.",
+      "first": "Group the seven columns into three pairs and one fixed input. Justify the grouping by proving a statement about maps that undo themselves. Check that a fiber count sees every point once.",
+      "middle": "Prove that relabeling can preserve a sum, that a degree bound can force two polynomials to agree and that the wrong coefficient ring can break the proof. Track which exponents survive a product.",
+      "last": "Use a failed lift and a successful rank certificate to practice proving two directions separately. Finish by repairing a false cancellation claim on ten labels.",
+      "checkpoint": "Classify the pairs and the fixed inputs without assuming the number of either. State precisely which weights have to vanish."
+    },
+    {
+      "unit": 32,
+      "id": "prime-spectra",
+      "title": "What the points of a ring see",
+      "base": "proof-tools",
+      "art": "curve",
+      "intro": "Build the spectrum of a ring from multiplication tests. Follow one equation with two branches and discover how a fraction can forget an entire branch.",
+      "field": "Commutative algebra lets us describe a geometric neighborhood by saying which elements are invertible there. This explains how schemes can remember both prime ideals and infinitesimal information that field-valued points miss.",
+      "first": "Separate prime ideals from maximal ones. List the points of a finite example and draw the generic points of a crossing.",
+      "middle": "Use open sets defined by a single function. Trace a fraction through a localization, identify a local unit and split a ring using idempotents.",
+      "last": "Compare the reduced and thickened versions of one point. Reconstruct what a map to a field can see and test what remains invisible.",
+      "checkpoint": "Given a product ring or a crossing, identify its prime points in the example, show what becomes invertible on a chart and name one piece of geometry lost there."
+    },
+    {
+      "unit": 33,
+      "id": "universal-maps",
+      "title": "Why a universal property determines an object",
+      "base": "prime-spectra",
+      "art": "tensor",
+      "intro": "Replace the instruction to memorize a tensor formula with a question about what maps must do. Build the comparison maps both ways and make uniqueness do the last step.",
+      "field": "Category theory studies mathematical objects through maps and their composition. The tensor product turns a two-input rule into a linear map. The same reasoning underlies products of spaces and gluing conditions for local data.",
+      "first": "Read arrows as typed functions. Reverse the direction on measuring rules. Compare changing coordinates with a rule that works in every space.",
+      "middle": "Construct products, sums and matching pairs. Prove uniqueness by testing projections or generators instead of listing every possible formula.",
+      "last": "Build a tensor product from relations and move one input into a space of maps. Use the resulting dictionary to recover a linear transformation without choosing a preferred basis.",
+      "checkpoint": "Write the input and output of every arrow. Prove existence and uniqueness separately, then show why two successful constructions must agree up to a unique compatible isomorphism."
+    },
+    {
+      "unit": 34,
+      "id": "scheme-fibers",
+      "title": "How to build a fiber from equations",
+      "base": "universal-maps",
+      "art": "curve",
+      "intro": "A pair of roots can disappear, merge or move into a larger field. Use affine schemes to describe all three changes with the same tensor calculation.",
+      "field": "Algebraic geometry turns a map of rings around to obtain a map of spaces. In an affine fiber product, the tensor product of rings forces the two ways of reading a base coordinate to agree.",
+      "first": "Follow a ring map to a map on prime ideals. Test an affine point by assigning values in a field, then change the test ring.",
+      "middle": "Bring two maps together over a common base. Compute the quotient ring of their fiber product and derive a fiber by specializing the parameter.",
+      "last": "Compare a crossing, a tangency and a nonreduced fiber. Use first-order directions to distinguish equal lists of ordinary points.",
+      "checkpoint": "Write both maps of rings before taking the tensor product. Recover the intersection equation, its length in a finite example and a direction an ordinary point misses."
+    },
+    {
+      "unit": 35,
+      "id": "gluing-proofs",
+      "title": "When do the local solutions fit together?",
+      "base": "scheme-fibers",
+      "art": "curve",
+      "intro": "Glue functions and line bundles on a projective line. When a local repair fails, isolate the exact coefficient standing in the way.",
+      "field": "Sheaf theory specifies which local data determine global ones. A two-chart computation of cohomology turns a failure to glue into a quotient one can write down and measure. This provides background for the geometry of bundles and shtukas.",
+      "first": "Write a restriction, test the two sheaf conditions and compare functions near a point. Use a two-open cover to glue fractions by a direct calculation.",
+      "middle": "Convert between the coordinates t and 1/t. Work with transition multipliers for line bundles and count all compatible polynomial sections.",
+      "last": "Split Laurent polynomials into correctable parts. List the surviving powers and relate them to a two-chart obstruction. Check the dimension balance for a fresh degree.",
+      "checkpoint": "Prove a particular overlap term cannot be removed. Exhibit the allowed corrections for the remaining terms and state which cover and line bundle were used."
+    },
+    {
+      "unit": 36,
+      "id": "analytic-proofs",
+      "title": "When may we use an infinite series?",
+      "base": "gluing-proofs",
+      "art": "convergence",
+      "intro": "Formal calculations and numerical limits answer different questions. Rebuild a coefficient extraction, estimate the tail of a series and find where a tempting infinite rearrangement stops being justified.",
+      "field": "Complex analysis explains when infinite expansions define functions and when one can differentiate or recover coefficients. The modular product can also be studied formally, one degree at a time. That distinction saves a large analytic detour in the final proof.",
+      "first": "Use a geometric remainder to prove convergence on a disk. Bound all tails at once on a smaller disk and recover a coefficient by averaging on a circle.",
+      "middle": "Separate holomorphic behavior from dependence on a conjugate. Use a derivative test and a power-series argument to see when agreeing at many points forces equality.",
+      "last": "Prove a tail estimate for a Dirichlet series. Compare the finite Euler calculation with an infinite one, and decide whether stabilization or convergence justifies the step in front of you.",
+      "checkpoint": "Give a numerical bound and a formal cutoff for two different questions about the same product. Explain why neither automatically answers the other."
+    },
+    {
+      "unit": 37,
+      "id": "square-characters",
+      "title": "How a sign can count a curve",
+      "base": "analytic-proofs",
+      "art": "orbits",
+      "intro": "Replace a search through all possible y values by a sign for each x. Derive the sign from multiplication and use it to cancel a sum for a whole class of primes.",
+      "field": "Elementary number theory meets harmonic analysis in a multiplicative character. The square indicator turns a point count into a sum. Negation acts on that sum in a way controlled by the residue of the prime modulo four.",
+      "first": "Count the nonzero squares by examining the fibers of the squaring map. Prove the multiplication rule and determine the sign of minus one.",
+      "middle": "Use a sign table to count the roots of a quadratic. Relabel a finite sum to show why some character sums vanish and others leave a correction.",
+      "last": "Apply the rule to odd polynomials, including the running cubic. Test the same method on an even polynomial and explain the obstruction at a prime congruent to one modulo four.",
+      "checkpoint": "Derive the number of points from scratch, including zero inputs. Identify exactly where the assumption on the prime enters."
+    },
+    {
+      "unit": 38,
+      "id": "symmetry-proofs",
+      "title": "How symmetry forces a decomposition",
+      "base": "square-characters",
+      "art": "tensor",
+      "intro": "Learn why averaging selects a fixed part, why an invariant subspace can have a compatible complement and how a trace detects a copy hidden in a tensor product.",
+      "field": "Representation theory packages a symmetry into a family of linear maps. Averaging a symmetry on a space of maps turns a character calculation into a dimension. This is the finite-group version we can prove completely.",
+      "first": "Start with a two-element group. Construct an averaging projection and a complement, then identify the field condition needed for the construction.",
+      "middle": "Study equivariant maps through their kernels and images. Derive the scalar conclusion of Schur’s lemma and find what changes with the coefficient field.",
+      "last": "Let the group act on linear maps. Compute a trace average as the dimension of an invariant space and use it to decompose a tensor square for the symmetries of an equilateral triangle.",
+      "checkpoint": "Build the projector or justify its existence. Recover a multiplicity from a character calculation and verify the total dimension independently."
+    },
+    {
+      "unit": 39,
+      "id": "determinant-proofs",
+      "title": "Why a trace predicts an infinite sequence",
+      "base": "symmetry-proofs",
+      "art": "convergence",
+      "intro": "Use a two-by-two determinant to derive the equations for all powers of a matrix. Prove what the trace, the symmetric powers and the orbit count have in common.",
+      "field": "Linear algebra and formal power series explain the algebra of local Euler factors. Reading the roots as Frobenius eigenvalues and reading them as an automorphic parameter require their own inputs. This unit labels those inputs explicitly.",
+      "first": "Multiply out the characteristic identity, then prove a recurrence for the traces of powers. Check a repeated-root matrix without assuming it has an eigenbasis.",
+      "middle": "Invert the local polynomial, build the symmetric-power coefficients and separate those coefficients from the power traces using a logarithmic derivative.",
+      "last": "Translate powers into fixed points with the curve theorem stated as an input. Sort the fixed points by orbit size and predict the complete zero-trace sequence.",
+      "checkpoint": "Derive the recurrence with both initial values. Use the correct second-order quantity for each question and explain the theorem needed for the geometric interpretation."
+    },
+    {
+      "unit": 40,
+      "id": "prime-proof",
+      "title": "Prove a match at infinitely many primes",
+      "base": "determinant-proofs",
+      "art": "curve",
+      "intro": "Prove the two local denominators agree for every prime congruent to 3 modulo 4. The two explanations use independent inputs. Defend the scope of the result at a new prime.",
+      "field": "Arithmetic geometry meets modular forms and tensor algebra. The count comes from a symmetry of the cubic. The modular coefficient vanishes because of a constraint on possible exponents. A common polynomial then transports both answers through representation operations.",
+      "first": "Prove that the target primes are infinite. Check good reduction, count the missing point at infinity and remove the affine excess by a sign-reversing symmetry.",
+      "middle": "Start again from the modular product. Prove its coefficients stabilize and show why the target powers are absent. Assemble the two sides without using the desired match as an input.",
+      "last": "Push the common polynomial through a symmetric square and a quadratic extension. Audit an attempted generalization at 5. Present the whole proof with all hypotheses visible.",
+      "checkpoint": "Explain why the two zeros were obtained independently, what the local factor implies and where a general modularity theorem would still be needed."
+    }
+  ],
+  "path": {
+    "id": "tensor-path",
+    "title": "The tensor path",
+    "intro": "Follow one calculation from a matrix to a tensor and on to an arithmetic bound. This selection crosses all three volumes. Each group of four lessons ends with a question to answer aloud.",
+    "field": "Multilinear algebra starts with a question about a table. Which measurements survive when you change how it is written? The arithmetic papers ask for bounds under particular allowed operations. Use the numbers in the seven stops to follow the checklist across the three volumes.",
+    "stops": [
+      {
+        "title": "From one input to two",
+        "lessons": [
+          8,
+          91,
+          111,
+          112
+        ],
+        "guide": "If you know how a matrix acts on a column, you have the first tool. Lay a price on each pair of choices. How many independent numbers does the rule need?",
+        "prompt": "For inputs with two and three coordinates, argue why six prices suffice. Ask what would fail if a fixed booking fee were added.",
+        "answer": "The six basic pairs determine a bilinear price by expansion. A fixed nonzero fee survives when one input is zero, but a linear rule must send zero to zero."
+      },
+      {
+        "title": "A vector and the rule that measures it",
+        "lessons": [
+          113,
+          114,
+          201,
+          202
+        ],
+        "guide": "Read a covector as a row that turns a column into a number. When you double a basis vector, the coordinate and the price per coordinate change in opposite directions.",
+        "prompt": "Measure (6,4) with the row (2,1). Double the first basis vector. Find a new column and row that reproduce the reading.",
+        "answer": "The column becomes (3,4), while the row becomes (4,1). The reading is 16 in each frame. These transformations explain why joining a slot to a dual slot makes sense."
+      },
+      {
+        "title": "How many simple pieces?",
+        "lessons": [
+          92,
+          93,
+          115,
+          117
+        ],
+        "guide": "Use a single shared bit. Write its table as two product terms, then turn a cut of the table into a matrix. Can one term have produced the same matrix?",
+        "prompt": "Explain why the two end columns (1,0) and (0,1) are decisive. Which part of the argument is a lower bound?",
+        "answer": "Those columns are independent. The matrix from one simple term has rank at most one, so at least two terms are needed. Writing down two terms gives the other inequality."
+      },
+      {
+        "title": "When two terms nearly suffice",
+        "lessons": [
+          118,
+          119,
+          248,
+          256
+        ],
+        "guide": "Take successive secants to a curve of simple tensors. A difference quotient uses two terms for each nonzero step. Watch what changes as the step tends to zero.",
+        "prompt": "Can the smallest attainable error be positive if the errors tend to zero? Can an exact rank-two fit exist for a tensor of rank three?",
+        "answer": "The infimum of the errors is zero. An attained zero would give a fit by at most two terms, contradicting rank three. A matrix approximation theorem needs care in higher order."
+      },
+      {
+        "title": "Turn a drawing into a computation",
+        "lessons": [
+          231,
+          233,
+          236,
+          237
+        ],
+        "guide": "Give each open line a row or column label. A joined line tells you to sum. Compare the size of a hidden label with the rank of the matrix seen across that cut.",
+        "prompt": "If two hidden labels with two and three choices cross the cut, what is the most independence the cut can carry?",
+        "answer": "At most six independent columns. Index the intermediate factorization by the six pairs. Repeated or vanishing columns can reduce the rank further."
+      },
+      {
+        "title": "Put the tensor in a metric space",
+        "lessons": [
+          94,
+          95,
+          191,
+          194
+        ],
+        "guide": "Keep the array fixed while moving the sites. Separate a measurement of array rank from the geometric weight assigned to a placed communication task.",
+        "prompt": "For three sites sharing one binary label, what happens when every side of a unit triangle doubles?",
+        "answer": "The half-perimeter grows from 3/2 to 3. Multiplication by log₂ 2 leaves those values unchanged. Each one-versus-two flattening still has rank two."
+      },
+      {
+        "title": "Defend a claim from a paper",
+        "lessons": [
+          96,
+          97,
+          197,
+          200
+        ],
+        "guide": "Write down the error, denominator, number of summands and target weight before using a bound. Say which hypotheses involve a whole sequence.",
+        "prompt": "Compare a sum with n² terms to a sum with 2ⁿ terms. What changes in a subexponential term allowance?",
+        "answer": "The normalized base-two logarithm is 2 log₂(n)/n in the first case and 1 in the second. Only the first tends to zero. Failing this test removes this inference. It does not supply a counterexample to the bound."
+      }
+    ]
+  },
+  "proof_path": {
+    "id": "proof-path",
+    "title": "The proof path",
+    "intro": "Start with seven columns of dots. End by proving a curve and a modular form give the same local factor at infinitely many primes. Four stops, sixteen lessons and one argument you can teach.",
+    "field": "Elementary number theory links an elliptic curve to a modular form through two independent zeros. The first comes from symmetry of the inputs, the second from the exponents of an infinite product. This proves one family of local matches in the modularity story.",
+    "stops": [
+      {
+        "title": "Find a pattern worth proving",
+        "guide": "Number theory begins with a table. Above each possible x, count the y values solving y²=x³−x. Group the columns, then look for an analogous shortcut for a product of polynomials.",
+        "prompt": "What does pairing prove at seven? What more would be needed to obtain an infinite statement? Why can a product have a missing power?",
+        "answer": "The three nonzero pairs each total two heights, and zero contributes one. This covers all seven inputs once. A general proof must explain the pair total at every allowed prime. In a product, exponents add, so a restricted list of input powers can exclude an entire class of output powers.",
+        "lessons": [
+          301,
+          302,
+          303,
+          306
+        ]
+      },
+      {
+        "title": "Prove the sign rule",
+        "guide": "Use elementary finite-field arithmetic. Each height gives one square, but each nonzero square receives two heights. Turn that fact into a sign and prove when negation reverses it.",
+        "prompt": "Why does changing x to −x exchange empty and double columns at seven? What happens to a root? Compare with five.",
+        "answer": "The cubic changes sign. At seven, −1 is a nonsquare, so multiplication by it flips the quadratic character. A root stays a root and retains a single height. At five, −1 is square, so the two nonzero targets from x=2 and x=3 both have two heights.",
+        "lessons": [
+          361,
+          362,
+          363,
+          364
+        ]
+      },
+      {
+        "title": "Finish the curve calculation",
+        "guide": "Move from a table to arithmetic geometry. Prove the target primes never run out, check that the cubic stays smooth, and locate the point that does not fit on the affine grid.",
+        "prompt": "Recover the completed count at 31. In which step did you use the congruence of the prime? Where did you use projective geometry?",
+        "answer": "Fifteen pairs contribute thirty points because 31 leaves remainder three and the character of −1 is negative. The fixed input zero contributes one. Setting Z=0 in the homogeneous cubic gives a single new point, so the count is 32 and the trace vanishes.",
+        "lessons": [
+          391,
+          392,
+          393,
+          394
+        ]
+      },
+      {
+        "title": "Give the product its own proof",
+        "guide": "Read the weight-two newform through its published product. Its allowed exponents settle the second number on an independent sheet of paper. Compare the two normalized local factors and explain the limits of the match.",
+        "prompt": "Teach the result at 43 without using one zero to deduce the other. What does testing five tell us about the scope of the proof?",
+        "answer": "At 43 there are 21 opposite pairs, one fixed input and one point at infinity, giving 44 points. Separately, the leading q shifts all possible exponents to one modulo four. Thus the common denominator is 1+43T². At five the trace and coefficient are both −2. Universal vanishing fails even though equality still holds there.",
+        "lessons": [
+          395,
+          396,
+          397,
+          400
+        ]
+      }
+    ]
+  }
+}

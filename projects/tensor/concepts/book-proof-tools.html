@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to turn a pattern into a proof · TENSOR</title><link rel="stylesheet" href="../course.css"><link rel="stylesheet" href="../study.css"></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="../index.html">Course home</a><a href="../curriculum.html">All 400 lessons</a><a href="../problem-book.html">Problem book</a><a href="../tensor-methods.html">Tensor methods</a><a href="../proof-book.html">Proof book</a><a href="../tensor-path.html">Tensor path</a><a href="../proof-path.html">Proof path</a><a href="../index.html#concepts">Concepts</a><a href="../instructor.html">Teach</a></nav>
+<p class="kicker">Concepts · Volume IV · Unit 31</p><h1>How to turn a pattern into a proof</h1><p>Proof writing is the common skill behind algebra, counting and analysis. A pair of opposite inputs can explain a zero trace. A different argument about permitted exponents can explain a zero Fourier coefficient. Identifying the mechanism on each side makes the comparison meaningful.</p></div></header>
+<main class="shell">
+<p class="volume-links"><a href="../proof-book.html#unit-31">View the ten lessons</a><a href="../index.html#concepts">Search all concepts</a></p><div class="cards">
+<article class="card" id="proof-by-pairing"><h3>Proof by pairing</h3>
+<p>To prove a total, split the objects into disjoint pairs whose combined contribution is known. Account for unpaired objects separately. Opposite inputs to an odd function give cancelling pairs, while zero needs its own check.</p><p class="illustration">Pair the integers 1 through 10 from the ends. Every pair sums to 11, so five pairs give 55 without ten additions.</p>
+<p><a href="../seven-columns.html">Apply it · 301 · What seven columns can teach us</a></p></article>
+<article class="card" id="involution-sum"><h3>Cancellation under an involution</h3>
+<p>An involution is a map that brings every input back after two applications. Its orbits have size one or two. If paired weights are negatives, only the fixed inputs can contribute to a finite sum.</p><p class="illustration">Negation of residues modulo 8 fixes both 0 and 4. Even perfect cancellation of the other six terms leaves two weights to inspect.</p>
+<p><a href="../cancel-by-return.html">Apply it · 302 · Which terms can be crossed out?</a></p></article>
+<article class="card" id="fiber-counting"><h3>Counting by fibers</h3>
+<p>For a map from a finite set X to a set Y, the fiber over y consists of all inputs mapped to y. The fibers partition X. Adding their sizes counts each input once, even if some outputs are missed.</p><p class="illustration">Send each die face to its parity. The even fiber is {2,4,6} and the odd fiber is {1,3,5}. Their sizes add to six.</p>
+<p><a href="../count-by-fibers.html">Apply it · 303 · How do we count without losing a point?</a></p></article>
+<article class="card" id="finite-permutation"><h3>An injection of a finite set into itself</h3>
+<p>If a map from a finite set to itself sends distinct inputs to distinct outputs, it hits every output. A list of n different entries drawn from a set of size n uses the whole set. Such a map rearranges any sum indexed by that set.</p><p class="illustration">Modulo 5 the list 2x reads 0,2,4,1,3 as x runs from 0 to 4. Each label appears once, so summing any weights in this order preserves the total.</p>
+<p><a href="../finite-relabeling.html">Apply it · 304 · When can we rename every term?</a></p></article>
+<article class="card" id="root-bound"><h3>Root bound over a field</h3>
+<p>A nonzero polynomial of degree d over a field has at most d distinct roots in that field. Each distinct root gives a linear factor, and cancelling a nonzero scalar is valid. Counting roots without a degree bound gives a weaker test.</p><p class="illustration">A quadratic vanishing at 0, 1 and 2 over the rationals must be the zero polynomial. Over the integers modulo 8, x²−1 has four roots.</p>
+<p><a href="../degree-bounds-roots.html">Apply it · 305 · How many tests can force a polynomial identity?</a></p></article>
+<article class="card" id="series-support"><h3>Support of a power series</h3>
+<p>The support is the set of exponents with nonzero coefficients. In a product, possible exponents are sums of input exponents. Some possible exponents can disappear when contributions cancel.</p><p class="illustration">The series 1+q²−3q⁷ has support {0,2,7}. The coefficient −3 has a sign and magnitude, but only the position 7 enters the support.</p>
+<p><a href="../four-step-support.html">Apply it · 306 · Which powers can appear before we expand?</a></p></article>
+<article class="card" id="lifting-obstruction"><h3>Obstruction to lifting a solution</h3>
+<p>Given a map from a finer ring to a coarser one, a solution downstairs lifts if it is the image of a solution upstairs. An obstruction is a condition forced by any lift that the proposed solution fails.</p><p class="illustration">Every integer reducing to zero modulo 3 has square zero modulo 9. Thus x²=3 has a solution modulo 3 with no lift modulo 9.</p>
+<p><a href="../lift-with-a-witness.html">Apply it · 307 · Can every solution downstairs be lifted?</a></p></article>
+<article class="card" id="rank-one-minors"><h3>Vanishing two-by-two minors</h3>
+<p>Over a field a matrix has rank at most one exactly when all its two-by-two determinants vanish. If a nonzero pivot exists, the rectangle equations express every row as a multiple of the pivot row. The zero matrix is the separate rank-zero case.</p><p class="illustration">The table with rows (2,4) and (3,6) has determinant 12−12=0. Its entries are the products of the column (2,3) and the row (1,2).</p>
+<p><a href="../count-the-rectangle.html">Apply it · 308 · Can a table certify its own rank?</a></p></article>
+<article class="card" id="matching-bounds"><h3>Matching upper and lower bounds</h3>
+<p>To prove that a minimum equals r, construct a candidate with cost r and prove that every candidate costs at least r. The two arguments answer different questions. For a tensor, a decomposition gives an upper bound and the matrix rank of an unfolding gives a lower bound.</p><p class="illustration">A matrix written as three outer products has rank at most three. If it also sends three inputs to independent outputs, the two bounds force rank exactly three.</p>
+<p><a href="../certify-both-bounds.html">Apply it · 309 · How do we know the construction is optimal?</a></p></article>
+<article class="card" id="fixed-term-test"><h3>Fixed terms in a cancellation argument</h3>
+<p>For a weighted involution, cancellation on the two-element orbits reduces the full sum to the fixed terms. Vanishing of the full sum then requires those remaining weights to add to zero. A proof should name every fixed input.</p><p class="illustration">For the rule x↦4−x modulo 10 the fixed inputs solve 2x=4. Both 2 and 7 work, so both weights must be included after the other pairs cancel.</p>
+<p><a href="../proof-workshop.html">Apply it · 310 · Workshop · Find the missing hypothesis</a></p></article>
+</div></main></body></html>

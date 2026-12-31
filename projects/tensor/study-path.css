@@ -1,0 +1,12 @@
+/* Extra navigation is visible only when the reader entered via the short path. */
+:is(#tensor-track, #proof-track):not(:target), .tensor-track[hidden] { display:none; }
+.tensor-track { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem 1rem; font:600 1rem/1.5 system-ui,sans-serif; }
+.tensor-track a { text-underline-offset:.17em; }
+:is(#tensor-track, #proof-track) { scroll-margin-top:1.4rem; padding:0 0 1rem; }
+:is(#tensor-track, #proof-track) a { color:#fff9e7; }
+:is(#tensor-track, #proof-track):target + nav { display:none; }
+main .tensor-track { margin:2rem auto .5rem; background:#e3eee0; color:#12352e; padding:.95rem; border-radius:.5rem; }
+main .tensor-track a { color:#075e51; }
+main .tensor-track label { flex-basis:100%; cursor:pointer; }
+main .tensor-track input { width:1.18rem; height:1.18rem; accent-color:#075e51; vertical-align:middle; }
+@media print { .tensor-track { display:none; } }

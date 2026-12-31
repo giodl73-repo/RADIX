@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>390 · Workshop · Rescue a wrong extension count · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-39">Volume IV</a><a href="curriculum.html#unit-39">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Workshop 390 · Why a trace predicts an infinite sequence</p><h1>Workshop · Rescue a wrong extension count</h1>
+<p>A solution sheet predicts 57 points over the field with 49 elements by subtracting −7 from 50. The arithmetic is flawless. Find the precise line where the wrong mathematical object entered.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-determinant-proofs.html#sequence-diagnostic">Diagnosing two local sequences</a></p>
+<p>At seven use P(T)=1+7T². The <a href="concepts/book-determinant-proofs.html#reciprocal-recurrence">reciprocal series</a> has second coefficient −7. The <a href="concepts/book-determinant-proofs.html#power-trace-recurrence">ordinary power trace</a> at two is −14. The first is a trace on three symmetric directions. The second describes two eigenvalues each squared.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="To audit a sequence, find its initial entry before checking the recurrence. The two rows first disagree again at degree two."><rect x="49" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="78" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="110" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="139" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="171" y="25.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="200" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−7</text><rect x="232" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="261" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="293" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="322" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">49</text><rect x="49" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="78" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="110" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="139" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="171" y="86.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="200" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−14</text><rect x="232" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="261" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="293" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="322" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">98</text><line x1="43.5" y1="24" x2="43.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="43.5" y1="24" x2="50.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="43.5" y1="146" x2="50.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="24" x2="356.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="24" x2="349.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="356.5" y1="146" x2="349.5" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>To audit a sequence, find its initial entry before checking the recurrence. The two rows first disagree again at degree two.</figcaption></figure>
+<h2>Can one row be reconstructed from the other?</h2>
+<p class="math" data-tex-display="s_n=h_n-p h_{n-2}" style="--fit:13.04cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub><mo>=</mo><msub><mi>h</mi><mi>n</mi></msub><mo>−</mo><mi>p</mi><msub><mi>h</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">s_n=h_n-p h_{n-2}</annotation></semantics></math></span></p>
+<p>For n≥2 write out hₙ as the sum of the mixed monomials in α and β, including both extremes. Since αβ=p, the interior terms are p times the list for degree n−2. What is left on subtraction?</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>Only αⁿ and βⁿ remain. This proves the diagnostic identity. For degree two use −7−7·1=−14, giving 64 points by the curve theorem. The proposed 57 would leave 49 points beyond the first eight, impossible to group into pairs.</p>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="The corrected total has an even excess above eight. The other excess is odd and violates the orbit test."><line x1="15" y1="168" x2="385" y2="168" stroke="#647b72" stroke-width="1"/><rect x="39.3067" y="151.5" width="76.0533" height="16.5" rx="4" fill="#086552"/><text x="77.3333" y="142.5" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">8</text><text x="77.3333" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">old</text><rect x="161.973" y="50.4375" width="76.0533" height="117.562" rx="4" fill="#086552"/><text x="200" y="41.4375" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">57</text><text x="200" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">predicted</text><rect x="284.64" y="36" width="76.0533" height="132" rx="4" fill="#086552"/><text x="322.667" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">64</text><text x="322.667" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">corrected</text></svg><figcaption>The corrected total has an even excess above eight. The other excess is odd and violates the orbit test.</figcaption></figure>
+
+<div class="lab"><h3>Ask two different questions of one polynomial</h3>
+<p>Pick a prime and an extension degree. Read along the two rows until the values separate. Decide which number belongs in the point count before checking the result.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Prime p<select><option value="7">7</option><option value="3">3</option><option value="5">5</option><option value="11">11</option><option value="13">13</option><option value="17">17</option><option value="19">19</option><option value="23">23</option><option value="29">29</option></select></label><label>Degree n<select><option value="2">2</option><option value="1">1</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">Power trace −14, inverse coefficient −7. Count over the field of size 49 is 64.</p>
+<figure><svg viewBox="0 0 400 249" role="img" aria-label="Power trace −14, inverse coefficient −7. Count over the field of size 49 is 64."><text x="200" y="24" fill="#153b32" font-size="18" text-anchor="middle">p = 7     a = 0</text><text x="28" y="70" fill="#153b32" font-size="18" text-anchor="middle">n</text><text x="28" y="127" fill="#153b32" font-size="18" text-anchor="middle">s</text><text x="28" y="184" fill="#153b32" font-size="18" text-anchor="middle">h</text><rect x="61" y="44" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="91.7" y="73" fill="#153b32" font-size="17" text-anchor="middle">0</text><rect x="61" y="101" width="61.400000000000006" height="46" fill="#cde6d2" rx="4"/><text x="91.7" y="130" fill="#153b32" font-size="17" text-anchor="middle">2</text><rect x="61" y="158" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="91.7" y="187" fill="#153b32" font-size="17" text-anchor="middle">1</text><rect x="126.40000000000002" y="44" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="157.10000000000002" y="73" fill="#153b32" font-size="17" text-anchor="middle">1</text><rect x="126.40000000000002" y="101" width="61.400000000000006" height="46" fill="#cde6d2" rx="4"/><text x="157.10000000000002" y="130" fill="#153b32" font-size="17" text-anchor="middle">0</text><rect x="126.40000000000002" y="158" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="157.10000000000002" y="187" fill="#153b32" font-size="17" text-anchor="middle">0</text><rect x="189.8" y="42" width="65.4" height="164" fill="#9c411d" rx="4"/><rect x="191.8" y="44" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="222.5" y="73" fill="#153b32" font-size="17" text-anchor="middle">2</text><rect x="191.8" y="101" width="61.400000000000006" height="46" fill="#cde6d2" rx="4"/><text x="222.5" y="130" fill="#153b32" font-size="17" text-anchor="middle">−14</text><rect x="191.8" y="158" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="222.5" y="187" fill="#153b32" font-size="17" text-anchor="middle">−7</text><rect x="257.20000000000005" y="44" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="287.90000000000003" y="73" fill="#153b32" font-size="17" text-anchor="middle">3</text><rect x="257.20000000000005" y="101" width="61.400000000000006" height="46" fill="#cde6d2" rx="4"/><text x="287.90000000000003" y="130" fill="#153b32" font-size="17" text-anchor="middle">0</text><rect x="257.20000000000005" y="158" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="287.90000000000003" y="187" fill="#153b32" font-size="17" text-anchor="middle">0</text><rect x="322.6" y="44" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="353.3" y="73" fill="#153b32" font-size="17" text-anchor="middle">4</text><rect x="322.6" y="101" width="61.400000000000006" height="46" fill="#cde6d2" rx="4"/><text x="353.3" y="130" fill="#153b32" font-size="17" text-anchor="middle">98</text><rect x="322.6" y="158" width="61.400000000000006" height="46" fill="#ebece2" rx="4"/><text x="353.3" y="187" fill="#153b32" font-size="17" text-anchor="middle">49</text><text x="200" y="235" fill="#076656" font-size="17" text-anchor="middle">N = 49 + 1 − (−14)</text></svg>
+<figcaption>The upper row starts at two and counts traces of ordinary powers. The lower row starts at one and gives coefficients of the inverse series. The outlined column is the selected degree. Each trace at degree one is computed by counting points on the cubic.</figcaption></figure></div></details>
+<p class="reason">A good audit uses independent reasoning. Here one check comes from tensor monomials and another from the sizes of orbits.</p></section>
+<section class="worked case-try"><h2>Check your work · 8 points</h2>
+<p>At p=11 take first trace zero. Give both recurrences and initial values. Compute h₂,s₂,s₄ and the counts at degrees two and four. Determine the number of exact degree-four orbits. State the geometric input.</p><p><strong>Scoring.</strong> 2 points for both starts and the rule, 2 for the three sequence entries, 2 for the theorem and counts and 2 for the orbit calculation.</p>
+<details class="hint"><summary>One hint</summary><p>Step by −11 along each even row. Remove degree-two points from the fourth count before dividing by four.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>Both sequences take −11 times the entry two places back. Start h at 1,0 and s at 2,0. Then h₂=−11, s₂=−22 and s₄=242. The Frobenius counting theorem gives N₂=121+1+22=144 and N₄=14641+1−242=14400. Exact degree-four orbits number (14400−144)/4=3564.</p><p class="answer-note">A correct recurrence with missing initial data leaves the crucial choice unresolved. Always name the sequence and its counting interpretation.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/classes/18.783/2023/LectureNotes7.pdf">Andrew Sutherland · Elliptic curves, Frobenius and point counts</a></p>
+<div class="book-links"><a href="where-the-middle-term-lives.html">Review · 385 · Which tensor space contributes the missing middle term?</a>
+<a href="predict-every-other-term.html">Previous · 389 · What does a zero first trace force forever?</a>
+<a href="why-the-primes-keep-coming.html">Next · 391 · Could our list of primes ever be complete?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(p,n){
+    let points=1;
+    for(let x=0;x<p;x++)for(let y=0;y<p;y++)if((y*y-x**3+x)%p===0)points++;
+    const a=p+1-points, s=[2,a],h=[1,a];
+    for(let k=2;k<=6;k++)for(const row of [s,h])row.push(a*row[k-1]-p*row[k-2]);
+    const js=[0,1,Math.max(2,n-1),Math.max(3,n),Math.max(4,n+1)];
+    const ids=Array.from(new Set(js.filter(j=>j<=6)));
+    const w=327/ids.length;
+    let shapes=text(200,24,"p = "+p+"     a = "+signed(a),dark,18);
+    ["n","s","h"].forEach((s,j)=>shapes+=text(28,70+j*57,s,dark,18));
+    ids.forEach((k,i)=>{
+      const x=59+w*(i+.5);
+      if(k===n)shapes+=box(x-w*.5,42,w,164,rust);
+      [k,s[k],h[k]].forEach((v,j)=>{
+        shapes+=box(x-w*.5+2,44+57*j,w-4,46,j===1?"#cde6d2":"#ebece2");
+        shapes+=text(x,73+57*j,signed(v),dark,Math.min(17,(w-7)/(String(v).length*.64)));
+      });
+    });
+    shapes+=text(200,235,"N = "+p**n+" + 1 − ("+signed(s[n])+")",green,17);
+    return {shapes,message:"Power trace "+signed(s[n])+", inverse coefficient "+signed(h[n])+". Count over the field of size "+p**n+" is "+(p**n+1-s[n])+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>
