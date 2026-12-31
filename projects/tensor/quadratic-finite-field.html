@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Build a quadratic finite field · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:27rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.dot{fill:#075e51}.chosen{fill:#a94b27;stroke:white;stroke-width:3}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Build a quadratic finite field</h1><p>Give a missing root a name, then see how many new numbers you get.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Where can the missing points live?</h2>
+<p>A <a href="concepts/fields-curves-and-geometry.html#finite-field">finite field</a> supports division by every nonzero element. This <a href="concepts/fields-curves-and-geometry.html#field-extension">extension</a> preserves remainders modulo 3 as constants and uses a <a href="concepts/fields-curves-and-geometry.html#polynomial-quotient">polynomial quotient</a> to add a new square root.</p><p>The geometry workshop counted points using only remainders. Some columns were empty because the required square root was missing. Today you’ll build a larger field where a missing root exists, without altering arithmetic on the old numbers. This is how we get a second count for the same curve. Later, Frobenius will explain what those two counts have in common.</p></section>
+<aside class="refresh"><p><a href="geometry-workshop.html">Geometry workshop</a> · <a href="integral-reduction.html">Reduction modulo a prime</a> · <a href="coordinate-rings.html">Polynomial quotient rings</a></p></aside>
+<section><h2>Start with three numbers</h2><p>In the field of remainders modulo 3, the squares of 0, 1, 2 are 0, 1, 1. Which number has no square root? Call its missing root i. Since −1=2 here, impose i²=−1 and reduce every polynomial in i to the form a+bi with a and b in {0,1,2}.</p>
+<p data-tex-display="\begin{gathered}\mathbb F_9=\mathbb F_3[t]/(t^2+1),\\i=[t],\quad i^2=2.\end{gathered}">𝔽₉ = 𝔽₃[t]/(t²+1), where i is the class of t and i²=2.</p>
+<p>There are nine elements because there are three independent choices for each coefficient. A quadratic over a field is irreducible if it has no root there. That is why this quotient is a field. You can also see division directly: (a+bi)(a−bi)=a²+b². For a nonzero pair the sum is 1 or 2, so divide a−bi by that sum to get the inverse.</p></section>
+<section class="worked"><h2>Read a number as two coordinates</h2><p>The horizontal coordinate is the constant term a, and the vertical coordinate is the coefficient b of i. First predict what multiplying 1+i by i does. Then choose the element and check the orange point for its product.</p>
+<label for="element">Element to multiply by i</label> <select id="element"><option value="0,0">0</option><option value="1,0">1</option><option value="2,0">2</option><option value="0,1">i</option><option value="1,1" selected>1+i</option><option value="2,1">2+i</option><option value="0,2">2i</option><option value="1,2">1+2i</option><option value="2,2">2+2i</option></select>
+<figure><svg viewBox="0 0 270 210" role="img" aria-label="Nine coefficient pairs with the product highlighted">
+<path d="M55 35V155 M120 35V155 M185 35V155 M55 35H185 M55 95H185 M55 155H185" stroke="#b9c8ba"/>
+<g class="dot"><circle cx="55" cy="155" r="5"/><circle cx="120" cy="155" r="5"/><circle cx="185" cy="155" r="5"/><circle cx="55" cy="95" r="5"/><circle cx="120" cy="95" r="5"/><circle cx="185" cy="95" r="5"/><circle cx="55" cy="35" r="5"/><circle cx="120" cy="35" r="5"/><circle cx="185" cy="35" r="5"/></g>
+<circle class="chosen" id="product-dot" cx="185" cy="95" r="10"/>
+<g text-anchor="middle"><text x="55" y="185">0</text><text x="120" y="185">1</text><text x="185" y="185">2</text><text x="230" y="185">a</text><text x="25" y="160">0</text><text x="25" y="100">1</text><text x="25" y="40">2</text><text x="25" y="20">b</text></g>
+</svg><figcaption>Each dot is one element. The orange dot marks the product, starting with i(1+i)=2+i.</figcaption></figure>
+<output id="product" for="element" aria-live="polite">i(1+i) = 2+i, at (2, 1).</output>
+<p>Multiplying by i gives ai+bi²=2b+ai. Reduce both coefficients modulo 3 before looking up the result.</p></section>
+<section class="worked"><h2>Make two checks without the grid</h2><ol><li>Find the inverse of 1+i.</li><li>Decide whether remainders modulo 9 could be a field with the same nine elements.</li></ol>
+<details><summary>Worked answers</summary><p>The inverse is (1−i)/2=2+i, because 2 is its own inverse modulo 3 and −2≡1. Multiplying gives 1. In remainders modulo 9, the nonzero element 3 has square zero, so it has no inverse. In our field the constants already satisfy 1+1+1=0.</p></details></section>
+<p><a href="finite-field-squares.html">Next · Count squares in the field you just built</a></p>
+<script>
+const element = document.querySelector("#element");
+element.addEventListener("change", () => {
+  const [a,b] = element.value.split(",").map(Number);
+  const constant = (2 * b) % 3;
+  const product = Array.from(element.options).find(option => option.value === constant + "," + a);
+  document.querySelector("#product-dot").setAttribute("cx",55 + 65 * constant);
+  document.querySelector("#product-dot").setAttribute("cy",155 - 60 * a);
+  document.querySelector("#product").textContent = "i(" + element.selectedOptions[0].text + ") = " + product.text + ", at (" + constant + ", " + a + ").";
+});
+</script></main></body></html>

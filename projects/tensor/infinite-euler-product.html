@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From finite to infinite Euler products · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.25rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:46rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.gridline{stroke:#aebeb0}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.pick{background:#e3eee0}.without{color:#8a3c24}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav>
+<h1>From finite to infinite Euler products</h1><p>Which integers disappear when you stop the product at a prime cutoff?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Turn a finite pattern into an identity</h2>
+<p>A prime cutoff keeps factors for primes at most the cutoff. It can still keep much larger integers whose prime factors all fit. The <a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product</a> becomes an identity as the omitted <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">series</a> terms tend to zero in total.</p><p><a href="euler-product.html">Factorization</a> showed why a product with a few primes gives a list of integers. <a href="dirichlet-convergence.html">Dirichlet Series</a> gave a way to bound tails. Combine those results to prove why the full product recovers ζ for Re(s) &gt; 1. That is the region from which <a href="prime-power-weights.html">Prime-Power Weights</a> starts its logarithmic derivative.</p><p><strong>Predict first.</strong> When the cutoff is 5, does 64 appear? Does 7 appear? Explain why the larger integer can make it in first.</p></section>
+<aside class="refresh"><p><a href="concepts/integers-and-algebra.html#unique-factorization">Unique factorization</a> · <a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product</a></p></aside>
+<section><h2>Expand without an exponent cutoff</h2><p>For each prime p up to P, let its exponent range over all nonnegative integers. For a fixed cutoff P, multiplying the finitely many geometric series is justified by their absolute convergence. Every term has an integer label, and unique factorization says each one appears once.</p>
+<p class="math" data-tex-display="\begin{gathered}\prod_{p\le P}(1-p^{-s})^{-1}\\{}=\sum_{\substack{n\ge1\\p\mid n\Rightarrow p\le P}}n^{-s}.\end{gathered}">The cutoff product contains exactly the integers whose prime divisors are at most P.</p>
+<p>Here p in the condition ranges over primes. The integer 1 appears from choosing exponent zero at every prime. When P = 5, the term for 64 appears because 64 = 2⁶, even though it lies far beyond the cutoff. The term for 7 waits until we include the prime 7.</p></section>
+<section class="worked"><h2>See which terms the cutoff keeps</h2><p>The table includes deliberately chosen composites and prime powers. Use the factorization to predict which entries change when you raise the cutoff from 5 to 7.</p>
+<label for="cutoff">Largest prime included</label> <select id="cutoff"><option>2</option><option>3</option><option selected>5</option><option>7</option><option>11</option></select>
+<table class="reference"><caption>Representative integer terms in the cutoff product</caption><thead><tr><th scope="col">Integer</th><th scope="col">Factorization</th><th scope="col">At this cutoff</th></tr></thead><tbody>
+<tr data-largest="1"><th scope="row">1</th><td>Empty product</td><td>Included</td></tr>
+<tr data-largest="3"><th scope="row">12</th><td>2²·3</td><td>Included</td></tr>
+<tr data-largest="7"><th scope="row">7</th><td>7</td><td>Omitted</td></tr>
+<tr data-largest="7"><th scope="row">49</th><td>7²</td><td>Omitted</td></tr>
+<tr data-largest="2"><th scope="row">64</th><td>2⁶</td><td>Included</td></tr>
+<tr data-largest="11"><th scope="row">77</th><td>7·11</td><td>Omitted</td></tr>
+</tbody></table><output id="cutoff-result" for="cutoff" aria-live="polite">At s = 2 and P = 5, the absolute error is at most 0.200.</output>
+</section>
+<section><h2>Bound every omitted term at once</h2><p>If n is omitted, some prime divisor of n exceeds P. Therefore n itself exceeds P. The missing terms form a subset of the tail past P, so the bound from the convergence lesson applies even though many integers past P are already included.</p>
+<p class="math" data-tex-display="\begin{gathered}\left|\zeta(s)-\prod_{p\le P}(1-p^{-s})^{-1}\right|\\{}\le\sum_{n&gt;P}n^{-\sigma}\le\frac{P^{1-\sigma}}{\sigma-1},\\\sigma=\operatorname{Re}(s)&gt;1.\end{gathered}">At σ&gt;1, the absolute error is at most P^(1−σ)/(σ−1).</p>
+<p>The right-hand side goes to zero as P grows, giving the infinite Euler product. The bound guarantees convergence. It doesn’t claim every integer past P is missing or that the error equals the bound.</p></section>
+<section class="worked"><h2>Use the argument on a new cutoff</h2><p>At P = 7, which of 81, 91, and 121 is present? At s = 2, what bound do you have for the total omitted weight?</p>
+<details><summary>Worked answer</summary><p>81 = 3⁴ is present. 91 = 7·13 and 121 = 11² are absent. The omitted weight is at most 1/7 by the bound; the individual omissions all have a prime divisor larger than 7.</p></details></section>
+<p><a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product refresher</a> · <a href="prime-power-weights.html">Next: why prime powers get a weight</a></p>
+<script>
+const cutoff=document.querySelector("#cutoff");
+function update(){
+  const p=Number(cutoff.value);
+  for(const row of document.querySelectorAll("[data-largest]")){
+    const included=Number(row.dataset.largest)<=p;
+    row.lastElementChild.textContent=included?"Included":"Omitted";
+    row.lastElementChild.className=included?"pick":"without";
+  }
+  document.querySelector("#cutoff-result").textContent="At s = 2 and P = "+p+", the absolute error is at most "+(1/p).toFixed(3)+".";
+}
+cutoff.addEventListener("change",update);
+update();
+</script></main></body></html>

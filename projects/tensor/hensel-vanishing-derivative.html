@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>When the derivative vanishes · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}[data-kept=true] .box{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-6">Local arithmetic unit</a></nav><h1>When the derivative vanishes</h1><p>Predict which branches survive a one-digit lift when the derivative is zero modulo the prime.</p></div></header><main class="shell">
+<section class="worked"><h2>Can an extra digit fail to fix a root?</h2><p>In <a href="hensel-simple-root.html">Lift a Simple Root</a>, a nonzero derivative picked exactly one correction digit. If the derivative is zero modulo the prime, a correction may do nothing at the next precision. You’ll see how that gives either no lifts or several, and why a successful step can still fail at a finer precision.</p></section>
+<section><h2>Look at the two terms in the lifting test</h2><p>If r solves f(r)≡0 modulo pᵏ, a candidate at the next precision is r+pᵏt. The correction digit t ranges over the <a href="concepts/fields-curves-and-geometry.html#finite-field">field of remainders</a> modulo p. As before, terms past the first derivative contain p²ᵏ. The next <a href="concepts/integers-and-algebra.html#congruence">congruence</a> is therefore:</p>
+<p data-tex-display="f(r)/p^k+f'(r)t\equiv0\pmod p.">The constant residual f(r)/pᵏ plus f′(r)t must vanish modulo p.</p>
+<p>If f′(r) vanishes modulo p, the digit t disappears from this test. If the residual also vanishes, every digit passes. If the residual is nonzero, none passes. This test concerns one step, from pᵏ to pᵏ⁺¹.</p></section>
+<section class="worked"><h2>Compare two polynomials at the same starting root</h2><p>At p=3, r=0 solves both x²=0 and x²−3=0 modulo 3. The derivative is zero at r. Try the candidates 0, 3, and 6 modulo 9. Their squares are all multiples of 9, so subtracting 3 changes the remainder to 6 in every column.</p>
+<label for="model">Choose a polynomial</label> <select id="model"><option value="square">x²</option><option value="minus-three">x² − 3</option></select>
+<figure><svg viewBox="0 0 408 125" role="img" aria-label="Three candidates and their remainders modulo nine">
+<g data-kept="true"><rect class="box" x="8" y="14" width="120" height="86" rx="8"/><text x="68" y="43" text-anchor="middle">Candidate 0</text><text class="lift-remainder" x="68" y="78" text-anchor="middle">Remainder 0</text></g>
+<g data-kept="true"><rect class="box" x="144" y="14" width="120" height="86" rx="8"/><text x="204" y="43" text-anchor="middle">Candidate 3</text><text class="lift-remainder" x="204" y="78" text-anchor="middle">Remainder 0</text></g>
+<g data-kept="true"><rect class="box" x="280" y="14" width="120" height="86" rx="8"/><text x="340" y="43" text-anchor="middle">Candidate 6</text><text class="lift-remainder" x="340" y="78" text-anchor="middle">Remainder 0</text></g>
+</svg><figcaption>Green marks a lift. In this example each polynomial gives the same remainder for all three candidates.</figcaption></figure>
+<output id="singular-result" for="model" aria-live="polite">For x² all three candidates are roots modulo 9.</output></section>
+<section class="worked"><h2>Continue two of the successful branches</h2><p>For f(x)=x², both 0 and 3 are roots modulo 9. Which of them can be lifted to a root modulo 27? Use the residual test before squaring candidates.</p>
+<details><summary>Worked answer</summary><p>At 0, the residual 0²/9 is zero, so all three lifts 0, 9, and 18 work. At 3, the residual 3²/9 is 1, so none of 3, 12, and 21 works. The <a href="concepts/number-fields-and-representations.html#p-adic-valuation">valuation</a> of 3² is only 2, which explains why the branch stops at the next power.</p></details></section>
+<p><a href="ordinary-taylor-jets.html">Next · Compare this expansion with an ordinary Taylor jet</a></p>
+<script>
+const model = document.querySelector("#model");
+model.addEventListener("change", () => {
+  const square = model.value === "square";
+  for (const cell of document.querySelectorAll("[data-kept]")) cell.dataset.kept = square;
+  for (const cell of document.querySelectorAll(".lift-remainder")) cell.textContent = "Remainder " + (square ? 0 : 6);
+  document.querySelector("#singular-result").textContent = square ?
+    "For x² all three candidates are roots modulo 9." :
+    "For x² − 3 each remainder is 6, so there are no lifts modulo 9.";
+});
+</script></main></body></html>

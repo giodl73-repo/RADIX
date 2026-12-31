@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waves in the primes · TENSOR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f4e8;color:#192b29;font:1.06rem/1.6 system-ui}header{background:#12352e;color:#fff9e7}header a{color:inherit}main,header div{max-width:62rem;margin:auto;padding:clamp(1rem,4vw,2.6rem)}h1,h2{font-family:Georgia,serif;line-height:1.13}h1{font-size:clamp(2.7rem,7vw,5rem);margin:.5rem 0}p{max-width:68ch}a{color:#075e51}figure{margin:1rem 0;background:#fffdf6;border:1px solid #b9c8ba;border-radius:1rem;padding:clamp(.6rem,3vw,1.4rem)}label,output{display:block;font-weight:650}input{width:min(100%,28rem);accent-color:#075e51}svg{width:100%;display:block}svg text{font:15px system-ui;fill:#192b29}.grid{stroke:#d3ded3}.zero{stroke:#829a8e}.trace{fill:none;stroke-width:2.2;vector-effect:non-scaling-stroke}.prime{stroke:#075e51}.approx{stroke:#a34522;stroke-dasharray:5 4}.key{font-weight:700;color:#075e51}.wave{font-weight:700;color:#90401e}summary{cursor:pointer;font-weight:700}@media print{header{color:black;background:white}figure{break-inside:avoid}input{display:none}}
+</style>
+<header><div><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="index.html#lessons">Lessons</a><a href="index.html#unifying-theory">How it fits together</a></nav><h1>Waves in the primes</h1><p>Build a staircase from prime powers. Subtract the smooth trend. Then add oscillations from the zeros of the zeta function.</p></div></header>
+<main><aside class="refresh"><p><strong>Refresh first:</strong> <a href="concepts/integers-and-algebra.html#prime-power">Prime power</a> · <a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product</a> · <a href="concepts/primes-zeta-and-oscillation.html#riemann-zeta-function">Riemann zeta function</a> · <a href="concepts/primes-zeta-and-oscillation.html#complex-exponential">Complex exponential</a> · <a href="concepts/primes-zeta-and-oscillation.html#explicit-formula">Explicit formula</a> · <a href="concepts/primes-zeta-and-oscillation.html#chebyshev-psi-function">Chebyshev psi function</a> · <a href="concepts/primes-zeta-and-oscillation.html#critical-line">Critical line</a></p></aside>
+<section class="worked" id="learning-path"><h2>Can a smooth wave tell us anything about a staircase?</h2>
+<p>The <a href="concepts/primes-zeta-and-oscillation.html#chebyshev-psi-function">weighted count ψ(x)</a> jumps by log p at powers of p. The <a href="concepts/primes-zeta-and-oscillation.html#explicit-formula">explicit formula</a> relates this count to contributions from zeta zeros. Subtracting x makes the oscillations easier to see.</p><p>The staircase you built in the <a href="prime-power-weights.html">previous lesson</a> jumps at prime powers. After you subtract x, the uneven remainder is easier to see. This lesson shows how a zero contributes an oscillation to the formula for that remainder.</p><p><strong>Try this as you read:</strong> Find the jump at 8 while the slider is at zero pairs. Add one pair and decide which feature now appears in the dashed line. Add more pairs and look again near 8.</p><p><strong>Where this takes you:</strong> In <a href="frobenius.html">Frobenius</a>, you’ll see a second counting problem encoded by spectral data. Here the explicit formula links prime powers and zeta zeros. There, powers of two Frobenius eigenvalues give counts of curve points over finite extensions. Keep track of what is counted and what spectral quantity carries the information in each case.</p></section>
+
+<h2>Start with prime powers</h2><p>To derive the weights before plotting them, start with <a href="prime-power-weights.html">Why Prime Powers Get a Weight</a>.</p>
+<p>At every prime power p<sup>k</sup>, add log p, using the natural logarithm. There are jumps of log 2 at 2, 4, and 8, plus jumps of log 3 at 3 and 9. Call the staircase ψ(x). The solid line plots ψ(x) − x, so it falls between jumps.</p>
+<figure>
+<label for="zeros">Conjugate pairs of zeros to include</label>
+<input id="zeros" type="range" min="0" max="10" value="5">
+<output id="reading" for="zeros" aria-live="polite">5 pairs</output>
+<p><span class="key">Solid green · prime-power residual</span><br><span class="wave">Dashed rust · truncated explicit formula</span></p>
+<svg viewBox="0 0 620 288" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Prime-power fluctuations and their approximation from zeta zeros</title>
+<desc id="plot-desc">The prime-power residual has jumps. The approximation from finitely many zeta zeros is smooth. The horizontal axis runs from 2 to 64 on a logarithmic scale.</desc>
+<g id="axes"></g><path id="prime" class="trace prime"/><path id="approx" class="trace approx"/>
+</svg>
+<figcaption>Equal horizontal distances represent equal ratios of x. A vertical segment connects the two one-sided values at a jump.</figcaption>
+<noscript><p>Enable JavaScript to display the plot and use the slider.</p></noscript>
+</figure>
+<h2>Where the waves come from</h2><p><strong>What should you notice with one pair showing?</strong> The dashed line adds a smooth oscillation around the correction terms. It cannot reproduce a vertical jump. Next you’ll find the frequency of that oscillation directly from the imaginary part of the zero.</p>
+<p>A nontrivial zero <span data-tex="\rho=\beta+i\gamma">ρ = β + iγ</span> contributes <span data-tex="-x^\rho/\rho">−x<sup>ρ</sup>/ρ</span> in Riemann’s explicit formula. In <span data-tex="x^\rho=x^\beta e^{i\gamma\log x}">x<sup>ρ</sup> = x<sup>β</sup>e<sup>iγ log x</sup></span>, the exponential rotates at angular frequency γ in log x. Pair a zero with its complex conjugate and their two terms add to a real oscillation.</p>
+<p>The dashed curve includes the first selected zero pairs plus the corrections −log(2π) and −½ log(1 − x<sup>−2</sup>). The ordinates are rounded to ten decimal places, and these ten pairs have β = ½. At a jump, the full explicit formula uses the midpoint between the left and right values. Every finite curve here is smooth.</p>
+<section class="worked"><h2>Follow one term from a prime to a wave</h2><p>In the Euler product, the factor for 2 expands as 1 + 2⁻ˢ + 4⁻ˢ + 8⁻ˢ + …. For the weighted staircase the corresponding prime powers 2, 4, and 8 each contribute log 2. At x = 4, the accumulated total is 2 log 2 + log 3, from 2, 3, and 4. Subtract 4 to get the plotted value immediately to the right of the jump.</p><p>For the first zero, γ ≈ 14.13, so a full turn occurs when log x increases by 2π/γ ≈ 0.445. Equivalently, multiply x by about 1.56. That gives the same phase in the first pair’s contribution, with an amplitude that changes as x grows.</p><p>When the dashed line misses a jump, zoom in conceptually: the staircase changes by a fixed amount all at once, while a finite sum of waves must pass continuously between values. Adding more pairs can sharpen that transition and produce overshoot.</p></section><h2>Teach it in 15 minutes</h2>
+<ol><li>List the jumps through 10. Explain why 8 and 9 jump by different amounts.</li><li>Move from zero pairs to one pair. Describe what changed. Add nine more and inspect the neighborhoods of 8 and 16.</li><li>Explain why the horizontal axis uses log x. Say which value the full formula assigns at x = 8.</li></ol>
+<details><summary>Answers</summary><p>The jumps through 10 occur at 2, 3, 4, 5, 7, 8, and 9. The jumps at 8 and 9 weigh log 2 and log 3. The sinusoidal argument is γ log x. At 8, take the pre-jump subtotal plus half of log 2, then subtract 8 to get the residual.</p></details>
+<p><a href="https://maths-people.anu.edu.au/brent/pd/Brent-CARMA21.pdf#page=29">Explicit formula and its conventions</a> · <a href="https://www.lmfdb.org/zeros/zeta/">Zeta-zero table</a> · <a href="index.html#lessons">Teaching roadmap</a></p>
+</main>
+<script>
+const ordinates = [14.1347251417, 21.0220396388, 25.0108575801, 30.4248761259,
+  32.9350615877, 37.5861781588, 40.9187190121, 43.3270732809,
+  48.0051508812, 49.7738324777];
+const limit = 64;
+const span = Math.log(limit / 2);
+const weights = new Map();
+for (let p = 2; p <= limit; p++) {
+  const hasDivisor = Array.from({length: Math.floor(Math.sqrt(p)) - 1}, (_, i) => i + 2)
+    .some((divisor) => p % divisor === 0);
+  if (hasDivisor) continue;
+  for (let power = p; power <= limit; power *= p) weights.set(power, Math.log(p));
+}
+const primePoints = [];
+let total = 0;
+for (let x = 2; x <= limit; x++) {
+  primePoints.push([x, total - x]);
+  if (weights.has(x)) {
+    total += weights.get(x);
+    primePoints.push([x, total - x]);
+  }
+  if (x < limit) {
+    for (const fraction of [0.25, 0.5, 0.75]) {
+      primePoints.push([x + fraction, total - x - fraction]);
+    }
+  }
+}
+
+function zeroResidual(x, count) {
+  const logX = Math.log(x);
+  let result = -Math.log(2 * Math.PI) - Math.log1p(-1 / (x * x)) / 2;
+  for (const gamma of ordinates.slice(0, count)) {
+    const angle = gamma * logX;
+    const numerator = 0.5 * Math.cos(angle) + gamma * Math.sin(angle);
+    result -= 2 * Math.sqrt(x) * numerator / (0.25 + gamma * gamma);
+  }
+  return result;
+}
+
+const approximations = Array.from({length: 11}, (_, count) =>
+  Array.from({length: 801}, (_, i) => {
+    const x = 2 * Math.exp(span * i / 800);
+    return [x, zeroResidual(x, count)];
+  })
+);
+const values = [...primePoints, ...approximations.flat()].map((point) => point[1]);
+const low = 2 * Math.floor(Math.min(...values) / 2);
+const high = 2 * Math.ceil(Math.max(...values) / 2);
+const plotX = (x) => 47 + 550 * Math.log(x / 2) / span;
+const plotY = (y) => 15 + 231 * (high - y) / (high - low);
+const axes = document.querySelector("#axes");
+function svg(tag, attributes, label = "") {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  node.textContent = label;
+  axes.append(node);
+}
+for (let y = low; y <= high; y += 2) {
+  const at = plotY(y);
+  svg("line", {x1:47, x2:597, y1:at, y2:at, class:y === 0 ? "zero" : "grid"});
+  svg("text", {x:39, y:at + 5, "text-anchor":"end"}, y);
+}
+for (const x of [2, 4, 8, 16, 32, 64]) {
+  const at = plotX(x);
+  svg("line", {x1:at, x2:at, y1:15, y2:246, class:"grid"});
+  svg("text", {x:at, y:267, "text-anchor":"middle"}, x);
+}
+svg("text", {x:322, y:287, "text-anchor":"middle"}, "x (log scale)");
+
+function path(points) {
+  return points.map(([x, y], i) =>
+    (i ? "L" : "M") + plotX(x).toFixed(2) + "," + plotY(y).toFixed(2)).join(" ");
+}
+const slider = document.querySelector("#zeros");
+const reading = document.querySelector("#reading");
+const approximation = document.querySelector("#approx");
+function update() {
+  const count = Number(slider.value);
+  approximation.setAttribute("d", path(approximations[count]));
+  reading.textContent = count === 0 ? "0 pairs · smooth corrections only" :
+    count + (count === 1 ? " pair" : " pairs") + " · highest γ ≈ " + ordinates[count - 1].toFixed(2);
+}
+document.querySelector("#prime").setAttribute("d", path(primePoints));
+slider.addEventListener("input", update);
+update();
+</script>
+</html>

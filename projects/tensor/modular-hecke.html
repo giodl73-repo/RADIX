@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hecke operators on a first example · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Hecke operators on a first example</h1><p>Apply a coefficient rule at a prime and compare the result with the original series.</p></div></header><main class="shell">
+<section class="worked"><h2>What happens if you apply an operator at 5?</h2><p>The <a href="modular-q-series.html">q-series lesson</a> computed the form’s coefficient −2 at 5. Now apply a <a href="concepts/modular-forms-and-l-functions.html#hecke-operator">Hecke operator</a>. It takes a form as input and produces another form of the same weight and level. At 5 it combines coefficients from two places. You’ll calculate the first few terms and see why the number −2 also describes the action of the operator.</p></section>
+<section><h2>Read the rule one output at a time</h2><p>Write aₙ for the <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">coefficient</a> of qⁿ in f, and bₙ for the coefficient of qⁿ in T₅f. Our weight-two form has trivial character: the transformation rule has only the weight multiplier, with no extra character factor. The prime 5 is away from the level because it does not divide 32. The Hecke rule at 5 is:</p>
+<p data-tex-display="\begin{gathered}b_n=a_{5n}+5a_{n/5},\\a_{n/5}=0\ \text{if }5\nmid n.\end{gathered}">The output coefficient is a at index 5n plus 5 times a at index n/5. The second contribution is zero when n/5 is not an integer.</p>
+<p>The first term reads the original series at every fifth index. The second inserts multiples of 5 from the original series into the output. The multiplier 5 is the weight-two case of p raised to k−1, where k is the <a href="concepts/modular-forms-and-l-functions.html#weight-and-level">weight</a>.</p></section>
+<section class="worked"><h2>Follow the two inputs</h2><p>At n=1 the first term reads a₅=−2 and the second term is zero. At n=5 the rule reads a₂₅ and 5a₁. The product from the previous lesson gives a₂₅=−1, and a₁=1. Predict b₅ before choosing q⁵.</p>
+<label for="hecke-index">Output term</label> <select id="hecke-index"><option>1</option><option>2</option><option>5</option></select>
+<figure><svg viewBox="0 0 434 135" role="img" aria-label="Two source coefficients combine to make one output coefficient">
+<rect class="box" x="6" y="14" width="125" height="91" rx="8"/><rect class="box" x="154" y="14" width="125" height="91" rx="8"/><rect class="box" x="302" y="14" width="125" height="91" rx="8"/>
+<g text-anchor="middle"><text x="68" y="43">Read at 5n</text><text x="217" y="43">Read at n/5</text><text x="364" y="43">Output</text>
+<text id="hecke-first" x="68" y="79">a₅ = −2</text><text id="hecke-second" x="217" y="79">0</text><text id="hecke-output" x="364" y="79">b₁ = −2</text><text x="143" y="79">+</text><text x="290" y="79">=</text></g></svg>
+<figcaption>Only the right-hand input term vanishes automatically when 5 does not divide the output exponent.</figcaption></figure>
+<output id="hecke-result" for="hecke-index" aria-live="polite">At q, read a₅ and add zero. The result is −2.</output>
+<p>At q⁵ the output is −1+5=4. This agrees with multiplying the original q⁵ coefficient −2 by −2. Our form is a Hecke <a href="concepts/linear-algebra-and-tensors.html#eigenvalue">eigenvector</a>: T₅f=−2f. The first few coefficients illustrate that identity. Comparing finitely many coefficients here does not establish it for the whole form.</p></section>
+<section class="worked"><h2>Try an index with no second contribution</h2><p>Find b₃. The product for f has powers only in degrees congruent to 1 modulo 4. Which input vanishes because of that pattern, and which vanishes because of divisibility by 5?</p>
+<details><summary>Worked answer</summary><p>At n=3 the first input reads a₁₅. Since 15 is congruent to 3 modulo 4, a₁₅=0. The second input vanishes because 5 does not divide 3. Thus b₃=0.</p></details></section>
+<p><a href="modular-newforms.html">Next · Explain why the first coefficient reveals the eigenvalue</a> · <a href="https://wstein.org/books/modform/modform/level_one.html">Stein’s introduction to Hecke operators</a></p>
+<script>
+const index = document.querySelector("#hecke-index");
+const values = {
+  1:["a₅ = −2","0","b₁ = −2","At q, read a₅ and add zero. The result is −2."],
+  2:["a₁₀ = 0","0","b₂ = 0","At q², a₁₀ vanishes by the degree pattern and 5 does not divide 2."],
+  5:["a₂₅ = −1","5a₁ = 5","b₅ = 4","At q⁵, add −1 and 5 to get 4."]
+};
+index.addEventListener("change", () => {
+  const [first,second,output,description] = values[index.value];
+  document.querySelector("#hecke-first").textContent = first;
+  document.querySelector("#hecke-second").textContent = second;
+  document.querySelector("#hecke-output").textContent = output;
+  document.querySelector("#hecke-result").textContent = description;
+});
+</script></main></body></html>

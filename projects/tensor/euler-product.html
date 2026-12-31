@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Factorization and the Euler product · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.selections{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.7rem}.selections label{display:block;font-weight:700}.selections select{display:block;width:100%;font:inherit;padding:.3rem;border:1px solid #71897a;border-radius:.4rem;background:white}.math{font:1.25rem/1.6 Georgia,serif}.marked{background:#d8eadb;color:#12352e;font-weight:700}.cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.25rem;max-width:32rem}.cells span{border:1px solid #b9c8ba;border-radius:.25rem;text-align:center;padding:.2rem}.row-label{background:#edf3e8}.answer{white-space:normal}</style>
+</head><body>
+<header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html">Curriculum</a><a href="instructor.html">Instructor guide</a></nav><h1>Factorization and the Euler product</h1><p>How can a sum over integers be built from one factor per prime?</p></div></header>
+<main class="shell">
+<aside class="refresh"><p><strong>Refresh first:</strong> <a href="concepts/integers-and-algebra.html#prime-number">Prime numbers</a> · <a href="concepts/integers-and-algebra.html#unique-factorization">Unique factorization</a> · <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a></p></aside>
+<section class="worked" id="learning-path"><h2>How can multiplication make a list of integers?</h2>
+<p>An <a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product</a> has one factor per prime. Choosing a power from each factor gives an integer. <a href="concepts/integers-and-algebra.html#unique-factorization">Unique factorization</a> says each positive integer comes from exactly one such choice.</p><p>A sum over integers and a product over primes look like different kinds of expressions. You’ll see why they describe the same terms by making one choice per prime and recovering those choices from the resulting integer.</p><p><strong>Try this as you read:</strong> Before touching the controls, build 90 from powers of 2, 3, and 5. Then ask whether a different set of exponents could build it again.</p><p><strong>Where this takes you:</strong> In <a href="prime-power-weights.html">Prime-Power Weights</a>, you’ll begin with these same factors and turn the product into a sum of prime contributions. That new operation explains why 12 can appear in the Euler product while producing no jump in the prime-power staircase.</p></section>
+
+<section><h2>Choose one term from each factor</h2>
+<p>Start with three primes, 2, 3, and 5. To keep the first experiment finite, let each prime occur to power 0, 1, or 2. In the factor for p, the term for power k is (pᵏ)⁻ˢ. Power zero contributes 1.</p>
+<p class="math" data-tex-display="\begin{gathered}(1+2^{-s}+4^{-s})\\{}\times(1+3^{-s}+9^{-s})\\{}\times(1+5^{-s}+25^{-s})\end{gathered}">(1 + 2⁻ˢ + 4⁻ˢ)(1 + 3⁻ˢ + 9⁻ˢ)(1 + 5⁻ˢ + 25⁻ˢ)</p>
+<p>To expand the product, choose one term from each parenthesis and multiply. For example, choose 4⁻ˢ, 3⁻ˢ, and 1. They multiply to 12⁻ˢ. Unique factorization means another choice of exponents cannot produce 12 again.</p>
+</section>
+<section class="worked">
+<h2>Try a choice of exponents</h2><p><strong>Why use three short factors?</strong> We can see every choice in one small table. Holding the exponent of 5 fixed exposes one layer; changing it multiplies the whole layer by 5. The same selection rule survives when we allow more exponents and more primes.</p>
+<div class="selections"><div><label for="p2">Exponent of 2</label><select id="p2"><option>0</option><option>1</option><option selected>2</option></select></div><div><label for="p3">Exponent of 3</label><select id="p3"><option>0</option><option selected>1</option><option>2</option></select></div><div><label for="p5">Exponent of 5</label><select id="p5"><option selected>0</option><option>1</option><option>2</option></select></div></div>
+<p class="math"><output id="term" for="p2 p3 p5" aria-live="polite">4 × 3 × 1 = 12, giving 12⁻ˢ.</output></p>
+<p id="grid-label">With the exponent of 5 set to 0, the table shows the nine choices for powers of 2 and 3.</p>
+<table class="reference" aria-label="Selected exponent slice"><thead><tr><th scope="col">2-exponent \ 3-exponent</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th></tr></thead><tbody id="slice"></tbody></table>
+<noscript><p>The starting grid includes 1, 3, 9, 2, 6, 18, 4, 12, and 36. The selected entry is 12.</p></noscript>
+</section>
+<section><h2>Remove the two cutoffs</h2>
+<ol><li>Keep the three primes and allow each exponent to run through all nonnegative integers. For Re(s) &gt; 1, each geometric series sums to (1−p⁻ˢ)⁻¹. The expansion now covers every positive integer whose prime factors lie in {2,3,5}.</li><li>Include all primes. Every positive integer has a finite prime factorization, so each integer eventually appears. Absolute convergence of Σ n⁻ˢ for Re(s) &gt; 1 controls the limit. If the prime cutoff is P, a missing integer has a prime factor larger than P and therefore is itself larger than P. The missing terms are bounded in absolute value by the tail Σ<sub>n&gt;P</sub> n<sup>−Re(s)</sup>.</li></ol>
+<p class="math" data-tex-display="\begin{gathered}\zeta(s)=\sum_{n\ge1}n^{-s}\\{}=\prod_{p\ \mathrm{prime}}(1-p^{-s})^{-1},\\\operatorname{Re}(s)&gt;1.\end{gathered}">ζ(s) = Σ<sub>n≥1</sub> n⁻ˢ = ∏<sub>p prime</sub> (1−p⁻ˢ)⁻¹, for Re(s) &gt; 1.</p>
+</section>
+<section><h2>Why prime powers show up again</h2>
+<p>Taking the negative logarithmic derivative of the factor at p gives log p times the series p⁻ˢ + p⁻²ˢ + p⁻³ˢ + …. This is why the corresponding arithmetic sum weights each pᵏ by log p. The <a href="zeta-waves.html">prime-wave lesson</a> turns those weights into a staircase.</p>
+<details><summary>See the derivative</summary><p>Put u = p⁻ˢ, so u′ = −(log p)u. The logarithmic derivative of (1−u)⁻¹ is u′/(1−u). Negating it gives (log p)u/(1−u), and expanding the geometric series yields the stated weights.</p></details>
+</section>
+<section class="worked"><h2>Exit ticket</h2><p>Find the exponent choices that produce 90. Explain why 7 cannot appear and why 8 is missing from the interactive table even though 2 is an allowed prime.</p>
+<details><summary>Answer</summary><p>90 = 2¹·3²·5¹, so choose (1,2,1). The factor for 7 is absent. The factor for 2 is present, but the table stops at exponent 2 and 8 requires exponent 3.</p></details>
+</section>
+<p><a href="concepts/primes-zeta-and-oscillation.html#euler-product">Euler product refresher</a> · <a href="zeta-waves.html">Waves in the Primes</a> · <a href="prime-power-weights.html">Next: Why Prime Powers Get a Weight</a></p>
+</main>
+<script>
+const primes = [2, 3, 5];
+const selectors = primes.map((prime) => document.querySelector("#p" + prime));
+const slice = document.querySelector("#slice");
+const term = document.querySelector("#term");
+function render() {
+  const [a,b,c] = selectors.map((selector) => Number(selector.value));
+  const multiplier = 5 ** c;
+  const factors = [2 ** a, 3 ** b, multiplier];
+  const product = factors[0] * factors[1] * factors[2];
+  term.textContent = factors.join(" × ") + " = " + product + ", giving " + product + "⁻ˢ.";
+  document.querySelector("#grid-label").textContent =
+    "With the exponent of 5 set to " + c + ", the table shows the nine choices for powers of 2 and 3.";
+  slice.replaceChildren();
+  for (let i = 0; i <= 2; i++) {
+    const row = document.createElement("tr");
+    const label = document.createElement("th");
+    label.scope = "row";
+    label.textContent = i;
+    row.append(label);
+    for (let j = 0; j <= 2; j++) {
+      const cell = document.createElement("td");
+      cell.textContent = 2 ** i * 3 ** j * multiplier;
+      if (i === a && j === b) {
+        cell.className = "marked";
+        cell.setAttribute("aria-label", cell.textContent + ", selected term");
+      }
+      row.append(cell);
+    }
+    slice.append(row);
+  }
+}
+for (const selector of selectors) selector.addEventListener("change", render);
+render();
+</script></body></html>

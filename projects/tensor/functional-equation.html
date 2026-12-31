@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Symmetry and the functional equation · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.21rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:37rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#869c90}.point{fill:#075e51;stroke:white;stroke-width:2}.reflected{fill:#a34425;stroke:white;stroke-width:2}.critical{stroke:#075e51;stroke-width:2;stroke-dasharray:5 4}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.table-scroll{overflow-x:auto}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav><h1>Symmetry and the functional equation</h1><p>Why is the line Re(s) = ½ at the center of the zeta picture?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Find what the reflection preserves</h2><p><a href="analytic-continuation.html">Analytic Continuation</a> explained why ζ has meaning past its original series. The next step is to see how a completed version of ζ relates a value at s to a value at 1−s. In <a href="critical-line.html">The Critical Line</a>, you’ll use that symmetry to predict what an off-line zero would force.</p><p><strong>Predict first.</strong> Start at 0.3+2i. Where do 1−s and 1−conjugate(s) land?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#critical-line">Critical line</a> · <a href="concepts/primes-zeta-and-oscillation.html#complex-exponential">Complex numbers refresher</a></p></aside>
+<section><h2>Complete ζ before reflecting it</h2>
+<p>The completed <a href="concepts/primes-zeta-and-oscillation.html#riemann-zeta-function">zeta function</a> multiplies ζ by an explicit factor so the result has a reflection rule. The functional equation relates its values at s and 1−s. The <a href="concepts/primes-zeta-and-oscillation.html#critical-line">critical line</a> has real part 1/2.</p><p>Multiplying ζ by known factors gives Riemann’s ξ-function. The gamma function extends the factorial, with Γ(n+1)=n! at positive integers n. We won’t derive the functional equation here. The point of the formula is to identify the function whose values are symmetric.</p>
+<p class="math" data-tex-display="\begin{gathered}\xi(s)=\frac{s(s-1)}{2}\pi^{-s/2}\\{}\times\Gamma(s/2)\zeta(s),\\\xi(s)=\xi(1-s).\end{gathered}">ξ(s) = s(s−1)π^(−s/2)Γ(s/2)ζ(s)/2, and ξ(s)=ξ(1−s).</p>
+<p>The factors account for poles and trivial zeros in forming the entire function ξ. Inside 0 &lt; Re(s) &lt; 1, the multiplier is finite and nonzero, so ζ and ξ have exactly the same zeros there. This is why we can use the symmetry of ξ to talk about zeros of ζ in that strip.</p></section>
+<section class="worked"><h2>Try the two symmetries</h2><p>We choose a point inside the strip and away from its center so the transformations are visibly different. The plotted points are examples of the geometry, not numerical zeta zeros.</p>
+<label for="real-part">Real part of s</label><br><input id="real-part" type="range" min="10" max="90" value="30" step="5">
+<output id="reflections" for="real-part" aria-live="polite">s = 0.30 + 2i; 1−s = 0.70 − 2i; 1−conjugate(s) = 0.70 + 2i.</output>
+<figure><svg viewBox="0 0 560 260" role="img" aria-labelledby="reflect-title"><title id="reflect-title">Reflection of a point in the critical strip</title><rect x="70" y="24" width="420" height="182" fill="#f7f7ef"/>
+<path class="axis" d="M70 24v182 M490 24v182 M70 115h420"/><line class="critical" x1="280" y1="24" x2="280" y2="206"/>
+<circle id="original" class="point" cy="63" cx="196" r="7"/><circle id="half-turn" class="reflected" cy="167" cx="364" r="7"/>
+<circle id="mirror" class="reflected" cy="63" cx="364" r="7"/>
+<text x="65" y="230">0</text><text x="264" y="230">½</text><text x="484" y="230">1</text><text x="308" y="250">Real part of s</text>
+<text x="31" y="67">2i</text><text x="25" y="171">−2i</text>
+</svg><figcaption>Green marks s. The lower rust point is 1−s. The upper rust point is 1 minus the conjugate of s. At Re(s)=½ the upper points coincide.</figcaption></figure></section>
+<section><h2>Which reflection fixes the line?</h2><p>Write s=σ+it. The functional equation pairs it with 1−s=(1−σ)−it, a half-turn around ½. Complex conjugation changes the sign of t. Combining the two gives the mirror point (1−σ)+it across the vertical line at ½. Conjugation preserves zeros because ζ has real coefficients on its defining half-plane, and the identity continues to the extended function.</p></section>
+<section class="worked"><h2>Try a point on the line</h2><p>Apply both transformations to ½+7i. Which one leaves the point where it is?</p><details><summary>Worked answer</summary><p>1−s=½−7i. The composition 1−conjugate(s) returns ½+7i. The line is fixed by the mirror reflection, even though the half-turn sends an upper point to a lower one.</p></details></section>
+<p><a href="critical-line.html">Next: what the symmetry does and does not force</a> · <a href="https://dlmf.nist.gov/25.4">DLMF reflection formulas</a></p>
+<script>
+const real=document.querySelector("#real-part");
+function update(){
+ const sigma=Number(real.value)/100;
+ const x=(v)=>70+420*v;
+ document.querySelector("#original").setAttribute("cx",x(sigma));
+ for(const id of ["half-turn","mirror"]) document.getElementById(id).setAttribute("cx",x(1-sigma));
+ document.querySelector("#reflections").textContent="s = "+sigma.toFixed(2)+" + 2i; 1−s = "+(1-sigma).toFixed(2)+" − 2i; 1−conjugate(s) = "+(1-sigma).toFixed(2)+" + 2i.";
+}
+real.addEventListener("input",update);
+update();
+</script></main></body></html>

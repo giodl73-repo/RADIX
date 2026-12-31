@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hasse’s bound in examples · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Hasse’s bound in examples</h1><p>Check a point count before trusting the polynomial it produces.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>When can you reject a count without recounting?</h2>
+<p><a href="concepts/local-arithmetic-and-frobenius.html#hasse-bound">Hasse’s bound</a> gives the allowed distance from the baseline q+1, where q is the size of the <a href="concepts/fields-curves-and-geometry.html#finite-field">field</a>. It constrains the completed count, including infinity. An allowed count still needs verification.</p><p>Someone reports 35 completed points over the field with 25 elements. Could that be right for a smooth elliptic curve? What about 37? You’ll use a number line to check each report, then see how the sizes of two Frobenius eigenvalues constrain the counts in every extension. This connects an arithmetic question about points to a question about the sizes of roots.</p></section>
+<aside class="refresh"><p><a href="geometry-workshop.html">Count affine points and add infinity</a> · <a href="frobenius-trace.html">Read a count as a trace</a> · <a href="extension-count-recurrence.html">Predict counts in extensions</a></p></aside>
+<section><h2>Start at the projective-line count</h2><p>Let q be the size of a finite field, and let N be the completed point count of a smooth elliptic curve over it. A projective line has q+1 points. Hasse’s theorem says the curve’s completed count differs from that baseline by at most twice the square root of q.</p>
+<p data-tex-display="|N-(q+1)|\le 2\sqrt q.">The distance from N to q+1 is at most 2√q.</p>
+<p>At q=25 the baseline is 26 and the radius is 10. The inclusive interval runs from 16 to 36. So 37 signals an error or a failed hypothesis. A count of 35 passes the bound and still needs to be checked against the equation.</p></section>
+<section class="worked"><h2>Compare an actual count with the interval</h2><p>Use y²=x³−x. Compare the marked count with the shaded band. For q=5, the band begins at about 1.53 and ends at about 10.47, so integer counts must lie from 2 through 10. Predict where the count at q=25 sits before selecting that field.</p>
+<label for="field">Field size q</label> <select id="field"><option>5</option><option>7</option><option>25</option><option>49</option></select>
+<figure><svg viewBox="0 0 400 160" role="img" aria-label="The Hasse interval, projective-line baseline, and curve point count">
+<path d="M30 90H370" fill="none" stroke="#839c8d" stroke-width="2"/>
+<rect x="55" y="74" width="290" height="32" rx="8" fill="#c6ddce"/>
+<path d="M200 68V112" fill="none" stroke="#192b29" stroke-width="2" stroke-dasharray="3 3"/>
+<circle id="observed-dot" cx="264.85" cy="90" r="8" fill="#a94b27" stroke="white" stroke-width="2"/>
+<text id="observed" x="264.85" y="56" text-anchor="middle">Count 8</text>
+<text id="lower" x="55" y="132" text-anchor="middle">1.53</text>
+<text id="base" x="200" y="132" text-anchor="middle">Baseline 6</text>
+<text id="upper" x="345" y="132" text-anchor="middle">10.47</text>
+</svg><figcaption>The band spans the Hasse interval for the selected field. Its scale adjusts to that field. Decimal endpoints are rounded.</figcaption></figure>
+<output id="check" for="field" aria-live="polite">q = 5. Allowed integers: 2 through 10. Actual count: 8.</output></section>
+<section><h2>Read the same constraint from the roots</h2><p>For our curve over the prime field with p elements, write α and β for the Frobenius eigenvalues. The elliptic-curve theorem gives both absolute values as √p. The preceding lesson gives the difference between the baseline pⁿ+1 and the actual count as the sum αⁿ+βⁿ. The triangle inequality bounds its absolute value by twice p raised to n/2, precisely the radius for the field of size pⁿ.</p>
+<p data-tex-display="\begin{gathered}|N_n-(p^n+1)|=|\alpha^n+\beta^n|\\{}\le|\alpha|^n+|\beta|^n=2\sqrt{p^n}.\end{gathered}">The absolute deviation is |αⁿ+βⁿ|, at most 2√(pⁿ).</p>
+<p>At q=49 the actual count 64 reaches the top of the band. Soon we’ll package all the counts into a curve zeta function, where the numerator vanishes at the reciprocals of the eigenvalues. Their absolute values are 1/√p.</p></section>
+<section class="worked"><h2>Check two candidate counts</h2><p>For a smooth elliptic curve over the field of size 11, someone reports 5 points and someone else reports 6. Which report can you rule out with Hasse alone? Does the survivor establish the correct count?</p>
+<details><summary>Worked answer</summary><p>The baseline is 12. The radius 2√11 is about 6.63. A count of 5 misses the baseline by 7 and is impossible. A count of 6 misses by 6 and passes the bound. The equation still has to be counted or checked another way.</p></details></section>
+<p><a href="extension-count-recurrence.html">Review the extension-count recurrence</a> · <a href="curriculum.html#unit-4">See the path to the curve zeta function</a></p>
+<script>
+const field = document.querySelector("#field");
+const counts = new Map([[5,8],[7,8],[25,32],[49,64]]);
+const display = new Intl.NumberFormat("en", {maximumFractionDigits: 2});
+field.addEventListener("change", () => {
+  const q = Number(field.value);
+  const base = q + 1;
+  const radius = 2 * Math.sqrt(q);
+  const lower = base - radius;
+  const upper = base + radius;
+  const count = counts.get(q);
+  const x = 200 + 145 * (count - base) / radius;
+  document.querySelector("#observed-dot").setAttribute("cx",x);
+  document.querySelector("#observed").setAttribute("x",Math.max(54,Math.min(346,x)));
+  document.querySelector("#observed").textContent = "Count " + count;
+  document.querySelector("#lower").textContent = display.format(lower);
+  document.querySelector("#base").textContent = "Baseline " + base;
+  document.querySelector("#upper").textContent = display.format(upper);
+  document.querySelector("#check").textContent = "q = " + q + ". Allowed integers: " +
+    Math.ceil(lower) + " through " + Math.floor(upper) + ". Actual count: " + count + ".";
+});
+</script></main></body></html>

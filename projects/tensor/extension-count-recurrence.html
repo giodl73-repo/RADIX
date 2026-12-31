@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From two roots to all extension counts · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:32rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.card-box{fill:#fffdf6;stroke:#9db3a6}.active-box{fill:#c6ddce;stroke:#075e51}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>From two roots to all extension counts</h1><p>Use two previous terms to predict the next completed count.</p></div></header>
+<main class="shell">
+
+<section class="worked"><h2>How do we count without drawing the larger grid?</h2><p>Over the field with five elements, y²=x³−x has eight completed points. Over its cubic extension there are 125 possible values for each coordinate. Use the trace and determinant you already have to find the completed count over that larger field. The same sequence will later become the input to the curve zeta function.</p></section>
+<aside class="refresh"><p><a href="frobenius-trace.html">Trace and determinant</a> · <a href="frobenius-orbits.html">Fixed points and extension degrees</a></p></aside>
+<section><h2>Make a recurrence out of the root equation</h2>
+<p>A recurrence computes each new term from earlier ones. Here Sₙ is the sum of the nth powers of two <a href="concepts/linear-algebra-and-tensors.html#eigenvalue">Frobenius eigenvalues</a>, while Nₙ is the completed curve count. S₁ is the <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-trace">trace aₚ</a>.</p><p>Write α and β for the two roots of X²−aₚX+p. Since α²=aₚα−p, multiply by αⁿ⁻². Do the same for β and add. The sum Sₙ=αⁿ+βⁿ obeys the recurrence below, even if the roots themselves are complex. Start with S₀=2 and S₁=aₚ.</p>
+<p data-tex-display="\begin{gathered}S_n=a_pS_{n-1}-pS_{n-2}\quad(n\ge 2),\\N_n=p^n+1-S_n.\end{gathered}">For n≥2, Sₙ=aₚSₙ₋₁−pSₙ₋₂. Then Nₙ=pⁿ+1−Sₙ.</p>
+<p>The second equality is the Frobenius point-count formula for a smooth elliptic curve over the prime field. Sₙ is the trace of the nth power of Frobenius. Subtract that trace from the projective-line baseline over the same extension.</p></section>
+<section class="worked"><h2>Watch the two inputs move</h2><p>At p=5 the trace is −2. Start with S₀=2 and S₁=−2. Compute S₂=(−2)(−2)−5(2)=−6, then N₂=26−(−6)=32. Predict the degree-three answer before advancing the selector.</p>
+<label for="degree">Extension degree n</label> <select id="degree"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<figure><svg viewBox="0 0 405 134" role="img" aria-label="Two input cards lead to the next trace term">
+<rect class="card-box" x="8" y="22" width="111" height="70" rx="8"/><rect class="card-box" x="137" y="22" width="111" height="70" rx="8"/><rect class="active-box" x="280" y="22" width="117" height="70" rx="8"/>
+<text id="older" x="24" y="61">S(0) = 2</text><text id="newer" x="151" y="61">S(1) = −2</text><text x="253" y="61">→</text><text id="current" x="292" y="61">S(2) = −6</text>
+<text x="21" y="119">Multiply by −5</text><text x="143" y="119">Multiply by −2</text><text x="307" y="119">Add</text>
+</svg><figcaption>Each step combines the two previous trace terms. The initial view shows the calculation at degree two.</figcaption></figure>
+<output id="count" for="degree" aria-live="polite">Degree 2: baseline 26 minus trace −6 gives 32 points.</output>
+<p>For degree three, S₃=(−2)(−6)−5(−2)=22. The completed count is 126−22=104. The recurrence gives the whole curve count, including the point at infinity.</p></section>
+<section class="worked"><h2>Try another prime</h2><p>At p=7 this curve has N₁=8. Find a₇, then predict N₂ and N₃. How does this answer resolve the opening question from the trace lesson?</p>
+<details><summary>Worked answer</summary><p>We get a₇=0, so S₀=2, S₁=0, S₂=−14, and S₃=0. Then N₂=50−(−14)=64 and N₃=344. The original counts at 5 and 7 agree, but the quadratic counts are 32 and 64 because the polynomials use different baselines, traces, and determinants.</p></details></section>
+<p><a href="frobenius.html">Compare the degree-two result with the orbit diagram</a> · <a href="euler-factor.html">See the polynomial in an Euler factor</a></p>
+<script>
+const degree = document.querySelector("#degree");
+const terms = [2,-2];
+for (let n = 2; n <= 6; n++) {
+  terms.push(-2 * terms[n - 1] - 5 * terms[n - 2]);
+}
+const signed = value => String(value).replace("-", "−");
+degree.addEventListener("change", () => {
+  const n = Number(degree.value);
+  for (const [id,index] of [["older",n-2],["newer",n-1],["current",n]]) {
+    document.querySelector("#" + id).textContent = "S(" + index + ") = " + signed(terms[index]);
+  }
+  const baseline = 5 ** n + 1;
+  document.querySelector("#count").textContent = "Degree " + n + ": baseline " + baseline +
+    " minus trace " + signed(terms[n]) + " gives " + (baseline - terms[n]) + " points.";
+});
+</script>
+</main></body></html>

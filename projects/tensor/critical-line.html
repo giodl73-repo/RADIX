@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nontrivial zeros and the critical line · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.21rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:37rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#869c90}.point{fill:#075e51;stroke:white;stroke-width:2}.reflected{fill:#a34425;stroke:white;stroke-width:2}.critical{stroke:#075e51;stroke-width:2;stroke-dasharray:5 4}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.table-scroll{overflow-x:auto}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav><h1>Nontrivial zeros and the critical line</h1><p>A symmetric set can contain points away from its line of symmetry.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Separate a symmetry from a prediction</h2>
+<p>A <a href="concepts/primes-zeta-and-oscillation.html#nontrivial-zeta-zero">nontrivial zero</a> is a place where ζ vanishes in the strip with real part between 0 and 1. The <a href="concepts/primes-zeta-and-oscillation.html#critical-line">critical line</a> runs down the middle of that strip. Reflection can exchange two zeros on opposite sides of the line.</p><p>The <a href="functional-equation.html">functional equation</a> tells you how zeros are paired. This lesson asks what would happen if a zero lay off the middle line. You’ll carry two coordinates into <a href="zeta-waves.html">Waves in the Primes</a>: the real part controls amplitude growth and the imaginary part controls frequency.</p><p><strong>Predict first.</strong> If a zero at 0.3+2i existed, could the mirror symmetry still hold? How many distinct points would it force?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#nontrivial-zeta-zero">Nontrivial zeros</a> · <a href="concepts/primes-zeta-and-oscillation.html#critical-line">Critical line</a> · <a href="complex-powers.html">Complex powers on a log axis</a></p></aside>
+<section><h2>Locate the strip and the line</h2><p>The nontrivial zeros of ζ lie in the strip 0 &lt; Re(s) &lt; 1. The negative even integers are its trivial zeros. The Riemann hypothesis asserts that every nontrivial zero has real part ½. Symmetry explains why ½ is the natural line to test. The hypothesis is a stronger statement about where the zeros lie.</p>
+<p>The first nontrivial zero with positive imaginary part is approximately ½+14.1347i. In the activity below we use a hypothetical ordinate 2 so we can concentrate on the geometry. The points in the diagram are generated from the symmetry rules.</p></section>
+<section class="worked"><h2>Build a possible symmetry pattern</h2>
+<p>Use conjugation and the mirror reflection from the previous lesson to generate the companions of σ+2i. At σ=½ two pairs of points coincide. Moving away from the line shows why symmetry alone cannot force every point onto it.</p>
+<label for="sigma">Real part of the hypothetical point</label><br><input id="sigma" type="range" min="10" max="50" value="30" step="5">
+<output id="pattern" for="sigma" aria-live="polite">Four distinct symmetry positions.</output>
+<figure><svg viewBox="0 0 560 260" role="img" aria-labelledby="pattern-title"><title id="pattern-title">Hypothetical symmetry positions in the critical strip</title>
+<rect x="70" y="24" width="420" height="182" fill="#f7f7ef"/><path class="axis" d="M70 24v182 M490 24v182 M70 115h420"/><line class="critical" x1="280" y1="24" x2="280" y2="206"/>
+<circle class="point" data-side="left" cx="196" cy="63" r="7"/><circle class="point" data-side="left" cx="196" cy="167" r="7"/>
+<circle class="reflected" data-side="right" cx="364" cy="63" r="7"/><circle class="reflected" data-side="right" cx="364" cy="167" r="7"/>
+<text x="65" y="230">0</text><text x="264" y="230">½</text><text x="484" y="230">1</text><text x="308" y="250">Real part of s</text><text x="31" y="67">2i</text><text x="25" y="171">−2i</text>
+</svg><figcaption>The dashed line is Re(s)=½. The dots illustrate a symmetry pattern. They do not mark computed zeros.</figcaption></figure>
+</section>
+<section><h2>Why the location matters for the waves</h2>
+<p>For ρ=β+iγ, the explicit formula contains a term involving x<sup>ρ</sup>. Its growth and oscillation come from different coordinates:</p>
+<p class="math" data-tex-display="x^\rho=x^\beta e^{i\gamma\log x}.">x^ρ = x^β e^(iγ log x).</p>
+<p>A larger β changes the size more rapidly as x grows. A larger |γ| makes the wave oscillate faster on the log axis. If all nontrivial zeros lie on the critical line, each such power has the same x<sup>1/2</sup> growth factor before its own coefficient is applied. This explains the role of the line without making a claim about sums of infinitely many terms.</p></section>
+<section class="worked"><h2>Test a proposed argument</h2><p>A student says, “If every pattern is symmetric across the line, all zeros must lie on it.” Use the diagram to find the flaw and name the extra mathematical claim.</p><details><summary>Worked answer</summary><p>An off-line point and its mirror partner form a symmetric pair, and conjugation adds the corresponding lower pair. Symmetry holds for that quartet. The stronger claim that there are no off-line nontrivial zeros is the Riemann hypothesis.</p></details></section>
+<p><a href="zeta-waves.html">Next: put one pair of zeros on the prime-wave plot</a> · <a href="https://www.lmfdb.org/zeros/zeta/">LMFDB table of zeta zeros</a> · <a href="https://dlmf.nist.gov/25.10">DLMF zeros of ζ</a></p>
+<script>
+const sigma=document.querySelector("#sigma");
+function update(){
+ const real=Number(sigma.value)/100;
+ for(const point of document.querySelectorAll("circle[data-side]")){
+   const side=point.dataset.side==="left";
+   point.setAttribute("cx",70+420*(side?real:1-real));
+   if (!side) point.style.display=real===.5?"none":"";
+ }
+ document.querySelector("#pattern").textContent=
+ "σ = "+real.toFixed(2)+" · "+(real===.5?"two distinct positions on the line":"four distinct positions, two on each side");
+}
+sigma.addEventListener("input",update);
+update();
+</script></main></body></html>

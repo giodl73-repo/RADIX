@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weight, level, and transformation rules · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90;fill:none}.point{fill:#075e51;stroke:white;stroke-width:2}.image{fill:#9b4827;stroke:white;stroke-width:2}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Weight, level, and transformation rules</h1><p>Separate which matrices may act from how they change a function’s value.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Once a matrix moves z, what happens to f(z)?</h2><p>In <a href="upper-half-plane.html">Symmetry on the Upper Half-Plane</a> you applied a matrix to an input. Now you’ll predict the corresponding change in the value of a <a href="concepts/modular-forms-and-l-functions.html#modular-form">modular form</a>. This makes “weight 2, level 32” in the curve example into a rule you can actually use.</p></section>
+<section><h2>Level selects the matrices</h2><p>For this lesson use the group Γ₀(N). Its matrices have integer entries, determinant 1, and lower-left entry c divisible by N. This is the meaning of <a href="concepts/modular-forms-and-l-functions.html#weight-and-level">level</a> in the examples below. At level 2, c can be 0 or 2 or any other even integer. At level 32 the restriction is stronger.</p>
+<p>Adding 1 uses c=0, so it belongs to both groups. Inversion uses c=1, so it belongs to neither. A matrix can move a point within the upper half-plane even if the level does not require the form to obey a rule for that matrix.</p></section>
+<section class="worked"><h2>Weight sets the multiplier</h2><p>For the forms considered here, an allowed matrix relates the new value f(γz) to the old value f(z) by multiplying by (cz+d) raised to the weight k. The statement also requires holomorphy, or complex differentiability throughout the upper half-plane, and regular behavior at the <a href="concepts/modular-forms-and-l-functions.html#cusp-form">cusps</a>. Here we’ll practice the transformation rule itself.</p>
+<p data-tex-display="\begin{gathered}f\!\left(\frac{az+b}{cz+d}\right)=(cz+d)^k f(z)\\\text{for }\gamma\in\Gamma_0(N).\end{gathered}">For an allowed matrix, f((az+b)/(cz+d)) = (cz+d)ᵏ f(z).</p>
+<p>Use weight 2 and level 2 as a small example. Start at z=i. The move with rows (1,0) and (2,1) has c=2 and d=1, so its multiplier is (2i+1)². Predict the result and compare it with translation.</p>
+<label for="matrix">Allowed move at level 2</label> <select id="matrix"><option value="shift">Add 1</option><option value="lower">Use rows (1,0) and (2,1)</option></select>
+<figure><svg viewBox="0 0 430 130" role="img" aria-label="The transformed input and the factor multiplying the function value">
+<rect class="box" x="8" y="16" width="198" height="90" rx="8"/><rect class="box" x="224" y="16" width="198" height="90" rx="8"/>
+<text x="107" y="47" text-anchor="middle">Transformed input</text><text x="323" y="47" text-anchor="middle">Value multiplier</text>
+<text id="input-image" x="107" y="79" text-anchor="middle">1+i</text><text id="multiplier" x="323" y="79" text-anchor="middle">1</text>
+</svg><figcaption>The left card shows where the input goes. The right card shows what multiplies f(i). Translation moves the input while the value stays the same.</figcaption></figure>
+<output id="rule-result" for="matrix" aria-live="polite">Translation has c=0 and d=1, so f(1+i)=f(i).</output>
+<p>Translation yields f(z+1)=f(z). That is why <span data-tex="q=e^{2\pi iz}">q = exp(2πiz)</span> is a useful series coordinate: adding 1 to z leaves q unchanged. The <a href="concepts/modular-forms-and-l-functions.html#fourier-coefficient">Fourier coefficients</a> are the numbers attached to powers of this q.</p></section>
+<section class="worked"><h2>Try the level from the curve</h2><p>The form in Two Routes has weight 2 and level 32. Does the matrix with rows (1,0) and (2,1) belong to Γ₀(32)? Replace its 2 by 32 and find the multiplier at z=i.</p>
+<details><summary>Worked answer</summary><p>32 does not divide 2, so the original matrix is outside Γ₀(32). With c=32 it is allowed and the weight-two multiplier is (1+32i)²=−1023+64i.</p></details></section>
+<p><a href="euler-factor.html">Revisit the form and its printed series in Two Routes</a></p>
+<script>
+const choice = document.querySelector("#matrix");
+choice.addEventListener("change", () => {
+  const lower = choice.value === "lower";
+  document.querySelector("#input-image").textContent = lower ? "(2+i)/5" : "1+i";
+  document.querySelector("#multiplier").textContent = lower ? "−3+4i" : "1";
+  document.querySelector("#rule-result").textContent = lower ?
+    "Here c=2 and d=1. The image is (2+i)/5, and its value is (−3+4i) times f(i)." :
+    "Translation has c=0 and d=1, so f(1+i)=f(i).";
+});
+</script></main></body></html>

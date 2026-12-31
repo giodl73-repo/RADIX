@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Orbit diagrams and field of definition · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>
+figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:16px system-ui;fill:#192b29}.arrow{fill:none;stroke:#567768;stroke-width:2}.point{fill:#fffdf6;stroke:#567768;stroke-width:2}[data-visible=true] .point{fill:#075e51;stroke:#075e51}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}
+</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Orbit diagrams and field of definition</h1><p>Follow three cycles to see which points a field can contain.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Will a point from the quadratic field appear in the cubic field?</h2>
+<p>The degree of a <a href="concepts/fields-curves-and-geometry.html#field-extension">field extension</a> is its dimension over the base field. A <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-orbit">Frobenius orbit</a> has length d when it takes exactly d steps to return for the first time.</p><p>The cubic field has more elements. Does that give it all the points you found over the quadratic field? You’ll follow individual points around Frobenius cycles and learn to predict which ones appear over each extension. This gives you a way to read a sequence of point counts and tell when a batch of points first appeared.</p></section>
+<aside class="refresh"><p><a href="quadratic-finite-field.html">Build a quadratic finite field</a> · <a href="finite-field-squares.html">Count squares and nonsquares</a> · <a href="frobenius.html">Frobenius fixes points</a></p></aside>
+<section><h2>Where three orbits come from</h2>
+<p>Work with y²=x³−x in characteristic 3, with all extensions inside one algebraic closure. The point at infinity stays fixed. In the quadratic field with i²=2, the point (i,2+i) lies on the curve: both sides equal i. Cubing its coordinates sends it to (−i,2−i), and cubing again returns it.</p>
+<p>For a three-cycle, take u with u³−u=1. Each of 0, 1, and 2 gives x³−x=0, so the cubic polynomial x³−x−1 has no root in the base field and is irreducible. Its root generates the field with 27 elements. The point (u,1) is on the curve. Cubing sends its first coordinate to u+1. Cubing again sends it to u+2, and the third step returns it to u.</p>
+<p data-tex-display="\begin{gathered}(u,1)\longmapsto(u+1,1)\\{}\longmapsto(u+2,1)\longmapsto(u,1).\end{gathered}">The cubic orbit cycles through (u,1), (u+1,1), and (u+2,1).</p></section>
+<section class="worked"><h2>Choose how many steps to take</h2><p>Over the field of size 3ⁿ, a coordinate is in the field exactly when raising it to the 3ⁿ power returns it. Thus a point in a cycle of length d belongs to that field exactly when d divides n. Predict which rows will turn green for n=3, then check.</p>
+<label for="degree">Extension degree n</label> <select id="degree"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<figure><svg viewBox="0 0 370 220" role="img" aria-labelledby="orbit-title orbit-caption">
+<title id="orbit-title">Three sample Frobenius cycles of lengths one, two, and three</title>
+<defs><marker id="orbit-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#567768"/></marker></defs>
+<g data-length="1" data-visible="true"><text x="12" y="48">Length 1</text><path class="arrow" marker-end="url(#orbit-arrow)" d="M131 37C110 6 169 6 150 37"/><circle class="point" cx="140" cy="43" r="8"/></g>
+<g data-length="2" data-visible="true"><text x="12" y="110">Length 2</text><path class="arrow" marker-end="url(#orbit-arrow)" d="M150 100Q180 77 210 100"/><path class="arrow" marker-end="url(#orbit-arrow)" d="M210 112Q180 135 150 112"/><circle class="point" cx="140" cy="106" r="8"/><circle class="point" cx="220" cy="106" r="8"/></g>
+<g data-length="3" data-visible="false"><text x="12" y="177">Length 3</text><path class="arrow" marker-end="url(#orbit-arrow)" d="M150 171H209"/><path class="arrow" marker-end="url(#orbit-arrow)" d="M230 171H289"/><path class="arrow" marker-end="url(#orbit-arrow)" d="M296 181Q220 224 149 181"/><circle class="point" cx="140" cy="171" r="8"/><circle class="point" cx="220" cy="171" r="8"/><circle class="point" cx="300" cy="171" r="8"/></g>
+</svg><figcaption id="orbit-caption">A filled dot belongs to the selected field. The initial field has degree 2, so it contains the length-one and length-two rows. This figure follows six sample points from the curve.</figcaption></figure>
+<output id="orbit-result" for="degree" aria-live="polite">Degree 2, field size 9. Included orbit lengths: 1 and 2. Sample points present: 3.</output>
+<p>The quadratic and cubic fields both sit inside the degree-six extension. Their points join the same count there because 2 and 3 both divide 6.</p></section>
+<section class="worked"><h2>Read orbit sizes from counts</h2><p>Each length-d orbit contributes d points whenever d divides n. If Oₙ denotes the number of orbits of exact length n and Nₙ counts all points over the degree-n field, then:</p>
+<p data-tex-display="N_n=\sum_{d\mid n}d\,O_d.">Nₙ is the sum of d·O_d over all divisors d of n.</p>
+<p>The previous lesson counted N₁=4 and N₂=16. Subtract the four fixed points and divide by two. There are six two-cycles, and the diagram follows one of them.</p>
+<p><strong>Try a new count.</strong> Over the degree-four extension this curve has N₄=64. Use that count together with N₂=16. How many orbits of length exactly four does it have? Which shorter lengths do you remove?</p>
+<details><summary>Worked answer</summary><p>The only shorter lengths that divide 4 are 1 and 2. Their points are already counted together in N₂=16. The other 64−16=48 points come in four-cycles, so there are 12 such orbits. A three-cycle contributes zero to N₄.</p></details></section>
+<p><a href="frobenius.html">Revisit the curve’s full orbit diagram</a> · <a href="euler-factor.html">Preview how the local polynomial packages the counts</a></p>
+<script>
+const degree = document.querySelector("#degree");
+const rows = document.querySelectorAll("[data-length]");
+const format = new Intl.ListFormat("en");
+degree.addEventListener("change", () => {
+  const n = Number(degree.value);
+  const lengths = [];
+  let total = 0;
+  for (const row of rows) {
+    const length = Number(row.dataset.length);
+    const included = n % length === 0;
+    row.dataset.visible = included;
+    if (included) {
+      lengths.push(String(length));
+      total += length;
+    }
+  }
+  document.querySelector("#orbit-result").textContent =
+    "Degree " + n + ", field size " + 3 ** n + ". Included orbit lengths: " +
+    format.format(lengths) + ". Sample points present: " + total + ".";
+});
+</script></main></body></html>

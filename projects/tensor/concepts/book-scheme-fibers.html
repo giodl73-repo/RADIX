@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build a fiber from equations · TENSOR</title><link rel="stylesheet" href="../course.css"><link rel="stylesheet" href="../study.css"></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="../index.html">Course home</a><a href="../curriculum.html">All 400 lessons</a><a href="../problem-book.html">Problem book</a><a href="../tensor-methods.html">Tensor methods</a><a href="../proof-book.html">Proof book</a><a href="../tensor-path.html">Tensor path</a><a href="../proof-path.html">Proof path</a><a href="../index.html#concepts">Concepts</a><a href="../instructor.html">Teach</a></nav>
+<p class="kicker">Concepts · Volume IV · Unit 34</p><h1>How to build a fiber from equations</h1><p>Algebraic geometry turns a map of rings around to obtain a map of spaces. In an affine fiber product, the tensor product of rings forces the two ways of reading a base coordinate to agree.</p></div></header>
+<main class="shell">
+<p class="volume-links"><a href="../proof-book.html#unit-34">View the ten lessons</a><a href="../index.html#concepts">Search all concepts</a></p><div class="cards">
+<article class="card" id="contraction-of-prime"><h3>Contraction of a prime ideal</h3>
+<p>For a unital map of commutative rings f from A to B and a prime Q of B, its contraction is the set of a in A whose images lie in Q. This is a prime of A. It gives a point map from Spec B to Spec A.</p><p class="illustration">For the substitution t↦x², membership of h(x²) in (x+3) says h(9)=0. The contracted ideal in ℚ[t] is (t−9).</p>
+<p><a href="../pull-a-prime-back.html">Apply it · 331 · Why do arrows between rings run backward?</a></p></article>
+<article class="card" id="residue-field-point"><h3>Residue field at a prime</h3>
+<p>For a prime P of a ring A, the residue field at P is the fraction field of A/P. It is also the quotient of the local ring at P by its maximal ideal. A map from A to a field with kernel P specifies an embedding of this residue field in the chosen field.</p><p class="illustration">The point (t²+1) on the rational affine line has residue field ℚ[i]. It records a value of t whose square is −1.</p>
+<p><a href="../a-point-needs-a-field.html">Apply it · 332 · Can one point have two coordinates?</a></p></article>
+<article class="card" id="algebra-pushout"><h3>Tensor product of commutative algebras</h3>
+<p>For commutative R-algebras A and B, a ring map from the tensor product of A and B over R to a commutative ring D corresponds to a pair of ring maps from A and B to D that agree on R. The ring is called a pushout because it is universal for maps going out of the two algebras.</p><p class="illustration">If the common parameter t maps to x² on one side and y+1 on the other, the pushout imposes the single relation x²=y+1.</p>
+<p><a href="../tensor-two-rings.html">Apply it · 333 · How does tensoring enforce a common measurement?</a></p></article>
+<article class="card" id="scheme-fiber-ring"><h3>Coordinate ring of an affine fiber</h3>
+<p>For R→A and a point specified by R→K, the affine fiber has coordinate ring given by the tensor product of A and K over R. It forces the two readings of each base element to agree. For a rational parameter t=a this gives the quotient by t−a.</p><p class="illustration">In the family x²=t, taking the fiber at zero gives ℚ[x]/(x²). There is one rational point, while the functions still have two independent coefficients.</p>
+<p><a href="../specialize-a-parameter.html">Apply it · 334 · What remains when a parameter is fixed?</a></p></article>
+<article class="card" id="scheme-intersection"><h3>Scheme-theoretic intersection</h3>
+<p>In an affine ambient ring A, closed subschemes defined by ideals I and J have intersection ring A/(I+J). Equivalently it is the tensor product of A/I and A/J over A. The sum imposes both groups of equations simultaneously.</p><p class="illustration">Intersect y=x² with y=x. The equations imply x²=x and y=x, so the remaining ring is ℚ[x]/(x²−x).</p>
+<p><a href="../intersection-ring.html">Apply it · 335 · Why do intersections add ideals?</a></p></article>
+<article class="card" id="intersection-length"><h3>Length of a finite local intersection</h3>
+<p>For two plane curves meeting at a rational point in a finite local algebra over a field k with residue field k, their intersection multiplicity there is the vector-space dimension of that algebra. For y=xⁿ against y=0 at zero, the local algebra has basis 1 through x to the power n−1.</p><p class="illustration">The curves y=x³ and y=0 meet at the origin with length three. The local quotient has basis 1,x,x².</p>
+<p><a href="../length-of-contact.html">Apply it · 336 · How long do two curves agree?</a></p></article>
+<article class="card" id="cotangent-space"><h3>Cotangent space at a rational point</h3>
+<p>For the local ring with maximal ideal m of a rational point over k, the quotient m/m² is the cotangent space. Its k-linear dual is the tangent space. A tangent direction reads the linear term of a vanishing function and kills products of two such functions.</p><p class="illustration">At a smooth affine origin in two variables, x and y survive modulo the square of the maximal ideal. The product xy disappears from this first-order measurement.</p>
+<p><a href="../tangent-duality.html">Apply it · 337 · Why does a tangent vector measure a function?</a></p></article>
+<article class="card" id="second-order-lift"><h3>Second-order lift</h3>
+<p>A second-order lift extends a solution over k[t]/(t²) to one over k[t]/(t³) while keeping the first two coefficients fixed. It must satisfy the coefficient equation of degree two as well. A valid tangent direction can fail this extra test.</p><p class="illustration">At the crossing xy=0 the substitutions x=t and y=t solve the equation modulo t². Their product t² is visible modulo t³ and cannot be removed by quadratic corrections.</p>
+<p><a href="../lifting-a-tangent.html">Apply it · 338 · When a tangent direction refuses to lift</a></p></article>
+<article class="card" id="finite-free-family"><h3>Finite free family</h3>
+<p>An algebra A over a ring R is finite free of rank n if its underlying R-module has a basis of n elements. After any map R→K to a field, these elements give a K-basis of the fiber algebra. Point counts can change even when this dimension stays constant.</p><p class="illustration">A monic cubic relation x³=t leaves the same three basis terms 1,x,x² at each parameter value, even when all three roots collide at zero.</p>
+<p><a href="../constant-fiber-size.html">Apply it · 339 · When does a two-dimensional family stay two-dimensional?</a></p></article>
+<article class="card" id="discriminant-fiber"><h3>Discriminant and a quadratic fiber</h3>
+<p>For x²+bx+c over a field of characteristic different from two, the discriminant b²−4c determines whether the roots coincide. A nonzero discriminant gives distinct geometric roots. Rational splitting also requires the discriminant to be a square in the ground field.</p><p class="illustration">In x²−4x−t the roots meet at t=−4. Completing the square gives (x−2)²=t+4, making the collision visible.</p>
+<p><a href="../fiber-proof-workshop.html">Apply it · 340 · Workshop · Prove what a collision preserves</a></p></article>
+</div></main></body></html>

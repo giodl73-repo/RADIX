@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cusps and vanishing · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90;fill:none}.dot{fill:#075e51;stroke:white;stroke-width:2}.box{fill:#fffdf6;stroke:#9db3a6}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>Cusps and vanishing</h1><p>Use q=0 to distinguish a finite limit from a vanishing one.</p></div></header><main class="shell">
+<section class="worked"><h2>How can a function vanish at infinity?</h2><p>The series for our form starts with q, so it has no constant term. You’ll see why that means it vanishes at one boundary location and why the name <a href="concepts/modular-forms-and-l-functions.html#cusp-form">cusp form</a> asks for more. This is the type of form that supplies the coefficients in Two Routes.</p></section>
+<section><h2>Approach the cusp at infinity</h2><p>A cusp is a boundary location of the modular quotient. Begin with rational boundary points and ∞, then identify those related by allowed matrices. At ∞, go up in the <a href="concepts/modular-forms-and-l-functions.html#upper-half-plane">upper half-plane</a> with the real part fixed. In the q-coordinate that path moves toward the center.</p>
+<p data-tex-display="\begin{gathered}z=x+iy,\\|e^{2\pi iz}|=e^{-2\pi y}\\{}\longrightarrow 0\quad(y\to+\infty).\end{gathered}">As y tends to infinity, the radius of q tends to zero.</p>
+<label for="height">Height y at fixed x = 1/8</label> <select id="height"><option value="0.25">1/4</option><option value="0.5">1/2</option><option value="1">1</option></select>
+<figure><svg viewBox="0 0 410 202" role="img" aria-label="Going up in the z-plane moves q toward the disk center">
+<path class="axis" d="M20 165H192 M55 25V165 M95 45V165 M218 102H386 M302 18V186"/>
+<circle cx="302" cy="102" r="78" fill="none" stroke="#899f90"/>
+<text x="67" y="188">z-plane</text><text x="280" y="198">q-disk</text><text x="309" y="120">0</text>
+<circle class="dot" id="z-point" cx="95" cy="140" r="7"/><circle class="dot" id="q-point" cx="313.47" cy="90.53" r="7"/>
+</svg><figcaption>The right-hand circle has radius 1. The angle of q stays fixed while its radius shrinks.</figcaption></figure>
+<output id="height-result" for="height" aria-live="polite">At y = 0.25, the radius of q is about 0.2079.</output>
+<p>A convergent series with only nonnegative powers extends holomorphically to q=0, meaning it is complex differentiable there. Its limit is its constant term. For example, 1+q approaches 1 and q+q² approaches 0. These illustrate two kinds of behavior in the chart.</p></section>
+<section class="worked"><h2>Check the other cusps too</h2><p>At another cusp, first choose a matrix that sends ∞ to that location, use it to change coordinates, and remove the <a href="concepts/modular-forms-and-l-functions.html#weight-and-level">weight multiplier</a> from the function. The resulting function has a local series. Its period can differ from 1, so the q-coordinate can change as well.</p>
+<p>Inversion sends ∞ to 0. At level 32, 0 and ∞ are distinct cusps: a matrix sending ∞ to 0 needs a=0 and c≠0. Its determinant is then −bc=1, forcing c=±1. Neither value is divisible by 32, so no allowed matrix identifies them.</p>
+<p>A modular form is holomorphic at all its cusps. A cusp form also has zero constant term in each cusp chart. Our level-32 newform is a cusp form. Its product with leading q lets you verify the vanishing at ∞ directly.</p>
+<p><a href="https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/e5bb504df8307e211aa207c016e97025_MIT18_783S21_notes24.pdf#page=2">MIT lecture notes on cusp forms</a> · <a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/32/2/a/a/">The level-32 newform in LMFDB</a></p></section>
+<section class="worked"><h2>Classify three local series</h2><p>In one cusp chart, compare q²−q³, 3+q, and q⁻¹+q. Which extend holomorphically? Which vanish there? What else would you check before calling a modular form a cusp form?</p>
+<details><summary>Worked answer</summary><p>The first two extend holomorphically to q=0. Only q²−q³ vanishes there. The constant term of 3+q is 3. The negative power in q⁻¹+q gives a pole. A modular form must vanish in every cusp chart to be a cusp form.</p></details></section>
+<p><a href="modular-q-series.html">Review how the q-coordinate was built</a> · <a href="modular-hecke.html">Next · Apply a Hecke operator to the series</a></p>
+<script>
+const height = document.querySelector("#height");
+height.addEventListener("change", () => {
+  const y = Number(height.value);
+  const radius = Math.exp(-2 * Math.PI * y);
+  const offset = 78 * radius / Math.sqrt(2);
+  document.querySelector("#z-point").setAttribute("cy",165 - 100 * y);
+  document.querySelector("#q-point").setAttribute("cx",302 + offset);
+  document.querySelector("#q-point").setAttribute("cy",102 - offset);
+  document.querySelector("#height-result").textContent = "At y = " + y + ", the radius of q is about " + radius.toFixed(4) + ".";
+});
+</script></main></body></html>

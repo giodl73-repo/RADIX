@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Smoothness and discriminants · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.22rem/1.62 Georgia,serif}figure{margin:.8rem 0}svg{display:block;width:100%;max-width:39rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#899f90}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.dot{fill:#9b4827;stroke:white;stroke-width:1.5}select{font:inherit;padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}input{accent-color:#075e51}label{font-weight:650}output{font-weight:650;margin:.4rem 0}summary{cursor:pointer;font-weight:700}.layers{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.layers span{border:1px solid #b9c8ba;border-radius:.45rem;padding:.45rem .6rem}.layers [data-kept=true]{background:#075e51;color:white}.layers [data-kept=false]{background:#eee9db;color:#435951}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Smoothness and discriminants</h1><p>See what goes wrong at a cusp and why certain primes change the geometry of a curve.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Which reductions are still elliptic curves?</h2><p><a href="integral-reduction.html">Integral Reduction</a> lets you evaluate an equation modulo a prime. Here you’ll test whether the resulting curve stays smooth. That tells you when you can use the good-prime point counts in <a href="one-curve.html">One Curve</a> and the good-prime polynomial in <a href="euler-factor.html">Two Routes</a>.</p><p><strong>Predict first.</strong> The origin lies on both y²=x³ and y²=x³−x. Which equation still has a nonzero first-order term at that point?</p></section>
+<aside class="refresh"><p><a href="concepts/local-arithmetic-and-frobenius.html#discriminant">Discriminant</a> · <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">Good reduction</a> · <a href="projective-coordinates.html">Projective coordinates</a></p></aside>
+<section><h2>Look for a first-order term</h2>
+<p>A singular point on this plane curve has no nonzero linear part after you expand around the point. The <a href="concepts/local-arithmetic-and-frobenius.html#discriminant">discriminant</a> is a single check for the Weierstrass model. At an odd prime where it remains nonzero, this model has <a href="concepts/local-arithmetic-and-frobenius.html#good-reduction">good reduction</a>.</p><p>For a plane curve F(x,y)=0, expand F(a+h,b+k) near a point (a,b). The linear part is Fₓ(a,b)h+Fᵧ(a,b)k. If either partial derivative is nonzero, the linear equation gives a tangent line and the point is smooth. If both vanish, the point is singular. This is the plane-curve smoothness test used here.</p>
+<p>At the origin of y²=x³, there is no linear term. For y²=x³−x, the linear term is h, because F(x,y)=y²−x³+x. This makes x=0 the tangent line there. We use the origin in both examples so the change comes entirely from the equation.</p></section>
+<section class="worked"><h2>Compare the cusp and the smooth curve</h2>
+<label for="model">Equation</label> <select id="model"><option value="smooth">y² = x³ − x</option><option value="cusp">y² = x³</option></select>
+<output id="smoothness" for="model" aria-live="polite">At (0,0), the partials are (1,0). The point is smooth.</output>
+<figure><svg viewBox="0 0 520 260" role="img" aria-labelledby="curve-title"><title id="curve-title">The selected real curve near the origin</title>
+<path class="axis" d="M38 126H488 M224 20V232"/><path id="lower" class="trace"/><path id="upper" class="trace"/>
+<circle cx="224" cy="126" r="6" class="dot"/><text x="236" y="116">(0,0)</text><text x="493" y="131">x</text><text x="234" y="23">y</text>
+</svg><figcaption>The marked point stays fixed. The cusp has two branches of the real graph approaching with the same horizontal tangent direction, while the other curve passes smoothly through the origin with vertical tangent.</figcaption></figure>
+</section>
+<section><h2>Use one number to check the model at odd primes</h2><p>For the short Weierstrass equation y²=x³+ax+b, the discriminant is</p>
+<p class="math" data-tex-display="\begin{gathered}\Delta=-16(4a^3+27b^2),\\\Delta(y^2=x^3-x)=64.\end{gathered}">Δ = −16(4a³+27b²). For a=−1 and b=0, Δ=64.</p>
+<p>For this model, a prime that does not divide 64 gives good reduction. At an odd prime, the derivative with respect to y is 2y, so an affine singularity would have y=0 and would require a repeated root of x³−x. Its three roots −1, 0, and 1 stay distinct in odd characteristic. The point at infinity is smooth too: for Y²Z−X³+XZ² the derivative with respect to Z is 1 at [0:1:0].</p>
+<p>At p=2, y²−x³+x and both its partial derivatives vanish at (1,0), so this particular reduction is singular. Record the prime as bad for this curve before using good-prime formulas.</p></section>
+<section class="worked"><h2>Test a fresh reduction</h2><p>For y²=x³+1, compute the discriminant. Over the field with three elements, locate a point where both partial derivatives vanish.</p><details><summary>Worked answer</summary><p>Here a=0 and b=1, so Δ=−432, divisible by 3. At x=−1, y=0 the equation holds. The partials −3x² and 2y are both zero modulo 3, so the point is singular.</p></details></section>
+<p><a href="local-rings.html">Next: zoom in on functions near one point</a></p>
+<script>
+const model=document.querySelector("#model");
+const xval=x=>224+155*x, yval=y=>126-66*y;
+function update(){
+ const cusp=model.value==="cusp";
+ for(const [id,sign] of [["#upper",1],["#lower",-1]]){
+   const ranges=cusp?[[0,1.35]]:[[-1,0],[1,1.35]];
+   const path=ranges.map(([a,b])=>Array.from({length:100},(_,i)=>{
+     const x=a+(b-a)*i/99;
+     const y=sign*Math.sqrt(Math.max(0,cusp?x**3:x**3-x));
+     return (i?"L":"M")+xval(x)+","+yval(y);
+   }).join(" ")).join(" ");
+   document.querySelector(id).setAttribute("d",path);
+ }
+ document.querySelector("#smoothness").textContent=cusp?
+ "At (0,0), both partial derivatives are zero. The point is singular.":
+ "At (0,0), the partials are (1,0). The point is smooth.";
+}
+model.addEventListener("change",update);
+update();
+</script></main></body></html>

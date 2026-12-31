@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>201 · One arrow, two lists of numbers · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}</style><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script><style>.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-2">Tensor path · 7 of 28</a><a href="contract-a-slot.html#tensor-track" aria-label="Previous on the path · 114 · Collapse one tensor slot">Previous · 114</a><a href="covector-in-a-new-frame.html#tensor-track" aria-label="Next on the path · 202 · Why a measuring row changes the other way">Next · 202</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="tensor-methods.html#unit-21">Volume III</a><a href="curriculum.html#unit-21">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume III · Lesson 201 · Which way do the indices move?</p>
+<h1>One arrow, two lists of numbers</h1><p>Draw an arrow that ends at (6,4). Replace the horizontal unit by a step twice as long. The arrow will stay put, yet the first coordinate must change.</p></div></header>
+<main class="shell casebook">
+<section><h2>Build the same endpoint twice</h2>
+<p>A <a href="concepts/linear-algebra-and-tensors.html#basis">basis</a> is a list of independent directions from which every vector can be rebuilt. In a <a href="concepts/book-tensor-frames.html#passive-basis-change">passive change of basis</a> the vector stays fixed. Only its description changes. A tensor calculation can mix several frames, so we need a convention that keeps track of what a column means.</p><p>In the standard plane take v=6e₁+4e₂. Introduce b₁=2e₁, b₂=e₂. The matrix S whose columns are b₁,b₂ in the old frame has diagonal entries 2,1. To express the old vector as c₁b₁+c₂b₂, solve 2c₁=6 and c₂=4. This gives the new column (3,4).</p>
+<p class="math" data-tex-display="S\binom34=\binom64" style="--fit:15.15cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>3</mn><mn>4</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>6</mn><mn>4</mn></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">S\binom34=\binom64</annotation></semantics></math></span></p>
+<figure><svg viewBox="0 0 400 244" role="img" aria-label="The horizontal leg spans six ordinary units. The second leg takes four vertical units."><line x1="44" y1="189" x2="369" y2="189" stroke="#647b72" stroke-width="1"/><line x1="54" y1="23" x2="54" y2="197" stroke="#647b72" stroke-width="1"/><text x="54" y="211" fill="#163d34" text-anchor="middle" font-size="14" font-family="system-ui,sans-serif">0</text><text x="348" y="211" fill="#163d34" text-anchor="middle" font-size="14" font-family="system-ui,sans-serif">7.84</text><text x="45" y="194" fill="#163d34" text-anchor="end" font-size="13" font-family="system-ui,sans-serif">0</text><text x="45" y="44" fill="#163d34" text-anchor="end" font-size="13" font-family="system-ui,sans-serif">4</text><text x="203" y="235" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">x</text><text x="48" y="18" fill="#163d34" text-anchor="start" font-size="15" font-family="system-ui,sans-serif">y</text><line x1="54" y1="189" x2="279" y2="189" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="271.102" y2="193.315" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="271.102" y2="184.685" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="279" y2="39" stroke="#086552" stroke-width="3"/><line x1="279" y1="39" x2="283.315" y2="46.8982" stroke="#086552" stroke-width="3"/><line x1="279" y1="39" x2="274.685" y2="46.8982" stroke="#086552" stroke-width="3"/><circle cx="54" cy="189" r="4.5" fill="#086552"/><circle cx="279" cy="189" r="4.5" fill="#086552"/><circle cx="279" cy="39" r="4.5" fill="#086552"/></svg><figcaption>The horizontal leg spans six ordinary units. The second leg takes four vertical units.</figcaption></figure>
+<p><strong>Predict first.</strong> Where will three new horizontal steps followed by four vertical steps land?</p>
+<details class="compare"><summary>Compare the cases and try another input</summary>
+<figure><svg viewBox="0 0 400 244" role="img" aria-label="The endpoint is still (6,4) on the original axes. Each horizontal step in the new basis covers two old units. The shorter coordinate list describes the same displacement."><line x1="44" y1="189" x2="369" y2="189" stroke="#647b72" stroke-width="1"/><line x1="54" y1="23" x2="54" y2="197" stroke="#647b72" stroke-width="1"/><text x="54" y="211" fill="#163d34" text-anchor="middle" font-size="14" font-family="system-ui,sans-serif">0</text><text x="348" y="211" fill="#163d34" text-anchor="middle" font-size="14" font-family="system-ui,sans-serif">7.84</text><text x="45" y="194" fill="#163d34" text-anchor="end" font-size="13" font-family="system-ui,sans-serif">0</text><text x="45" y="44" fill="#163d34" text-anchor="end" font-size="13" font-family="system-ui,sans-serif">4</text><text x="203" y="235" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">x</text><text x="48" y="18" fill="#163d34" text-anchor="start" font-size="15" font-family="system-ui,sans-serif">y</text><line x1="54" y1="189" x2="129" y2="189" stroke="#086552" stroke-width="3"/><line x1="129" y1="189" x2="121.102" y2="193.315" stroke="#086552" stroke-width="3"/><line x1="129" y1="189" x2="121.102" y2="184.685" stroke="#086552" stroke-width="3"/><line x1="129" y1="189" x2="204" y2="189" stroke="#086552" stroke-width="3"/><line x1="204" y1="189" x2="196.102" y2="193.315" stroke="#086552" stroke-width="3"/><line x1="204" y1="189" x2="196.102" y2="184.685" stroke="#086552" stroke-width="3"/><line x1="204" y1="189" x2="279" y2="189" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="271.102" y2="193.315" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="271.102" y2="184.685" stroke="#086552" stroke-width="3"/><line x1="279" y1="189" x2="279" y2="39" stroke="#086552" stroke-width="3"/><line x1="279" y1="39" x2="283.315" y2="46.8982" stroke="#086552" stroke-width="3"/><line x1="279" y1="39" x2="274.685" y2="46.8982" stroke="#086552" stroke-width="3"/><circle cx="54" cy="189" r="4.5" fill="#086552"/><circle cx="129" cy="189" r="4.5" fill="#086552"/><circle cx="204" cy="189" r="4.5" fill="#086552"/><circle cx="279" cy="189" r="4.5" fill="#086552"/><circle cx="279" cy="39" r="4.5" fill="#086552"/></svg><figcaption>The endpoint is still (6,4) on the original axes. Each horizontal step in the new basis covers two old units. The shorter coordinate list describes the same displacement.</figcaption></figure>
+<div class="lab"><h3>Change your ruler, keep the endpoint</h3>
+<p>Take two steps of size three or three steps of size two. Then try changing the vertical step as well. The green arrow joins the same two physical points in every frame.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Horizontal unit<select><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="6">6</option></select></label><label>Vertical unit<select><option value="1">1</option><option value="2">2</option><option value="4">4</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<figure><svg viewBox="0 0 400 290" role="img" aria-label="Use 6 horizontal steps of length 1 and 4 vertical steps of length 1. The endpoint is unchanged."><line x1="50" y1="209" x2="50" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="90" y1="209" x2="90" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="130" y1="209" x2="130" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="170" y1="209" x2="170" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="210" y1="209" x2="210" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="250" y1="209" x2="250" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="290" y1="209" x2="290" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="209" x2="290" y2="209" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="169" x2="290" y2="169" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="129" x2="290" y2="129" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="89" x2="290" y2="89" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="49" x2="290" y2="49" stroke="#b0c3b5" stroke-width="1.5"/><line x1="50" y1="209" x2="290" y2="209" stroke="#9c411d" stroke-width="3"/><line x1="290" y1="209" x2="290" y2="49" stroke="#9c411d" stroke-width="3"/><circle cx="50" cy="209" fill="#9c411d" r="6"/><circle cx="90" cy="209" fill="#9c411d" r="6"/><circle cx="130" cy="209" fill="#9c411d" r="6"/><circle cx="170" cy="209" fill="#9c411d" r="6"/><circle cx="210" cy="209" fill="#9c411d" r="6"/><circle cx="250" cy="209" fill="#9c411d" r="6"/><circle cx="290" cy="209" fill="#9c411d" r="6"/><circle cx="290" cy="169" fill="#9c411d" r="6"/><circle cx="290" cy="129" fill="#9c411d" r="6"/><circle cx="290" cy="89" fill="#9c411d" r="6"/><circle cx="290" cy="49" fill="#9c411d" r="6"/><line x1="50" y1="209" x2="290" y2="49" stroke="#076656" stroke-width="4"/><line x1="290" y1="49" x2="272" y2="51" stroke="#076656" stroke-width="4"/><line x1="290" y1="49" x2="282" y2="65" stroke="#076656" stroke-width="4"/><circle cx="290" cy="49" fill="#076656" r="6"/><text x="290" y="29" fill="#076656" font-size="18" text-anchor="middle">(6, 4)</text><text x="171" y="237" fill="#9c411d" font-size="17" text-anchor="middle">6 × 1</text><text x="346" y="136" fill="#9c411d" font-size="17" text-anchor="middle">4 × 1</text><text x="200" y="273" fill="#153b32" font-size="20" text-anchor="middle">Coordinates  (6, 4)</text></svg>
+<figcaption>On the original grid the endpoint is (6,4). Markers on the lower and right edges count the new steps. Units (3,2) give coordinates (2,2), which reconstruct (6,4).</figcaption></figure></div>
+</details>
+
+<p class="reason">Applying S directly to the old column would give (12,4), a different arrow in the original frame. The next lesson checks how a measuring rule must change when the arrow is only renamed.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Choose b₁=(1,1) and b₂=(0,2). Find the new coordinates of (3,7) and verify them by reconstruction.</p>
+<details class="hint"><summary>One hint</summary><p>Match the first component before the second.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The horizontal component forces c₁=3. Then 3+2c₂=7 gives c₂=2. The sum 3(1,1)+2(0,2) equals (3,7).</p><p class="reason">Multiplying S by the old coordinates treats them as coefficients in the new basis. Always say which direction the matrix converts.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/classes/18.952/2014SP/docs/chapter1.pdf">MIT 18.952, Chapter 1 on multilinear algebra</a></p>
+<div class="book-links"><a href="linear-maps-basics.html">Review · 8 · Vector spaces and linear maps</a>
+<a href="research-oral-exam.html">Previous · 200 · Workshop · Defend a research claim</a>
+<a href="covector-in-a-new-frame.html">Next · 202 · Why a measuring row changes the other way</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+
+  function line(x,y,u,v,c=grey,w=1.5){
+    return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  }
+  function dot(x,y,c=rust,r=6){
+    return '<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>';
+  }
+
+  function draw(w,h){
+    const X=a=>50+a*40, Y=b=>209-b*40;
+    let shapes="";
+    for(let k=0;k<=6;k++)shapes+=line(X(k),Y(0),X(k),Y(4));
+    for(let k=0;k<=4;k++)shapes+=line(X(0),Y(k),X(6),Y(k));
+    shapes+=line(X(0),Y(0),X(6),Y(0),rust,3)+line(X(6),Y(0),X(6),Y(4),rust,3);
+    for(let a=0;a<=6;a+=w)shapes+=dot(X(a),Y(0));
+    for(let b=h;b<=4;b+=h)shapes+=dot(X(6),Y(b));
+    shapes+=line(50,209,290,49,green,4)+line(290,49,272,51,green,4)+line(290,49,282,65,green,4);
+    shapes+=dot(290,49,green,6)+text(290,29,"(6, 4)",green,18);
+    shapes+=text(171,237,(6/w)+" × "+w,rust,17)+text(346,136,(4/h)+" × "+h,rust,17);
+    shapes+=text(200,273,"Coordinates  ("+(6/w)+", "+(4/h)+")",dark,20);
+    return {shapes,message:"Use "+(6/w)+" horizontal steps of length "+w+" and "+(4/h)+" vertical steps of length "+h+". The endpoint is unchanged."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  update();
+})();
+</script>
+</body></html>

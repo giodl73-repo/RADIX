@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Geometry workshop · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>
+.math{font:1.2rem/1.6 Georgia,serif}figure{margin:.8rem 0}svg{display:block;width:100%;max-width:27rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.grid{stroke:#aec0b0;fill:none}.points{fill:#075e51;stroke:white;stroke-width:2}#stripe{fill:#c6ddce}select{font:inherit;padding:.25rem}output{display:block;margin:.5rem 0;font-weight:650}summary{cursor:pointer;font-weight:700}
+</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Geometry workshop</h1><p>Start with a ring. Finish with a polynomial that an L-function can use.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Can a ring tell you how many points a curve has?</h2><p>You have built rings from equations, moved between fields, and counted points. Now run that chain on a fresh example. The goal is to explain, with a calculation you can reproduce, how a geometric object supplies the data at one prime. When the course compares curves with modular forms, this is the calculation you’ll recognize on the geometry side.</p><p>Allow 25 minutes. Use paper for the counts and try the transfer problem before opening its key.</p></section>
+<aside class="refresh"><p><a href="evaluation-maps.html">Points as ring maps</a> · <a href="integral-reduction.html">Reduction</a> · <a href="smoothness.html">Good primes</a> · <a href="projective-coordinates.html">Infinity</a> · <a href="curve-morphisms.html">Coordinate changes</a></p></aside>
+<section><h2>1. Recover the equation</h2>
+<p>A <a href="concepts/fields-curves-and-geometry.html#rational-point">point over a field</a> satisfies every defining relation in the <a href="concepts/fields-curves-and-geometry.html#coordinate-ring">coordinate ring</a>. Count the ordinary coordinate pairs first, then add the <a href="concepts/fields-curves-and-geometry.html#projective-point">point at infinity</a> before comparing with p+1.</p><p>Take this ring over the field of remainders modulo 5. An evaluation map sends the classes of x and y to a pair of remainders a and b. Which pairs give a map that respects the relation? Why does the same presentation over the integers let you make a new ring modulo 7?</p>
+<p class="math" data-tex-display="A=\mathbb F_5[x,y]/(y^2-x^3-1).">A = 𝔽₅[x,y]/(y² − x³ − 1).</p>
+<details><summary>Check your equation</summary><p>The relation must go to zero, so b²=a³+1. Every pair satisfying it gives an evaluation map. The equation has integer coefficients, so we can reduce that integral presentation modulo 7 to get a second ring.</p></details></section>
+<section><h2>2. Count the affine points one column at a time</h2><p>Fix x, compute x³+1 modulo 5, then look for that remainder among the squares. For x=0 that remainder is 1, so y=1 and y=4 both work. Predict the column for x=1 before using the selector.</p>
+<label for="column">Highlight a column modulo 5</label> <select id="column"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
+<figure>
+<svg viewBox="0 0 270 242" role="img" aria-labelledby="grid-title grid-description"><title id="grid-title">Affine points of y squared equals x cubed plus one modulo 5</title><desc id="grid-description">The five points are (0,1), (0,4), (2,2), (2,3), and (4,0). The highlighted column starts at x equals zero.</desc>
+<rect id="stripe" x="33" y="17" width="30" height="188" rx="6"/>
+<path class="grid" d="M48 30V190 M88 30V190 M128 30V190 M168 30V190 M208 30V190 M48 30H208 M48 70H208 M48 110H208 M48 150H208 M48 190H208"/>
+<g class="points"><circle cx="48" cy="150" r="7"/><circle cx="48" cy="30" r="7"/><circle cx="128" cy="110" r="7"/><circle cx="128" cy="70" r="7"/><circle cx="208" cy="190" r="7"/></g>
+<g text-anchor="middle"><text x="48" y="220">0</text><text x="88" y="220">1</text><text x="128" y="220">2</text><text x="168" y="220">3</text><text x="208" y="220">4</text><text x="236" y="220">x</text><text x="20" y="195">0</text><text x="20" y="155">1</text><text x="20" y="115">2</text><text x="20" y="75">3</text><text x="20" y="35">4</text><text x="20" y="18">y</text></g>
+</svg><figcaption>Each dot represents one pair of remainders. The point at infinity is outside this affine grid.</figcaption></figure>
+<output id="column-result" for="column" aria-live="polite">x = 0 gives remainder 1. The y values are 1 and 4.</output>
+<details><summary>Check the count and the point at infinity</summary><p>The column counts are 2, 0, 2, 0, 1. The projective equation is Y²Z=X³+Z³. When Z=0 it forces X=0, leaving [0:1:0]. Thus the completed curve has 5+1=6 points.</p></details></section>
+<section><h2>3. Keep the count when you change coordinates</h2><p>Let u=x+1 and v=y. Write the equation in u and v and explain what happens to the two points above x=0. Why must the total stay the same?</p>
+<details><summary>Check the coordinate change</summary><p>The inverse is x=u−1 and y=v, so v²=(u−1)³+1. The points (0,1) and (0,4) become (1,1) and (1,4). Both translations work modulo 5 and are inverse to each other. The projective change [X:Y:Z] ↦ [X+Z:Y:Z] also fixes the point at infinity.</p></details></section>
+<section class="worked"><h2>4. Turn the completed count into a local factor</h2><p>The model has discriminant −432, so it is smooth at 5 and 7. At a good prime p, set aₚ=p+1−Nₚ, where Nₚ is the completed count. At 5 we get a₅=6−6=0. Put that trace into the polynomial that appears in the denominator of the Euler factor.</p>
+<p class="math" data-tex-display="\begin{gathered}P_p(T)=1-a_pT+pT^2,\\P_5(T)=1+5T^2.\end{gathered}">Pₚ(T) = 1 − aₚT + pT², so P₅(T) = 1 + 5T².</p>
+<p>The Euler factor at 5 is the reciprocal of P₅ evaluated at T=5⁻ˢ. In the next unit you’ll see how Frobenius produces this polynomial and predicts counts over larger finite fields.</p></section>
+<section class="worked"><h2>Transfer problem · do the calculation at 7</h2><ol>
+<li>List the distinct squares modulo 7 and how many square roots each has. (2 points)</li>
+<li>Make one column for each x from 0 through 6 and get the affine count. (2 points)</li>
+<li>Find the projective point at infinity and compute the completed count. (2 points)</li>
+<li>Compute a₇ and P₇(T). (2 points)</li>
+</ol><p>A useful checkpoint is 6 out of 8, including the completed count. If you missed the trace, check its sign against the definition above.</p>
+<details><summary>Open the eight-point answer key</summary><ol>
+<li>0 has one square root. The squares 1, 2, and 4 each have two, and the other remainders have none.</li>
+<li>The right sides are 1, 2, 2, 0, 2, 0, 0. The counts are 2, 2, 2, 1, 2, 1, 1, for 11 affine points.</li>
+<li>The point [0:1:0] still lies at infinity. The completed count is 12.</li>
+<li>The trace is 7+1−12=−4, so P₇(T)=1+4T+7T².</li>
+</ol></details></section>
+<p><a href="frobenius.html">Next · Learn what Frobenius counts</a> · <a href="euler-factor.html">Preview the match with modular forms</a></p>
+<script>
+const column = document.querySelector("#column");
+const stripe = document.querySelector("#stripe");
+const result = document.querySelector("#column-result");
+function updateColumn() {
+  const x = Number(column.value);
+  const remainder = (x ** 3 + 1) % 5;
+  const roots = [0, 1, 2, 3, 4].filter(y => y ** 2 % 5 === remainder);
+  const explanation = roots.length === 0 ? "There are no y values." :
+    roots.length === 1 ? "The only y value is " + roots[0] + "." :
+    "The y values are " + roots.join(" and ") + ".";
+  stripe.setAttribute("x", 33 + 40 * x);
+  result.textContent = "x = " + x + " gives remainder " + remainder + ". " + explanation;
+}
+column.addEventListener("change", updateColumn);
+</script>
+</main></body></html>

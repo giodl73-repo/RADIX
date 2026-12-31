@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>230 · Workshop · Recover the missing mixed term · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}</style><style>.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="tensor-methods.html#unit-23">Volume III</a><a href="curriculum.html#unit-23">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume III · Workshop 230 · Symmetry, area and tensor powers</p>
+<h1>Workshop · Recover the missing mixed term</h1><p>Return to the curve at 5 with a new explanation of the numbers −1 and −6. This time identify the vector spaces whose traces they measure.</p></div></header>
+<main class="shell casebook">
+<section><h2>Sort four ordered products</h2>
+<p>Take a two-dimensional complex action with <a href="concepts/linear-algebra-and-tensors.html#eigenvalue">eigenvalues</a> α and β. At our running prime 5 their sum a is −2 and their product d is 5. Its <a href="concepts/book-tensor-powers.html#symmetric-trace">symmetric-square trace</a> can be read without extracting either root. Which term belongs to the area line, and which terms belong to the symmetric action?</p><p>The <a href="concepts/book-tensor-powers.html#flip-decomposition">tensor square</a> has trace a²=4. The exterior square has trace d=5. Subtract it to obtain the symmetric trace −1. Squaring the original map instead leaves just α²+β²=4−10=−6. The missing mixed monomial αβ explains the difference.</p>
+<p class="math" data-tex-display="\operatorname{tr}(\mathrm{Sym}^2 A)=a^2-d=-1" style="--fit:7.99cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">tr</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">y</mi><mi mathvariant="normal">m</mi></mrow><mn>2</mn></msup><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mi>d</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\operatorname{tr}(\mathrm{Sym}^2 A)=a^2-d=-1</annotation></semantics></math></span></p>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="The symmetric and alternating traces add to the tensor trace. The individual traces need not be positive."><line x1="15" y1="96" x2="385" y2="96" stroke="#647b72" stroke-width="1"/><rect x="39.3067" y="48" width="76.0533" height="48" rx="4" fill="#086552"/><text x="77.3333" y="39" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">4</text><text x="77.3333" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">tensor</text><rect x="161.973" y="96" width="76.0533" height="12" rx="4" fill="#ac4723"/><text x="200" y="126" fill="#ac4723" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">−1</text><text x="200" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">symmetric</text><rect x="284.64" y="36" width="76.0533" height="60" rx="4" fill="#086552"/><text x="322.667" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">5</text><text x="322.667" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">area</text></svg><figcaption>The symmetric and alternating traces add to the tensor trace. The individual traces need not be positive.</figcaption></figure>
+<p><strong>Predict first.</strong> Move from the symmetric action to the square of the original map. What term leaves?</p>
+<details class="compare"><summary>Compare the cases and try another input</summary>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="Subtract one mixed product of 5. The square trace gives the extension count 26−(−6)=32. The symmetric trace is the reciprocal coefficient at 25."><line x1="15" y1="96" x2="385" y2="96" stroke="#647b72" stroke-width="1"/><rect x="39.3067" y="96" width="76.0533" height="12" rx="4" fill="#ac4723"/><text x="77.3333" y="126" fill="#ac4723" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">−1</text><text x="77.3333" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">symmetric</text><rect x="161.973" y="36" width="76.0533" height="60" rx="4" fill="#086552"/><text x="200" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">5</text><text x="200" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">mixed</text><rect x="284.64" y="96" width="76.0533" height="72" rx="4" fill="#ac4723"/><text x="322.667" y="186" fill="#ac4723" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">−6</text><text x="322.667" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">square</text></svg><figcaption>Subtract one mixed product of 5. The square trace gives the extension count 26−(−6)=32. The symmetric trace is the reciprocal coefficient at 25.</figcaption></figure>
+<div class="lab"><h3>Which trace counts the new points?</h3>
+<p>For y²=x³−x choose a good prime. Start with the count over the prime field. Compare the symmetric square to the square of the map. How far apart will the two traces be?</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Prime<select><option value="5">5</option><option value="7">7</option><option value="11">11</option><option value="13">13</option><option value="17">17</option><option value="19">19</option><option value="23">23</option><option value="29">29</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<figure><svg viewBox="0 0 400 272" role="img" aria-label="At 5, the reciprocal coefficient is −1. Use the square trace −6 to get 32 points. The difference between traces is 5."><text x="200" y="26" fill="#153b32" font-size="19" text-anchor="middle">N₁ = 8  ·  a = −2</text><rect x="12" y="45" width="376" height="44" fill="#d9eadc" rx="4"/><text x="23" y="73" fill="#153b32" font-size="16" text-anchor="start">Tensor square</text><text x="377" y="73" fill="#076656" font-size="17" text-anchor="end">(−2)² = 4</text><rect x="12" y="96" width="376" height="44" fill="#d9eadc" rx="4"/><text x="23" y="124" fill="#153b32" font-size="16" text-anchor="start">Symmetric square</text><text x="377" y="124" fill="#076656" font-size="17" text-anchor="end">4 − 5 = −1</text><rect x="12" y="147" width="376" height="44" fill="#f5dbc8" rx="4"/><text x="23" y="175" fill="#153b32" font-size="16" text-anchor="start">Square of map</text><text x="377" y="175" fill="#9c411d" font-size="17" text-anchor="end">4 − 10 = −6</text><text x="200" y="218" fill="#153b32" font-size="17" text-anchor="middle">Extension count</text><text x="200" y="251" fill="#9c411d" font-size="20" text-anchor="middle">26 − (−6) = 32</text></svg>
+<figcaption>At 5, the two mixed terms in the tensor square contribute 5 each. The symmetric square retains one. The square of the map retains neither. At 13 the traces are 23 and 10, giving 160 points over the quadratic extension.</figcaption></figure></div>
+</details>
+
+<p class="reason">This is one concrete way tensor methods explain the local dictionary. A coefficient extracted by series division and a trace computed on a different space agree because they sum the same monomials.</p></section>
+<section class="worked case-try"><h2>Check your work · 8 points</h2>
+<p>Take a=6 and d=13. Find the tensor-square trace, symmetric trace, exterior trace and trace of the square. Which answer predicts the extension count?</p><p><strong>Scoring.</strong> Score two points per trace, including the application with the final answer.</p>
+<details class="hint"><summary>One hint</summary><p>Use the four ordered products as a checklist.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The four traces are 36,23,13,10. The first is the sum of 23 and 13. The last gives 13²+1−10=160 points. The coefficient at 169 uses 23 instead.</p><p class="reason">If two entries in your list coincide, write out the mixed monomial count in each expression. It appears twice, once, once and zero times respectively.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/classes/18.952/2014SP/docs/chapter1.pdf">MIT 18.952, Chapter 1 on tensor and exterior algebra</a></p>
+<div class="book-links"><a href="symmetric-quotient.html">Review · 222 · How four basis products become three</a>
+<a href="minus-in-characteristic-two.html">Previous · 229 · When a sign no longer distinguishes</a>
+<a href="read-a-network.html">Next · 231 · Read a tensor network without guessing</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(p){
+    let N=1;
+    for(let x=0;x<p;x++)for(let y=0;y<p;y++)if((y*y-x*x*x+x)%p===0)N++;
+    const a=p+1-N, sym=a*a-p, power=a*a-2*p, next=p*p+1-power;
+    let shapes=text(200,26,"N₁ = "+N+"  ·  a = "+signed(a),dark,19);
+    const names=["Tensor square","Symmetric square","Square of map"];
+    const vals=[a*a,sym,power];
+    for(let i=0;i<3;i++){
+      const y=45+i*51;
+      shapes+=box(12,y,376,44,i===2?"#f5dbc8":"#d9eadc");
+      shapes+=text(23,y+28,names[i],dark,16,"start");
+      shapes+=text(377,y+28,(i?signed(a*a)+" − "+i*p:"("+signed(a)+")²")+" = "+signed(vals[i]),i===2?rust:green,17,"end");
+    }
+    shapes+=text(200,218,"Extension count",dark,17);
+    shapes+=text(200,251,(p*p+1)+" − ("+signed(power)+") = "+next,rust,20);
+    return {shapes,message:"At "+p+", the reciprocal coefficient is "+signed(sym)+". Use the square trace "+signed(power)+" to get "+next+" points. The difference between traces is "+p+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  update();
+})();
+</script>
+</body></html>

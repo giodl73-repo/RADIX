@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>248 · When the best approximation is missing · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}</style><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script><style>.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-4">Tensor path · 15 of 28</a><a href="approach-a-tensor.html#tensor-track" aria-label="Previous on the path · 119 · Approach three terms with two">Previous · 119</a><a href="secant-to-tangent.html#tensor-track" aria-label="Next on the path · 256 · Let two simple points collide">Next · 256</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="tensor-methods.html#unit-25">Volume III</a><a href="curriculum.html#unit-25">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume III · Lesson 248 · What does a small error mean?</p>
+<h1>When the best approximation is missing</h1><p>A rank-two tensor sequence can get arbitrarily close to a target without ever reaching its best possible error. Explain how this can happen after the matrix theorem worked so well.</p></div></header>
+<main class="shell casebook">
+<section><h2>Write the error exactly</h2>
+<p>Take the three-slot W with entries 1 at 100,010,001 and zero elsewhere. Its <a href="concepts/book-tensor-rank-lab.html#matrix-pencil">matrix pencil</a> has only one nonzero rank-one direction up to scaling, forcing tensor rank three. The earlier <a href="concepts/book-tensor-rank-lab.html#border-rank">border-rank example</a> approached it by two terms. This is a <a href="concepts/book-approximation-lab.html#nonclosed-rank">nonclosed rank constraint</a>. Does a closest tensor of rank at most two exist?</p><p>Let Dₜ be the difference of the tensor cubes of e₀+te₁ and e₀, divided by nonzero t. It has at most two pure terms. Expanding leaves three weight-two errors t and one weight-three error t². The squared error 3t²+t⁴ tends to zero. An actual minimizer would need zero error and hence equal W, which has rank three.</p>
+<p class="math" data-tex-display="\inf_{\mathrm{rank}(B)\le2}\lVert W-B\rVert_F=0" style="--fit:8.37cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>inf</mi><mo>⁡</mo></mrow><mrow><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">k</mi></mrow><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo><mo>≤</mo><mn>2</mn></mrow></munder><mo stretchy="false">∥</mo><mi>W</mi><mo>−</mo><mi>B</mi><msub><mo stretchy="false">∥</mo><mi>F</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\inf_{\mathrm{rank}(B)\le2}\lVert W-B\rVert_F=0</annotation></semantics></math></span></p>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="The bars give squared errors at decreasing positive t. The formula proves convergence beyond these four samples."><line x1="15" y1="168" x2="385" y2="168" stroke="#647b72" stroke-width="1"/><rect x="33.48" y="36" width="57.04" height="132" rx="4" fill="#086552"/><text x="62" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">4</text><text x="62" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t1</text><rect x="125.48" y="141.188" width="57.04" height="26.8125" rx="4" fill="#086552"/><text x="154" y="132.188" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">0.812</text><text x="154" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t½</text><rect x="217.48" y="161.684" width="57.04" height="6.31641" rx="4" fill="#086552"/><text x="246" y="152.684" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">0.191</text><text x="246" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t¼</text><rect x="309.48" y="166.445" width="57.04" height="1.55493" rx="4" fill="#086552"/><text x="338" y="157.445" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">0.0471</text><text x="338" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t⅛</text></svg><figcaption>The bars give squared errors at decreasing positive t. The formula proves convergence beyond these four samples.</figcaption></figure>
+<p><strong>Predict first.</strong> How large is the scalar multiplying each of the two tensor cubes?</p>
+<details class="compare"><summary>Compare the cases and try another input</summary>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="The magnitude 1/t grows while the final residual shrinks. Large terms cancel. This is why monitoring only the final error can miss unstable internal descriptions."><line x1="15" y1="168" x2="385" y2="168" stroke="#647b72" stroke-width="1"/><rect x="33.48" y="151.5" width="57.04" height="16.5" rx="4" fill="#086552"/><text x="62" y="142.5" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">1</text><text x="62" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t1</text><rect x="125.48" y="135" width="57.04" height="33" rx="4" fill="#086552"/><text x="154" y="126" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">2</text><text x="154" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t½</text><rect x="217.48" y="102" width="57.04" height="66" rx="4" fill="#086552"/><text x="246" y="93" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">4</text><text x="246" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t¼</text><rect x="309.48" y="36" width="57.04" height="132" rx="4" fill="#086552"/><text x="338" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">8</text><text x="338" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">t⅛</text></svg><figcaption>The magnitude 1/t grows while the final residual shrinks. Large terms cancel. This is why monitoring only the final error can miss unstable internal descriptions.</figcaption></figure>
+<div class="lab"><h3>Watch the error shrink while the terms grow</h3>
+<p>Write t=1/d. Double d and compare the squared residual 3/d²+1/d⁴ with the coefficient d outside the difference of tensor cubes. Can any listed choice make the residual zero?</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Denominator d<select><option value="2">2</option><option value="1">1</option><option value="4">4</option><option value="8">8</option><option value="16">16</option><option value="32">32</option><option value="64">64</option><option value="128">128</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<figure><svg viewBox="0 0 400 322" role="img" aria-label="For d = 2, squared error = 13/16 ≈ 0.8125. The outer scalar is 2."><text x="200" y="22" fill="#153b32" font-size="17" text-anchor="middle">Base-two logarithms</text><line x1="45" y1="222" x2="371" y2="222" stroke="#b0c3b5" stroke-width="1.5"/><text x="37" y="227" fill="#153b32" font-size="14" text-anchor="end">−12</text><line x1="45" y1="186" x2="371" y2="186" stroke="#b0c3b5" stroke-width="1.5"/><text x="37" y="191" fill="#153b32" font-size="14" text-anchor="end">−8</text><line x1="45" y1="150" x2="371" y2="150" stroke="#b0c3b5" stroke-width="1.5"/><text x="37" y="155" fill="#153b32" font-size="14" text-anchor="end">−4</text><line x1="45" y1="114" x2="371" y2="114" stroke="#153b32" stroke-width="1.5"/><text x="37" y="119" fill="#153b32" font-size="14" text-anchor="end">0</text><line x1="45" y1="78" x2="371" y2="78" stroke="#b0c3b5" stroke-width="1.5"/><text x="37" y="83" fill="#153b32" font-size="14" text-anchor="end">4</text><line x1="45" y1="42" x2="371" y2="42" stroke="#b0c3b5" stroke-width="1.5"/><text x="37" y="47" fill="#153b32" font-size="14" text-anchor="end">8</text><circle cx="53" cy="96" fill="#076656" r="3.4"/><circle cx="53" cy="114" fill="#9c411d" r="3.4"/><text x="53" y="257" fill="#415751" font-size="14" text-anchor="middle">1</text><line x1="53" y1="96" x2="97" y2="116.69604253673018" stroke="#076656" stroke-width="2.5"/><line x1="53" y1="114" x2="97" y2="105" stroke="#9c411d" stroke-width="2.5"/><line x1="97" y1="33" x2="97" y2="237" stroke="#153b32" stroke-width="1.4"/><circle cx="97" cy="116.69604253673018" fill="#076656" r="6"/><circle cx="97" cy="105" fill="#9c411d" r="6"/><text x="97" y="257" fill="#153b32" font-size="14" text-anchor="middle">2</text><line x1="97" y1="116.69604253673018" x2="141" y2="135.46761140296312" stroke="#076656" stroke-width="2.5"/><line x1="97" y1="105" x2="141" y2="96" stroke="#9c411d" stroke-width="2.5"/><circle cx="141" cy="135.46761140296312" fill="#076656" r="3.4"/><circle cx="141" cy="96" fill="#9c411d" r="3.4"/><text x="141" y="257" fill="#415751" font-size="14" text-anchor="middle">4</text><line x1="141" y1="135.46761140296312" x2="185" y2="153.6678866645873" stroke="#076656" stroke-width="2.5"/><line x1="141" y1="96" x2="185" y2="87" stroke="#9c411d" stroke-width="2.5"/><circle cx="185" cy="153.6678866645873" fill="#076656" r="3.4"/><circle cx="185" cy="87" fill="#9c411d" r="3.4"/><text x="185" y="257" fill="#415751" font-size="14" text-anchor="middle">8</text><line x1="185" y1="153.6678866645873" x2="229" y2="171.71844190834355" stroke="#076656" stroke-width="2.5"/><line x1="185" y1="87" x2="229" y2="78" stroke="#9c411d" stroke-width="2.5"/><circle cx="229" cy="171.71844190834355" fill="#076656" r="3.4"/><circle cx="229" cy="78" fill="#9c411d" r="3.4"/><text x="229" y="257" fill="#415751" font-size="14" text-anchor="middle">16</text><line x1="229" y1="171.71844190834355" x2="273" y2="189.73111153566333" stroke="#076656" stroke-width="2.5"/><line x1="229" y1="78" x2="273" y2="69" stroke="#9c411d" stroke-width="2.5"/><circle cx="273" cy="189.73111153566333" fill="#076656" r="3.4"/><circle cx="273" cy="69" fill="#9c411d" r="3.4"/><text x="273" y="257" fill="#415751" font-size="14" text-anchor="middle">32</text><line x1="273" y1="189.73111153566333" x2="317" y2="207.73428087509603" stroke="#076656" stroke-width="2.5"/><line x1="273" y1="69" x2="317" y2="60" stroke="#9c411d" stroke-width="2.5"/><circle cx="317" cy="207.73428087509603" fill="#076656" r="3.4"/><circle cx="317" cy="60" fill="#9c411d" r="3.4"/><text x="317" y="257" fill="#415751" font-size="14" text-anchor="middle">64</text><line x1="317" y1="207.73428087509603" x2="361" y2="225.73507333084507" stroke="#076656" stroke-width="2.5"/><line x1="317" y1="60" x2="361" y2="51" stroke="#9c411d" stroke-width="2.5"/><circle cx="361" cy="225.73507333084507" fill="#076656" r="3.4"/><circle cx="361" cy="51" fill="#9c411d" r="3.4"/><text x="361" y="257" fill="#415751" font-size="14" text-anchor="middle">128</text><text x="200" y="278" fill="#153b32" font-size="15" text-anchor="middle">Denominator d</text><text x="108" y="305" fill="#076656" font-size="16" text-anchor="middle">Squared error</text><text x="296" y="305" fill="#9c411d" font-size="16" text-anchor="middle">Outer scalar</text></svg>
+<figcaption>The points lie on base-two logarithmic scales. One horizontal step doubles d. The green reading falls by roughly two log units while the rust reading rises by one. Adjacent horizontal grid lines are four units apart. Every displayed residual is positive.</figcaption></figure></div>
+</details>
+
+<p class="reason">Matrix ranks at most r are characterized by vanishing minors and hence form a closed set. Higher-order tensor rank needs a separate analysis. A matrix approximation theorem cannot simply be assumed in that setting.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>At t=1/20 give the exact squared error and the magnitude of the outer scalar. Would halving t deliver an exact minimizer?</p>
+<details class="hint"><summary>One hint</summary><p>Use 3/400 plus 1/160000.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The squared error is 1201/160000 and the scalar magnitude is 20. Halving t decreases the positive residual but never sets it to zero.</p><p class="reason">The greatest lower bound and the smallest attained value are different notions. A numerical tolerance can hide that distinction.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://www.ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-7-eckart-young-the-closest-rank-k-matrix-to-a/">Gilbert Strang, MIT 18.065, Lecture 7 on the closest rank-k matrix</a></p>
+<div class="book-links"><a href="approach-a-tensor.html">Review · 119 · Approach three terms with two</a>
+<a href="rescale-a-norm.html">Previous · 247 · Why the units of a tensor matter</a>
+<a href="error-through-a-chain.html">Next · 249 · How far does an error travel?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+
+  function line(x,y,u,v,c=grey,w=1.5){
+    return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  }
+  function dot(x,y,c=rust,r=6){
+    return '<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(d){
+    const X=k=>53+44*k, Y=v=>114-9*v;
+    const loss=t=>3/(t*t)+1/(t*t*t*t);
+    let shapes=text(200,22,"Base-two logarithms",dark,17);
+    for(const m of [-12,-8,-4,0,4,8]){
+      shapes+=line(45,Y(m),371,Y(m),m?grey:dark);
+      shapes+=text(37,Y(m)+5,signed(m),dark,14,"end");
+    }
+    for(let k=0;k<8;k++){
+      const z=2**k, x=X(k), y=Y(Math.log2(loss(z)));
+      if(k){
+        shapes+=line(X(k-1),Y(Math.log2(loss(z/2))),x,y,green,2.5);
+        shapes+=line(X(k-1),Y(k-1),x,Y(k),rust,2.5);
+      }
+      if(d===z)shapes+=line(x,33,x,237,dark,1.4);
+      shapes+=dot(x,y,green,d===z?6:3.4)+dot(x,Y(k),rust,d===z?6:3.4);
+      shapes+=text(x,257,z,d===z?dark:"#415751",14);
+    }
+    shapes+=text(200,278,"Denominator d",dark,15);
+    shapes+=text(108,305,"Squared error",green,16)+text(296,305,"Outer scalar",rust,16);
+    return {shapes,message:"For d = "+d+", squared error = "+(3*d*d+1)+"/"+(d**4)+" ≈ "+loss(d).toPrecision(4)+". The outer scalar is "+d+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  update();
+})();
+</script>
+</body></html>

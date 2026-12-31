@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Extension of scalars · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.23rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:41rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#84998b}.gridline{stroke:#bccdbc}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}.ahead{fill:#075e51;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Extension of scalars</h1><p>Keep the relation, widen the field, and see what new points become available.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Can we get more solutions without changing the equation?</h2>
+<p>A <a href="concepts/fields-curves-and-geometry.html#field-extension">field extension</a> keeps the old arithmetic and adds scalars. <a href="concepts/fields-curves-and-geometry.html#extension-of-scalars">Extension of scalars</a> lets you use those scalars as coefficients while preserving the defining relation. The larger field can contain solutions the old one lacked.</p><p><a href="evaluation-maps.html">Points as Evaluation Maps</a> explained how to test coordinates against a relation. Now you’ll change the field you can use for coefficients and coordinates while keeping the relation fixed. This prepares you to distinguish extending from ℚ to ℝ from <a href="integral-reduction.html">reducing an integer equation modulo a prime</a>.</p><p><strong>Predict first.</strong> How many solutions does u²=2 have over ℚ? Over ℝ? What happens to the expressions you’re allowed to write?</p></section>
+<aside class="refresh"><p><a href="concepts/fields-curves-and-geometry.html#field-extension">Field extension</a> · <a href="concepts/fields-curves-and-geometry.html#extension-of-scalars">Extension of scalars</a> · <a href="concepts/fields-curves-and-geometry.html#polynomial-quotient">Polynomial quotient</a></p></aside>
+<section><h2>Write down what the rule gives you</h2><p>Work in ℚ[u]/(u²−2). We chose this tiny example because you can reduce every polynomial after imposing just one rule: replace u² by 2 until only a+bu remains. The coefficients a and b are rational. This is a two-dimensional ℚ-vector space with basis 1,u. Multiplication uses the rule; for example, (1+u)(1−u)=1−2=−1.</p>
+<p>Allow real a and b instead. Keep the same basis and the same multiplication rule. This is extension of scalars, written</p>
+<p class="math" data-tex-display="\begin{gathered}\bigl(\mathbb Q[u]/(u^2-2)\bigr)\otimes_{\mathbb Q}\mathbb R\\{}\cong\mathbb R[u]/(u^2-2).\end{gathered}">Extend the coefficients of ℚ[u]/(u²−2) from ℚ to ℝ while preserving u²=2.</p>
+<p>The point test now changes. Any evaluation map must send u to a root of u²−2 in the chosen field. The familiar irrationality argument shows why there is no rational root: a reduced fraction a/b with square 2 would force both a and b to be even. The real field supplies two roots.</p></section>
+<section class="worked"><h2>Compare the same test in three fields</h2><p>The real markers appear on the line when the field contains them. Switching from real to complex coefficients adds allowed coefficients such as i, but it does not add another root to this quadratic.</p>
+<label for="field">Coefficient and coordinate field</label> <select id="field"><option value="Q">Rationals ℚ</option><option value="R">Reals ℝ</option><option value="C">Complex numbers ℂ</option></select>
+<output id="field-result" for="field" aria-live="polite">No rational roots. Allowed coefficients include ½.</output>
+<figure><svg viewBox="0 0 470 140" role="img" aria-labelledby="root-title"><title id="root-title">Roots of u squared equals two on the real axis</title>
+<line x1="55" y1="76" x2="415" y2="76" class="axis"/><path d="M55 70v12 M145 70v12 M235 70v12 M325 70v12 M415 70v12" class="axis"/>
+<g id="field-roots" display="none"><circle class="point" cx="108" cy="76" r="6"/><circle class="point" cx="362" cy="76" r="6"/><text x="94" y="54">−√2</text><text x="352" y="54">√2</text></g>
+<text x="46" y="106">−2</text><text x="136" y="106">−1</text><text x="231" y="106">0</text><text x="321" y="106">1</text><text x="411" y="106">2</text>
+</svg><figcaption>Both roots happen to be real, so the same axis also shows them when you choose complex numbers.</figcaption></figure></section>
+<section><h2>What this lets you do on a curve</h2><p>In <a href="one-curve.html">One Curve</a>, hold x=2 in y²=x³−x. The test becomes y²=6. It has two real solutions and no rational solutions. The same idea tells you why the real graph can contain points whose coordinates were unavailable over ℚ. The expression ring changes because more coefficients are available, and the point test changes because more coordinates are available.</p></section>
+<section class="worked"><h2>Check a new relation</h2><p>Start with u²+1=0. Which of ℚ, ℝ, and ℂ have a point satisfying this relation? Does multiplying two elements of the quotient change the rewrite rule when the coefficient field changes?</p><details><summary>Worked answer</summary><p>Over ℚ or ℝ no square is −1. Over ℂ the roots are i and −i. In each quotient the rule remains u²=−1. What changes is the set of allowed coefficients and coordinates.</p></details></section>
+<p><a href="integral-reduction.html">Next: reduce an integral equation modulo a prime</a></p>
+<script>
+const field=document.querySelector("#field");
+const summaries={Q:"No rational roots. Allowed coefficients include ½.",
+ R:"Two real roots, −√2 and √2. Real coefficients such as √2 are now allowed.",
+ C:"Two complex roots, still −√2 and √2. The coefficient i is now allowed."};
+function update(){
+ document.querySelector("#field-roots").setAttribute("display",field.value==="Q"?"none":"inline");
+ document.querySelector("#field-result").textContent=summaries[field.value];
+}
+field.addEventListener("change",update);
+update();
+</script></main></body></html>

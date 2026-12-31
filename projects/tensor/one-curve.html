@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One curve over several fields · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.plot{margin:0}.plot svg{display:block;width:100%;height:auto;background:#edf3e8;border-radius:.65rem}.plot svg text{fill:#192b29;font:13px system-ui}.plot figcaption{margin:.65rem 0 0;color:#435951}.gridline{stroke:#c5d4c6}.axis{stroke:#607a6e}.curve{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.dot{fill:#075e51;stroke:white;stroke-width:1.8}.spot{fill:#a34425;stroke:white;stroke-width:2}.guide{stroke:#a34425;stroke-dasharray:4 4}.column{fill:#d5e6ce}.readout{font-weight:700;min-height:1.7em}.controls label,fieldset legend{display:block;font-weight:700}.controls input[type=range]{padding:0;accent-color:#075e51}.controls select{font:inherit;padding:.35rem;border:1px solid #71897a;border-radius:.4rem;background:white}fieldset{border:0;padding:0;margin:.8rem 0}fieldset label{display:inline-block;margin-right:1rem}.formula{font:1.3rem/1.65 Georgia,serif}.step-row{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}.step-row span{background:#e3eee0;padding:.4rem .65rem;border-radius:.45rem}details{margin:1rem 0}summary{cursor:pointer;font-weight:700}@media(max-width:44rem){.plots{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header><div class="shell">
+<nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a><a href="instructor.html">Instructor guide</a></nav>
+<h1>One curve over several fields</h1><p>One equation draws a smooth curve over the real numbers. Read it modulo 5 and you get just seven dots in a grid. What stayed the same? What changed?</p>
+</div></header>
+<main class="shell">
+<aside class="refresh"><p><strong>Refresh as needed:</strong> <a href="coordinate-rings.html">From equations to coordinate rings</a> · <a href="evaluation-maps.html">Points as evaluation maps</a> · <a href="concepts/integers-and-algebra.html#quotient-ring">Quotient rings</a> · <a href="concepts/fields-curves-and-geometry.html#finite-field">Finite fields</a> · <a href="concepts/fields-curves-and-geometry.html#extension-of-scalars">Extension of scalars</a> · <a href="concepts/fields-curves-and-geometry.html#projective-point">Projective coordinates</a></p></aside>
+<section id="question"><h2>What will the equation let us do?</h2>
+<p>The <a href="concepts/fields-curves-and-geometry.html#elliptic-curve">elliptic curve</a> includes the chosen <a href="concepts/fields-curves-and-geometry.html#projective-point">point at infinity</a>. In the finite-field examples, count the ordinary coordinate pairs over the <a href="concepts/fields-curves-and-geometry.html#finite-field">field of remainders</a>, then add that extra point.</p>
+<p>We’ll use y² = x³−x to do three things: predict the y values above a chosen x, simplify a calculation on the curve, and count all the points when only five remainders are available. The equation supplies the same rule throughout. The arithmetic determines which pairs satisfy it.</p>
+<p>Try one prediction before you start. At x = 2 the equation asks for a number whose square is 6. Over the reals you can take ±√6. Modulo 5, the same 6 leaves remainder 1. Which remainders square to 1? Keep your answer for the finite-grid experiment.</p>
+</section>
+<section class="worked" id="learning-path"><h2>How this lesson moves you forward</h2>
+<p>Our larger question is how the same number can come from counting points on a curve and from reading the coefficients of a modular form. This lesson gives you the first of those two ways to find it. You start with a familiar equation, choose the arithmetic, and turn the solutions into a count you can check yourself.</p>
+<ol><li><strong>Here:</strong> Explain why the equation can be evaluated over different fields. Count seven points on the modulo-5 grid and add the point at infinity to get eight. The polynomial rewrite is your first example of using the equation as an algebraic rule, which is what the coordinate ring records.</li>
+<li><strong><a href="euler-factor.html">Next, compare two answers</a>:</strong> Use your count of eight to compute 5+1−8 = −2. Then find −2 as the coefficient of q⁵ in the modular form attached to the curve. You can now point to an actual piece of arithmetic shared by the two constructions.</li>
+<li><strong><a href="frobenius.html">Then ask why the count carries more information</a>:</strong> Use the two roots of the Frobenius polynomial to predict the point count over the field with 25 elements. Check that prediction by counting independently.</li>
+<li><strong><a href="curriculum.html#unit-7">Later, read the Langlands comparison</a>:</strong> Generalize from this example to the idea of matching local data on a Galois side and an automorphic side. The matching Euler polynomial is the object you’ll recognize when those terms arrive.</li></ol>
+<p><strong>Ready to move on?</strong> Cover the count in the next lesson and bring your own explanation of why the modulo-5 total is eight. If you can account for the seven grid points and the extra point, you have the input you need.</p></section><section id="draw"><h2>1. Draw the equation over the real numbers</h2>
+<p>Pick an x and calculate x³−x. If it’s positive, there are two y values, one positive and one negative. If it’s zero, the only y is zero. If it’s negative, no real number squares to it. Drag the line across the graph and try each case.</p>
+<figure class="plot card">
+<div class="controls"><label for="real-x">Choose x</label><input type="range" id="real-x" min="-1.5" max="2.2" step=".05" value="2"><output class="readout" id="real-readout" for="real-x" aria-live="polite"></output></div>
+<svg id="real-plot" viewBox="0 0 360 300" role="img" aria-labelledby="real-title real-desc"><title id="real-title">Real graph of y squared equals x cubed minus x</title><desc id="real-desc">A closed oval and two rising and falling branches. A movable vertical line selects x.</desc></svg>
+<figcaption>The green curve is all the real solutions in this window. The rust-colored dots are the solutions for your chosen x.</figcaption>
+</figure></section>
+<section id="rewrite"><h2>2. Use the equation as a rewrite rule</h2>
+<p>At every green point, <span data-tex="y^2">y²</span> and <span data-tex="x^3-x">x³−x</span> have the same value. You can swap them inside a calculation as long as you’re evaluating on this curve. For example, at x = 2 the graph gives y² = 6. So xy² = 2·6 = 12, whichever of the two y values you pick.</p>
+<div class="worked"><h3>Try a calculation on the curve</h3>
+<p>Let’s take the sample expression (x+y)y². We want to turn it into a calculation that uses x and at most one copy of y. Expanding gives xy²+y³. Both terms contain y²: the first is x·y² and the second is y·y². At a point on the curve, replace each copy of y² with x³−x.</p>
+<p class="formula" data-tex-display="\begin{gathered}(x+y)y^2 = xy^2+y^3\\{}\to x(x^3-x)+y(x^3-x).\end{gathered}">(x+y)y² = xy²+y³ → x(x³−x)+y(x³−x).</p>
+<p>At x = 2 and y = √6, both versions give 12+6√6. The new version uses only the first power of y. That matters because reducing powers of y gives the same kind of answer every time: a part that depends only on x, plus y times another part that depends only on x.</p>
+<details><summary>Try the rule on y⁴ + xy</summary><p>Group y⁴ as (y²)². On the curve, the answer is (x³−x)² + xy. At the off-curve point (0,1) the old expression is 1 while the rewritten one is 0. The rule works because the point satisfies the curve equation.</p></details></div>
+<p>The <strong>coordinate ring</strong> is the algebra of those polynomial expressions with the curve’s rule built in. Over the rationals, we write it as A = ℚ[x,y]/(y²−x³+x). The slash means we identify expressions whose difference is a multiple of the defining relation. At a solution, that difference evaluates to zero.</p></section>
+<section id="fields"><h2>3. Change what numbers you can use</h2>
+<div class="plots"><article class="card"><h3>From rational to real coefficients</h3><p>In A you can use ½ as a coefficient, so ½x is allowed. If you allow real coefficients, √2·x becomes available as well. The relation y² = x³−x still holds. In symbols this is A ⊗<sub>ℚ</sub> ℝ, called extension of scalars.</p><p>There are two uses of “real” here. We can use real numbers as coefficients in expressions, and we can look for solutions whose coordinates are real. The graph above shows the real solutions.</p></article>
+<article class="card"><h3>From integer coefficients to remainders</h3><p>For modulo 5, start from the displayed equation with integer coefficients. The coefficient −1 becomes 4, and every calculation wraps around at 5. This gives the same rule written as y² ≡ x³−x mod 5.</p><p>Some fractions work modulo 5: ½ becomes 3, since 2·3 ≡ 1. But ⅕ cannot work: its defining identity 5·⅕ = 1 would become 0 times something = 1. Starting with the integer equation avoids that problem.</p></article></div>
+<details><summary>What the two constructions look like in symbols</summary>
+<p>For real coefficients, A ⊗<sub>ℚ</sub> ℝ = ℝ[x,y]/(y²−x³+x), up to the natural isomorphism. For reduction modulo p, use B = ℤ[x,y]/(y²−x³+x) and form B/pB = 𝔽<sub>p</sub>[x,y]/(y²−x³+x), again up to the natural isomorphism. The second move starts from B because ℚ does not map to 𝔽<sub>p</sub> as a ring with 1.</p>
+</details></section>
+<section id="count"><h2>4. Plot and count the finite points</h2>
+<p>Each axis is now a short list of remainders. Choose a column. Square each candidate y and keep the values whose remainder matches x³−x. For x = 2 modulo 5, the right-hand side is 6 ≡ 1, and both 1² and 4² leave remainder 1.</p>
+<figure class="plot card">
+<fieldset><legend>Choose a prime field</legend><label><input type="radio" name="prime" value="5" checked> Modulo 5</label><label><input type="radio" name="prime" value="7"> Modulo 7</label></fieldset>
+<div class="controls"><label for="finite-x">Inspect an x column</label><select id="finite-x"></select><output class="readout" id="finite-readout" for="finite-x" aria-live="polite"></output></div>
+<svg id="finite-plot" viewBox="0 0 360 300" role="img" aria-labelledby="finite-title finite-desc"><title id="finite-title">Solutions on a grid of remainders</title><desc id="finite-desc">Each dot represents one solution of the equation modulo the selected prime.</desc></svg>
+<figcaption id="finite-total">There are seven points on the grid over each of these fields.</figcaption>
+</figure>
+<noscript><p>For modulo 5, read the allowed y values in order of x: {0}, {0}, {1,4}, {2,3}, {0}. For modulo 7 the sets are {0}, {0}, ∅, ∅, {2,5}, {1,6}, {0}.</p></noscript>
+</section>
+<section id="infinity"><h2>5. See the extra point in a different view</h2>
+<p>Our grid counts the points that fit ordinary (x,y) coordinates. For elliptic-curve arithmetic we complete the curve by adding one more point. That changes the count from seven to eight. To picture where this point comes from, return to the real graph: the right-hand branches head up and down without bound. To see where they meet in the completed curve, change coordinates. On either branch with y ≠ 0, plot u = x/y and v = 1/y. As x grows, |y| grows roughly like x to the power 3/2, so both u and v approach zero.</p>
+<figure class="plot card">
+<div class="controls"><label for="travel">Follow both branches to the right: choose x</label><input type="range" id="travel" min="2" max="40" value="2" step="1"><output class="readout" id="infinity-readout" for="travel" aria-live="polite"></output></div>
+<svg id="infinity-plot" viewBox="0 0 360 300" role="img" aria-labelledby="infinity-title infinity-desc"><title id="infinity-title">Both real branches in the coordinates u and v</title><desc id="infinity-desc">Both tracked branch points approach the origin as x increases. The marked origin represents the projective point at infinity.</desc></svg>
+<figcaption>The origin (u,v) = (0,0) is a point in this second view. It represents the single point at infinity, not the point (x,y) = (0,0) in the original view.</figcaption>
+</figure>
+<details><summary>Why is there exactly one point at infinity, including modulo a prime?</summary>
+<p>Use projective coordinates [X:Y:Z], where multiplying all three by the same nonzero number leaves the point unchanged. When Z ≠ 0, divide by Z to recover the original coordinates x = X/Z and y = Y/Z. The equation in these coordinates is Y²Z = X³−XZ².</p>
+<p>Set Z = 0. The equation becomes X³ = 0, hence X = 0. Y must be nonzero since the three coordinates can’t all be zero. Rescale so Y = 1. This gives exactly one point, [0:1:0], over the reals and over each prime field. In the Y ≠ 0 view used above, its two coordinates X/Y and Z/Y are both zero.</p>
+</details>
+<details><summary>Why use 5 and 7 instead of 2?</summary>
+<p>A good prime leaves the curve smooth after reduction, so it is still an elliptic curve. A quick test for this equation is its discriminant, 64. An odd prime does not divide 64, so the curve has good reduction there. Modulo 2 the affine equation has a singular point at (1,0), which is why the count here uses odd primes.</p>
+</details></section>
+<section><h2>What we learned from one equation</h2><p>At x = 2, real arithmetic gives ±√6 and modulo 5 gives the remainders 1 and 4. The relation survived the change of arithmetic; the solutions changed. On either set of solutions, y² can still be replaced by x³−x. That is why the same equation serves as both a recipe for drawing or counting points and a rule for doing algebra on them.</p><p>The completed count modulo 5 is eight. In the <a href="euler-factor.html">next comparison</a>, you’ll use it to calculate −2, then find that same number in the coefficients of a modular form. This is the first concrete instance of the correspondence TENSOR is building toward.</p></section>
+<section class="worked"><h2>Check your understanding</h2><ol>
+<li>Explain why the real graph has no points at x = ½, then check the slider.</li>
+<li>Find both y values at x = 3 modulo 5. Why would plotting straight lines between finite points tell the wrong story?</li>
+<li>How many points do you get modulo 5 after completing the curve? What is 5+1 minus that total?</li></ol>
+<details><summary>Worked answers</summary><p>At x = ½ the right side is −3/8. At x = 3 modulo 5 it is 4, with roots 2 and 3; the axes list residues, and connecting them would suggest extra real points between entries. The completed curve has seven grid points plus one point at infinity, so the count is eight and the trace is −2.</p></details></section>
+<p><a href="frobenius.html">Next: use the count to predict counts over larger fields</a> · <a href="euler-factor.html">Compare the count with a modular form</a> · <a href="https://www.jmilne.org/math/CourseNotes/ag.html">Milne’s algebraic geometry notes</a></p>
+</main>
+<script>
+const namespace = "http://www.w3.org/2000/svg";
+const pick = (id) => document.getElementById(id);
+const tidy = (value) => String(Number(value.toFixed(3)));
+function draw(parent, tag, attributes, label = "") {
+  const node = document.createElementNS(namespace, tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  node.textContent = label;
+  parent.append(node);
+  return node;
+}
+function axes(svg, mapX, mapY, xTicks, yTicks, xLabel, yLabel) {
+  for (const n of xTicks) {
+    draw(svg,"line",{x1:mapX(n),x2:mapX(n),y1:19,y2:261,class:n===0?"axis":"gridline"});
+    draw(svg,"text",{x:mapX(n),y:280,"text-anchor":"middle"},n);
+  }
+  for (const n of yTicks) {
+    draw(svg,"line",{x1:43,x2:336,y1:mapY(n),y2:mapY(n),class:n===0?"axis":"gridline"});
+    draw(svg,"text",{x:35,y:mapY(n)+4,"text-anchor":"end"},n);
+  }
+  draw(svg,"text",{x:347,y:280},xLabel);
+  draw(svg,"text",{x:22,y:13},yLabel);
+}
+function polyline(svg, points, mapX, mapY) {
+  draw(svg,"polyline",{points:points.map(([x,y])=>mapX(x)+","+mapY(y)).join(" "),class:"curve"});
+}
+const rhs = (x) => x*x*x-x;
+const realX = (x) => 43 + (x+1.5)*293/3.7;
+const realY = (y) => 140-y*121/3.2;
+const real = pick("real-plot");
+axes(real,realX,realY,[-1,0,1,2],[-3,-2,-1,0,1,2,3],"x","y");
+for (const [low,high] of [[-1,0],[1,2.2]]) {
+  for (const sign of [-1,1]) {
+    polyline(real,Array.from({length:160},(_,i)=>{
+      const x=low+(high-low)*i/159;
+      return [x,sign*Math.sqrt(Math.max(0,rhs(x)))];
+    }),realX,realY);
+  }
+}
+const realLayer=draw(real,"g",{});
+function renderReal() {
+  const x=Number(pick("real-x").value);
+  const value=rhs(x);
+  const roots=value<0?[]:value===0?[0]:[-Math.sqrt(value),Math.sqrt(value)];
+  realLayer.replaceChildren();
+  draw(realLayer,"line",{x1:realX(x),x2:realX(x),y1:19,y2:261,class:"guide"});
+  for(const y of roots) draw(realLayer,"circle",{cx:realX(x),cy:realY(y),r:5,class:"spot"});
+  const result="x = "+tidy(x)+" · x³−x = "+tidy(value)+" · "+(roots.length?"y ≈ "+roots.map(tidy).join(" or "):"no real y");
+  pick("real-readout").textContent=result;
+  pick("real-desc").textContent="Real solutions with a vertical line at the chosen x. "+result;
+}
+pick("real-x").addEventListener("input",renderReal);
+renderReal();
+
+const finite=pick("finite-plot");
+const finiteLayer=draw(finite,"g",{});
+const finiteX=pick("finite-x");
+const prime=()=>Number(document.querySelector("input[name=prime]:checked").value);
+const mod=(value,p)=>((value%p)+p)%p;
+function renderFinite() {
+  const p=prime();
+  const x=Number(finiteX.value);
+  const ticks=Array.from({length:p},(_,n)=>n);
+  const px=(n)=>55+n*266/(p-1);
+  const py=(n)=>247-n*214/(p-1);
+  finiteLayer.replaceChildren();
+  draw(finiteLayer,"rect",{x:px(x)-13,y:19,width:26,height:242,class:"column"});
+  axes(finiteLayer,px,py,ticks,ticks,"x","y");
+  let count=0;
+  const roots=[];
+  for(const a of ticks) for(const b of ticks) {
+    if(mod(b*b-rhs(a),p)!==0) continue;
+    count++;
+    draw(finiteLayer,"circle",{cx:px(a),cy:py(b),r:5.5,class:a===x?"spot":"dot"});
+    if(a===x) roots.push(b);
+  }
+  const result="x = "+x+" · x³−x leaves remainder "+mod(rhs(x),p)+" · "+(roots.length?"y = "+roots.join(" or "):"no y");
+  pick("finite-readout").textContent=result;
+  pick("finite-total").textContent=count+" grid points. The completed curve has "+(count+1)+" points.";
+  pick("finite-desc").textContent="Solutions modulo "+p+". "+result+" There are "+count+" grid points.";
+}
+function selectPrime() {
+  const p=prime();
+  const previous=finiteX.value===""?2:Number(finiteX.value);
+  finiteX.replaceChildren(...Array.from({length:p},(_,n)=>new Option(n,n)));
+  finiteX.value=Math.min(previous,p-1);
+  renderFinite();
+}
+for(const radio of document.querySelectorAll("input[name=prime]")) radio.addEventListener("change",selectPrime);
+finiteX.addEventListener("change",renderFinite);
+selectPrime();
+
+const infinity=pick("infinity-plot");
+const mapU=(u)=>189.5+u*146.5;
+const mapV=(v)=>140-v*242;
+axes(infinity,mapU,mapV,[-1,-.5,0,.5,1],[-.5,-.25,0,.25,.5],"u","v");
+for(const sign of [-1,1]) {
+  const points=[[0,0]];
+  for(let i=199;i>=0;i--) {
+    const x=2*Math.exp(i/30);
+    const y=sign*Math.sqrt(rhs(x));
+    points.push([x/y,1/y]);
+  }
+  polyline(infinity,points,mapU,mapV);
+}
+draw(infinity,"circle",{cx:mapU(0),cy:mapV(0),r:5,class:"dot"});
+const travelLayer=draw(infinity,"g",{});
+function renderTravel() {
+  const x=Number(pick("travel").value);
+  const y=Math.sqrt(rhs(x));
+  const u=x/y, v=1/y;
+  travelLayer.replaceChildren();
+  for(const s of [-1,1]) draw(travelLayer,"circle",{cx:mapU(s*u),cy:mapV(s*v),r:5,class:"spot"});
+  const result="x = "+x+" · upper branch (u,v) ≈ ("+tidy(u)+", "+tidy(v)+"); the lower branch has both signs reversed.";
+  pick("infinity-readout").textContent=result;
+  pick("infinity-desc").textContent="Both tracked branch points approach the marked origin as x increases. "+result;
+}
+pick("travel").addEventListener("input",renderTravel);
+renderTravel();
+</script>
+</body></html>

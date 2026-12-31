@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a sign can count a curve · TENSOR</title><link rel="stylesheet" href="../course.css"><link rel="stylesheet" href="../study.css"></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="../index.html">Course home</a><a href="../curriculum.html">All 400 lessons</a><a href="../problem-book.html">Problem book</a><a href="../tensor-methods.html">Tensor methods</a><a href="../proof-book.html">Proof book</a><a href="../tensor-path.html">Tensor path</a><a href="../proof-path.html">Proof path</a><a href="../index.html#concepts">Concepts</a><a href="../instructor.html">Teach</a></nav>
+<p class="kicker">Concepts · Volume IV · Unit 37</p><h1>How a sign can count a curve</h1><p>Elementary number theory meets harmonic analysis in a multiplicative character. The square indicator turns a point count into a sum. Negation acts on that sum in a way controlled by the residue of the prime modulo four.</p></div></header>
+<main class="shell">
+<p class="volume-links"><a href="../proof-book.html#unit-37">View the ten lessons</a><a href="../index.html#concepts">Search all concepts</a></p><div class="cards">
+<article class="card" id="square-fibers"><h3>Fibers of the squaring map</h3>
+<p>Over a field of odd prime order p the map y↦y² sends the p−1 nonzero elements in pairs to (p−1)/2 distinct outputs. The inputs y and −y are distinct unless y is zero. A field has no zero divisors, so no other input can share that square.</p><p class="illustration">Modulo 7 the nonzero outputs 1,2,4 each receive two inputs. Zero receives just one and 3,5,6 receive none.</p>
+<p><a href="../count-the-square-columns.html">Apply it · 361 · Why are exactly half the nonzero residues squares?</a></p></article>
+<article class="card" id="quadratic-character"><h3>Quadratic character</h3>
+<p>For an odd prime p define χ(b) to be 1 on nonzero squares, −1 on nonsquares and 0 at zero. Multiplication of inputs multiplies these values. A nonsquare times the square set gives precisely its nonzero complement, which explains the sign rule.</p><p class="illustration">Modulo 7 both 3 and 5 have sign −1. Their product is 1 modulo 7, with sign +1 as the multiplication rule predicts.</p>
+<p><a href="../multiply-the-square-signs.html">Apply it · 362 · Why does a nonsquare flip the whole table?</a></p></article>
+<article class="card" id="minus-one-criterion"><h3>Square criterion for minus one</h3>
+<p>For an odd prime p, −1 is a square in the field of p elements exactly when p leaves remainder 1 on division by four. If a square root exists it generates cycles of length four on the nonzero elements. Pairing each element with its multiplicative inverse proves the converse.</p><p class="illustration">At 5, the square of 2 is −1. At 7 a square root of −1 would force six nonzero elements to break into cycles of four, which is impossible.</p>
+<p><a href="../the-sign-of-minus-one.html">Apply it · 363 · When does multiplying by minus one change a sign?</a></p></article>
+<article class="card" id="square-root-count"><h3>Square-root counting formula</h3>
+<p>In the field of odd prime order, the number of solutions to y²=b is 1+χ(b), where χ is the quadratic character extended by zero. The expression packages the possibilities two, one and zero. Adding it over x counts the affine points of y²=f(x).</p><p class="illustration">Modulo 7 the target 2 has two roots, 3 and 4. The target 0 has one. The target 6 has none. Their character values are 1,0,−1.</p>
+<p><a href="../one-plus-a-sign.html">Apply it · 364 · Why does one plus a sign count the heights?</a></p></article>
+<article class="card" id="character-sum"><h3>Complete quadratic character sum</h3>
+<p>A complete sum runs over the entire finite field. Multiplying every input by a nonzero residue permutes the list. For the quadratic character of an odd prime field, multiplying by a nonsquare also flips every sign. The sum is an ordinary integer, so equality with its negative forces zero.</p><p class="illustration">Multiplying the seven residue labels by 3 reorders them while reversing every quadratic sign. Thus the complete sum of the signs equals its own negative.</p>
+<p><a href="../sum-over-a-shuffled-field.html">Apply it · 365 · How can a sum equal its own negative?</a></p></article>
+<article class="card" id="hyperbola-count"><h3>Counting a split hyperbola</h3>
+<p>Over a field with p odd elements and a nonzero scalar a, the equation x²−y²=a has p−1 solutions. The coordinates u=x−y and v=x+y make it uv=a, with one partner v for each nonzero u. Counting again by x evaluates the sum of χ(x²−a) as −1 for an odd prime p.</p><p class="illustration">For uv=3 modulo 7 each of six nonzero choices of u gives exactly one v. The substitutions u=x−y and v=x+y turn this into a count for x²−y²=3.</p>
+<p><a href="../factor-a-count.html">Apply it · 366 · Why does this character sum miss zero by one?</a></p></article>
+<article class="card" id="quadratic-autocorrelation"><h3>Autocorrelation of a quadratic character</h3>
+<p>For a shift h, multiply χ(x) by χ(x+h) at every field element and sum. Over an odd prime field the result is p−1 at zero shift and −1 at every nonzero shift. Completing the square reduces the latter calculation to a hyperbola count.</p><p class="illustration">At shift 1 modulo 7 there are two nonzero matches, three opposites and two zero products. The total is −1.</p>
+<p><a href="../compare-a-shifted-pattern.html">Apply it · 367 · How similar is a row of signs to a shifted copy?</a></p></article>
+<article class="card" id="odd-character-cancellation"><h3>Cancellation for an odd input function</h3>
+<p>Suppose p is a prime congruent to 3 modulo 4 and a function f on its field satisfies f(−x)=−f(x). The weights χ(f(x)) cancel in opposite pairs. At the fixed input zero the weight is zero. Consequently y²=f(x) has exactly p affine points. Smoothness is unnecessary for this count.</p><p class="illustration">Every prime leaving remainder 3 modulo four gives exactly p affine points on y²=x⁵+x. Both monomials change sign under negation.</p>
+<p><a href="../cancel-an-odd-polynomial.html">Apply it · 368 · Which part of the cubic is doing the work?</a></p></article>
+<article class="card" id="twist-count-balance"><h3>Point-count balance under twisting</h3>
+<p>For a nonsquare c in an odd prime field, the affine counts of y²=f(x) and y²=c f(x) sum to 2p. Each sign changes to its negative and each root still contributes one point to each count. For smooth cubics with one point at infinity apiece, the completed traces are opposites.</p><p class="illustration">At five the counts of y²=x³−x and y²=2(x³−x) are seven and three in the affine grid. Their sum is twice five.</p>
+<p><a href="../partner-curves.html">Apply it · 369 · Can two different curves pay each other’s deficits?</a></p></article>
+<article class="card" id="column-pair-test"><h3>Two-column criterion</h3>
+<p>Pair nonzero inputs x and −x of an odd prime field. For a target function f the two columns of y²=f(x) have total height two exactly when their character values sum to zero. This can occur through opposite signs or two zeros. The fixed input must be checked on its own.</p><p class="illustration">For the cubic at seven, columns 1 and 6 have one point each, while 2 and 5 have zero and two. The two pairs have the same total.</p>
+<p><a href="../workshop-the-sign-test.html">Apply it · 370 · Workshop · Defend a cancellation</a></p></article>
+</div></main></body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>371 · Why does averaging select exactly the fixed vectors? · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-38">Volume IV</a><a href="curriculum.html#unit-38">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Lesson 371 · How symmetry forces a decomposition</p><h1>Why does averaging select exactly the fixed vectors?</h1>
+<p>Two sensors have been swapped and the labels are lost. Which part of a pair of readings survives either labeling? Find an operator that keeps exactly that information.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-symmetry-proofs.html#fixed-space-projection">Projection onto a fixed subspace</a></p>
+<p>Over the real numbers let S swap the coordinates of a pair. The two-element group acts by I and S, where I is the identity. A <a href="concepts/number-fields-and-representations.html#representation">representation</a> assigns a linear map to each group element so that products act by composition. Here S²=I.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The first two columns are the two labeled readings. The final column is their average and stays the same after a swap."><rect x="37.6667" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="66.6667" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">6</text><rect x="37.6667" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="66.6667" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><line x1="32.1667" y1="24" x2="32.1667" y2="146" stroke="#163d34" stroke-width="2"/><line x1="32.1667" y1="24" x2="39.1667" y2="24" stroke="#163d34" stroke-width="2"/><line x1="32.1667" y1="146" x2="39.1667" y2="146" stroke="#163d34" stroke-width="2"/><line x1="101.167" y1="24" x2="101.167" y2="146" stroke="#163d34" stroke-width="2"/><line x1="101.167" y1="24" x2="94.1667" y2="24" stroke="#163d34" stroke-width="2"/><line x1="101.167" y1="146" x2="94.1667" y2="146" stroke="#163d34" stroke-width="2"/><rect x="171" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="200" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="171" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="200" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">6</text><line x1="165.5" y1="24" x2="165.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165.5" y1="24" x2="172.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="165.5" y1="146" x2="172.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="234.5" y1="24" x2="234.5" y2="146" stroke="#163d34" stroke-width="2"/><line x1="234.5" y1="24" x2="227.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="234.5" y1="146" x2="227.5" y2="146" stroke="#163d34" stroke-width="2"/><rect x="304.333" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="333.333" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">4</text><rect x="304.333" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="333.333" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">4</text><line x1="298.833" y1="24" x2="298.833" y2="146" stroke="#163d34" stroke-width="2"/><line x1="298.833" y1="24" x2="305.833" y2="24" stroke="#163d34" stroke-width="2"/><line x1="298.833" y1="146" x2="305.833" y2="146" stroke="#163d34" stroke-width="2"/><line x1="367.833" y1="24" x2="367.833" y2="146" stroke="#163d34" stroke-width="2"/><line x1="367.833" y1="24" x2="360.833" y2="24" stroke="#163d34" stroke-width="2"/><line x1="367.833" y1="146" x2="360.833" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The first two columns are the two labeled readings. The final column is their average and stays the same after a swap.</figcaption></figure>
+<h2>How can we recognize a projection?</h2>
+<p class="math" data-tex-display="P=\tfrac12(I+S),\quad P^2=P" style="--fit:9.77cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><mstyle scriptlevel="0" displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo stretchy="false">(</mo><mi>I</mi><mo>+</mo><mi>S</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="1em"/><msup><mi>P</mi><mn>2</mn></msup><mo>=</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">P=\tfrac12(I+S),\quad P^2=P</annotation></semantics></math></span></p>
+<p>Compute SP by using S²=I. This gives SP=P, so every output is fixed. If Sv=v, both terms in the average equal v. Why do these two tests prove the displayed projection identity? Can we use the same tests for a larger finite group?</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>Apply P a second time to an already fixed output and nothing changes. For a finite group G average all the action maps, dividing by the size of G when allowed. Acting by h on the left merely reorders the sum since g↦hg is a permutation. Fixed vectors are unchanged by every summand. This proves the projection claim.</p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The first matrix averages. The second has columns in the part discarded by that average. Multiply in that order to get zero."><rect x="40.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="69.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">½</text><rect x="101.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="130.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">½</text><rect x="40.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="69.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">½</text><rect x="101.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="130.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">½</text><line x1="35" y1="24" x2="35" y2="146" stroke="#163d34" stroke-width="2"/><line x1="35" y1="24" x2="42" y2="24" stroke="#163d34" stroke-width="2"/><line x1="35" y1="146" x2="42" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="165" y2="146" stroke="#163d34" stroke-width="2"/><line x1="165" y1="24" x2="158" y2="24" stroke="#163d34" stroke-width="2"/><line x1="165" y1="146" x2="158" y2="146" stroke="#163d34" stroke-width="2"/><rect x="240.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="269.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="301.5" y="25.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="330.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="240.5" y="86.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="269.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="301.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="330.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><line x1="235" y1="24" x2="235" y2="146" stroke="#163d34" stroke-width="2"/><line x1="235" y1="24" x2="242" y2="24" stroke="#163d34" stroke-width="2"/><line x1="235" y1="146" x2="242" y2="146" stroke="#163d34" stroke-width="2"/><line x1="365" y1="24" x2="365" y2="146" stroke="#163d34" stroke-width="2"/><line x1="365" y1="24" x2="358" y2="24" stroke="#163d34" stroke-width="2"/><line x1="365" y1="146" x2="358" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The first matrix averages. The second has columns in the part discarded by that average. Multiply in that order to get zero.</figcaption></figure>
+
+<div class="lab"><h3>Keep the common part</h3>
+<p>Pick two readings. Before averaging, predict which part changes sign under swapping. Try two identical readings, then a pair of opposites.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>First reading<select><option value="6">6</option><option value="4">4</option><option value="2">2</option><option value="0">0</option><option value="-2">-2</option><option value="-4">-4</option></select></label><label>Second reading<select><option value="2">2</option><option value="6">6</option><option value="4">4</option><option value="0">0</option><option value="-2">-2</option><option value="-4">-4</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">Fixed part (4, 4). Discarded part (2, −2). Their sum restores the input.</p>
+<figure><svg viewBox="0 0 400 276" role="img" aria-label="Fixed part (4, 4). Discarded part (2, −2). Their sum restores the input."><line x1="230" y1="10" x2="230" y2="250" stroke="#b0c3b5" stroke-width="1.5"/><text x="9" y="50" fill="#153b32" font-size="16" text-anchor="start">Input</text><rect x="230" y="20" width="114" height="20" fill="#076656" rx="4"/><text x="361" y="35" fill="#153b32" font-size="16" text-anchor="middle">6</text><rect x="230" y="49" width="38" height="20" fill="#076656" rx="4"/><text x="285" y="64" fill="#153b32" font-size="16" text-anchor="middle">2</text><text x="9" y="132" fill="#153b32" font-size="16" text-anchor="start">Mean</text><rect x="230" y="102" width="76" height="20" fill="#076656" rx="4"/><text x="323" y="117" fill="#153b32" font-size="16" text-anchor="middle">4</text><rect x="230" y="131" width="76" height="20" fill="#076656" rx="4"/><text x="323" y="146" fill="#153b32" font-size="16" text-anchor="middle">4</text><text x="9" y="214" fill="#153b32" font-size="16" text-anchor="start">Residual</text><rect x="230" y="184" width="38" height="20" fill="#9c411d" rx="4"/><text x="285" y="199" fill="#153b32" font-size="16" text-anchor="middle">2</text><rect x="192" y="213" width="38" height="20" fill="#9c411d" rx="4"/><text x="175" y="228" fill="#153b32" font-size="16" text-anchor="middle">−2</text><text x="230" y="268" fill="#153b32" font-size="15" text-anchor="middle">0</text></svg>
+<figcaption>The original vector equals the sum of the mean and the residual. Each pair of horizontal bars shows the two coordinates on the same scale. The mean sits on the fixed line, and the residual coordinates add to zero.</figcaption></figure></div></details>
+<p class="reason">Averaging can be applied to an action on maps as well as on vectors. That will let a trace count independent ways one symmetry can occur inside another.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Let three cyclic rotations act on triples. Project (7,−2,4) to the fixed part, give its discarded part and check that averaging the discarded part gives zero.</p>
+<details class="hint"><summary>One hint</summary><p>Write down all three rotations. Each coordinate sees every input once.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>Each coordinate average is 9/3=3. The fixed part is (3,3,3). The difference is (4,−5,1), with sum zero, so its average is zero.</p><p class="answer-note">Averaging refers to the group action. For other actions the fixed subspace need not consist of constant-coordinate vectors.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/~etingof/representationtheorybook.pdf">Pavel Etingof and coauthors · Introduction to Representation Theory, Chapters 2 and 4</a></p>
+<div class="book-links"><a href="average-a-symmetry.html">Review · 153 · Average six moves to find a fixed line</a>
+<a href="workshop-the-sign-test.html">Previous · 370 · Workshop · Defend a cancellation</a>
+<a href="average-a-choice.html">Next · 372 · Can we choose a complement that respects the symmetry?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function line(x,y,u,v,c=grey,w=1.5){
+    return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  }
+  function dot(x,y,c=rust,r=6){
+    return '<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(a,b){
+    const m=(a+b)/2, z=(a-b)/2, rows=[[a,b],[m,m],[z,-z]];
+    let shapes=line(230,10,230,250,grey);
+    rows.forEach((pair,j)=>{
+      const y=40+j*82, col=j===2?rust:green;
+      shapes+=text(9,y+10,["Input","Mean","Residual"][j],dark,16,"start");
+      for(let k=0;k<2;k++){
+        const v=pair[k],p=y-10+29*k,w=19*Math.abs(v);
+        shapes+=v?box(v<0?230-w:230,p-10,w,20,col):dot(230,p,col,4);
+        shapes+=text(230+19*v+(v<0?-17:17),p+5,signed(v),dark,16);
+      }
+    });
+    shapes+=text(230,268,"0",dark,15);
+    return {shapes,message:"Fixed part ("+signed(m)+", "+signed(m)+"). Discarded part ("+signed(z)+", "+signed(-z)+"). Their sum restores the input."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

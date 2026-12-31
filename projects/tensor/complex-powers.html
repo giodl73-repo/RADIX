@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Complex powers on a log axis · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.25rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:46rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.gridline{stroke:#aebeb0}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.pick{background:#e3eee0}.without{color:#8a3c24}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav>
+<h1>Complex powers on a log axis</h1><p>Why does the imaginary part of a zeta zero behave like a frequency?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Find the beat before looking at the zeros</h2><p>In <a href="zeta-waves.html">Waves in the Primes</a>, one pair of zeros contributes a smooth oscillation. Here you’ll learn to predict how far apart its peaks are. You’ll carry one calculation forward: a full turn occurs after increasing log x by 2π/γ.</p><p><strong>Predict first.</strong> If increasing x from 1 to 2 completes one turn, does the next turn finish at 3 or 4?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#complex-exponential">Complex exponential</a> · <a href="concepts/primes-zeta-and-oscillation.html#logarithmic-frequency">Logarithmic frequency</a></p></aside>
+<section><h2>Separate size from rotation</h2>
+<p>Write the exponent as σ+iτ. The real part σ controls size; the imaginary part τ controls rotation through the <a href="concepts/primes-zeta-and-oscillation.html#complex-exponential">complex exponential</a>. <a href="concepts/primes-zeta-and-oscillation.html#logarithmic-frequency">Logarithmic frequency</a> measures turns against log x, so evenly spaced peaks there correspond to a constant ratio in x.</p><p>For positive x, define x raised to a complex power using the ordinary real logarithm of x. Put t = log x.</p>
+<p class="math" data-tex-display="\begin{gathered}x^{\beta+i\gamma}=e^{(\beta+i\gamma)t}\\{}=e^{\beta t}(\cos(\gamma t)+i\sin(\gamma t)).\end{gathered}">x^(β+iγ) = e^(βt)(cos(γt) + i sin(γt)).</p>
+<p>The factor e^(βt) sets the distance from zero. The angle γt determines which way the point faces. Set β = 0 in the experiment so the point stays on the unit circle and you can study just the rotation.</p></section>
+<section class="worked"><h2>Watch the circle and graph together</h2><p>The example speed is γ = 2π/log 2. We chose it so a full turn corresponds to doubling x. Follow the point around the circle, then find its horizontal coordinate on the wave.</p>
+<label for="position">Position along the log axis</label><br><input type="range" id="position" min="0" max="200" value="0" step="1">
+<output id="position-result" for="position" aria-live="polite">x = 1.000 · turns = 0.00 · real part = 1.000</output>
+<figure><svg viewBox="0 0 620 232" role="img" aria-labelledby="wave-title"><title id="wave-title">A unit circle linked to its real part on a log scale</title>
+<g class="gridline"><line x1="25" y1="104" x2="179" y2="104"/><line x1="102" y1="27" x2="102" y2="181"/><line x1="229" y1="104" x2="598" y2="104"/></g>
+<circle cx="102" cy="104" r="62" fill="none" stroke="#075e51"/><line id="radius" x1="102" y1="104" x2="164" y2="104" stroke="#9b4827" stroke-width="2"/>
+<circle id="circle-point" class="point" cx="164" cy="104" r="6"/><path id="wave" class="trace"/>
+<line id="wave-guide" x1="229" x2="229" y1="42" y2="166" stroke="#9b4827" stroke-dasharray="4 4"/><circle id="wave-point" class="point" cx="229" cy="42" r="6"/>
+<text x="64" y="213">Unit circle</text><text x="229" y="193">x = 1</text><text x="400" y="193">x = 2</text><text x="564" y="193">x = 4</text><text x="346" y="222">Equal steps in log x</text>
+</svg><figcaption>The two marked points depict the same real part. The horizontal scale on the right covers two complete turns.</figcaption></figure>
+</section>
+<section><h2>Transfer it to a zeta zero</h2><p>The first positive ordinate is about 14.1347. Its period in log x is 2π/14.1347 ≈ 0.445, so multiplying x by about 1.56 repeats the phase. A nonzero β changes amplitude as x grows. Dividing by the complex zero, as the explicit formula does, can also shift phase, but the angular frequency stays γ.</p></section>
+<section class="worked"><h2>Try another frequency</h2><p>If γ = 2π/log 3, one peak occurs at x = 3. Where is the next peak? What happens to the spacing if you plot against x instead of log x?</p><details><summary>Worked answer</summary><p>A turn adds log 3 to the log coordinate, so it multiplies x by 3. The next peak is at 9. On the ordinary axis the first gaps are 2, 6, and 18, while the log-axis gaps are all log 3.</p></details></section>
+<p><a href="zeta-waves.html">Use the frequency in Waves in the Primes</a> · <a href="dirichlet-convergence.html">Next: where complex powers can be summed</a></p>
+<script>
+const input=document.querySelector("#position");
+const readout=document.querySelector("#position-result");
+const wave=document.querySelector("#wave");
+const plotX=(turns)=>229+369*turns/2;
+const plotY=(real)=>104-62*real;
+wave.setAttribute("d",Array.from({length:241},(_,i)=>{
+  const turns=i/120;
+  return (i?"L":"M")+plotX(turns)+","+plotY(Math.cos(Math.PI*2*turns));
+}).join(" "));
+function update(){
+  const turns=Number(input.value)/100;
+  const phase=2*Math.PI*turns;
+  const real=Math.cos(phase);
+  const cx=102+62*real, cy=104-62*Math.sin(phase);
+  const set=(id,attrs)=>Object.entries(attrs).forEach(([key,value])=>document.querySelector(id).setAttribute(key,value));
+  set("#circle-point",{cx,cy});
+  set("#radius",{x2:cx,y2:cy});
+  const x=plotX(turns);
+  set("#wave-guide",{x1:x,x2:x});
+  set("#wave-point",{cx:x,cy:plotY(real)});
+  readout.textContent="x = "+(2**turns).toFixed(3)+" · turns = "+turns.toFixed(2)+" · real part = "+real.toFixed(3);
+}
+input.addEventListener("input",update);
+update();
+</script></main></body></html>

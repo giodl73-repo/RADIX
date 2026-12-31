@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A first look at analytic continuation · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.21rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:37rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#869c90}.point{fill:#075e51;stroke:white;stroke-width:2}.reflected{fill:#a34425;stroke:white;stroke-width:2}.critical{stroke:#075e51;stroke-width:2;stroke-dasharray:5 4}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}.table-scroll{overflow-x:auto}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-2">Primes unit</a></nav><h1>A first look at analytic continuation</h1><p>When a series stops converging, can the function it defines keep going?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Know which thing has stopped</h2>
+<p>A series is one formula for a function. <a href="concepts/primes-zeta-and-oscillation.html#analytic-continuation">Analytic continuation</a> extends an analytic function to a larger region while agreeing on the overlap. The <a href="concepts/primes-zeta-and-oscillation.html#riemann-zeta-function">zeta function</a> starts from the sum of 1/nˢ where that sum converges.</p><p><a href="dirichlet-convergence.html">Dirichlet Series</a> justified ζ by a sum to the right of 1. The zeros we want to study lie elsewhere. You’ll use an identity on an overlap to see how two formulas can describe one function even though they have different domains. Carry that distinction into the <a href="functional-equation.html">functional equation</a>.</p><p><strong>Predict first.</strong> At x = −1, adding more terms of 1+x+x²+⋯ gives 1, 0, 1, 0. Can 1/(1−x) still have a value there?</p></section>
+<aside class="refresh"><p><a href="concepts/primes-zeta-and-oscillation.html#analytic-continuation">Analytic continuation</a> · <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a></p></aside>
+<section><h2>Start with the geometric series</h2><p>When |x| &lt; 1, the geometric series equals 1/(1−x). We choose this example because both formulas are familiar and their difference is visible outside the zone of convergence. At x = −1 the partial sums oscillate, but the rational formula gives 1/2. It agrees with the series throughout the open unit disk, so it extends the same analytic function to an open domain that includes −1. The value 1/2 is a value of the extension.</p>
+<div class="worked"><h3>Follow the partial sums</h3><label for="argument">Choose x</label> <select id="argument"><option value="-1">−1</option><option value="-0.5">−½</option><option value="0.5">½</option><option value="1">1</option><option value="1.2">1.2</option></select>
+<table class="reference"><thead><tr><th scope="col">Formula</th><th scope="col">Value</th></tr></thead><tbody>
+<tr><th scope="row">Sum of 5 terms</th><td id="sum-five">1.0000</td></tr><tr><th scope="row">Sum of 6 terms</th><td id="sum-six">0.0000</td></tr><tr><th scope="row">1/(1−x)</th><td id="closed-form">0.5000</td></tr></tbody></table>
+<output id="relation-status" for="argument" aria-live="polite">The series diverges here; the rational function has a value.</output></div>
+<p>At 1 the rational expression has a pole, so an analytic extension through that point is unavailable. Analytic continuation can go around an isolated pole. In complex analysis the identity theorem ensures that analytic functions agreeing on an open overlap agree throughout a connected common domain.</p></section>
+<section><h2>Make a bridge for ζ</h2><p>On Re(s) &gt; 1, the series for ζ converges absolutely. Subtract twice the sum of its even terms. The odd coefficients stay +1 and the even ones become −1. Factoring out 2<sup>−s</sup> from the even terms gives</p>
+<p class="math" data-tex-display="\begin{gathered}\eta(s)=\sum_{n\ge1}(-1)^{n-1}n^{-s}\\{}=(1-2^{1-s})\zeta(s).\end{gathered}">η(s) = (1−2^(1−s))ζ(s).</p>
+<p>For real s &gt; 0 the alternating series converges by the alternating-series test. For complex s with Re(s) &gt; 0, pair each odd term with the next even term. The identity below bounds each pair in absolute value by |s|(2k−1)<sup>−Re(s)−1</sup>. This gives uniform convergence on compact subsets of that half-plane and an analytic function there.</p>
+<p class="math" data-tex-display="\begin{gathered}(2k-1)^{-s}-(2k)^{-s}\\{}=\int_{2k-1}^{2k}s\,t^{-s-1}\,dt.\end{gathered}">(2k−1)^(-s) − (2k)^(-s) = ∫ from 2k−1 to 2k of s t^(-s−1) dt.</p>
+<p>Divide by 1−2<sup>1−s</sup> where it is nonzero. The quotient agrees with ζ on Re(s) &gt; 1 and gives values in the critical strip, where that denominator never vanishes. At s = 1 the denominator vanishes with nonzero derivative and η(1) = log 2, so ζ has a pole there. This argument does not by itself resolve the other zeros of the denominator on Re(s) = 1.</p></section>
+<section class="worked"><h2>Check the boundary</h2><p>Why can we use η(½) to give ζ(½), while the original positive series for ζ can’t be summed at ½?</p><details><summary>Worked answer</summary><p>The positive series Σn<sup>−1/2</sup> diverges. The alternating series η(½) converges and the factor 1−√2 is nonzero. Dividing gives the value of the analytic continuation at ½.</p></details></section>
+<p><a href="functional-equation.html">Next: symmetry of the continued function</a> · <a href="https://dlmf.nist.gov/25.2">DLMF zeta definitions and series</a></p>
+<script>
+const choice=document.querySelector("#argument");
+function update(){
+ const x=Number(choice.value);
+ const partial=n=>Array.from({length:n},(_,k)=>x**k).reduce((a,b)=>a+b,0).toFixed(4);
+ document.querySelector("#sum-five").textContent=partial(5);
+ document.querySelector("#sum-six").textContent=partial(6);
+ document.querySelector("#closed-form").textContent=x===1?"Pole":(1/(1-x)).toFixed(4);
+ document.querySelector("#relation-status").textContent=
+ x===1?"The rational function has a pole here.":Math.abs(x)<1?
+ "The partial sums converge to the rational value.":"The series diverges here; the rational function has a value.";
+}
+choice.addEventListener("change",update);
+update();
+</script></main></body></html>

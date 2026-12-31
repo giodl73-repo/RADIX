@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>380 · Workshop · Find the sign inside a tensor square · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-38">Volume IV</a><a href="curriculum.html#unit-38">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Workshop 380 · How symmetry forces a decomposition</p><h1>Workshop · Find the sign inside a tensor square</h1>
+<p>How can a reflection sign hide inside an action whose trace at every reflection is zero? Predict what happens when two copies of the action are allowed to move together.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-symmetry-proofs.html#triangle-tensor-square">Tensor square of the triangle plane</a></p>
+<p>Use the <a href="concepts/book-symmetry-proofs.html#triangle-plane-character">triangle plane</a> V with character (2,0,−1), ordered as identity, transposition, three-cycle. The class sizes are 1,3,2. On V⊗V each symmetry acts in both slots. In a product basis the returning coefficients multiply, so the <a href="concepts/book-symmetry-lab.html#tensor-character">character</a> is (4,0,1).</p>
+<figure><svg viewBox="0 0 400 231" role="img" aria-label="The candidate characters are the trivial line, sign line and standard plane. Each row lists character values. Class sizes are applied separately."><rect x="110" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="139" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="171" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="200" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="232" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="261" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="110" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="139" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="171" y="86.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="200" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><rect x="232" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="261" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="110" y="147.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="139" y="182.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">2</text><rect x="171" y="147.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="200" y="182.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="232" y="147.5" width="58" height="58" rx="4" fill="#f5d9be"/><text x="261" y="182.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">−1</text><line x1="104.5" y1="24" x2="104.5" y2="207" stroke="#163d34" stroke-width="2"/><line x1="104.5" y1="24" x2="111.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="104.5" y1="207" x2="111.5" y2="207" stroke="#163d34" stroke-width="2"/><line x1="295.5" y1="24" x2="295.5" y2="207" stroke="#163d34" stroke-width="2"/><line x1="295.5" y1="24" x2="288.5" y2="24" stroke="#163d34" stroke-width="2"/><line x1="295.5" y1="207" x2="288.5" y2="207" stroke="#163d34" stroke-width="2"/></svg><figcaption>The candidate characters are the trivial line, sign line and standard plane. Each row lists character values. Class sizes are applied separately.</figcaption></figure>
+<h2>How many sign lines fit?</h2>
+<p class="math" data-tex-display="m_{\rm sign}=\frac{4+3(0)(-1)+2(1)(1)}6" style="--fit:6.61cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>m</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mo>+</mo><mn>3</mn><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>+</mo><mn>2</mn><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">m_{\rm sign}=\frac{4+3(0)(-1)+2(1)(1)}6</annotation></semantics></math></span></p>
+<p>Every inverse stays in the same class. The display gives one sign copy. Now try the trivial character and the plane character. Can there be any room left? Explain why finding maps really proves a decomposition.</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>The trivial count is (4+0+2)/6=1. The plane count is (8+0−2)/6=1. Averaging gives stable complements and Schur’s lemma converts map counts to multiplicities. Dimensions add to 1+1+2=4. This proves the triangle tensor decomposition without assuming a complete list in advance.</p>
+<figure><svg viewBox="0 0 400 224" role="img" aria-label="Bar heights are dimensions occupied in the tensor square. Each type occurs once. At a swap the two lines contribute opposite traces."><line x1="15" y1="168" x2="385" y2="168" stroke="#647b72" stroke-width="1"/><rect x="39.3067" y="102" width="76.0533" height="66" rx="4" fill="#086552"/><text x="77.3333" y="93" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">1</text><text x="77.3333" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">trivial</text><rect x="161.973" y="102" width="76.0533" height="66" rx="4" fill="#086552"/><text x="200" y="93" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">1</text><text x="200" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">sign</text><rect x="284.64" y="36" width="76.0533" height="132" rx="4" fill="#086552"/><text x="322.667" y="27" fill="#086552" text-anchor="middle" font-size="16" font-family="system-ui,sans-serif">2</text><text x="322.667" y="209" fill="#163d34" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif">plane</text></svg><figcaption>Bar heights are dimensions occupied in the tensor square. Each type occurs once. At a swap the two lines contribute opposite traces.</figcaption></figure>
+
+<div class="lab"><h3>How many copies fit in a higher power?</h3>
+<p>Apply the same triangle symmetry to every tensor slot. Increase the number of slots. Predict which pieces appear before reading the weighted character average.</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Tensor slots<select><option value="2">2</option><option value="1">1</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">Copies of trivial, sign and plane are 1, 1 and 1. Total dimension 4. Trace at a three-cycle 1.</p>
+<figure><svg viewBox="0 0 400 260" role="img" aria-label="Copies of trivial, sign and plane are 1, 1 and 1. Total dimension 4. Trace at a three-cycle 1."><text x="200" y="25" fill="#153b32" font-size="17" text-anchor="middle">Character  (4, 0, 1)</text><text x="12" y="75" fill="#153b32" font-size="17" text-anchor="start">Trivial</text><text x="98" y="75" fill="#153b32" font-size="18" text-anchor="middle">1</text><rect x="125" y="57" width="212" height="24" fill="#dce4d8" rx="4"/><rect x="125" y="57" width="53" height="24" fill="#076656" rx="4"/><text x="372" y="75" fill="#153b32" font-size="17" text-anchor="middle">1</text><text x="12" y="127" fill="#153b32" font-size="17" text-anchor="start">Sign</text><text x="98" y="127" fill="#153b32" font-size="18" text-anchor="middle">1</text><rect x="125" y="109" width="212" height="24" fill="#dce4d8" rx="4"/><rect x="125" y="109" width="53" height="24" fill="#076656" rx="4"/><text x="372" y="127" fill="#153b32" font-size="17" text-anchor="middle">1</text><text x="12" y="179" fill="#153b32" font-size="17" text-anchor="start">Plane</text><text x="98" y="179" fill="#153b32" font-size="18" text-anchor="middle">1</text><rect x="125" y="161" width="212" height="24" fill="#dce4d8" rx="4"/><rect x="125" y="161" width="106" height="24" fill="#9c411d" rx="4"/><text x="372" y="179" fill="#153b32" font-size="17" text-anchor="middle">2</text><text x="200" y="238" fill="#153b32" font-size="18" text-anchor="middle">Dimension   1 + 1 + 2 = 4</text></svg>
+<figcaption>In each row the dark number counts copies. The bar shows occupied dimensions. Each standard plane occupies two dimensions. The last line checks that the total dimension is two raised to the number of slots.</figcaption></figure></div></details>
+<p class="reason">The sign can also be seen directly in the alternating tensor of two basis vectors. A reflection reverses orientation on the plane, giving determinant −1.</p></section>
+<section class="worked case-try"><h2>Check your work · 8 points</h2>
+<p>Decompose V⊗V⊗V. Derive its character, compute all three multiplicities, then check dimension and trace at a three-cycle independently from the proposed pieces.</p><p><strong>Scoring.</strong> 2 points for the tensor character, 2 for the two line counts, 2 for the plane count and 2 for the independent checks.</p>
+<details class="hint"><summary>One hint</summary><p>Multiply the character of the square once more by (2,0,−1). Keep the group sizes 1,3,2 as separate weights.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The character is (8,0,−1). The trivial and sign counts both equal (8−2)/6=1. The plane count is (16+2)/6=3. Dimensions give 1+1+3·2=8. At a cycle the traces add to 1+1−3=−1. No dimension remains.</p><p class="answer-note">There are three copies of the plane, occupying six dimensions. Counting dimensions as multiplicities would produce a contradiction.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/~etingof/representationtheorybook.pdf">Pavel Etingof and coauthors · Introduction to Representation Theory, Chapters 2 and 4</a></p>
+<div class="book-links"><a href="tensor-a-symmetry.html">Review · 157 · Where did a sign representation come from?</a>
+<a href="prove-the-plane-indivisible.html">Previous · 379 · Why does the triangle plane refuse to split?</a>
+<a href="compress-a-matrix-square.html">Next · 381 · Why can a square be replaced by a line?</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(n){
+    const dim=2**n, cyclic=(-1)**n;
+    const lineCount=(dim+2*cyclic)/6,planeCount=(2*dim-2*cyclic)/6;
+    let shapes=text(200,25,"Character  ("+dim+", 0, "+signed(cyclic)+")",dark,17);
+    [lineCount,lineCount,planeCount].forEach((m,j)=>{
+      const y=69+52*j, used=m*(j===2?2:1);
+      shapes+=text(12,y+6,["Trivial","Sign","Plane"][j],dark,17,"start")+text(98,y+6,m,dark,18);
+      shapes+=box(125,y-12,212,24,"#dce4d8");
+      if(used)shapes+=box(125,y-12,212*used/dim,24,j===2?rust:green);
+      shapes+=text(372,y+6,used,dark,17);
+    });
+    shapes+=text(200,238,"Dimension   "+lineCount+" + "+lineCount+" + "+2*planeCount+" = "+dim,dark,18);
+    return {shapes,message:"Copies of trivial, sign and plane are "+lineCount+", "+lineCount+" and "+planeCount+". Total dimension "+dim+". Trace at a three-cycle "+signed(cyclic)+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

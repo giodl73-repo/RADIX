@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From Euler factors to an L-function · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}.active{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-5">Modular forms unit</a></nav><h1>From Euler factors to an L-function</h1><p>Use prime factorization to read coefficients in a global series.</p></div></header><main class="shell">
+<section class="worked"><h2>Which primes contribute to the term at 65?</h2><p>A <a href="concepts/modular-forms-and-l-functions.html#l-function">global L-function</a> gathers one contribution from each prime. You already know how to construct an individual factor. Here you’ll multiply them and predict the coefficient of 65⁻ˢ from the factors at 5 and 13. This spells out what is shared when the curve and the modular form have the same L-function.</p></section>
+<section><h2>Expand each prime in its own variable</h2><p>A <a href="concepts/modular-forms-and-l-functions.html#local-euler-factor">local Euler factor</a> at a good prime p is a reciprocal. Expand it as a power series in T, then substitute T=p⁻ˢ. The coefficients belong to p, p², and higher powers of that prime.</p>
+<p data-tex-display="\begin{gathered}\frac{1}{1-a_pT+pT^2}\\{}=1+a_pT+(a_p^2-p)T^2+\cdots.\end{gathered}">Multiplying by the denominator shows that the coefficient of T is aₚ and the coefficient of T² is aₚ²−p.</p>
+<p>At 5, a₅=−2, so the coefficients at 5 and 25 are −2 and −1. That second number is exactly the a₂₅ used in the <a href="modular-hecke.html">Hecke lesson</a>. At 2 the factor is 1, so every positive power of 2 has coefficient zero.</p></section>
+<section class="worked"><h2>Choose a term in the product at each prime</h2><p>To get n⁻ˢ, factor n. <a href="concepts/integers-and-algebra.html#unique-factorization">Unique factorization</a> means there is just one way to choose the needed prime powers. For 65, choose 5⁻ˢ at 5 and 13⁻ˢ at 13, with the constant term 1 elsewhere. Multiply the two coefficients.</p>
+<label for="target-n">Target integer n</label> <select id="target-n"><option>65</option><option>25</option><option>10</option></select>
+<figure><svg viewBox="0 0 430 125" role="img" aria-label="The target prime powers give the coefficient of the global term">
+<rect class="box" x="8" y="14" width="120" height="87" rx="8"/><rect class="box" x="150" y="14" width="130" height="87" rx="8"/><rect class="active" x="302" y="14" width="120" height="87" rx="8"/>
+<g text-anchor="middle"><text x="68" y="43">Factor n</text><text x="215" y="43">Coefficients</text><text x="362" y="43">Product</text>
+<text id="integer-factors" x="68" y="79">5 × 13</text><text id="local-values" x="215" y="79">(−2) × 6</text><text id="global-value" x="362" y="79">−12</text></g>
+</svg><figcaption>Use one coefficient per distinct prime. At 25, read the degree-two term at 5.</figcaption></figure>
+<output id="product-result" for="target-n" aria-live="polite">At 65 = 5 × 13 the coefficient is (−2) × 6 = −12.</output>
+<p>At 25, both powers of 5 come from a single factor. Squaring −2 would give 4, but the reciprocal expansion includes the correction −5, giving −1. At 10, the factor at 2 supplies zero, so the coefficient of 10⁻ˢ vanishes.</p></section>
+<section><h2>Read the result as a Dirichlet series</h2><p>Multiplying all the prime factors gives a <a href="concepts/primes-zeta-and-oscillation.html#dirichlet-series">Dirichlet series</a>, a sum with terms aₙ/nˢ. The expansion below shows the nonzero terms through n=13. The product and series converge absolutely when the real part of s is greater than 3/2. Extension to other s is a separate analytic step.</p>
+<p data-tex-display="\begin{gathered}L(E,s)=\sum_{n\ge1}a_n n^{-s}\\{}=1-2\cdot5^{-s}-3\cdot9^{-s}\\{}+6\cdot13^{-s}+\cdots.\end{gathered}">The first nonzero terms are 1, −2 times 5⁻ˢ, −3 times 9⁻ˢ, and 6 times 13⁻ˢ.</p>
+<p>The <a href="concepts/modular-forms-and-l-functions.html#modularity-theorem">modularity theorem</a> identifies this L-function with the one from the normalized newform. The same numbers now appear in two series: as coefficients of n⁻ˢ here, and as coefficients of qⁿ in the form. Compare the terms through 13 with the <a href="modular-q-series.html">q-series calculation</a>.</p></section>
+<section class="worked"><h2>Try a square and then a new prime</h2><p>At 3 the trace is zero. Find the coefficient at 9 and then at 45=9·5. Why need you only two prime factors?</p>
+<details><summary>Worked answer</summary><p>The coefficient at 9 is 0²−3=−3, from the factor at 3. At 45 combine −3 and −2 from 5, giving 6. Every other factor supplies its constant term 1.</p></details></section>
+<p><a href="local-euler-factors.html">Review the factor at 2</a> · <a href="https://math.mit.edu/classes/18.783/2021/LectureNotes24.pdf#page=10">MIT notes on the elliptic curve L-function</a></p>
+<script>
+const target = document.querySelector("#target-n");
+const terms = {
+  65:["5 × 13","(−2) × 6","−12","At 65 = 5 × 13 the coefficient is (−2) × 6 = −12."],
+  25:["5²","(−2)² − 5","−1","At 25 the degree-two term from the 5-factor has coefficient −1."],
+  10:["2 × 5","0 × (−2)","0","At 10 the factor at 2 supplies zero, so the coefficient vanishes."]
+};
+target.addEventListener("change", () => {
+  const [factors,values,product,note] = terms[target.value];
+  document.querySelector("#integer-factors").textContent = factors;
+  document.querySelector("#local-values").textContent = values;
+  document.querySelector("#global-value").textContent = product;
+  document.querySelector("#product-result").textContent = note;
+});
+</script></main></body></html>

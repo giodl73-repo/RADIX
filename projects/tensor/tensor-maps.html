@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tensor products of linear maps · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.flow{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}.flow span{padding:.45rem .7rem;border-radius:.45rem;background:#e3eee0}.math{font:1.22rem/1.6 Georgia,serif}select{font:inherit;padding:.35rem;margin:.25rem 0;border:1px solid #71897a;border-radius:.4rem;background:white}label{font-weight:650}.on{background:#d8eadb;font-weight:700}.reference{margin:.8rem 0}output{font-weight:650}details{margin:.7rem 0}</style><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script></head>
+<body><header><div class="shell"><nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-3">Tensor path · 10 of 28</a><a href="shared-bit.html#tensor-track" aria-label="Previous on the path · 92 · Where does a shared bit live?">Previous · 92</a><a href="flatten-the-cube.html#tensor-track" aria-label="Next on the path · 115 · Unfold a cube into a rank test">Next · 115</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html">Curriculum</a></nav><h1>Tensor products of linear maps</h1><p>Change two factors separately and see how their combined action appears in a tensor table.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>How do two small maps act on one table?</h2>
+<p>A <a href="concepts/linear-algebra-and-tensors.html#linear-map">linear map</a> respects addition and scalar multiplication. In a <a href="concepts/linear-algebra-and-tensors.html#tensor-product">tensor product</a>, a map on one factor changes that factor’s vectors while the others keep their roles. Extend this action linearly to sums.</p><p>In <a href="tensor-slices.html">Tensor Slices</a> you read a tensor from its coefficients. Now you’ll update those coefficients by acting on each factor separately. Carry that distinction into <a href="shared-bit.html">Shared Bit</a> and the later study of tensor restrictions: moving a site changes geometry; applying a map changes the algebraic data at a site.</p><p><strong>Predict first.</strong> Start with two matching labels, 00 and 11. If you swap only the second label, which entries will appear?</p></section>
+<section><h2>Apply each map to its own vector</h2><p>Let A act on the first factor and B on the second. On a single product, the rule is</p><p class="math" data-tex-display="(A\otimes B)(v\otimes w)=Av\otimes Bw.">(A⊗B)(v⊗w) = Av⊗Bw.</p><p>For a sum of products, apply the rule to each term and add. We use the matching-label tensor T = e₀⊗e₀ + e₁⊗e₁ because it has only two terms to track, and it is the two-slot version of the shared bit. Here the first index is the row and the second is the column.</p></section>
+<section class="worked"><h2>Try two local changes</h2><p>With A unchanged and B swapping its labels, the first term goes to e₀⊗e₁ and the second goes to e₁⊗e₀. You can check that prediction by choosing the swap below.</p>
+<div class="card"><label for="first-map">Map A on the first factor</label><br><select id="first-map"><option value="identity">Keep both basis vectors</option><option value="scale">Double e₁</option><option value="merge">Send both basis vectors to e₀</option></select><br>
+<label for="second-map">Map B on the second factor</label><br><select id="second-map"><option value="identity">Keep both basis vectors</option><option value="swap">Swap e₀ and e₁</option></select></div>
+<table class="reference"><caption>Coefficients after applying A ⊗ B</caption><thead><tr><th scope="col">Row / column</th><th scope="col">0</th><th scope="col">1</th></tr></thead><tbody><tr><th scope="row">0</th><td class="on">1</td><td>0</td></tr><tr><th scope="row">1</th><td>0</td><td class="on">1</td></tr></tbody></table>
+<output id="map-result" for="first-map second-map" aria-live="polite">Nonzero entries: (0,0) = 1; (1,1) = 1.</output>
+<noscript><p>With only B swapping, the off-diagonal entries are 1 and the diagonal entries are 0.</p></noscript></section>
+<section><h2>What a local map can lose</h2><p>Choose the map sending both basis vectors of the first factor to e₀, and keep B unchanged. The two terms become e₀⊗e₀ and e₀⊗e₁, so the sum factors as e₀⊗(e₀+e₁). The matrix now has rank one. The first factor can no longer distinguish the two original labels.</p><p>By contrast, doubling e₁ over ℚ leaves both directions available. For a coefficient matrix M, the combined rule is <span data-tex="M\mapsto AMB^{\mathsf T}">M ↦ A M Bᵀ</span> with this row and column convention. The transpose comes from applying B to the column index of each coefficient, as the pure-tensor calculation shows: v wᵀ becomes (Av)(Bw)ᵀ.</p></section>
+<section class="worked"><h2>Try a new combination</h2><p>Double e₁ with A and swap the labels with B. Predict the locations and values of the two nonzero entries. Then ask what would change if A merged the two labels instead.</p><details><summary>Worked answer</summary><p>Doubling and swapping give a 1 at (0,1) and a 2 at (1,0), from e₀⊗e₁ + 2e₁⊗e₀. Merging instead gives a 1 at (0,1) and a 1 at (0,0), leaving just one nonzero row.</p></details></section>
+<p><a href="concepts/linear-algebra-and-tensors.html#linear-map">Linear map</a> · <a href="concepts/tensor-methods-and-reading-research.html#tensor-restriction">Tensor restriction</a> · <a href="shared-bit.html">Next: give the factors locations</a></p>
+<script>
+const first = document.querySelector("#first-map");
+const second = document.querySelector("#second-map");
+const cells = document.querySelectorAll("tbody td");
+function showMaps() {
+  const matrix = [0,0,0,0];
+  for (const index of [0,1]) {
+    const row = first.value === "merge" ? 0 : index;
+    const column = second.value === "swap" ? 1-index : index;
+    const weight = first.value === "scale" && index === 1 ? 2 : 1;
+    matrix[2*row+column] += weight;
+  }
+  const entries = [];
+  matrix.forEach((value,index) => {
+    cells[index].textContent = value;
+    cells[index].classList.toggle("on",value !== 0);
+    if (value) entries.push("(" + Math.floor(index/2) + "," + index%2 + ") = " + value);
+  });
+  document.querySelector("#map-result").textContent = "Nonzero entries: " + entries.join("; ") + ".";
+}
+first.addEventListener("change",showMaps);
+second.addEventListener("change",showMaps);
+showMaps();
+</script></main></body></html>

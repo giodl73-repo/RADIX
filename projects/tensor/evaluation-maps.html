@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Points as evaluation maps · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.flow{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}.flow span{padding:.45rem .7rem;border-radius:.45rem;background:#e3eee0}.math{font:1.22rem/1.6 Georgia,serif}select{font:inherit;padding:.35rem;margin:.25rem 0;border:1px solid #71897a;border-radius:.4rem;background:white}label{font-weight:650}.on{background:#d8eadb;font-weight:700}.reference{margin:.8rem 0}output{font-weight:650}details{margin:.7rem 0}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html">Curriculum</a></nav><h1>Points as evaluation maps</h1><p>A point tells you what numbers to put in for x and y. When does that substitution respect the equation?</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Can you recover a point from a rule?</h2>
+<p>Evaluation substitutes a chosen pair for x and y. A <a href="concepts/fields-curves-and-geometry.html#rational-point">point over a field</a> gives a map on the <a href="concepts/fields-curves-and-geometry.html#coordinate-ring">coordinate ring</a> because its coordinates satisfy the defining relation. That guarantees the same answer for expressions identified in the ring.</p><p>In <a href="coordinate-rings.html">Coordinate Rings</a> you saw why y and x² count as the same element on the parabola. Here you’ll use that equality as a test for whether a substitution gives a genuine point. Carry that test into <a href="one-curve.html">One Curve</a>: changing the field changes which substitutions pass.</p><p><strong>Predict first.</strong> The pair (2,1) fails y=x² over the rationals. What happens modulo 3?</p></section>
+<section><h2>Send x and y to numbers</h2><p>For the parabola use <span data-tex="A=\mathbb{Q}[x,y]/(y-x^2)">A = ℚ[x,y]/(y−x²)</span>. Start by sending x to 2 and y to 4. To evaluate x+y², replace each symbol by its number: 2+4² = 18. Evaluation preserves sums and products and fixes the rational coefficients. Those are the properties of a ring homomorphism over ℚ.</p>
+<div class="flow" aria-label="Evaluation preserves the equation"><span>y and x² are equal in A</span> → <span>y goes to 4</span> = <span>x² goes to 2² = 4</span></div>
+<p>The quotient makes this a real test. Sending y to 3 while keeping x at 2 would send one element of A to two different numbers: 3 if you write it as y, and 4 if you write it as x². Evaluation on the coordinate ring must give the same answer whichever representative you use.</p></section>
+<section class="worked"><h2>Test the same coordinates in two fields</h2><p>We chose (2,1) because 1 and 4 differ over ℚ but differ by exactly 3. Over the field with three elements use the coordinate ring defined from the same integral equation, now with coefficients in that field.</p>
+<label for="field">Arithmetic</label> <select id="field"><option value="Q">Rational numbers</option><option value="3">Remainders modulo 3</option></select>
+<table class="reference"><thead><tr><th scope="col">Expression</th><th scope="col">Value at (2,1)</th></tr></thead><tbody><tr><th scope="row">y</th><td>1</td></tr><tr><th scope="row">x²</th><td id="square">4</td></tr><tr><th scope="row">y−x²</th><td id="relation">−3</td></tr></tbody></table>
+<output id="point-result" for="field" aria-live="polite">The defining relation is nonzero, so this pair fails.</output>
+<noscript><p>Modulo 3, both y and x² give 1, so this pair passes.</p></noscript></section>
+<section><h2>Read the rule backwards</h2><p>Suppose someone hands you a map from the coordinate ring to the field that preserves addition, multiplication, 1, and the field coefficients. Ask what it does to x and y. Those two answers tell you what it does to every polynomial. Because the map preserves the defining equation, those answers form a point on the curve.</p>
+<div class="flow"><span>Point (a,b)</span> ↔ <span>Evaluation map with <span data-tex="x\mapsto a,\quad y\mapsto b">x ↦ a and y ↦ b</span></span></div></section>
+<section class="worked"><h2>Use the test on a different curve</h2><p>For y²=x³−x, does x ↦ 2, y ↦ 1 define an evaluation map over ℚ? What about over the field modulo 5? In the latter case, what does xy² become?</p><details><summary>Worked answer</summary><p>Over ℚ, y²=1 while x³−x=6, so the relation fails. Modulo 5, both values are 1. The map is valid and xy² evaluates to 2. Rewriting it as x(x³−x) gives 12, which also reduces to 2.</p></details></section>
+<p><a href="concepts/fields-curves-and-geometry.html#rational-point">Rational point refresher</a> · <a href="one-curve.html">Next: use the evaluation test to count points</a></p>
+<script>
+const field = document.querySelector("#field");
+function showPoint() {
+  const finite = field.value === "3";
+  document.querySelector("#square").textContent = finite ? "1" : "4";
+  document.querySelector("#relation").textContent = finite ? "0" : "−3";
+  document.querySelector("#point-result").textContent = finite ?
+    "The relation is zero, so this pair gives an evaluation map." :
+    "The defining relation is nonzero, so this pair fails.";
+}
+field.addEventListener("change", showPoint);
+showPoint();
+</script></main></body></html>

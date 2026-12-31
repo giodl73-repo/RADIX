@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projective coordinates and infinity · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>.math{font:1.23rem/1.6 Georgia,serif}figure{margin:1rem 0}svg{display:block;width:100%;max-width:41rem;background:#edf3e8;border-radius:.5rem}svg text{font:13px system-ui;fill:#192b29}.axis{stroke:#84998b}.gridline{stroke:#bccdbc}.trace{fill:none;stroke:#075e51;stroke-width:3;vector-effect:non-scaling-stroke}.point{fill:#9b4827;stroke:white;stroke-width:1.5}.ahead{fill:#075e51;stroke:white;stroke-width:1.5}label{font-weight:650}input,select{font:inherit;accent-color:#075e51}input[type=range]{width:min(100%,21rem)}select{padding:.3rem;border:1px solid #71897a;border-radius:.35rem;background:white}output{font-weight:700;margin:.35rem 0}summary{cursor:pointer;font-weight:700}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="index.html#concepts">Concept index</a><a href="curriculum.html#unit-3">Geometry unit</a></nav><h1>Projective coordinates and infinity</h1><p>Change coordinate charts so an escaping direction becomes visible as a point.</p></div></header><main class="shell">
+<section class="worked" id="learning-path"><h2>Why can parallel lines have a common point?</h2>
+<p>A <a href="concepts/fields-curves-and-geometry.html#projective-point">projective point</a> is a nonzero triple [X:Y:Z] considered up to common nonzero scaling. If Z≠0, divide by Z to get ordinary coordinates in the <a href="concepts/fields-curves-and-geometry.html#affine-algebraic-set">affine chart</a>. Points with Z=0 are outside that ordinary chart.</p><p>You’ve learned how to count solutions that fit an ordinary x,y grid. Here you’ll learn a second coordinate chart that also includes points at infinity. In <a href="one-curve.html">One Curve</a>, that chart explains why the completed elliptic curve has eight points modulo 5 rather than just the seven grid points.</p><p><strong>Predict first.</strong> For the parallel lines y=x+1 and y=x+3, which part of the equations describes the direction they share?</p></section>
+<aside class="refresh"><p><a href="concepts/fields-curves-and-geometry.html#projective-point">Projective point</a> · <a href="integral-reduction.html">Reduction of an integral model</a></p></aside>
+<section><h2>Use triples with a scaling rule</h2><p>A projective point is a nonzero triple [X:Y:Z] considered up to a common nonzero multiplier. Thus [2:4:2] equals [1:2:1]. In the chart where Z≠0, divide by Z. The example becomes the usual point (1,2). The triples with Z=0 form the line at infinity.</p>
+<p>To write y=mx+b in projective coordinates, substitute x=X/Z and y=Y/Z, then clear the denominator. In the finished equation you can use Z=0 too.</p>
+<p class="math" data-tex-display="\begin{gathered}Y=mX+bZ,\quad Z=0\\\Longrightarrow [X:Y:Z]=[1:m:0].\end{gathered}">For y=mx+b the point at infinity is [1:m:0].</p>
+<p>Changing b leaves the direction m alone, so it leaves the point at infinity alone. Changing m generally gives a different point. We use lines first because the shared direction appears directly in the equation.</p></section>
+<section class="worked"><h2>Watch two lines approach the same point</h2><p>Take y=x+1 and y=x+3, then view both in the chart where X≠0. Its coordinates are u=Y/X=y/x and v=Z/X=1/x. For large positive x, u=1+b/x approaches 1 and v approaches 0.</p>
+<label for="distance">Follow both lines to larger x</label><br><input type="range" id="distance" min="2" max="30" value="3" step="1">
+<output id="location" for="distance" aria-live="polite">x = 3 · y=x+1 gives (1.333, 0.333); y=x+3 gives (2.000, 0.333).</output>
+<figure><svg viewBox="0 0 520 232" role="img" aria-labelledby="chart-title"><title id="chart-title">Two parallel lines approach the same point in the chart where X is nonzero</title>
+<path class="axis" d="M65 28V184H492"/><line x1="65" x2="492" y1="184" y2="184" class="axis"/>
+<path class="trace" d="M65 184 L207 28"/><path fill="none" stroke="#9b4827" stroke-width="3" d="M65 184 L492 28"/>
+<circle class="ahead" cx="65" cy="184" r="6"/><circle id="first-point" class="ahead" cx="160" cy="80" r="6"/><circle id="second-point" class="point" cx="350" cy="80" r="6"/>
+<text x="51" y="211">1</text><text x="336" y="211">2</text><text x="479" y="211">2.5</text><text x="225" y="226">u = Y/X</text>
+<text x="34" y="188">0</text><text x="30" y="34">½</text><text x="14" y="18">v = Z/X</text>
+</svg><figcaption>The two markers move toward (u,v)=(1,0). That point in this chart is [1:1:0] in projective coordinates.</figcaption></figure></section>
+<section><h2>Use the same test on the elliptic curve</h2><p>Homogenize y²=x³−x so every term has total degree three. The result is Y²Z=X³−XZ². When Z=0, it forces X=0. The triple must stay nonzero, so Y≠0 and can be scaled to 1. This gives a single point [0:1:0]. That same calculation over a prime field explains why the affine point count needs one more point.</p></section>
+<section class="worked"><h2>Check another direction</h2><p>Find the point at infinity of y=2x−5. Does it coincide with the point at infinity of y=x+3? What about the vertical line x=4?</p><details><summary>Worked answer</summary><p>The first line gives [1:2:0], different from [1:1:0]. The vertical line becomes X=4Z. At Z=0, this gives X=0 and hence [0:1:0]. All vertical lines have that direction at infinity.</p></details></section>
+<p><a href="one-curve.html">Next: put the real curve, finite grid, and infinity chart together</a></p>
+<script>
+const distance=document.querySelector("#distance");
+function update(){
+ const x=Number(distance.value),v=1/x;
+ const format=u=>"("+u.toFixed(3)+", "+v.toFixed(3)+")";
+ const y=184-312*v;
+ for(const [id,b] of [["first-point",1],["second-point",3]]){
+   const point=document.getElementById(id);
+   point.setAttribute("cx",65+(427/1.5)*b/x);
+   point.setAttribute("cy",y);
+ }
+ document.querySelector("#location").textContent="x = "+x+" · y=x+1 gives "+format(1+1/x)+"; y=x+3 gives "+format(1+3/x)+".";
+}
+distance.addEventListener("input",update);
+update();
+</script></main></body></html>

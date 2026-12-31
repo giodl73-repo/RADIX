@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>400 · Workshop · Teach the match at infinitely many primes · TENSOR</title><link rel="stylesheet" href="course.css"><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script>
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}
+.proof .premise{font:650 .9rem/1.35 system-ui;letter-spacing:.05em;color:#835127;margin:0 0 .6rem;text-transform:uppercase}
+.proof .premise a{font-weight:600;letter-spacing:normal;text-transform:none;text-underline-offset:.18em;color:inherit}.proof .compare>summary{padding:.8rem 0}.proof .connect{margin-top:1.5rem}.proof .answer-note{border-left:4px solid #9e4725;padding-left:.9rem}
+.proof .stage-verb{color:#765032;font-weight:650}.proof figure{max-width:28rem}.proof .case-try{margin-top:1.8rem}
+.proof .reason{margin-top:1.3rem}
+.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell"><nav id="proof-track" class="tensor-track" aria-label="Proof path" data-standalone><a href="proof-path.html#stage-4">Proof path · 16 of 16</a><a aria-label="Previous on the proof path · 397 · How do two zeros become the same Euler factor?" href="join-the-two-zeros.html#proof-track">Previous · 397</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="proof-book.html#unit-40">Volume IV</a><a href="curriculum.html#unit-40">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume IV · Workshop 400 · Prove a match at infinitely many primes</p><h1>Workshop · Teach the match at infinitely many primes</h1>
+<p>Teach a friend why a curve made of dots and an infinite product give the same local answer at infinitely many primes. Give your friend two sheets of paper. Neither side may borrow the other’s answer.</p></div></header>
+<main class="shell casebook proof">
+<section><p class="premise">Key idea · <a href="concepts/book-prime-proof.html#two-independent-zeros">Two independent reasons for one local match</a></p>
+<p>Write a prime p congruent to 3 modulo four on each sheet. On the first use E given by y²=x³−x, smooth at every odd prime, with one <a href="concepts/book-prime-proof.html#cubic-infinity">point at infinity</a>. On the second use the <a href="concepts/book-prime-proof.html#eta-product-input">weight-two form 32.2.a.a</a> of level 32 with trivial character. Each standard <a href="concepts/modular-forms-and-l-functions.html#local-euler-factor">local denominator</a> is 1 minus its parameter times T plus pT². Use this normalization and the published product identity as inputs. The agreement is what you will prove.</p>
+<figure><svg viewBox="0 0 400 272" role="img" aria-label="At seven the curve gives N=8 and a=7+1−8=0. The product cannot supply exponent seven, so b=0. The common bottom box is a denominator."><rect x="20" y="16" width="168" height="127" rx="4" fill="#d4e8d6"/><text x="104" y="45" fill="#086552" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif">E</text><text x="104" y="82" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">N = 8</text><text x="104" y="120" fill="#086552" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">a = 0</text><line x1="104" y1="148" x2="165.44" y2="191" stroke="#086552" stroke-width="3"/><line x1="165.44" y1="191" x2="156.495" y2="190.006" stroke="#086552" stroke-width="3"/><line x1="165.44" y1="191" x2="161.443" y2="182.936" stroke="#086552" stroke-width="3"/><rect x="212" y="16" width="168" height="127" rx="4" fill="#f5d9be"/><text x="296" y="45" fill="#ac4723" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif">f</text><text x="296" y="82" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">7 ≡ 3 (mod 4)</text><text x="296" y="120" fill="#ac4723" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">b = 0</text><line x1="296" y1="148" x2="234.56" y2="191" stroke="#ac4723" stroke-width="3"/><line x1="234.56" y1="191" x2="238.557" y2="182.936" stroke="#ac4723" stroke-width="3"/><line x1="234.56" y1="191" x2="243.505" y2="190.006" stroke="#ac4723" stroke-width="3"/><rect x="87" y="198" width="226" height="57" rx="4" fill="#163d34"/><text x="200" y="234" fill="#f5f7ee" text-anchor="middle" font-size="24" font-family="system-ui,sans-serif">1 + 7T²</text></svg><figcaption>At seven the curve gives N=8 and a=7+1−8=0. The product cannot supply exponent seven, so b=0. The common bottom box is a denominator.</figcaption></figure>
+<h2>Can you defend both middle coefficients for every such p?</h2>
+<p class="math" data-tex-display="P_{E,p}=P_{f,p}=1+pT^2" style="--fit:9.92cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mrow><mi>E</mi><mo separator="true">,</mo><mi>p</mi></mrow></msub><mo>=</mo><msub><mi>P</mi><mrow><mi>f</mi><mo separator="true">,</mo><mi>p</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>p</mi><msup><mi>T</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">P_{E,p}=P_{f,p}=1+pT^2</annotation></semantics></math></span></p>
+<p>First explain why each pair x and −x contributes two heights including when both are roots. Account for the fixed input. Independently write the form as q times the product over m≥1 of (1−q⁴ᵐ)²(1−q⁸ᵐ)². Explain why a finite exponent cannot be reached from an arbitrarily late nonconstant choice.</p>
+<details class="compare"><summary>Check the argument and try another input</summary>
+<p>The <a href="concepts/book-square-characters.html#minus-one-criterion">sign of −1</a> is negative. The cubic is odd, so the <a href="concepts/book-square-characters.html#square-root-count">height counts</a> 1+χ(x³−x) at opposite inputs sum to two. Zero supplies one height. With infinity the total is p+1 and the trace is zero. On the second sheet all exponents after the initial q are multiples of four. Each coefficient <a href="concepts/book-analytic-proofs.html#coefficient-stabilization">stabilizes</a>, so the coefficient at p is zero. Both normalized denominators have constant 1 and quadratic term p. These two independent zeros prove equality.</p>
+<figure><svg viewBox="0 0 400 272" role="img" aria-label="Try a different prime. At nineteen the count is twenty. No exponent 19 occurs in the product. The common Euler factor is the reciprocal of the box."><rect x="20" y="16" width="168" height="127" rx="4" fill="#d4e8d6"/><text x="104" y="45" fill="#086552" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif">E</text><text x="104" y="82" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">N = 20</text><text x="104" y="120" fill="#086552" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">a = 0</text><line x1="104" y1="148" x2="165.44" y2="191" stroke="#086552" stroke-width="3"/><line x1="165.44" y1="191" x2="156.495" y2="190.006" stroke="#086552" stroke-width="3"/><line x1="165.44" y1="191" x2="161.443" y2="182.936" stroke="#086552" stroke-width="3"/><rect x="212" y="16" width="168" height="127" rx="4" fill="#f5d9be"/><text x="296" y="45" fill="#ac4723" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif">f</text><text x="296" y="82" fill="#163d34" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif">19 ≡ 3 (mod 4)</text><text x="296" y="120" fill="#ac4723" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif">b = 0</text><line x1="296" y1="148" x2="234.56" y2="191" stroke="#ac4723" stroke-width="3"/><line x1="234.56" y1="191" x2="238.557" y2="182.936" stroke="#ac4723" stroke-width="3"/><line x1="234.56" y1="191" x2="243.505" y2="190.006" stroke="#ac4723" stroke-width="3"/><rect x="87" y="198" width="226" height="57" rx="4" fill="#163d34"/><text x="200" y="234" fill="#f5f7ee" text-anchor="middle" font-size="24" font-family="system-ui,sans-serif">1 + 19T²</text></svg><figcaption>Try a different prime. At nineteen the count is twenty. No exponent 19 occurs in the product. The common Euler factor is the reciprocal of the box.</figcaption></figure>
+
+<div class="lab"><h3>Test the theorem and its boundary</h3>
+<p>Try 43 first, then 5 and 13. The left calculation enumerates affine points and adds infinity. The right calculation actually multiplies the truncated product. Which comparisons follow from the proof on this page?</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Odd prime<select><option value="43">43</option><option value="3">3</option><option value="5">5</option><option value="7">7</option><option value="11">11</option><option value="13">13</option><option value="17">17</option><option value="19">19</option><option value="23">23</option><option value="29">29</option><option value="31">31</option><option value="37">37</option><option value="41">41</option><option value="47">47</option><option value="59">59</option><option value="67">67</option><option value="71">71</option><option value="83">83</option><option value="97">97</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<p class="static-answer">At 43, the curve gives 0 and the product gives 0. The denominators match. The proof predicts both zeros.</p>
+<figure><svg viewBox="0 0 400 272" role="img" aria-label="At 43, the curve gives 0 and the product gives 0. The denominators match. The proof predicts both zeros."><text x="200" y="24" fill="#153b32" font-size="19" text-anchor="middle">43 ≡ 3  (mod 4)</text><rect x="17" y="43" width="176" height="150" fill="#d3e7d8" rx="4"/><text x="105" y="71" fill="#076656" font-size="18" text-anchor="middle">Curve</text><text x="105" y="103" fill="#153b32" font-size="16" text-anchor="middle">N = 43 + 1</text><text x="105" y="137" fill="#076656" font-size="21" text-anchor="middle">a = 0</text><text x="105" y="174" fill="#153b32" font-size="18" text-anchor="middle">[1, 0, 43]</text><rect x="207" y="43" width="176" height="150" fill="#f9e2d1" rx="4"/><text x="295" y="71" fill="#9c411d" font-size="18" text-anchor="middle">Product</text><text x="295" y="103" fill="#153b32" font-size="16" text-anchor="middle">30 factors</text><text x="295" y="137" fill="#9c411d" font-size="21" text-anchor="middle">b = 0</text><text x="295" y="174" fill="#153b32" font-size="18" text-anchor="middle">[1, 0, 43]</text><text x="200" y="230" fill="#076656" font-size="19" text-anchor="middle">In the proved family</text></svg>
+<figcaption>Two columns are computed separately. The number on the left comes from the curve. The one on the right is extracted after finite multiplication of all relevant factors. The last row compares the resulting denominator coefficients. Equality at a tested prime outside the family remains a separate check.</figcaption></figure></div></details>
+<p class="reason">Take four times the product of a proposed finite list of target primes and subtract one. The result has a prime divisor congruent to 3 modulo four that was missing from the list. Thus the match holds infinitely often. It proves one family of local agreements within the wider <a href="concepts/modular-forms-and-l-functions.html#modularity-theorem">modularity story</a>.</p></section>
+<section class="worked case-try"><h2>Check your work · 8 points</h2>
+<p>Give a two-minute explanation at p=43. Report the pair count, completed count, modular coefficient, denominator and first three inverse coefficients. Then diagnose the claim “this proves the two sides vanish at all odd primes.” Use five as a test.</p><p><strong>Scoring.</strong> 2 points for the pairing with its field hypothesis, 2 for the fixed input, infinity and trace, 2 for the independent exponent argument and local factors and 2 for the counterexample and scope.</p>
+<details class="hint"><summary>One hint</summary><p>There are 42 nonzero inputs. Explain why 43 cannot equal 1+4j. At five compare the completed count eight with the coefficient of q⁵ from q(1−q⁴)².</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>Since 43 leaves remainder 3, the character flips under negation. The 21 pairs give 42 points, zero gives one and infinity gives one, totaling 44. Thus the trace is 0. Since 43 lies outside the product’s permitted degrees, b₄₃=0 independently. Both denominators are 1+43T² and the inverse starts 1,0,−43. At five the trace is 6−8=−2 and the product gives −2 as well. Equality survives there while universal vanishing fails.</p><p class="answer-note">Finish by naming the gap. This argument does not identify the two sides at every prime congruent to one, nor does it compute the factor at two. A precise theorem with its boundary is the result you can now teach.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/32/2/a/a/">LMFDB · Form 32.2.a.a, q-expansion and eta quotient</a><br><a href="https://math.mit.edu/classes/18.783/2023/LectureNotes7.pdf">Andrew Sutherland · Elliptic curves, Frobenius and point counts</a></p>
+<div class="book-links"><a href="join-the-two-zeros.html">Review · 397 · How do two zeros become the same Euler factor?</a>
+<a href="what-changes-at-five.html">Previous · 399 · Does five refute the match?</a>
+<a href="seven-columns.html">Return to · 301 · What seven columns can teach us</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+  function signed(x){
+    return String(x).replace("-","−");
+  }
+  function draw(p){
+    let affine=0;
+    for(let x=0;x<p;x++)for(let y=0;y<p;y++)if((y*y-x**3+x)%p===0)affine++;
+    const a=p-affine, coeff=Array(p+1).fill(0);
+    coeff[1]=1;
+    let used=0;
+    for(let m=1;4*m<p;m++)for(const j of [4*m,4*m,8*m,8*m]){
+      if(j>=p)continue;
+      used++;
+      for(let i=p;i>=j+1;i--)coeff[i]-=coeff[i-j];
+    }
+    const b=coeff[p], family=p%4===3;
+    let shapes=text(200,24,p+" ≡ "+p%4+"  (mod 4)",dark,19);
+    for(const i of [0,1]){
+      const x=105+190*i, col=i?rust:green, r=i?b:a;
+      shapes+=box(x-88,43,176,150,i?"#f9e2d1":"#d3e7d8");
+      shapes+=text(x,71,i?"Product":"Curve",col,18);
+      shapes+=text(x,103,i?used+" factors":"N = "+affine+" + 1",dark,16);
+      shapes+=text(x,137,(i?"b = ":"a = ")+signed(r),col,21);
+      shapes+=text(x,174,"[1, "+signed(-r)+", "+p+"]",dark,18);
+    }
+    shapes+=text(200,230,family?"In the proved family":"Separate numerical check",family?green:rust,19);
+    const equal=a===b;
+    return {shapes,message:"At "+p+", the curve gives "+signed(a)+" and the product gives "+signed(b)+". "+(equal?"The denominators match. ":"The denominators differ. ")+(family?"The proof predicts both zeros.":"This prime needs a separate argument.")};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  widget.querySelector(".static-answer").hidden=true;
+  update();
+})();
+</script></body></html>

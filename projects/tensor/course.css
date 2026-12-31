@@ -1,0 +1,33 @@
+:root{--forest:#12352e;--ink:#192b29;--muted:#435951;--paper:#f8f4e8;--card:#fffdf6;--line:#b9c8ba;--link:#075e51}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.07rem/1.62 system-ui,sans-serif}header{background:var(--forest);color:#fff9e7}header a{color:inherit}.shell{max-width:72rem;margin:auto;padding:clamp(1rem,5vw,3rem)}h1,h2,h3{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(2.7rem,7vw,5.6rem);max-width:16ch;margin:.45rem 0}h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:.2rem 0 .8rem}h3{font-size:1.3rem;margin:.15rem 0 .5rem}a{color:var(--link);text-underline-offset:.16em}p{max-width:69ch}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.15rem}article[id]{scroll-margin-top:1rem}article[id]:target{outline:3px solid var(--link)}section{margin-bottom:2.4rem}.path{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.2rem 0}.path a,.path span{background:#e3eee0;color:var(--forest);border-radius:.5rem;padding:.4rem .65rem}.path b{font-size:1.4rem}.controls label{display:block;font-weight:700}.controls input{width:min(100%,32rem);font:inherit;border:1px solid #71897a;background:var(--card);border-radius:.5rem;padding:.5rem .65rem}output{display:block;color:var(--muted);margin:.4rem 0}.index{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}.index ul{padding-left:1.25rem}.index li{margin:.22rem 0}.course-nav{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;font:600 .95rem/1.5 system-ui;padding:.45rem 0 1rem}.course-nav a[aria-current=page]{text-decoration-thickness:3px}.refresh{background:#edf3e8;border-left:4px solid var(--link);padding:.55rem 1rem;margin:0 0 1.2rem}.refresh p{margin:.3rem 0}.worked{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:.85rem 1.1rem;margin:1rem 0}.worked h2{margin-top:.25rem}table.reference{border-collapse:collapse;width:100%;max-width:46rem}table.reference th,table.reference td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}code{overflow-wrap:anywhere}@media print{header{background:white;color:black}.shell{padding:.2rem 0}.card,.worked{break-inside:avoid}.course-nav,.controls{display:none}}
+
+/* Keep the lesson canvas wide while the reader adjusts type. */
+html[data-folio-edition] { font-size:var(--lesson-text-size,100%); }
+html[data-folio-edition] .shell { max-width:1536px; }
+html[data-folio-edition] header .shell { padding-block:clamp(.9rem,2.3vw,2rem); }
+html[data-folio-edition] header h1 { max-width:none; font-size:clamp(1.9rem,3.8vw,3.25rem); line-height:1.12; }
+html[data-folio-edition] header p { margin-block:.5rem 0; }
+@media (min-width: 900px) {
+  html[data-folio-edition]:is([data-folio-columns="two"],[data-folio-columns="auto"][data-folio-compact]) main {
+    column-count:2;
+    column-fill:balance;
+    column-gap:clamp(1.6rem,3.5vw,3.25rem);
+    column-rule:1px solid var(--line);
+  }
+  html[data-folio-edition] main :is(figure,table,.plots) { break-inside:avoid; }
+  html[data-folio-edition] main :is(h2,h3) { break-inside:avoid; break-after:avoid; }
+  html[data-folio-edition] main p { orphans:2; widows:2; }
+  html[data-folio-edition]:is([data-folio-columns="two"],[data-folio-columns="auto"][data-folio-compact]) .plots {
+    grid-template-columns:1fr;
+  }
+}
+
+html[data-folio-edition] .lesson-equation { max-width:100%; overflow-x:auto; }
+
+/* Allow a long term to wrap before it widens the phone viewport. */
+@media (max-width:30rem) {
+  header h1 { font-size:clamp(1.95rem,8vw,2.55rem); }
+  h1,h2,h3,main p,main li,summary,td,th { overflow-wrap:anywhere; }
+  table.reference :is(th,td) { padding:.34rem .28rem; }
+  .lesson-equation { container-type:inline-size; }
+  .lesson-equation math { font-size:min(1em,6.15cqi); }
+}

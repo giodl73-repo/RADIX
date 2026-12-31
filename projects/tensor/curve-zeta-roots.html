@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zeros, poles, and reciprocal roots · TENSOR</title><link rel="stylesheet" href="course.css"><style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:34rem;background:#edf3e8;border-radius:.5rem}svg text{font:14px system-ui;fill:#192b29}.axis{stroke:#899f90}.box{fill:#fffdf6;stroke:#9db3a6}.dot{fill:#075e51;stroke:white;stroke-width:1.5}.pole{fill:none;stroke:#9b4827;stroke-width:3}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}[hidden]{display:none}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Zeros, poles, and reciprocal roots</h1><p>Keep track of which numbers count points and which numbers make the zeta function vanish.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Why do the points move when we change variables?</h2>
+<p>A zero is an input where the function vanishes. A pole here is a denominator zero that survives cancellation. The <a href="concepts/linear-algebra-and-tensors.html#eigenvalue">Frobenius eigenvalues</a> are roots of the characteristic polynomial; their reciprocals are zeros of the <a href="concepts/local-arithmetic-and-frobenius.html#zeta-function-of-a-curve">curve zeta function</a>.</p><p>The same pair of numbers appears in two ways. The eigenvalues enter the point-count formula as powers. Their reciprocals are where the curve zeta function vanishes. Plot both views to see why the eigenvalues have size √p while the zeta zeros have size 1/√p.</p></section>
+<aside class="refresh"><p><a href="curve-zeta.html">Build the rational function</a> · <a href="hasse-bound.html">The size of the eigenvalues</a> · <a href="frobenius-trace.html">Two polynomial conventions</a></p></aside>
+<section><h2>Find the two eigenvalues</h2><p>For y²=x³−x over the field with five elements, the characteristic polynomial is X²+2X+5. Completing the square gives (X+1)²=−4, so the eigenvalues are −1+2i and −1−2i. Both have absolute value √5.</p>
+<p data-tex-display="\begin{gathered}X^2+2X+5=(X-\alpha)(X-\beta),\\Z(T)=\frac{(1-\alpha T)(1-\beta T)}{(1-T)(1-5T)}.\end{gathered}">The roots in X are α and β. The two numerator factors in T are 1−αT and 1−βT.</p>
+<p>To make 1−αT zero, solve for T=1/α. Multiplying the numerator and denominator of that reciprocal by the conjugate gives (−1−2i)/5. The other zero is (−1+2i)/5.</p></section>
+<section class="worked"><h2>Switch between the X-plane and the T-plane</h2><p>Predict where the reciprocal of the upper eigenvalue appears. The plot keeps the same scale in both views. Green dots denote eigenvalues or zeros, depending on the selected plane. Orange crosses denote poles.</p>
+<label for="plane">Complex plane</label> <select id="plane"><option value="eigen">Eigenvalues in X</option><option value="zeta">Zeros and poles in T</option></select>
+<figure><svg viewBox="0 0 380 295" role="img" aria-label="Complex plane for the selected eigenvalue or zeta view">
+<path class="axis" d="M35 145H345 M190 14V273"/><text x="350" y="150">Re</text><text x="198" y="22">Im</text>
+<text x="239" y="163">1</text><text x="125" y="163">−1</text>
+<circle id="radius" cx="190" cy="145" r="122.98" fill="none" stroke="#899f90" stroke-dasharray="4 4"/>
+<circle class="dot" id="alpha" cx="135" cy="35" r="6"/><circle class="dot" id="beta" cx="135" cy="255" r="6"/>
+<g id="poles" visibility="hidden" class="pole"><path d="M197 141l8 8m-8 0l8-8 M241 141l8 8m-8 0l8-8"/></g>
+</svg><figcaption>The axes mark −1 and 1 on the real line. The dashed circle shows the common absolute value of the two green dots.</figcaption></figure>
+<output id="plane-result" for="plane" aria-live="polite">X-plane eigenvalues: −1 + 2i and −1 − 2i. Radius √5.</output></section>
+<section><h2>Check that the poles survive</h2><p>The denominator vanishes at T=1 and T=1/5. At both values the numerator 1+2T+5T² is positive. Therefore neither denominator factor cancels, and both points are poles. This gives a simple way to check the plot from the rational expression.</p></section>
+<section class="worked"><h2>Try the prime 7</h2><p>For the same curve at 7, the characteristic polynomial is X²+7. Find the eigenvalues, the zeta zeros, and the poles. Which circle contains the zeros?</p>
+<details><summary>Worked answer</summary><p>The eigenvalues are ±i√7. Taking reciprocals gives the two zeros ±i/√7. Their circle has radius 1/√7. The poles are 1 and 1/7, where the numerator 1+7T² is positive.</p></details></section>
+<p><a href="hasse-bound.html">Review how eigenvalue size bounds the count</a> · <a href="curriculum.html#unit-4">See the remaining workshop</a></p>
+<script>
+const plane = document.querySelector("#plane");
+plane.addEventListener("change", () => {
+  const zeta = plane.value === "zeta";
+  const x = zeta ? 179 : 135;
+  const offset = zeta ? 22 : 110;
+  for (const [id,sign] of [["alpha",1],["beta",-1]]) {
+    const dot = document.querySelector("#" + id);
+    dot.setAttribute("cx",x);
+    dot.setAttribute("cy",145 + sign * (zeta ? offset : -offset));
+  }
+  document.querySelector("#radius").setAttribute("r",55 * (zeta ? 1/Math.sqrt(5) : Math.sqrt(5)));
+  document.querySelector("#poles").setAttribute("visibility",zeta ? "visible" : "hidden");
+  document.querySelector("#plane-result").textContent = zeta ?
+    "T-plane zeros: (−1 − 2i)/5 and (−1 + 2i)/5. Radius 1/√5. Poles: 1/5 and 1." :
+    "X-plane eigenvalues: −1 + 2i and −1 − 2i. Radius √5.";
+});
+</script></main></body></html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>115 · Unfold a cube into a rank test · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>header h1{overflow-wrap:anywhere;font-size:clamp(2rem,6vw,4.8rem);max-width:22ch}.casebook figure{margin:1.15rem auto;max-width:29rem;break-inside:avoid}.casebook svg{display:block;width:100%;height:auto;background:#f0f4e9;border-radius:.6rem}.casebook figcaption{margin-top:.55rem;font-size:.94em;color:#344d45}.casebook section{margin-bottom:1.9rem}.casebook summary{font-weight:650;cursor:pointer;padding:.45rem 0;color:#075e51;text-underline-offset:.16em;text-decoration:underline}.casebook details{border-top:1px solid #bac8bb;padding:.35rem 0}.casebook summary:focus-visible{outline:3px solid #a8401c}.casebook .math{container-type:inline-size;font:1.34em/1.5 Georgia,serif;text-align:center;background:#e3eee0;padding:.65rem .1rem;border-radius:.4rem}.casebook math{font-size:min(1em,var(--fit,5.8cqi))}.casebook aside{background:#e7eee0;border-radius:.6rem;padding:1rem;margin:1rem 0}.casebook aside p{margin-bottom:0}.casebook .reason{border-left:.24rem solid #a44923;padding-left:.8rem}.casebook footer{border-top:1px solid #a7bdaa;font-size:.92em}.casebook footer .book-links a{display:block;padding:.4rem 0}.casebook p{overflow-wrap:anywhere}.casebook .folio-num,.folio-num{font:600 .9rem/1.4 system-ui;letter-spacing:.05em}.casebook .case-try{break-inside:auto}.casebook .case-try h2{font-size:clamp(1.45rem,3.5vw,2rem)}@media print{.casebook details::details-content{display:block!important;content-visibility:visible!important}.casebook details>*{display:block}.casebook summary{color:inherit;text-decoration:none}.casebook section,.casebook .worked{break-inside:auto}.casebook figure{max-width:23rem}.casebook footer{break-inside:avoid}}</style><link href="study-path.css" rel="stylesheet" data-standalone><script src="study.js" defer data-standalone></script><style>.lab{margin:1.2rem 0;padding:1rem .5rem;border-block:1px solid #bac8bb}.lab h3{font-size:1.4rem}.lab fieldset{padding:0;border:0;margin:0;min-width:0}.lab legend{font-weight:650;padding:.25rem 0}.lab .knobs{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end}.lab label{display:flex;flex-direction:column;gap:.3rem;font:600 .95rem/1.35 system-ui}.lab :is(select,button){color:#12352e;border:1px solid #678776;background:#fffdf6;font:inherit;padding:.4rem;border-radius:.35rem;max-width:100%}.lab :is(select,button):focus-visible{outline:3px solid #a8401c;outline-offset:2px}.lab button{cursor:pointer}.lab output{margin-top:.65rem;font:600 1rem/1.5 system-ui;color:#12352e}.lab figure{margin:.8rem auto}.lab svg{font-family:system-ui,sans-serif}.lab figcaption{line-height:1.5}.lab svg text{font-variant-numeric:tabular-nums}@media print{.lab fieldset{display:none}}</style></head>
+<body><header><div class="shell">
+<nav id="tensor-track" class="tensor-track" aria-label="Tensor path" data-standalone><a href="tensor-path.html#stage-3">Tensor path · 11 of 28</a><a href="tensor-maps.html#tensor-track" aria-label="Previous on the path · 93 · Tensor products of linear maps">Previous · 93</a><a href="restriction-and-rank.html#tensor-track" aria-label="Next on the path · 117 · Can a local change create rank?">Next · 117</a><a href="index.html#concepts">Concepts</a></nav>
+<nav class="course-nav" aria-label="Course"><a href="index.html">Course home</a><a href="problem-book.html#unit-12">Volume II</a><a href="curriculum.html#unit-12">Lesson list</a><a href="index.html#concepts">Concept index</a></nav>
+<p class="folio-num">Volume II · Lesson 115 · What does a tensor need?</p>
+<h1>Unfold a cube into a rank test</h1><p>If a tensor has only one simple term, every way of laying it flat must look simple. One well-chosen pair of columns can rule that out.</p></div></header>
+<main class="shell casebook">
+<section><h2>Read two independent rows</h2>
+<p>The <a href="concepts/tensor-methods-and-reading-research.html#shared-index">shared bit</a> is the three-slot array with a 1 at 000 and 111 and zeros elsewhere. Choose the first bit as a row and the final pair in order 00,01,10,11 as the column. This reshaping is a <a href="concepts/book-tensor-rank-lab.html#tensor-flattening">flattening</a>. Without looking for every possible decomposition, can you rule out a single <a href="concepts/linear-algebra-and-tensors.html#pure-tensor">pure tensor</a>?</p><p>A product u⊗v⊗w gives rows equal to scalar multiples of the same list of products vⱼwₖ. In our array the first row points only at 00 and the other only at 11. They are independent. Each pure term contributes at most one row direction, so at least two terms are needed.</p>
+<p class="math" data-tex-display="2\leq\operatorname{rank}(T)\leq2" style="--fit:13.08cqi"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><mo>≤</mo><mi mathvariant="normal">rank</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2\leq\operatorname{rank}(T)\leq2</annotation></semantics></math></span></p>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="The two end columns form an identity matrix. The two displayed nonzero coefficients also give a two-term construction."><rect x="79.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="108.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="140.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="262.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="291.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="79.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="108.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="140.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="262.5" y="86.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="291.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><line x1="74" y1="24" x2="74" y2="146" stroke="#163d34" stroke-width="2"/><line x1="74" y1="24" x2="81" y2="24" stroke="#163d34" stroke-width="2"/><line x1="74" y1="146" x2="81" y2="146" stroke="#163d34" stroke-width="2"/><line x1="326" y1="24" x2="326" y2="146" stroke="#163d34" stroke-width="2"/><line x1="326" y1="24" x2="319" y2="24" stroke="#163d34" stroke-width="2"/><line x1="326" y1="146" x2="319" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>The two end columns form an identity matrix. The two displayed nonzero coefficients also give a two-term construction.</figcaption></figure>
+<p><strong>Predict first.</strong> Move the 1 at 111 to 011. What changes for this split?</p>
+<details class="compare"><summary>Compare the cases and try another input</summary>
+<figure><svg viewBox="0 0 400 170" role="img" aria-label="Both entries now use the first label 0, so the row rank drops to one. The remaining two labels still agree. If the second bit is the row instead, two independent rows reappear."><rect x="79.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="108.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="140.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="25.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="262.5" y="25.5" width="58" height="58" rx="4" fill="#d4e8d6"/><text x="291.5" y="60.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">1</text><rect x="79.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="108.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="140.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="169.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="201.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="230.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><rect x="262.5" y="86.5" width="58" height="58" rx="4" fill="#f5f7ee"/><text x="291.5" y="121.5" fill="#163d34" text-anchor="middle" font-size="21" font-family="system-ui,sans-serif">0</text><line x1="74" y1="24" x2="74" y2="146" stroke="#163d34" stroke-width="2"/><line x1="74" y1="24" x2="81" y2="24" stroke="#163d34" stroke-width="2"/><line x1="74" y1="146" x2="81" y2="146" stroke="#163d34" stroke-width="2"/><line x1="326" y1="24" x2="326" y2="146" stroke="#163d34" stroke-width="2"/><line x1="326" y1="24" x2="319" y2="24" stroke="#163d34" stroke-width="2"/><line x1="326" y1="146" x2="319" y2="146" stroke="#163d34" stroke-width="2"/></svg><figcaption>Both entries now use the first label 0, so the row rank drops to one. The remaining two labels still agree. If the second bit is the row instead, two independent rows reappear.</figcaption></figure>
+<div class="lab"><h3>Which split can see the second term?</h3>
+<p>Keep a 1 at 000. Move the other 1 and choose which bit labels the rows. Look for two occupied cells in distinct rows and distinct columns. Is a horizontal or vertical pair enough?</p>
+<fieldset hidden><legend>Try another input</legend><div class="knobs">
+<label>Other entry<select><option value="7">111</option><option value="3">011</option><option value="5">101</option><option value="6">110</option><option value="4">100</option><option value="2">010</option><option value="1">001</option></select></label><label>Row bit<select><option value="0">First</option><option value="1">Second</option><option value="2">Third</option></select></label><button type="button">Reset</button></div>
+<output aria-live="polite" aria-atomic="true"></output></fieldset>
+<figure><svg viewBox="0 0 400 252" role="img" aria-label="With 000 and 111, the matrix rank is 2 because the two occupied columns are independent."><text x="223" y="27" fill="#076656" font-size="16" text-anchor="middle">Remaining bits, in order</text><text x="104" y="56" fill="#153b32" font-size="17" text-anchor="middle">00</text><text x="183" y="56" fill="#153b32" font-size="17" text-anchor="middle">01</text><text x="262" y="56" fill="#153b32" font-size="17" text-anchor="middle">10</text><text x="341" y="56" fill="#153b32" font-size="17" text-anchor="middle">11</text><text x="36" y="107" fill="#153b32" font-size="19" text-anchor="middle">0</text><rect x="66" y="68" width="75" height="60" fill="#076656" rx="4"/><text x="104" y="106" fill="#fffdf6" font-size="21" text-anchor="middle">1</text><rect x="145" y="68" width="75" height="60" fill="#fffdf6" rx="4"/><text x="183" y="106" fill="#153b32" font-size="21" text-anchor="middle">0</text><rect x="224" y="68" width="75" height="60" fill="#fffdf6" rx="4"/><text x="262" y="106" fill="#153b32" font-size="21" text-anchor="middle">0</text><rect x="303" y="68" width="75" height="60" fill="#fffdf6" rx="4"/><text x="341" y="106" fill="#153b32" font-size="21" text-anchor="middle">0</text><text x="36" y="171" fill="#153b32" font-size="19" text-anchor="middle">1</text><rect x="66" y="132" width="75" height="60" fill="#fffdf6" rx="4"/><text x="104" y="170" fill="#153b32" font-size="21" text-anchor="middle">0</text><rect x="145" y="132" width="75" height="60" fill="#fffdf6" rx="4"/><text x="183" y="170" fill="#153b32" font-size="21" text-anchor="middle">0</text><rect x="224" y="132" width="75" height="60" fill="#fffdf6" rx="4"/><text x="262" y="170" fill="#153b32" font-size="21" text-anchor="middle">0</text><rect x="303" y="132" width="75" height="60" fill="#9c411d" rx="4"/><text x="341" y="170" fill="#fffdf6" font-size="21" text-anchor="middle">1</text><text x="200" y="231" fill="#153b32" font-size="20" text-anchor="middle">Matrix rank = 2</text></svg>
+<figcaption>The green cell comes from 000 and the rust cell is the other entry. With 011 the first split gives one row, but the other two splits have rank two. With 100 every split has rank one.</figcaption></figure></div>
+</details>
+
+<p class="reason">The strongest lower bound available from these tests may depend on the partition. A small rank for one split tells you about that cut only.</p></section>
+<section class="worked case-try"><h2>Try a new case</h2>
+<p>Use nonzero entries 000 and 101. Find the ranks when each of the three bits takes a turn as the row.</p>
+<details class="hint"><summary>One hint</summary><p>Circle the bit that never changes.</p></details>
+<details class="solution"><summary>Worked answer</summary>
+<p>The middle bit is always 0, giving rank one there. The first and third bits each distinguish the two terms with distinct columns, giving ranks 2,1,2. Thus the tensor rank is two.</p><p class="reason">A constant slot factors out without forcing the other two slots to be independent of each other.</p></details></section>
+<footer><p><strong>Further reading</strong> · <a href="https://math.mit.edu/~etingof/commlect8.pdf">MIT, Lecture 8 on tensor products and the universal property</a></p>
+<div class="book-links"><a href="tensor-slices.html">Review · 91 · From matrices to tensor slices</a>
+<a href="contract-a-slot.html">Previous · 114 · Collapse one tensor slot</a>
+<a href="product-table-blocks.html">Next · 116 · See a tensor product as blocks</a></div></footer>
+</main><script>
+(() => {
+  const dark="#153b32", green="#076656", rust="#9c411d", grey="#b0c3b5", paper="#fffdf6";
+  function text(x,y,s,c=dark,size=17,anchor="middle"){
+    return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
+  }
+  function box(x,y,w,h,c){
+    return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="4"/>';
+  }
+
+  function draw(value,slot){
+    const bits=value.toString(2).padStart(3,"0");
+    const row=Number(bits[slot]), col=parseInt(bits.slice(0,slot)+bits.slice(slot+1),2);
+    const rank=row&&col?2:1;
+    let shapes=text(223,27,"Remaining bits, in order",green,16);
+    for(let j=0;j<4;j++)shapes+=text(104+79*j,56,j.toString(2).padStart(2,"0"));
+    for(let i=0;i<2;i++){
+      shapes+=text(36,107+64*i,i,dark,19);
+      for(let j=0;j<4;j++){
+        const first=i===0&&j===0, second=i===row&&j===col;
+        const color=first?green:second?rust:paper;
+        shapes+=box(66+79*j,68+i*64,75,60,color);
+        shapes+=text(104+79*j,106+i*64,first||second?"1":"0",first||second?paper:dark,21);
+      }
+    }
+    shapes+=text(200,231,"Matrix rank = "+rank,dark,20);
+    const why=rank===2?"the two occupied columns are independent":row===0?"only row zero is occupied":"only column 00 is occupied";
+    return {shapes,message:"With 000 and "+bits+", the matrix rank is "+rank+" because "+why+"."};
+  }
+  const widget=document.querySelector(".lab");
+  const controls=widget.querySelector("fieldset"), knobs=Array.from(controls.querySelectorAll("select"));
+  const svg=widget.querySelector("svg"), result=widget.querySelector("output");
+  function update(){
+    const answer=draw(...knobs.map(el=>Number(el.value)));
+    svg.innerHTML=answer.shapes;
+    svg.setAttribute("aria-label",answer.message);
+    result.textContent=answer.message;
+  }
+  controls.addEventListener("change",update);
+  controls.querySelector("button").addEventListener("click",()=>{
+    knobs.forEach(el=>el.selectedIndex=0);
+    update();
+  });
+  controls.hidden=false;
+  update();
+})();
+</script>
+</body></html>

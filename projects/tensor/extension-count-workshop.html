@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Extension-count workshop · TENSOR</title><link rel="stylesheet" href="course.css">
+<style>figure{margin:1rem 0}svg{display:block;width:100%;max-width:35rem;background:#edf3e8;border-radius:.5rem}svg text{font:15px system-ui;fill:#192b29}.box{fill:#fffdf6;stroke:#9db3a6}g[data-active=true] .box{fill:#c6ddce;stroke:#075e51;stroke-width:2}select{font:inherit}output{display:block;margin:.5rem 0;font-weight:650}</style></head>
+<body><header><div class="shell"><nav class="course-nav" aria-label="TENSOR course"><a href="index.html">Course home</a><a href="curriculum.html#unit-4">Finite fields unit</a></nav><h1>Extension-count workshop</h1><p>One count at a good prime is enough to predict a count over its cubic extension.</p></div></header>
+<main class="shell">
+<section class="worked"><h2>Can twelve points tell you what happens over a field with 343 elements?</h2><p>In the geometry workshop you counted 12 completed points on y²=x³+1 over the field with seven elements. In this workshop you’ll predict its cubic-extension count, explain how many Frobenius three-cycles it contains, and recover the count from the zeta function. This is the local calculation you’ll recognize later when a modular form supplies the same polynomial.</p><p>Allow about 25 minutes. Try the four tasks on paper before using the checkpoint diagram or opening the full key.</p></section>
+<aside class="refresh"><p><a href="geometry-workshop.html">Original count at 7</a> · <a href="frobenius-trace.html">Trace and determinant</a> · <a href="extension-count-recurrence.html">Extension recurrence</a> · <a href="hasse-bound.html">Hasse’s bound</a> · <a href="curve-zeta.html">Curve zeta function</a></p></aside>
+<section><h2>Your four tasks</h2>
+<p>Nₙ is the completed curve count and Sₙ is the baseline pⁿ+1 minus that count. The <a href="concepts/local-arithmetic-and-frobenius.html#frobenius-orbit">orbits</a> explain which points belong in Nₙ. The <a href="concepts/local-arithmetic-and-frobenius.html#zeta-function-of-a-curve">zeta function</a> records Nₙ/n in its logarithm.</p>
+<p>Work with the completed curve y²=x³+1 over the field with seven elements. The integral model has discriminant −432, so 7 is a good prime. Take the completed count N₁=12 as given.</p>
+<ol>
+<li><strong>Get the local polynomial.</strong> Find the trace, determinant, and P₇(T)=det(I−TM) for the Frobenius action M. (2 points)</li>
+<li><strong>Predict the cubic-extension count.</strong> Start from S₀=2 and S₁ equal to the trace. Find S₂ and S₃, then N₃. Check whether N₃ passes Hasse over the field of size 343. (3 points)</li>
+<li><strong>Explain the new points.</strong> Identify which orbit lengths can occur over the cubic extension and compute the number of three-cycles. (2 points)</li>
+<li><strong>Recover the count from zeta.</strong> Write Z(T). In log Z, find the coefficient of T³ and explain how it gives N₃. (3 points)</li>
+</ol>
+<p>In the last task, you can use the identity below. Substituting a power series for u also works when that series has constant term zero.</p>
+<p data-tex-display="-\log(1-u)=u+\frac{u^2}{2}+\frac{u^3}{3}+\cdots.">The first three terms of −log(1−u) are u, u²/2, and u³/3.</p></section>
+<section class="worked"><h2>Check one intermediate step</h2>
+<label for="checkpoint">Choose a checkpoint</label> <select id="checkpoint"><option value="trace">Trace</option><option value="count">Extension count</option><option value="zeta">Zeta coefficient</option></select>
+<figure><svg viewBox="0 0 435 120" role="img" aria-label="Three checkpoints connect the trace, extension count, and logarithm of zeta">
+<g id="stage-trace" data-active="true"><rect class="box" x="8" y="20" width="124" height="69" rx="8"/><text x="70" y="61" text-anchor="middle">Trace</text></g>
+<text x="144" y="61" text-anchor="middle">→</text>
+<g id="stage-count" data-active="false"><rect class="box" x="155" y="20" width="124" height="69" rx="8"/><text x="217" y="61" text-anchor="middle">Extension count</text></g>
+<text x="291" y="61" text-anchor="middle">→</text>
+<g id="stage-zeta" data-active="false"><rect class="box" x="302" y="20" width="124" height="69" rx="8"/><text x="364" y="61" text-anchor="middle">Logarithm of Z</text></g>
+</svg><figcaption>The trace builds the count, and the logarithm provides a second way to read the result.</figcaption></figure>
+<output id="checkpoint-result" for="checkpoint" aria-live="polite">Trace checkpoint: subtract 12 from the projective-line baseline of 8.</output></section>
+<section class="worked"><h2>Score your work</h2><p>A useful checkpoint is 8 out of 10, including the completed cubic count and a correct distinction between N₃ and the coefficient of T³ in log Z.</p>
+<details><summary>Open the ten-point worked key</summary><ol>
+<li><strong>Local polynomial (2 points).</strong> The trace is 7+1−12=−4 and the determinant is 7 (1 point). Therefore P₇(T)=1+4T+7T² (1 point).</li>
+<li><strong>Extension count (3 points).</strong> The recurrence gives S₂=(−4)(−4)−7(2)=2 and S₃=(−4)(2)−7(−4)=20 (1 point). Therefore N₃=344−20=324 (1 point). Hasse allows deviations of up to 2√343, about 37.04. The deviation is 20 (1 point).</li>
+<li><strong>Orbits (2 points).</strong> The lengths dividing 3 are 1 and 3 (1 point). Remove the 12 fixed points and divide the remaining 312 points into cycles of three. There are 104 three-cycles (1 point).</li>
+<li><strong>Zeta (3 points).</strong> Z(T)=(1+4T+7T²)/((1−T)(1−7T)) (1 point). Write u=4T+7T² and use log(1+u)=u−u²/2+u³/3+⋯. Its cubic coefficient is −28+64/3=−20/3 (1 point). The denominator contributes (1+343)/3 to log Z. Thus its cubic coefficient is (344−20)/3=108, and N₃ is three times that, or 324 (1 point).</li>
+</ol></details></section>
+<p><a href="euler-factor.html">Next · Compare the geometry with a modular coefficient</a> · <a href="curriculum.html#unit-5">See the modular forms and L-functions unit</a></p>
+<script>
+const checkpoint = document.querySelector("#checkpoint");
+const prompts = {
+  trace: "Trace checkpoint: subtract 12 from the projective-line baseline of 8.",
+  count: "Extension checkpoint: the trace of the cube is 20. Subtract it from the baseline 344.",
+  zeta: "Zeta checkpoint: the cubic coefficient of log Z is 108. Multiply it by the extension degree."
+};
+checkpoint.addEventListener("change", () => {
+  document.querySelector('[data-active="true"]').dataset.active = false;
+  document.querySelector("#stage-" + checkpoint.value).dataset.active = true;
+  document.querySelector("#checkpoint-result").textContent = prompts[checkpoint.value];
+});
+</script></main></body></html>
