@@ -215,3 +215,41 @@ in RADIX, OCTAVO and FOLIO.
 Classroom trials, independent theorem and preprint review, the Lean build
 and axiom report, physical Android testing and a mounted Drive readback
 remain pending. No remote publication was performed.
+
+## TENSOR standalone course handoff · 2027-01-01 UTC
+
+AI-assisted workspace, browser and source-rights review on RADIX
+`0e819cb4e4022169713de5ce76a2aba179b97bd1`, the four-book edition
+from PR 20. Leave the catalog path, original release commands, scorecards,
+reading identities, licenses and 400 lesson pages in place. The
+[standalone repository](https://github.com/giodl73-repo/TENSOR)
+owns subsequent work. The [course history](https://github.com/giodl73-repo/TENSOR/blob/main/docs/course-history.md)
+records the eight matching source trees.
+
+From the RADIX root, with the host checker from revision
+`3b280c9aa7601ad968b5dbcb86b39f5807e3e6a3` and the launcher checkout
+at NETWORK `49c349771a68226af35199b2ec073d665311a5fd`, run
+
+    py -3.12 -X utf8 projects/tensor/count_points.py 5 7 13
+    py -3.12 -X utf8 projects/tensor/package_course.py
+    py -3.12 -X utf8 ../tracker/scripts/check-project-hosts.py .
+    py -3.12 -X utf8 ../tracker/scripts/check-project-hosts.py --launcher ../network@49c349771a68226af35199b2ec073d665311a5fd .
+    git diff --check
+
+All three counts were eight. Traces were −2, 0 and 6. The original
+four-book build passed 400 lesson reviews, 400 examples, 449 pages,
+7,217 local links and 400 concepts. All 456 archive entries read back.
+The RADIX catalog contained six named projects. The old NETWORK launcher
+at `97054aadc0b1b1dd2f67b15220800e908cc3efaa` lacked the TENSOR row.
+The updated launcher matched all six entries and retained the RADIX source.
+
+TENSOR `b2c097866cfc60cdfaceaca308399d35eed4dbd4` passed the
+[hosted checks](https://github.com/giodl73-repo/TENSOR/actions/runs/53102380182).
+The public course, lesson 401 and original RADIX directory returned HTTP 200.
+The 1,137-entry download matched the independent package byte for byte.
+Changing the prime by keyboard in [the public lesson](https://giodl73-repo.github.io/TENSOR/one-curve.html#count)
+returned the documented result. See the [acceptance note](../../../projects/acceptance/tensor.md).
+
+The launcher change requires its own deployment. Local browser marks remain
+specific to the original origin. Classroom and proof review, physical Android
+and mounted reader storage remain separate tasks.

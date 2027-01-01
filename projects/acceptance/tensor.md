@@ -280,3 +280,12 @@ The served-edition review covered 843 items in three modes, for 2,529 views with
 ### Remaining evidence
 
 Classroom timing and transfer, independent proof and preprint review, Lean compilation and axiom inspection remain open. The Android checks used browser simulation. A physical phone, verification against a mounted Google Drive destination and remote publication remain pending. The files and catalog are staged locally.
+
+## Independent course home · 2027-01-01 UTC
+
+The [standalone course](https://giodl73-repo.github.io/TENSOR/) picks up
+after this edition with [lesson 401](https://giodl73-repo.github.io/TENSOR/five-breaks-the-pair.html).
+The first four books and their validation paths remain here. The
+[handoff record](../../context/waves/2026-12-08-portfolio-foundation/WAVE.md)
+covers the two exact revisions, the original build, the hosted point count
+and the catalog comparison. No stored progress or reader catalog was moved.
