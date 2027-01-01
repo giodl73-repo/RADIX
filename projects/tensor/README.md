@@ -1,5 +1,18 @@
 # TENSOR
 
+**TENSOR now has [its own repository](https://github.com/giodl73-repo/TENSOR).**
+[Open all 1,000 lessons](https://giodl73-repo.github.io/TENSOR/) or
+[download the offline course](https://giodl73-repo.github.io/TENSOR/TENSOR-1000.zip).
+For the first new problem after this edition, [start at lesson 401](https://giodl73-repo.github.io/TENSOR/five-breaks-the-pair.html).
+Progress is stored per browser origin. Keep this copy if you want to consult
+its original checkmarks.
+
+## RADIX edition
+
+This directory retains the first four books from [PR 20](https://github.com/giodl73-repo/RADIX/pull/20).
+The following instructions reproduce that 400-lesson edition. Send course
+corrections and new lessons to the standalone repository.
+
 [Open the browser course](index.html) for [400 illustrated lessons](curriculum.html) and [400 concept refreshers](index.html#concepts). To try the course locally from the RADIX root, run `python -m http.server 8858 --bind 127.0.0.1 --directory projects/tensor` and visit [the course home](http://127.0.0.1:8858/). Each lesson can also be opened directly. Use a consistent browser address to keep the guide checkmarks together. FOLIO stores its own progress for each route.
 
 For a portable copy, run `python projects/tensor/package_course.py` from the RADIX root. Extract the resulting `projects/tensor/TENSOR-400.zip` and open `TENSOR/index.html`. The lessons, art, exercises and guides work offline. Follow the external reading links when you are online.
